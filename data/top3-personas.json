@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T14:33:38.798830Z",
+  "generated_at": "2026-12-14T17:34:24.242198Z",
   "model": "deepseek-chat",
   "personas": [
     {
@@ -15,30 +15,5 @@
       "name": "实用派"
     }
   ],
-  "items": [
-    {
-      "story_id": "story_0a4518227ed1",
-      "title": "Gemini Transcribe 1 & Live 1 — Google 的语音转文字，面向实时通话和长录音 / Gemini Transcribe 1 & Live 1 — Google's speech-to-text for live calls and long recordings",
-      "url": "https://www.producthunt.com/products/gemini-6",
-      "rank": 1,
-      "reviews": {
-        "pragmatic": {
-          "score": 68,
-          "review": "如果语音转写有现成 API 可用，自建 ASR 就能省下来；先确认价格和延迟，再决定要不要换。"
-        }
-      }
-    },
-    {
-      "story_id": "story_4d7e49ca19d1",
-      "title": "免费 AI 母带处理——浏览器里运行的 AI 母带处理，无需上传即可完成 / Free AI Mastering — AI mastering that runs in your browser – no upload to master",
-      "url": "https://www.producthunt.com/products/free-ai-mastering",
-      "rank": 2,
-      "reviews": {
-        "pragmatic": {
-          "score": 66,
-          "review": "做音乐的直接收藏，免费且不上传；想抄浏览器端本地推理的也可看看它的实现。"
-        }
-      }
-    }
-  ]
+  "items": []
 }
