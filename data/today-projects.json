@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T07:38:15.491415Z",
+  "generated_at": "2026-12-14T08:33:47.401153Z",
   "date": "2026-12-14",
   "total_items": 4,
   "items": [
@@ -15,21 +15,21 @@
       "published_at": null,
       "updated_at": null,
       "recency_basis": null,
-      "observed_at": "2026-12-14T07:34:31.014852Z"
+      "observed_at": "2026-12-14T08:30:05.401153Z"
     },
     {
-      "id": "project_33d892f8268c",
-      "project_name": "Oriancy StackGuard",
-      "url": "https://www.producthunt.com/products/oriancy-stackguard",
-      "summary": "Offline AST security linter + Auto-Fix for MCP & Docker",
+      "id": "project_f0e05587d461",
+      "project_name": "DFIRST",
+      "url": "https://www.producthunt.com/products/dfirst",
+      "summary": "One shared Claude Code agent for marketing teams",
       "site_id": "producthunt",
       "site_name": "Product Hunt",
-      "recommend_reason_zh": "体验它主打的「Offline AST security linter + Auto-Fix for MCP & Docker」，看看是否解决你当前的问题。",
-      "recommend_reason_en": "Try what it promises (\"Offline AST security linter + Auto-Fix for MCP & Docker\") and see whether it solves a problem you have right now.",
-      "published_at": "2026-12-11T16:56:59Z",
-      "updated_at": "2026-12-14T06:21:24Z",
+      "recommend_reason_zh": "体验它主打的「One shared Claude Code agent for marketing teams」，看看是否解决你当前的问题。",
+      "recommend_reason_en": "Try what it promises (\"One shared Claude Code agent for marketing teams\") and see whether it solves a problem you have right now.",
+      "published_at": "2026-11-30T20:20:48Z",
+      "updated_at": "2026-12-14T08:31:32Z",
       "recency_basis": "updated_at",
-      "observed_at": "2026-12-14T07:38:04.581136Z"
+      "observed_at": "2026-12-14T08:33:35.331790Z"
     },
     {
       "id": "project_dbd5adafc407",
@@ -43,21 +43,21 @@
       "published_at": null,
       "updated_at": null,
       "recency_basis": null,
-      "observed_at": "2026-12-14T07:34:31.014852Z"
+      "observed_at": "2026-12-14T08:30:05.401153Z"
     },
     {
-      "id": "project_39a519d494db",
-      "project_name": "yPrompt",
-      "url": "https://www.producthunt.com/products/yprompt",
-      "summary": "Read your script right next to the camera",
+      "id": "project_dbfcd84d5d39",
+      "project_name": "Enio",
+      "url": "https://www.producthunt.com/products/enio",
+      "summary": "A local AI agent that does things on your computer",
       "site_id": "producthunt",
       "site_name": "Product Hunt",
-      "recommend_reason_zh": "体验它主打的「Read your script right next to the camera」，看看是否解决你当前的问题。",
-      "recommend_reason_en": "Try what it promises (\"Read your script right next to the camera\") and see whether it solves a problem you have right now.",
-      "published_at": "2026-12-07T19:38:17Z",
-      "updated_at": "2026-12-13T21:16:27Z",
+      "recommend_reason_zh": "体验它主打的「A local AI agent that does things on your computer」，看看是否解决你当前的问题。",
+      "recommend_reason_en": "Try what it promises (\"A local AI agent that does things on your computer\") and see whether it solves a problem you have right now.",
+      "published_at": "2026-12-14T02:34:25Z",
+      "updated_at": "2026-12-14T08:18:28Z",
       "recency_basis": "updated_at",
-      "observed_at": "2026-12-14T07:38:04.581136Z"
+      "observed_at": "2026-12-14T08:33:35.331790Z"
     }
   ],
   "sources": [
@@ -66,15 +66,15 @@
       "site_name": "GitHub Trending",
       "ok": true,
       "item_count": 12,
-      "duration_ms": 1247,
+      "duration_ms": 236,
       "error": null
     },
     {
       "site_id": "producthunt",
       "site_name": "Product Hunt",
       "ok": true,
-      "item_count": 49,
-      "duration_ms": 144,
+      "item_count": 50,
+      "duration_ms": 129,
       "error": null
     }
   ]
