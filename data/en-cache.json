@@ -1539,6 +1539,10 @@
     "at": "2026-12-12T16:53:07.750094Z",
     "text": "OpenAI released GPT-6.3 Astra on December 11, 2026. We’ve rounded up its new capabilities, pricing, and community test cases. If you’re considering it for development or content creation, take a look."
   },
+  "en1|summary|c94299e6295a41759e14cff40a815bdc10dc5500": {
+    "at": "2026-12-14T14:25:59.262334Z",
+    "text": ""
+  },
   "en1|summary|c9ad4ce99809663660ec44c67db20b61706e47b0": {
     "at": "2026-12-04T02:01:55.439151Z",
     "text": "Architecture analysis of always-on Agent systems: a deep dive into Anthropic's \"Building always-on agents\"\n\nThis article looks at a class of Agent that is making a comeback: instead of waiting for the user to speak, they're woken by webhooks, scheduled tasks, and background jobs, and keep working across many sessions. The core argument: the Agent loop of an always-on Agent — the model calls tools, reads results, and decides again — is exactly the same as that of an ordinary Agent; all the difference lies in the surrounding architecture. That periphery consists of five primitives: event inbox, timers, memory, permissions, and outbox. The diagram below maps these five primitives, the main path of a single wake-up, and where they sit within a hosted solution."
@@ -1598,6 +1602,10 @@
   "en1|summary|cf3984c116c0bd4765a3e24a9da94fc64b3f5f38": {
     "at": "2026-12-02T22:47:21.981181Z",
     "text": "More model subscriptions don't necessarily make a project easier to run. Lao Jin starts with the shifting quota dynamics of Codex and Gemini, then shares how he divides the work when building products. Which checks are worth keeping, and which complexity you don't need to add — this real-world project experience can help you spend your time on what actually affects delivery."
+  },
+  "en1|summary|d0f0760f2c892b6252e80fd5820115b44b6d3e57": {
+    "at": "2026-12-14T14:25:59.262334Z",
+    "text": ""
   },
   "en1|summary|d1541d4697ecad2a625584e465e3a8f5fcae8ea8": {
     "at": "2026-11-29T03:44:48.354559Z",
@@ -2662,6 +2670,10 @@
   "en1|title|20646d1b818efc9ae0885ae1e7dcaec1c3790773": {
     "at": "2026-12-04T10:40:04.942108Z",
     "text": "I used AI to open-source PopClip, the text-selection translation app"
+  },
+  "en1|title|20853aba3e69359433438e5cf0ac6abe25a5d159": {
+    "at": "2026-12-14T14:25:59.262334Z",
+    "text": ""
   },
   "en1|title|209b683dc2f271d828ae41a820b085907ff6ff79": {
     "at": "2026-12-11T12:01:53.842037Z",

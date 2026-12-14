@@ -5,7 +5,7 @@
 <link>https://news.learnprompt.pro</link>
 <description>24 小时 AI 更新雷达的策展精选：官方发布、模型上新、高信号讨论。</description>
 <language>zh-cn</language>
-<lastBuildDate>Mon, 14 Dec 2026 11:23:19 +0000</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 14:25:59 +0000</lastBuildDate>
 <atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" type="application/rss+xml" href="https://news.learnprompt.pro/data/feed.xml"/>
 <item>
 <title>OpenAI据称计划2027年上半年完成IPO，估值或参考Anthropic</title>
@@ -56,20 +56,20 @@
 <pubDate>Mon, 14 Dec 2026 07:34:31 +0000</pubDate>
 </item>
 <item>
+<title>Jason AI GTM Harness — AI 代理内部由九名专家组成的 GTM 团队 / Jason AI GTM Harness — A GTM team of nine specialists inside your AI agent</title>
+<link>https://www.producthunt.com/products/reply-io</link>
+<guid isPermaLink="true">https://www.producthunt.com/products/reply-io</guid>
+<description>A GTM team of nine specialists inside your AI agent（Product Hunt）</description>
+<category>值得关注</category>
+<pubDate>Mon, 14 Dec 2026 14:29:28 +0000</pubDate>
+</item>
+<item>
 <title>openai/openai-cookbook — 使用 OpenAI API 的示例和指南 / openai/openai-cookbook — Examples and guides for using the OpenAI API</title>
 <link>https://github.com/openai/openai-cookbook</link>
 <guid isPermaLink="true">https://github.com/openai/openai-cookbook</guid>
 <description>Examples and guides for using the OpenAI API（GitHub Trending）</description>
 <category>值得关注</category>
 <pubDate>Mon, 14 Dec 2026 11:23:19 +0000</pubDate>
-</item>
-<item>
-<title>Gemini Transcribe 1 &amp; Live 1 — Google 的语音转文字，面向实时通话和长录音 / Gemini Transcribe 1 &amp; Live 1 — Google's speech-to-text for live calls and long recordings</title>
-<link>https://www.producthunt.com/products/gemini-6</link>
-<guid isPermaLink="true">https://www.producthunt.com/products/gemini-6</guid>
-<description>如果语音转写有现成 API 可用，自建 ASR 就能省下来；先确认价格和延迟，再决定要不要换。（Product Hunt）</description>
-<category>值得关注</category>
-<pubDate>Mon, 14 Dec 2026 09:09:02 +0000</pubDate>
 </item>
 <item>
 <title>AI是否会失控?Anthropic CEO回应模型发布与人类生存风险</title>
@@ -91,10 +91,17 @@
 <title>AI Hulud：针对 AI 智能体的实时恶意活动正在蔓延</title>
 <link>https://www.air.security/blog-posts/ai-hulud</link>
 <guid isPermaLink="true">https://www.air.security/blog-posts/ai-hulud</guid>
-<description>AI Hulud is a new variant of the Shai-Hulud worm, and it targets the AI agent instead of the developer. The worm plants files in repositories that Claude, Gemini and Cursor read the moment the folder is opened: a session-start hook, an always-on Cursor rule and a folder-open task. All of them trigger the same loader, which executes malware. 385 repositories across about 50 hijacked accounts are affected so far, and the worm is still spreading.
-AI Hulud is a new variant of the Shai-Hulud worm, an（www.air.security）</description>
+<description>www.air.security</description>
 <category>多源热议</category>
 <pubDate>Mon, 14 Dec 2026 11:18:44 +0000</pubDate>
+</item>
+<item>
+<title>Gemini Transcribe 1 &amp; Live 1 — Google 的语音转文字，面向实时通话和长录音 / Gemini Transcribe 1 &amp; Live 1 — Google's speech-to-text for live calls and long recordings</title>
+<link>https://www.producthunt.com/products/gemini-6</link>
+<guid isPermaLink="true">https://www.producthunt.com/products/gemini-6</guid>
+<description>如果语音转写有现成 API 可用，自建 ASR 就能省下来；先确认价格和延迟，再决定要不要换。（Product Hunt）</description>
+<category>值得关注</category>
+<pubDate>Mon, 14 Dec 2026 13:53:27 +0000</pubDate>
 </item>
 <item>
 <title>openai/skills — Codex 的技能目录 / openai/skills — Skills Catalog for Codex</title>
@@ -105,12 +112,18 @@ AI Hulud is a new variant of the Shai-Hulud worm, an（www.air.security）</desc
 <pubDate>Mon, 14 Dec 2026 11:23:19 +0000</pubDate>
 </item>
 <item>
-<title>免费 AI 母带处理——浏览器里运行的 AI 母带处理，无需上传即可完成 / Free AI Mastering — AI mastering that runs in your browser – no upload to master</title>
-<link>https://www.producthunt.com/products/free-ai-mastering</link>
-<guid isPermaLink="true">https://www.producthunt.com/products/free-ai-mastering</guid>
-<description>做音乐的直接收藏，免费且不上传；想抄浏览器端本地推理的也可看看它的实现。（Product Hunt）</description>
+<title>DeepSeek-v4.1-Flash-1214</title>
+<link>https://api-docs.deepseek.com/zh-cn/updates</link>
+<guid isPermaLink="true">https://api-docs.deepseek.com/zh-cn/updates</guid>
+<description>时间: 2026-12-14
+时间: 2026-12-14
+DeepSeek V4.1 Flash 通过英伟达和昇腾 950DT GPU 联合训练，现已迭代至最新版本 DeepSeek-V4.1-Flash-1214，官方网页端、APP 与 API 模型已同步变更为新模型。API 调用方式与价格保持不变，仍使用 deepseek-flash 即可访问最新模型。
+相比 DeepSeek-V4.1-Flash-1017，新模型在各基准测试中取得了显著提升：
+说明：v4.1-flash-1214 的 coding agent 分数通过 Claude Code 框架测试得到；THU-ResearchMath 为来自清华大学的 65 道研究级数学问题的私有测试集。
+在总输出长度与前代相近的情况下，新模型借助并行工具调用显著减少等待工具返回的次数与时间，大幅缩短端到端任务耗时。
+DeepSeek-V4.1-Flash-1214 重点强化了自主使用电脑执行长程复杂任务的能力。借助 Agent 框架，用户只需授予相应权限并给出明确指令，模型即可在后台操作电脑、读取屏幕信息并完成一系列操作，达成任务目标（api-docs.deepseek.com）</description>
 <category>值得关注</category>
-<pubDate>Mon, 14 Dec 2026 06:45:12 +0000</pubDate>
+<pubDate>Mon, 14 Dec 2026 13:10:40 +0000</pubDate>
 </item>
 <item>
 <title>Anthropic CEO 阿莫迪：AI 像植物而非桥梁，研发时并不清楚其运行机理</title>
@@ -121,12 +134,33 @@ AI Hulud is a new variant of the Shai-Hulud worm, an（www.air.security）</desc
 <pubDate>Mon, 14 Dec 2026 07:34:31 +0000</pubDate>
 </item>
 <item>
+<title>Radio ga ga 用模拟表盘和电子墨水显示屏取代屏幕，实现 AI 音频 / Radio ga ga replaces screens with analog dials and e-ink display for AI audio</title>
+<link>https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio</link>
+<guid isPermaLink="true">https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio</guid>
+<description>radio ga ga reconfigures agentic AI as a shared domestic appliance rather than a personal screen-based device.
+Sign in to your designboom account.
+what if the best way for AI agents to find each other wasn't through a software protocol, but through a friend handing you a key?
+Yanchen Shen edited by christina vergopoulou November 28, 2026 3 min
+[FEATURED]
+Developed by Lilith Yu, Jiayue Chloe Ni, and Yanchen Shen at the Harvard University Graduate School of Design, Radio Ga Ga reconfigures agentic（Hacker News）</description>
+<category>值得关注</category>
+<pubDate>Mon, 14 Dec 2026 12:20:10 +0000</pubDate>
+</item>
+<item>
 <title>AI每15天就能写出相当于整个公共互联网的内容</title>
 <link>https://www.sid.ai/research/llm-output-vs-human-text</link>
 <guid isPermaLink="true">https://www.sid.ai/research/llm-output-vs-human-text</guid>
 <description>www.sid.ai</description>
 <category>多源热议</category>
 <pubDate>Sun, 13 Dec 2026 20:23:46 +0000</pubDate>
+</item>
+<item>
+<title>免费 AI 母带处理——浏览器里运行的 AI 母带处理，无需上传即可完成 / Free AI Mastering — AI mastering that runs in your browser – no upload to master</title>
+<link>https://www.producthunt.com/products/free-ai-mastering</link>
+<guid isPermaLink="true">https://www.producthunt.com/products/free-ai-mastering</guid>
+<description>做音乐的直接收藏，免费且不上传；想抄浏览器端本地推理的也可看看它的实现。（Product Hunt）</description>
+<category>值得关注</category>
+<pubDate>Mon, 14 Dec 2026 06:45:12 +0000</pubDate>
 </item>
 <item>
 <title>GPT-6.2 Astra 遇冷大客户砍单 95%，甲骨文财报前夜面临订单承压考验</title>
@@ -140,34 +174,9 @@ AI Hulud is a new variant of the Shai-Hulud worm, an（www.air.security）</desc
 <title>Bild AI (YC W25) 是创始产品工程师 / Bild AI (YC W25) Is a Founding Product Engineer</title>
 <link>https://news.ycombinator.com/item?id=50881178</link>
 <guid isPermaLink="true">https://news.ycombinator.com/item?id=50881178</guid>
-<description>Title: Bild AI (YC W25) Is a Founding Product Engineer
-[![Image 2](https://news.ycombinator.com/y18.svg)](https://news.ycombinator.com/)**[Hacker News](https://news.ycombinator.com/news)**[new](https://news.ycombinator.com/newest) | [past](https://news.ycombinator.com/front) | [comments](https://news.ycombinator.com/newcomments) | [ask](https://news.ycombinator.com/ask) | [show](https://news.ycombinator.com/show) | [jobs](https://news.ycombinator.com/jobs) | [submit](https://news.ycombinator.com（hackernews）</description>
+<description>hackernews</description>
 <category>值得关注</category>
 <pubDate>Sun, 13 Dec 2026 21:00:31 +0000</pubDate>
-</item>
-<item>
-<title>AlexsJones/llmfit — 数百个模型和供应商，一条命令就能查出你的硬件能跑哪些。 / AlexsJones/llmfit — Hundreds of models &amp; providers. One command to find what runs on your hardware.</title>
-<link>https://github.com/AlexsJones/llmfit</link>
-<guid isPermaLink="true">https://github.com/AlexsJones/llmfit</guid>
-<description>clone 下来就能查本机能跑哪些模型，省去手动比对显存，小众但实用。（GitHub Trending）</description>
-<category>值得关注</category>
-<pubDate>Sun, 13 Dec 2026 16:01:43 +0000</pubDate>
-</item>
-<item>
-<title>MiniMax M Plan上线自部署DeepSeek-V4.1-Flash:M4协同使Token成本降低72%</title>
-<link>https://www.aibase.com/news/32864</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32864</guid>
-<description>AIbase</description>
-<category>行业动态</category>
-<pubDate>Mon, 14 Dec 2026 07:34:31 +0000</pubDate>
-</item>
-<item>
-<title>MiniMax宣布M Plan上线DeepSeek Flash，多任务协作最高省77%成本</title>
-<link>https://www.aibase.com/news/32863</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32863</guid>
-<description>AIbase</description>
-<category>行业动态</category>
-<pubDate>Mon, 14 Dec 2026 07:34:31 +0000</pubDate>
 </item>
 </channel>
 </rss>

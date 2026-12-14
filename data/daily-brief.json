@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T11:23:19.775720Z",
+  "generated_at": "2026-12-14T14:25:59.262334Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
@@ -62,15 +62,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7627,
-      "importance": 0.7627,
-      "importance_score": 0.7627,
+      "score": 0.7552,
+      "importance": 0.7552,
+      "importance_score": 0.7552,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.973,
+        "recency": 0.9311,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -157,15 +157,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7627,
-      "importance": 0.7627,
-      "importance_score": 0.7627,
+      "score": 0.7552,
+      "importance": 0.7552,
+      "importance_score": 0.7552,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.973,
+        "recency": 0.9311,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -252,15 +252,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7602,
-      "importance": 0.7602,
-      "importance_score": 0.7602,
+      "score": 0.7528,
+      "importance": 0.7528,
+      "importance_score": 0.7528,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9592,
+        "recency": 0.9179,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -347,15 +347,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7602,
-      "importance": 0.7602,
-      "importance_score": 0.7602,
+      "score": 0.7528,
+      "importance": 0.7528,
+      "importance_score": 0.7528,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9592,
+        "recency": 0.9179,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -442,15 +442,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.758,
-      "importance": 0.758,
-      "importance_score": 0.758,
+      "score": 0.7506,
+      "importance": 0.7506,
+      "importance_score": 0.7506,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9464,
+        "recency": 0.9057,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -537,15 +537,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.758,
-      "importance": 0.758,
-      "importance_score": 0.758,
+      "score": 0.7506,
+      "importance": 0.7506,
+      "importance_score": 0.7506,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9464,
+        "recency": 0.9057,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -566,6 +566,143 @@
         "url": "https://www.aibase.com/news/32871",
         "source": "AIbase",
         "source_name": "AIbase",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": null
+        }
+      }
+    },
+    {
+      "story_id": "story_397b3514e50a",
+      "title": "Jason AI GTM Harness — AI 代理内部由九名专家组成的 GTM 团队 / Jason AI GTM Harness — A GTM team of nine specialists inside your AI agent",
+      "url": "https://www.producthunt.com/products/reply-io",
+      "primary_url": "https://www.producthunt.com/products/reply-io",
+      "source": "Product Hunt",
+      "source_name": "Product Hunt",
+      "sources": [
+        {
+          "id": "8caa02a89f942ac3314beb9758d51b1660e53bd9",
+          "title": "Jason AI GTM Harness — AI 代理内部由九名专家组成的 GTM 团队 / Jason AI GTM Harness — A GTM team of nine specialists inside your AI agent",
+          "title_zh": "Jason AI GTM Harness — AI 代理内部由九名专家组成的 GTM 团队",
+          "title_en": "Jason AI GTM Harness — A GTM team of nine specialists inside your AI agent",
+          "title_original": "Jason AI GTM Harness — A GTM team of nine specialists inside your AI agent",
+          "summary": "A GTM team of nine specialists inside your AI agent",
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/reply-io",
+          "source": "Product Hunt",
+          "source_name": "Product Hunt",
+          "site_id": "producthunt",
+          "published_at": "2026-12-03T09:41:19Z",
+          "updated_at": "2026-12-14T14:25:44Z",
+          "recency_basis": "updated_at",
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "b230e7f004a36931bbe8ceda586295a71daa9362",
+          "title": "Jason AI GTM Harness",
+          "title_zh": null,
+          "title_en": "Jason AI GTM Harness",
+          "title_original": "Jason AI GTM Harness",
+          "summary": "Title: Just a moment...\nWarning: This page maybe requiring CAPTCHA, please make sure you are authorized to access this page.\n## Performing security verification\nThis website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot.",
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/reply-io",
+          "source": "producthunt",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-14T14:29:28.684000Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Product Hunt",
+        "producthunt"
+      ],
+      "items": [
+        {
+          "id": "8caa02a89f942ac3314beb9758d51b1660e53bd9",
+          "title": "Jason AI GTM Harness — AI 代理内部由九名专家组成的 GTM 团队 / Jason AI GTM Harness — A GTM team of nine specialists inside your AI agent",
+          "title_zh": "Jason AI GTM Harness — AI 代理内部由九名专家组成的 GTM 团队",
+          "title_en": "Jason AI GTM Harness — A GTM team of nine specialists inside your AI agent",
+          "title_original": "Jason AI GTM Harness — A GTM team of nine specialists inside your AI agent",
+          "summary": "A GTM team of nine specialists inside your AI agent",
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/reply-io",
+          "source": "Product Hunt",
+          "source_name": "Product Hunt",
+          "site_id": "producthunt",
+          "published_at": "2026-12-03T09:41:19Z",
+          "updated_at": "2026-12-14T14:25:44Z",
+          "recency_basis": "updated_at",
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "b230e7f004a36931bbe8ceda586295a71daa9362",
+          "title": "Jason AI GTM Harness",
+          "title_zh": null,
+          "title_en": "Jason AI GTM Harness",
+          "title_original": "Jason AI GTM Harness",
+          "summary": "Title: Just a moment...\nWarning: This page maybe requiring CAPTCHA, please make sure you are authorized to access this page.\n## Performing security verification\nThis website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot.",
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/reply-io",
+          "source": "producthunt",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-14T14:29:28.684000Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5942,
+      "importance": 0.5942,
+      "importance_score": 0.5942,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.54,
+        "ai_relevance": 0.65,
+        "recency": 0.9999,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-14T14:25:44Z",
+      "latest_at": "2026-12-14T14:29:28.684000Z",
+      "primary_item": {
+        "id": "8caa02a89f942ac3314beb9758d51b1660e53bd9",
+        "title": "Jason AI GTM Harness — AI 代理内部由九名专家组成的 GTM 团队 / Jason AI GTM Harness — A GTM team of nine specialists inside your AI agent",
+        "title_zh": "Jason AI GTM Harness — AI 代理内部由九名专家组成的 GTM 团队",
+        "title_en": "Jason AI GTM Harness — A GTM team of nine specialists inside your AI agent",
+        "title_original": "Jason AI GTM Harness — A GTM team of nine specialists inside your AI agent",
+        "summary": "A GTM team of nine specialists inside your AI agent",
+        "recommend_reason_zh": null,
+        "url": "https://www.producthunt.com/products/reply-io",
+        "source": "Product Hunt",
+        "source_name": "Product Hunt",
         "en": {
           "title": null,
           "summary": null,
@@ -608,7 +745,7 @@
           "title_zh": null,
           "title_en": "openai /      openai-cookbook",
           "title_original": "openai /      openai-cookbook",
-          "summary": "Examples and guides for using the OpenAI API. Contribute to openai/openai-cookbook development by creating an account on GitHub.\nExamples and guides for using the OpenAI API. Contribute to openai/openai-cookbook development by creating an account on GitHub.\nExamples and guides for using the OpenAI API. Contribute to openai/openai-cookbook development by creating an account on GitHub.\nExamples and guides for using the OpenAI API\n✨ Navigate at cookbook.openai.com\nExample code and guides for accomp",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://github.com/openai/openai-cookbook",
           "source": "github",
@@ -657,7 +794,7 @@
           "title_zh": null,
           "title_en": "openai /      openai-cookbook",
           "title_original": "openai /      openai-cookbook",
-          "summary": "Examples and guides for using the OpenAI API. Contribute to openai/openai-cookbook development by creating an account on GitHub.\nExamples and guides for using the OpenAI API. Contribute to openai/openai-cookbook development by creating an account on GitHub.\nExamples and guides for using the OpenAI API. Contribute to openai/openai-cookbook development by creating an account on GitHub.\nExamples and guides for using the OpenAI API\n✨ Navigate at cookbook.openai.com\nExample code and guides for accomp",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://github.com/openai/openai-cookbook",
           "source": "github",
@@ -675,15 +812,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5942,
-      "importance": 0.5942,
-      "importance_score": 0.5942,
+      "score": 0.5865,
+      "importance": 0.5865,
+      "importance_score": 0.5865,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.54,
         "ai_relevance": 0.65,
-        "recency": 1.0,
+        "recency": 0.957,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -708,151 +845,6 @@
           "summary": null,
           "reason": null
         }
-      }
-    },
-    {
-      "story_id": "story_0a4518227ed1",
-      "title": "Gemini Transcribe 1 & Live 1 — Google 的语音转文字，面向实时通话和长录音 / Gemini Transcribe 1 & Live 1 — Google's speech-to-text for live calls and long recordings",
-      "url": "https://www.producthunt.com/products/gemini-6",
-      "primary_url": "https://www.producthunt.com/products/gemini-6",
-      "source": "Product Hunt",
-      "source_name": "Product Hunt",
-      "sources": [
-        {
-          "id": "a4a0b3f5abfc3aa84b61855874440fd7ae8291ff",
-          "title": "Gemini Transcribe 1 & Live 1 — Google 的语音转文字，面向实时通话和长录音 / Gemini Transcribe 1 & Live 1 — Google's speech-to-text for live calls and long recordings",
-          "title_zh": "Gemini Transcribe 1 & Live 1 — Google 的语音转文字，面向实时通话和长录音",
-          "title_en": "Gemini Transcribe 1 & Live 1 — Google's speech-to-text for live calls and long recordings",
-          "title_original": "Gemini Transcribe 1 & Live 1 — Google's speech-to-text for live calls and long recordings",
-          "summary": "Google's speech-to-text for live calls and long recordings",
-          "recommend_reason_zh": "标题指向 Google 的 Gemini Transcribe 1 与 Live 1 语音转文字工具，面向实时通话与长录音，但正文只有 CAPTCHA 安全验证提示，没有任何可核实的产品细节与数据。",
-          "url": "https://www.producthunt.com/products/gemini-6",
-          "source": "Product Hunt",
-          "source_name": "Product Hunt",
-          "site_id": "producthunt",
-          "published_at": "2026-12-10T17:12:43Z",
-          "updated_at": "2026-12-14T09:09:02Z",
-          "recency_basis": "updated_at",
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": "Google's Gemini Transcribe 1 and Live 1 are billed as speech-to-text tools for live calls and long recordings, yet the page itself serves only a CAPTCHA security check with no verifiable product details or data."
-          }
-        },
-        {
-          "id": "cab2e8316d104a924a8aac92c0560b8d8c19ea03",
-          "title": "Gemini 转录 1 和直播 1 / Gemini Transcribe 1 & Live 1",
-          "title_zh": "Gemini 转录 1 和直播 1",
-          "title_en": "Gemini Transcribe 1 & Live 1",
-          "title_original": "Gemini Transcribe 1 & Live 1",
-          "summary": null,
-          "recommend_reason_zh": "原文正文仅显示 CAPTCHA 安全验证页面，提示需通过人机验证才能访问，未见 Gemini Transcribe 1 & Live 1 的任何具体内容，阅读价值有限。",
-          "url": "https://www.producthunt.com/products/gemini-6",
-          "source": "producthunt",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-13T15:33:45.457000Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": "The linked page returns only a CAPTCHA bot-verification screen, so no details on Gemini Transcribe 1 & Live 1 are available beyond the title and a prompt to complete human verification."
-          }
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Product Hunt",
-        "producthunt"
-      ],
-      "items": [
-        {
-          "id": "a4a0b3f5abfc3aa84b61855874440fd7ae8291ff",
-          "title": "Gemini Transcribe 1 & Live 1 — Google 的语音转文字，面向实时通话和长录音 / Gemini Transcribe 1 & Live 1 — Google's speech-to-text for live calls and long recordings",
-          "title_zh": "Gemini Transcribe 1 & Live 1 — Google 的语音转文字，面向实时通话和长录音",
-          "title_en": "Gemini Transcribe 1 & Live 1 — Google's speech-to-text for live calls and long recordings",
-          "title_original": "Gemini Transcribe 1 & Live 1 — Google's speech-to-text for live calls and long recordings",
-          "summary": "Google's speech-to-text for live calls and long recordings",
-          "recommend_reason_zh": "标题指向 Google 的 Gemini Transcribe 1 与 Live 1 语音转文字工具，面向实时通话与长录音，但正文只有 CAPTCHA 安全验证提示，没有任何可核实的产品细节与数据。",
-          "url": "https://www.producthunt.com/products/gemini-6",
-          "source": "Product Hunt",
-          "source_name": "Product Hunt",
-          "site_id": "producthunt",
-          "published_at": "2026-12-10T17:12:43Z",
-          "updated_at": "2026-12-14T09:09:02Z",
-          "recency_basis": "updated_at",
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": "Google's Gemini Transcribe 1 and Live 1 are billed as speech-to-text tools for live calls and long recordings, yet the page itself serves only a CAPTCHA security check with no verifiable product details or data."
-          }
-        },
-        {
-          "id": "cab2e8316d104a924a8aac92c0560b8d8c19ea03",
-          "title": "Gemini 转录 1 和直播 1 / Gemini Transcribe 1 & Live 1",
-          "title_zh": "Gemini 转录 1 和直播 1",
-          "title_en": "Gemini Transcribe 1 & Live 1",
-          "title_original": "Gemini Transcribe 1 & Live 1",
-          "summary": null,
-          "recommend_reason_zh": "原文正文仅显示 CAPTCHA 安全验证页面，提示需通过人机验证才能访问，未见 Gemini Transcribe 1 & Live 1 的任何具体内容，阅读价值有限。",
-          "url": "https://www.producthunt.com/products/gemini-6",
-          "source": "producthunt",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-13T15:33:45.457000Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": "The linked page returns only a CAPTCHA bot-verification screen, so no details on Gemini Transcribe 1 & Live 1 are available beyond the title and a prompt to complete human verification."
-          }
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5885,
-      "importance": 0.5885,
-      "importance_score": 0.5885,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.54,
-        "ai_relevance": 0.65,
-        "recency": 0.9682,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-13T15:33:45.457000Z",
-      "latest_at": "2026-12-14T09:09:02Z",
-      "primary_item": {
-        "id": "a4a0b3f5abfc3aa84b61855874440fd7ae8291ff",
-        "title": "Gemini Transcribe 1 & Live 1 — Google 的语音转文字，面向实时通话和长录音 / Gemini Transcribe 1 & Live 1 — Google's speech-to-text for live calls and long recordings",
-        "title_zh": "Gemini Transcribe 1 & Live 1 — Google 的语音转文字，面向实时通话和长录音",
-        "title_en": "Gemini Transcribe 1 & Live 1 — Google's speech-to-text for live calls and long recordings",
-        "title_original": "Gemini Transcribe 1 & Live 1 — Google's speech-to-text for live calls and long recordings",
-        "summary": "Google's speech-to-text for live calls and long recordings",
-        "recommend_reason_zh": "标题指向 Google 的 Gemini Transcribe 1 与 Live 1 语音转文字工具，面向实时通话与长录音，但正文只有 CAPTCHA 安全验证提示，没有任何可核实的产品细节与数据。",
-        "url": "https://www.producthunt.com/products/gemini-6",
-        "source": "Product Hunt",
-        "source_name": "Product Hunt",
-        "en": {
-          "title": null,
-          "summary": null,
-          "reason": "Google's Gemini Transcribe 1 and Live 1 are billed as speech-to-text tools for live calls and long recordings, yet the page itself serves only a CAPTCHA security check with no verifiable product details or data."
-        }
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 68,
-      "persona_review": "如果语音转写有现成 API 可用，自建 ASR 就能省下来；先确认价格和延迟，再决定要不要换。",
-      "persona_meta": {
-        "mode": "llm",
-        "model": "deepseek-chat",
-        "scored_at": "2026-12-14T11:32:05.826845Z"
       }
     },
     {
@@ -914,15 +906,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.758,
-      "importance": 0.758,
-      "importance_score": 0.758,
+      "score": 0.7506,
+      "importance": 0.7506,
+      "importance_score": 0.7506,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9464,
+        "recency": 0.9057,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1138,15 +1130,15 @@
       ],
       "item_count": 4,
       "duplicate_count": 4,
-      "score": 0.5773,
-      "importance": 0.5773,
-      "importance_score": 0.5773,
+      "score": 0.5703,
+      "importance": 0.5703,
+      "importance_score": 0.5703,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.897,
+        "recency": 0.8584,
         "story_heat": 0.75
       },
       "category": "multi_source",
@@ -1187,7 +1179,7 @@
           "title_zh": "AI Hulud：针对 AI 智能体的实时恶意活动正在蔓延",
           "title_en": null,
           "title_original": "AI Hulud：针对 AI 智能体的实时恶意活动正在蔓延",
-          "summary": "AI Hulud is a new variant of the Shai-Hulud worm, and it targets the AI agent instead of the developer. The worm plants files in repositories that Claude, Gemini and Cursor read the moment the folder is opened: a session-start hook, an always-on Cursor rule and a folder-open task. All of them trigger the same loader, which executes malware. 385 repositories across about 50 hijacked accounts are affected so far, and the worm is still spreading.\nAI Hulud is a new variant of the Shai-Hulud worm, an",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://www.air.security/blog-posts/ai-hulud",
           "source": "www.air.security",
@@ -1258,7 +1250,7 @@
           "title_zh": "AI Hulud：针对 AI 智能体的实时恶意活动正在蔓延",
           "title_en": null,
           "title_original": "AI Hulud：针对 AI 智能体的实时恶意活动正在蔓延",
-          "summary": "AI Hulud is a new variant of the Shai-Hulud worm, and it targets the AI agent instead of the developer. The worm plants files in repositories that Claude, Gemini and Cursor read the moment the folder is opened: a session-start hook, an always-on Cursor rule and a folder-open task. All of them trigger the same loader, which executes malware. 385 repositories across about 50 hijacked accounts are affected so far, and the worm is still spreading.\nAI Hulud is a new variant of the Shai-Hulud worm, an",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://www.air.security/blog-posts/ai-hulud",
           "source": "www.air.security",
@@ -1318,15 +1310,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5706,
-      "importance": 0.5706,
-      "importance_score": 0.5706,
+      "score": 0.5629,
+      "importance": 0.5629,
+      "importance_score": 0.5629,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9989,
+        "recency": 0.9559,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1341,7 +1333,7 @@
         "title_zh": "AI Hulud：针对 AI 智能体的实时恶意活动正在蔓延",
         "title_en": null,
         "title_original": "AI Hulud：针对 AI 智能体的实时恶意活动正在蔓延",
-        "summary": "AI Hulud is a new variant of the Shai-Hulud worm, and it targets the AI agent instead of the developer. The worm plants files in repositories that Claude, Gemini and Cursor read the moment the folder is opened: a session-start hook, an always-on Cursor rule and a folder-open task. All of them trigger the same loader, which executes malware. 385 repositories across about 50 hijacked accounts are affected so far, and the worm is still spreading.\nAI Hulud is a new variant of the Shai-Hulud worm, an",
+        "summary": null,
         "recommend_reason_zh": null,
         "url": "https://www.air.security/blog-posts/ai-hulud",
         "source": "www.air.security",
@@ -1351,6 +1343,151 @@
           "summary": null,
           "reason": null
         }
+      }
+    },
+    {
+      "story_id": "story_0a4518227ed1",
+      "title": "Gemini Transcribe 1 & Live 1 — Google 的语音转文字，面向实时通话和长录音 / Gemini Transcribe 1 & Live 1 — Google's speech-to-text for live calls and long recordings",
+      "url": "https://www.producthunt.com/products/gemini-6",
+      "primary_url": "https://www.producthunt.com/products/gemini-6",
+      "source": "Product Hunt",
+      "source_name": "Product Hunt",
+      "sources": [
+        {
+          "id": "a4a0b3f5abfc3aa84b61855874440fd7ae8291ff",
+          "title": "Gemini Transcribe 1 & Live 1 — Google 的语音转文字，面向实时通话和长录音 / Gemini Transcribe 1 & Live 1 — Google's speech-to-text for live calls and long recordings",
+          "title_zh": "Gemini Transcribe 1 & Live 1 — Google 的语音转文字，面向实时通话和长录音",
+          "title_en": "Gemini Transcribe 1 & Live 1 — Google's speech-to-text for live calls and long recordings",
+          "title_original": "Gemini Transcribe 1 & Live 1 — Google's speech-to-text for live calls and long recordings",
+          "summary": "Google's speech-to-text for live calls and long recordings",
+          "recommend_reason_zh": "标题指向 Google 的 Gemini Transcribe 1 与 Live 1 语音转文字工具，面向实时通话与长录音，但正文只有 CAPTCHA 安全验证提示，没有任何可核实的产品细节与数据。",
+          "url": "https://www.producthunt.com/products/gemini-6",
+          "source": "Product Hunt",
+          "source_name": "Product Hunt",
+          "site_id": "producthunt",
+          "published_at": "2026-12-10T17:12:43Z",
+          "updated_at": "2026-12-14T13:53:27Z",
+          "recency_basis": "updated_at",
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": "Google's Gemini Transcribe 1 and Live 1 are billed as speech-to-text tools for live calls and long recordings, yet the page itself serves only a CAPTCHA security check with no verifiable product details or data."
+          }
+        },
+        {
+          "id": "cab2e8316d104a924a8aac92c0560b8d8c19ea03",
+          "title": "Gemini 转录 1 和直播 1 / Gemini Transcribe 1 & Live 1",
+          "title_zh": "Gemini 转录 1 和直播 1",
+          "title_en": "Gemini Transcribe 1 & Live 1",
+          "title_original": "Gemini Transcribe 1 & Live 1",
+          "summary": null,
+          "recommend_reason_zh": "原文正文仅显示 CAPTCHA 安全验证页面，提示需通过人机验证才能访问，未见 Gemini Transcribe 1 & Live 1 的任何具体内容，阅读价值有限。",
+          "url": "https://www.producthunt.com/products/gemini-6",
+          "source": "producthunt",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-13T15:33:45.457000Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": "The linked page returns only a CAPTCHA bot-verification screen, so no details on Gemini Transcribe 1 & Live 1 are available beyond the title and a prompt to complete human verification."
+          }
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Product Hunt",
+        "producthunt"
+      ],
+      "items": [
+        {
+          "id": "a4a0b3f5abfc3aa84b61855874440fd7ae8291ff",
+          "title": "Gemini Transcribe 1 & Live 1 — Google 的语音转文字，面向实时通话和长录音 / Gemini Transcribe 1 & Live 1 — Google's speech-to-text for live calls and long recordings",
+          "title_zh": "Gemini Transcribe 1 & Live 1 — Google 的语音转文字，面向实时通话和长录音",
+          "title_en": "Gemini Transcribe 1 & Live 1 — Google's speech-to-text for live calls and long recordings",
+          "title_original": "Gemini Transcribe 1 & Live 1 — Google's speech-to-text for live calls and long recordings",
+          "summary": "Google's speech-to-text for live calls and long recordings",
+          "recommend_reason_zh": "标题指向 Google 的 Gemini Transcribe 1 与 Live 1 语音转文字工具，面向实时通话与长录音，但正文只有 CAPTCHA 安全验证提示，没有任何可核实的产品细节与数据。",
+          "url": "https://www.producthunt.com/products/gemini-6",
+          "source": "Product Hunt",
+          "source_name": "Product Hunt",
+          "site_id": "producthunt",
+          "published_at": "2026-12-10T17:12:43Z",
+          "updated_at": "2026-12-14T13:53:27Z",
+          "recency_basis": "updated_at",
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": "Google's Gemini Transcribe 1 and Live 1 are billed as speech-to-text tools for live calls and long recordings, yet the page itself serves only a CAPTCHA security check with no verifiable product details or data."
+          }
+        },
+        {
+          "id": "cab2e8316d104a924a8aac92c0560b8d8c19ea03",
+          "title": "Gemini 转录 1 和直播 1 / Gemini Transcribe 1 & Live 1",
+          "title_zh": "Gemini 转录 1 和直播 1",
+          "title_en": "Gemini Transcribe 1 & Live 1",
+          "title_original": "Gemini Transcribe 1 & Live 1",
+          "summary": null,
+          "recommend_reason_zh": "原文正文仅显示 CAPTCHA 安全验证页面，提示需通过人机验证才能访问，未见 Gemini Transcribe 1 & Live 1 的任何具体内容，阅读价值有限。",
+          "url": "https://www.producthunt.com/products/gemini-6",
+          "source": "producthunt",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-13T15:33:45.457000Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": "The linked page returns only a CAPTCHA bot-verification screen, so no details on Gemini Transcribe 1 & Live 1 are available beyond the title and a prompt to complete human verification."
+          }
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5928,
+      "importance": 0.5928,
+      "importance_score": 0.5928,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.54,
+        "ai_relevance": 0.65,
+        "recency": 0.9922,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-13T15:33:45.457000Z",
+      "latest_at": "2026-12-14T13:53:27Z",
+      "primary_item": {
+        "id": "a4a0b3f5abfc3aa84b61855874440fd7ae8291ff",
+        "title": "Gemini Transcribe 1 & Live 1 — Google 的语音转文字，面向实时通话和长录音 / Gemini Transcribe 1 & Live 1 — Google's speech-to-text for live calls and long recordings",
+        "title_zh": "Gemini Transcribe 1 & Live 1 — Google 的语音转文字，面向实时通话和长录音",
+        "title_en": "Gemini Transcribe 1 & Live 1 — Google's speech-to-text for live calls and long recordings",
+        "title_original": "Gemini Transcribe 1 & Live 1 — Google's speech-to-text for live calls and long recordings",
+        "summary": "Google's speech-to-text for live calls and long recordings",
+        "recommend_reason_zh": "标题指向 Google 的 Gemini Transcribe 1 与 Live 1 语音转文字工具，面向实时通话与长录音，但正文只有 CAPTCHA 安全验证提示，没有任何可核实的产品细节与数据。",
+        "url": "https://www.producthunt.com/products/gemini-6",
+        "source": "Product Hunt",
+        "source_name": "Product Hunt",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": "Google's Gemini Transcribe 1 and Live 1 are billed as speech-to-text tools for live calls and long recordings, yet the page itself serves only a CAPTCHA security check with no verifiable product details or data."
+        }
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 68,
+      "persona_review": "如果语音转写有现成 API 可用，自建 ASR 就能省下来；先确认价格和延迟，再决定要不要换。",
+      "persona_meta": {
+        "mode": "llm",
+        "model": "deepseek-chat",
+        "scored_at": "2026-12-14T14:32:28.921759Z"
       }
     },
     {
@@ -1455,15 +1592,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5942,
-      "importance": 0.5942,
-      "importance_score": 0.5942,
+      "score": 0.5865,
+      "importance": 0.5865,
+      "importance_score": 0.5865,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.54,
         "ai_relevance": 0.65,
-        "recency": 1.0,
+        "recency": 0.957,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1491,148 +1628,140 @@
       }
     },
     {
-      "story_id": "story_4d7e49ca19d1",
-      "title": "免费 AI 母带处理——浏览器里运行的 AI 母带处理，无需上传即可完成 / Free AI Mastering — AI mastering that runs in your browser – no upload to master",
-      "url": "https://www.producthunt.com/products/free-ai-mastering",
-      "primary_url": "https://www.producthunt.com/products/free-ai-mastering",
-      "source": "Product Hunt",
-      "source_name": "Product Hunt",
+      "story_id": "story_46bf102e162a",
+      "title": "DeepSeek-v4.1-Flash-1214",
+      "url": "https://api-docs.deepseek.com/zh-cn/updates",
+      "primary_url": "https://api-docs.deepseek.com/zh-cn/updates",
+      "source": "api-docs.deepseek.com",
+      "source_name": "Buzzing",
       "sources": [
         {
-          "id": "b35313e3f2b97cf42e1db2fa58334090e8c28b04",
-          "title": "免费 AI 母带处理——浏览器里运行的 AI 母带处理，无需上传即可完成 / Free AI Mastering — AI mastering that runs in your browser – no upload to master",
-          "title_zh": "免费 AI 母带处理——浏览器里运行的 AI 母带处理，无需上传即可完成",
-          "title_en": "Free AI Mastering — AI mastering that runs in your browser – no upload to master",
-          "title_original": "Free AI Mastering — AI mastering that runs in your browser – no upload to master",
-          "summary": "AI mastering that runs in your browser – no upload to master",
-          "recommend_reason_zh": "标题称提供免费的浏览器内 AI mastering、无需上传音频，但正文实际只显示 CAPTCHA 安全验证页面，读者暂时无法看到任何功能说明或使用细节。",
-          "url": "https://www.producthunt.com/products/free-ai-mastering",
-          "source": "Product Hunt",
-          "source_name": "Product Hunt",
-          "site_id": "producthunt",
-          "published_at": "2026-12-12T06:51:14Z",
-          "updated_at": "2026-12-14T06:45:12Z",
-          "recency_basis": "updated_at",
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": "The page titled as free, browser-based AI mastering with no audio upload actually displays only a CAPTCHA security check, so no feature details or usage instructions are visible."
-          }
-        },
-        {
-          "id": "cd28846616fb429a4e1b6af040d78609e3f23a97",
-          "title": "Free AI Mastering免费提供AI母带处理",
-          "title_zh": "Free AI Mastering免费提供AI母带处理",
-          "title_en": "Free AI Mastering",
-          "title_original": "Free AI Mastering",
-          "summary": null,
-          "recommend_reason_zh": "这篇标题为 Free AI Mastering 的页面实际只显示 Just a moment... 与 CAPTCHA 安全验证提示，要求访客先证明自己不是机器人，正文内容并未加载出来。",
-          "url": "https://www.producthunt.com/products/free-ai-mastering",
-          "source": "producthunt",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-13T15:33:45.457000Z",
+          "id": "d77f13582e61fa93b22033cfa5d4357b49ebace3",
+          "title": "DeepSeek-v4.1-Flash-1214",
+          "title_zh": null,
+          "title_en": "DeepSeek-v4.1-Flash-1214",
+          "title_original": "DeepSeek-v4.1-Flash-1214",
+          "summary": "时间: 2026-12-14\n时间: 2026-12-14\nDeepSeek V4.1 Flash 通过英伟达和昇腾 950DT GPU 联合训练，现已迭代至最新版本 DeepSeek-V4.1-Flash-1214，官方网页端、APP 与 API 模型已同步变更为新模型。API 调用方式与价格保持不变，仍使用 deepseek-flash 即可访问最新模型。\n相比 DeepSeek-V4.1-Flash-1017，新模型在各基准测试中取得了显著提升：\n说明：v4.1-flash-1214 的 coding agent 分数通过 Claude Code 框架测试得到；THU-ResearchMath 为来自清华大学的 65 道研究级数学问题的私有测试集。\n在总输出长度与前代相近的情况下，新模型借助并行工具调用显著减少等待工具返回的次数与时间，大幅缩短端到端任务耗时。\nDeepSeek-V4.1-Flash-1214 重点强化了自主使用电脑执行长程复杂任务的能力。借助 Agent 框架，用户只需授予相应权限并给出明确指令，模型即可在后台操作电脑、读取屏幕信息并完成一系列操作，达成任务目标",
+          "recommend_reason_zh": null,
+          "url": "https://api-docs.deepseek.com/zh-cn/updates",
+          "source": "api-docs.deepseek.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-14T13:10:40.335000Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
             "title": null,
             "summary": null,
-            "reason": "The Free AI Mastering page displays only Just a moment... and a CAPTCHA security check asking visitors to prove they are not a bot, with no actual article content loaded."
+            "reason": null
+          }
+        },
+        {
+          "id": "285254dcea3eb7b97635d3c6be65e4746f3734b2",
+          "title": "DeepSeek-v4.1-Flash-1214",
+          "title_zh": null,
+          "title_en": "DeepSeek-v4.1-Flash-1214",
+          "title_original": "DeepSeek-v4.1-Flash-1214",
+          "summary": "Edit: I have been using openrouter and Claude code but I have gotten significantly much more bang for my buck since October. Can't wait to try the new model. Here's my openrouter activity, notice how the cost drops and tokens increased significantly: https://gist.github.com/user-attachments/assets/9ca5f7bf-81e...\nHere's my openrouter activity, notice how the cost drops and tokens increased significantly: https://gist.github.com/user-attachments/assets/9ca5f7bf-81e...\nreply\nThe biggest downside i",
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50889013",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-14T12:40:17Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
           }
         }
       ],
       "source_count": 2,
       "source_names": [
-        "Product Hunt",
-        "producthunt"
+        "api-docs.deepseek.com",
+        "hackernews"
       ],
       "items": [
         {
-          "id": "b35313e3f2b97cf42e1db2fa58334090e8c28b04",
-          "title": "免费 AI 母带处理——浏览器里运行的 AI 母带处理，无需上传即可完成 / Free AI Mastering — AI mastering that runs in your browser – no upload to master",
-          "title_zh": "免费 AI 母带处理——浏览器里运行的 AI 母带处理，无需上传即可完成",
-          "title_en": "Free AI Mastering — AI mastering that runs in your browser – no upload to master",
-          "title_original": "Free AI Mastering — AI mastering that runs in your browser – no upload to master",
-          "summary": "AI mastering that runs in your browser – no upload to master",
-          "recommend_reason_zh": "标题称提供免费的浏览器内 AI mastering、无需上传音频，但正文实际只显示 CAPTCHA 安全验证页面，读者暂时无法看到任何功能说明或使用细节。",
-          "url": "https://www.producthunt.com/products/free-ai-mastering",
-          "source": "Product Hunt",
-          "source_name": "Product Hunt",
-          "site_id": "producthunt",
-          "published_at": "2026-12-12T06:51:14Z",
-          "updated_at": "2026-12-14T06:45:12Z",
-          "recency_basis": "updated_at",
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": "The page titled as free, browser-based AI mastering with no audio upload actually displays only a CAPTCHA security check, so no feature details or usage instructions are visible."
-          }
-        },
-        {
-          "id": "cd28846616fb429a4e1b6af040d78609e3f23a97",
-          "title": "Free AI Mastering免费提供AI母带处理",
-          "title_zh": "Free AI Mastering免费提供AI母带处理",
-          "title_en": "Free AI Mastering",
-          "title_original": "Free AI Mastering",
-          "summary": null,
-          "recommend_reason_zh": "这篇标题为 Free AI Mastering 的页面实际只显示 Just a moment... 与 CAPTCHA 安全验证提示，要求访客先证明自己不是机器人，正文内容并未加载出来。",
-          "url": "https://www.producthunt.com/products/free-ai-mastering",
-          "source": "producthunt",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-13T15:33:45.457000Z",
+          "id": "d77f13582e61fa93b22033cfa5d4357b49ebace3",
+          "title": "DeepSeek-v4.1-Flash-1214",
+          "title_zh": null,
+          "title_en": "DeepSeek-v4.1-Flash-1214",
+          "title_original": "DeepSeek-v4.1-Flash-1214",
+          "summary": "时间: 2026-12-14\n时间: 2026-12-14\nDeepSeek V4.1 Flash 通过英伟达和昇腾 950DT GPU 联合训练，现已迭代至最新版本 DeepSeek-V4.1-Flash-1214，官方网页端、APP 与 API 模型已同步变更为新模型。API 调用方式与价格保持不变，仍使用 deepseek-flash 即可访问最新模型。\n相比 DeepSeek-V4.1-Flash-1017，新模型在各基准测试中取得了显著提升：\n说明：v4.1-flash-1214 的 coding agent 分数通过 Claude Code 框架测试得到；THU-ResearchMath 为来自清华大学的 65 道研究级数学问题的私有测试集。\n在总输出长度与前代相近的情况下，新模型借助并行工具调用显著减少等待工具返回的次数与时间，大幅缩短端到端任务耗时。\nDeepSeek-V4.1-Flash-1214 重点强化了自主使用电脑执行长程复杂任务的能力。借助 Agent 框架，用户只需授予相应权限并给出明确指令，模型即可在后台操作电脑、读取屏幕信息并完成一系列操作，达成任务目标",
+          "recommend_reason_zh": null,
+          "url": "https://api-docs.deepseek.com/zh-cn/updates",
+          "source": "api-docs.deepseek.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-14T13:10:40.335000Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
             "title": null,
             "summary": null,
-            "reason": "The Free AI Mastering page displays only Just a moment... and a CAPTCHA security check asking visitors to prove they are not a bot, with no actual article content loaded."
+            "reason": null
+          }
+        },
+        {
+          "id": "285254dcea3eb7b97635d3c6be65e4746f3734b2",
+          "title": "DeepSeek-v4.1-Flash-1214",
+          "title_zh": null,
+          "title_en": "DeepSeek-v4.1-Flash-1214",
+          "title_original": "DeepSeek-v4.1-Flash-1214",
+          "summary": "Edit: I have been using openrouter and Claude code but I have gotten significantly much more bang for my buck since October. Can't wait to try the new model. Here's my openrouter activity, notice how the cost drops and tokens increased significantly: https://gist.github.com/user-attachments/assets/9ca5f7bf-81e...\nHere's my openrouter activity, notice how the cost drops and tokens increased significantly: https://gist.github.com/user-attachments/assets/9ca5f7bf-81e...\nreply\nThe biggest downside i",
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50889013",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-14T12:40:17Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
           }
         }
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5825,
-      "importance": 0.5825,
-      "importance_score": 0.5825,
+      "score": 0.5426,
+      "importance": 0.5426,
+      "importance_score": 0.5426,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
-        "source_tier": 0.54,
+        "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9353,
+        "recency": 0.982,
         "story_heat": 0.25
       },
       "category": "watch",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-13T15:33:45.457000Z",
-      "latest_at": "2026-12-14T06:45:12Z",
+      "earliest_at": "2026-12-14T12:40:17Z",
+      "latest_at": "2026-12-14T13:10:40.335000Z",
       "primary_item": {
-        "id": "b35313e3f2b97cf42e1db2fa58334090e8c28b04",
-        "title": "免费 AI 母带处理——浏览器里运行的 AI 母带处理，无需上传即可完成 / Free AI Mastering — AI mastering that runs in your browser – no upload to master",
-        "title_zh": "免费 AI 母带处理——浏览器里运行的 AI 母带处理，无需上传即可完成",
-        "title_en": "Free AI Mastering — AI mastering that runs in your browser – no upload to master",
-        "title_original": "Free AI Mastering — AI mastering that runs in your browser – no upload to master",
-        "summary": "AI mastering that runs in your browser – no upload to master",
-        "recommend_reason_zh": "标题称提供免费的浏览器内 AI mastering、无需上传音频，但正文实际只显示 CAPTCHA 安全验证页面，读者暂时无法看到任何功能说明或使用细节。",
-        "url": "https://www.producthunt.com/products/free-ai-mastering",
-        "source": "Product Hunt",
-        "source_name": "Product Hunt",
+        "id": "d77f13582e61fa93b22033cfa5d4357b49ebace3",
+        "title": "DeepSeek-v4.1-Flash-1214",
+        "title_zh": null,
+        "title_en": "DeepSeek-v4.1-Flash-1214",
+        "title_original": "DeepSeek-v4.1-Flash-1214",
+        "summary": "时间: 2026-12-14\n时间: 2026-12-14\nDeepSeek V4.1 Flash 通过英伟达和昇腾 950DT GPU 联合训练，现已迭代至最新版本 DeepSeek-V4.1-Flash-1214，官方网页端、APP 与 API 模型已同步变更为新模型。API 调用方式与价格保持不变，仍使用 deepseek-flash 即可访问最新模型。\n相比 DeepSeek-V4.1-Flash-1017，新模型在各基准测试中取得了显著提升：\n说明：v4.1-flash-1214 的 coding agent 分数通过 Claude Code 框架测试得到；THU-ResearchMath 为来自清华大学的 65 道研究级数学问题的私有测试集。\n在总输出长度与前代相近的情况下，新模型借助并行工具调用显著减少等待工具返回的次数与时间，大幅缩短端到端任务耗时。\nDeepSeek-V4.1-Flash-1214 重点强化了自主使用电脑执行长程复杂任务的能力。借助 Agent 框架，用户只需授予相应权限并给出明确指令，模型即可在后台操作电脑、读取屏幕信息并完成一系列操作，达成任务目标",
+        "recommend_reason_zh": null,
+        "url": "https://api-docs.deepseek.com/zh-cn/updates",
+        "source": "api-docs.deepseek.com",
+        "source_name": "Buzzing",
         "en": {
           "title": null,
           "summary": null,
-          "reason": "The page titled as free, browser-based AI mastering with no audio upload actually displays only a CAPTCHA security check, so no feature details or usage instructions are visible."
+          "reason": null
         }
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 66,
-      "persona_review": "做音乐的直接收藏，免费且不上传；想抄浏览器端本地推理的也可看看它的实现。",
-      "persona_meta": {
-        "mode": "llm",
-        "model": "deepseek-chat",
-        "scored_at": "2026-12-14T11:32:05.826845Z"
       }
     },
     {
@@ -1694,15 +1823,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.758,
-      "importance": 0.758,
-      "importance_score": 0.758,
+      "score": 0.7506,
+      "importance": 0.7506,
+      "importance_score": 0.7506,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9464,
+        "recency": 0.9057,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1723,6 +1852,143 @@
         "url": "https://www.aibase.com/news/32869",
         "source": "AIbase",
         "source_name": "AIbase",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": null
+        }
+      }
+    },
+    {
+      "story_id": "story_43d65f43b24c",
+      "title": "Radio ga ga 用模拟表盘和电子墨水显示屏取代屏幕，实现 AI 音频 / Radio ga ga replaces screens with analog dials and e-ink display for AI audio",
+      "url": "https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio",
+      "primary_url": "https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio",
+      "source": "Hacker News",
+      "source_name": "TechURLs",
+      "sources": [
+        {
+          "id": "550d799f15a7a24ad39d38dbee56d36bed629800",
+          "title": "Radio ga ga 用模拟表盘和电子墨水显示屏取代屏幕，实现 AI 音频 / Radio ga ga replaces screens with analog dials and e-ink display for AI audio",
+          "title_zh": "Radio ga ga 用模拟表盘和电子墨水显示屏取代屏幕，实现 AI 音频",
+          "title_en": "Radio ga ga replaces screens with analog dials and e-ink display for AI audio",
+          "title_original": "Radio ga ga replaces screens with analog dials and e-ink display for AI audio",
+          "summary": "radio ga ga reconfigures agentic AI as a shared domestic appliance rather than a personal screen-based device.\nSign in to your designboom account.\nwhat if the best way for AI agents to find each other wasn't through a software protocol, but through a friend handing you a key?\nYanchen Shen edited by christina vergopoulou November 28, 2026 3 min\n[FEATURED]\nDeveloped by Lilith Yu, Jiayue Chloe Ni, and Yanchen Shen at the Harvard University Graduate School of Design, Radio Ga Ga reconfigures agentic",
+          "recommend_reason_zh": null,
+          "url": "https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-14T12:20:10Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "88d347f11fb5dded9519f6144ceb556873d1bf74",
+          "title": "Radio ga ga 用模拟表盘和电子墨水显示屏取代屏幕，实现 AI 音频 / Radio ga ga replaces screens with analog dials and e-ink display for AI audio",
+          "title_zh": "Radio ga ga 用模拟表盘和电子墨水显示屏取代屏幕，实现 AI 音频",
+          "title_en": "Radio ga ga replaces screens with analog dials and e-ink display for AI audio",
+          "title_original": "Radio ga ga replaces screens with analog dials and e-ink display for AI audio",
+          "summary": "In a better timeline, I'd have suggested to find local radio options instead. My area definitely still has the ability to call into local talk and DJ shows, though I realize that's been on the decline for some time, and is now unusual for more markets.\nreply\nThe inviting someone's agent bit was specially creepy: what if that agent somehow learned something their user didn't want and they share that? If the point is connection I don't think AI is the way and it pains me to see designers, of all p",
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50888828",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-14T12:20:10Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News",
+        "hackernews"
+      ],
+      "items": [
+        {
+          "id": "550d799f15a7a24ad39d38dbee56d36bed629800",
+          "title": "Radio ga ga 用模拟表盘和电子墨水显示屏取代屏幕，实现 AI 音频 / Radio ga ga replaces screens with analog dials and e-ink display for AI audio",
+          "title_zh": "Radio ga ga 用模拟表盘和电子墨水显示屏取代屏幕，实现 AI 音频",
+          "title_en": "Radio ga ga replaces screens with analog dials and e-ink display for AI audio",
+          "title_original": "Radio ga ga replaces screens with analog dials and e-ink display for AI audio",
+          "summary": "radio ga ga reconfigures agentic AI as a shared domestic appliance rather than a personal screen-based device.\nSign in to your designboom account.\nwhat if the best way for AI agents to find each other wasn't through a software protocol, but through a friend handing you a key?\nYanchen Shen edited by christina vergopoulou November 28, 2026 3 min\n[FEATURED]\nDeveloped by Lilith Yu, Jiayue Chloe Ni, and Yanchen Shen at the Harvard University Graduate School of Design, Radio Ga Ga reconfigures agentic",
+          "recommend_reason_zh": null,
+          "url": "https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-14T12:20:10Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "88d347f11fb5dded9519f6144ceb556873d1bf74",
+          "title": "Radio ga ga 用模拟表盘和电子墨水显示屏取代屏幕，实现 AI 音频 / Radio ga ga replaces screens with analog dials and e-ink display for AI audio",
+          "title_zh": "Radio ga ga 用模拟表盘和电子墨水显示屏取代屏幕，实现 AI 音频",
+          "title_en": "Radio ga ga replaces screens with analog dials and e-ink display for AI audio",
+          "title_original": "Radio ga ga replaces screens with analog dials and e-ink display for AI audio",
+          "summary": "In a better timeline, I'd have suggested to find local radio options instead. My area definitely still has the ability to call into local talk and DJ shows, though I realize that's been on the decline for some time, and is now unusual for more markets.\nreply\nThe inviting someone's agent bit was specially creepy: what if that agent somehow learned something their user didn't want and they share that? If the point is connection I don't think AI is the way and it pains me to see designers, of all p",
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50888828",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-14T12:20:10Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5404,
+      "importance": 0.5404,
+      "importance_score": 0.5404,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9702,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-14T12:20:10Z",
+      "latest_at": "2026-12-14T12:20:10Z",
+      "primary_item": {
+        "id": "550d799f15a7a24ad39d38dbee56d36bed629800",
+        "title": "Radio ga ga 用模拟表盘和电子墨水显示屏取代屏幕，实现 AI 音频 / Radio ga ga replaces screens with analog dials and e-ink display for AI audio",
+        "title_zh": "Radio ga ga 用模拟表盘和电子墨水显示屏取代屏幕，实现 AI 音频",
+        "title_en": "Radio ga ga replaces screens with analog dials and e-ink display for AI audio",
+        "title_original": "Radio ga ga replaces screens with analog dials and e-ink display for AI audio",
+        "summary": "radio ga ga reconfigures agentic AI as a shared domestic appliance rather than a personal screen-based device.\nSign in to your designboom account.\nwhat if the best way for AI agents to find each other wasn't through a software protocol, but through a friend handing you a key?\nYanchen Shen edited by christina vergopoulou November 28, 2026 3 min\n[FEATURED]\nDeveloped by Lilith Yu, Jiayue Chloe Ni, and Yanchen Shen at the Harvard University Graduate School of Design, Radio Ga Ga reconfigures agentic",
+        "recommend_reason_zh": null,
+        "url": "https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio",
+        "source": "Hacker News",
+        "source_name": "TechURLs",
         "en": {
           "title": null,
           "summary": null,
@@ -1875,15 +2141,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5358,
-      "importance": 0.5358,
-      "importance_score": 0.5358,
+      "score": 0.5295,
+      "importance": 0.5295,
+      "importance_score": 0.5295,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8053,
+        "recency": 0.7707,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1908,6 +2174,151 @@
           "summary": null,
           "reason": null
         }
+      }
+    },
+    {
+      "story_id": "story_4d7e49ca19d1",
+      "title": "免费 AI 母带处理——浏览器里运行的 AI 母带处理，无需上传即可完成 / Free AI Mastering — AI mastering that runs in your browser – no upload to master",
+      "url": "https://www.producthunt.com/products/free-ai-mastering",
+      "primary_url": "https://www.producthunt.com/products/free-ai-mastering",
+      "source": "Product Hunt",
+      "source_name": "Product Hunt",
+      "sources": [
+        {
+          "id": "b35313e3f2b97cf42e1db2fa58334090e8c28b04",
+          "title": "免费 AI 母带处理——浏览器里运行的 AI 母带处理，无需上传即可完成 / Free AI Mastering — AI mastering that runs in your browser – no upload to master",
+          "title_zh": "免费 AI 母带处理——浏览器里运行的 AI 母带处理，无需上传即可完成",
+          "title_en": "Free AI Mastering — AI mastering that runs in your browser – no upload to master",
+          "title_original": "Free AI Mastering — AI mastering that runs in your browser – no upload to master",
+          "summary": "AI mastering that runs in your browser – no upload to master",
+          "recommend_reason_zh": "标题称提供免费的浏览器内 AI mastering、无需上传音频，但正文实际只显示 CAPTCHA 安全验证页面，读者暂时无法看到任何功能说明或使用细节。",
+          "url": "https://www.producthunt.com/products/free-ai-mastering",
+          "source": "Product Hunt",
+          "source_name": "Product Hunt",
+          "site_id": "producthunt",
+          "published_at": "2026-12-12T06:51:14Z",
+          "updated_at": "2026-12-14T06:45:12Z",
+          "recency_basis": "updated_at",
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": "The page titled as free, browser-based AI mastering with no audio upload actually displays only a CAPTCHA security check, so no feature details or usage instructions are visible."
+          }
+        },
+        {
+          "id": "cd28846616fb429a4e1b6af040d78609e3f23a97",
+          "title": "Free AI Mastering免费提供AI母带处理",
+          "title_zh": "Free AI Mastering免费提供AI母带处理",
+          "title_en": "Free AI Mastering",
+          "title_original": "Free AI Mastering",
+          "summary": null,
+          "recommend_reason_zh": "这篇标题为 Free AI Mastering 的页面实际只显示 Just a moment... 与 CAPTCHA 安全验证提示，要求访客先证明自己不是机器人，正文内容并未加载出来。",
+          "url": "https://www.producthunt.com/products/free-ai-mastering",
+          "source": "producthunt",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-13T15:33:45.457000Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": "The Free AI Mastering page displays only Just a moment... and a CAPTCHA security check asking visitors to prove they are not a bot, with no actual article content loaded."
+          }
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Product Hunt",
+        "producthunt"
+      ],
+      "items": [
+        {
+          "id": "b35313e3f2b97cf42e1db2fa58334090e8c28b04",
+          "title": "免费 AI 母带处理——浏览器里运行的 AI 母带处理，无需上传即可完成 / Free AI Mastering — AI mastering that runs in your browser – no upload to master",
+          "title_zh": "免费 AI 母带处理——浏览器里运行的 AI 母带处理，无需上传即可完成",
+          "title_en": "Free AI Mastering — AI mastering that runs in your browser – no upload to master",
+          "title_original": "Free AI Mastering — AI mastering that runs in your browser – no upload to master",
+          "summary": "AI mastering that runs in your browser – no upload to master",
+          "recommend_reason_zh": "标题称提供免费的浏览器内 AI mastering、无需上传音频，但正文实际只显示 CAPTCHA 安全验证页面，读者暂时无法看到任何功能说明或使用细节。",
+          "url": "https://www.producthunt.com/products/free-ai-mastering",
+          "source": "Product Hunt",
+          "source_name": "Product Hunt",
+          "site_id": "producthunt",
+          "published_at": "2026-12-12T06:51:14Z",
+          "updated_at": "2026-12-14T06:45:12Z",
+          "recency_basis": "updated_at",
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": "The page titled as free, browser-based AI mastering with no audio upload actually displays only a CAPTCHA security check, so no feature details or usage instructions are visible."
+          }
+        },
+        {
+          "id": "cd28846616fb429a4e1b6af040d78609e3f23a97",
+          "title": "Free AI Mastering免费提供AI母带处理",
+          "title_zh": "Free AI Mastering免费提供AI母带处理",
+          "title_en": "Free AI Mastering",
+          "title_original": "Free AI Mastering",
+          "summary": null,
+          "recommend_reason_zh": "这篇标题为 Free AI Mastering 的页面实际只显示 Just a moment... 与 CAPTCHA 安全验证提示，要求访客先证明自己不是机器人，正文内容并未加载出来。",
+          "url": "https://www.producthunt.com/products/free-ai-mastering",
+          "source": "producthunt",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-13T15:33:45.457000Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": "The Free AI Mastering page displays only Just a moment... and a CAPTCHA security check asking visitors to prove they are not a bot, with no actual article content loaded."
+          }
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5753,
+      "importance": 0.5753,
+      "importance_score": 0.5753,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.54,
+        "ai_relevance": 0.65,
+        "recency": 0.895,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-13T15:33:45.457000Z",
+      "latest_at": "2026-12-14T06:45:12Z",
+      "primary_item": {
+        "id": "b35313e3f2b97cf42e1db2fa58334090e8c28b04",
+        "title": "免费 AI 母带处理——浏览器里运行的 AI 母带处理，无需上传即可完成 / Free AI Mastering — AI mastering that runs in your browser – no upload to master",
+        "title_zh": "免费 AI 母带处理——浏览器里运行的 AI 母带处理，无需上传即可完成",
+        "title_en": "Free AI Mastering — AI mastering that runs in your browser – no upload to master",
+        "title_original": "Free AI Mastering — AI mastering that runs in your browser – no upload to master",
+        "summary": "AI mastering that runs in your browser – no upload to master",
+        "recommend_reason_zh": "标题称提供免费的浏览器内 AI mastering、无需上传音频，但正文实际只显示 CAPTCHA 安全验证页面，读者暂时无法看到任何功能说明或使用细节。",
+        "url": "https://www.producthunt.com/products/free-ai-mastering",
+        "source": "Product Hunt",
+        "source_name": "Product Hunt",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": "The page titled as free, browser-based AI mastering with no audio upload actually displays only a CAPTCHA security check, so no feature details or usage instructions are visible."
+        }
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 66,
+      "persona_review": "做音乐的直接收藏，免费且不上传；想抄浏览器端本地推理的也可看看它的实现。",
+      "persona_meta": {
+        "mode": "llm",
+        "model": "deepseek-chat",
+        "scored_at": "2026-12-14T14:32:28.921759Z"
       }
     },
     {
@@ -1969,15 +2380,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.758,
-      "importance": 0.758,
-      "importance_score": 0.758,
+      "score": 0.7506,
+      "importance": 0.7506,
+      "importance_score": 0.7506,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9464,
+        "recency": 0.9057,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -2019,7 +2430,7 @@
           "title_zh": "Bild AI (YC W25) 是创始产品工程师",
           "title_en": "Bild AI (YC W25) Is a Founding Product Engineer",
           "title_original": "Bild AI (YC W25) Is a Founding Product Engineer",
-          "summary": "Title: Bild AI (YC W25) Is a Founding Product Engineer\n[![Image 2](https://news.ycombinator.com/y18.svg)](https://news.ycombinator.com/)**[Hacker News](https://news.ycombinator.com/news)**[new](https://news.ycombinator.com/newest) | [past](https://news.ycombinator.com/front) | [comments](https://news.ycombinator.com/newcomments) | [ask](https://news.ycombinator.com/ask) | [show](https://news.ycombinator.com/show) | [jobs](https://news.ycombinator.com/jobs) | [submit](https://news.ycombinator.com",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://news.ycombinator.com/item?id=50881178",
           "source": "hackernews",
@@ -2040,7 +2451,7 @@
           "title_zh": "Bild AI (YC W25) 是创始产品工程师",
           "title_en": "Bild AI (YC W25) Is a Founding Product Engineer",
           "title_original": "Bild AI (YC W25) Is a Founding Product Engineer",
-          "summary": "Founding Product Engineer\nFounding Product Engineer\nFounding Product Engineer",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://jobs.ashbyhq.com/bild-ai/f147abf8-7548-46e4-bf0f-5873fdf16036",
           "source": "Hacker News",
@@ -2068,7 +2479,7 @@
           "title_zh": "Bild AI (YC W25) 是创始产品工程师",
           "title_en": "Bild AI (YC W25) Is a Founding Product Engineer",
           "title_original": "Bild AI (YC W25) Is a Founding Product Engineer",
-          "summary": "Title: Bild AI (YC W25) Is a Founding Product Engineer\n[![Image 2](https://news.ycombinator.com/y18.svg)](https://news.ycombinator.com/)**[Hacker News](https://news.ycombinator.com/news)**[new](https://news.ycombinator.com/newest) | [past](https://news.ycombinator.com/front) | [comments](https://news.ycombinator.com/newcomments) | [ask](https://news.ycombinator.com/ask) | [show](https://news.ycombinator.com/show) | [jobs](https://news.ycombinator.com/jobs) | [submit](https://news.ycombinator.com",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://news.ycombinator.com/item?id=50881178",
           "source": "hackernews",
@@ -2089,7 +2500,7 @@
           "title_zh": "Bild AI (YC W25) 是创始产品工程师",
           "title_en": "Bild AI (YC W25) Is a Founding Product Engineer",
           "title_original": "Bild AI (YC W25) Is a Founding Product Engineer",
-          "summary": "Founding Product Engineer\nFounding Product Engineer\nFounding Product Engineer",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://jobs.ashbyhq.com/bild-ai/f147abf8-7548-46e4-bf0f-5873fdf16036",
           "source": "Hacker News",
@@ -2107,15 +2518,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.512,
-      "importance": 0.512,
-      "importance_score": 0.512,
+      "score": 0.5058,
+      "importance": 0.5058,
+      "importance_score": 0.5058,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8125,
+        "recency": 0.7775,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -2130,346 +2541,11 @@
         "title_zh": "Bild AI (YC W25) 是创始产品工程师",
         "title_en": "Bild AI (YC W25) Is a Founding Product Engineer",
         "title_original": "Bild AI (YC W25) Is a Founding Product Engineer",
-        "summary": "Title: Bild AI (YC W25) Is a Founding Product Engineer\n[![Image 2](https://news.ycombinator.com/y18.svg)](https://news.ycombinator.com/)**[Hacker News](https://news.ycombinator.com/news)**[new](https://news.ycombinator.com/newest) | [past](https://news.ycombinator.com/front) | [comments](https://news.ycombinator.com/newcomments) | [ask](https://news.ycombinator.com/ask) | [show](https://news.ycombinator.com/show) | [jobs](https://news.ycombinator.com/jobs) | [submit](https://news.ycombinator.com",
+        "summary": null,
         "recommend_reason_zh": null,
         "url": "https://news.ycombinator.com/item?id=50881178",
         "source": "hackernews",
         "source_name": "NewsNow",
-        "en": {
-          "title": null,
-          "summary": null,
-          "reason": null
-        }
-      }
-    },
-    {
-      "story_id": "story_57ccc9673be5",
-      "title": "AlexsJones/llmfit — 数百个模型和供应商，一条命令就能查出你的硬件能跑哪些。 / AlexsJones/llmfit — Hundreds of models & providers. One command to find what runs on your hardware.",
-      "url": "https://github.com/AlexsJones/llmfit",
-      "primary_url": "https://github.com/AlexsJones/llmfit",
-      "source": "GitHub Trending",
-      "source_name": "GitHub Trending",
-      "sources": [
-        {
-          "id": "798a819c189c063fd360cef7713cd3c947016238",
-          "title": "AlexsJones/llmfit — 数百个模型和供应商，一条命令就能查出你的硬件能跑哪些。 / AlexsJones/llmfit — Hundreds of models & providers. One command to find what runs on your hardware.",
-          "title_zh": "AlexsJones/llmfit — 数百个模型和供应商，一条命令就能查出你的硬件能跑哪些。",
-          "title_en": "AlexsJones/llmfit — Hundreds of models & providers. One command to find what runs on your hardware.",
-          "title_original": "AlexsJones/llmfit — Hundreds of models & providers. One command to find what runs on your hardware.",
-          "summary": "Hundreds of models & providers. One command to find what runs on your hardware.",
-          "recommend_reason_zh": "AlexsJones/llmfit 检测 CPU、RAM、GPU 与 VRAM，为数百个开源 LLM 推荐可跑模型，并新增 Kubernetes/Ray 集群模式，测算集群能服务的最大模型与并发会话数。",
-          "url": "https://github.com/AlexsJones/llmfit",
-          "source": "GitHub Trending",
-          "source_name": "GitHub Trending",
-          "site_id": "github_trending",
-          "published_at": null,
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": "AlexsJones/llmfit scans CPU, RAM, GPU and VRAM to match hundreds of open-source LLMs to your hardware, and its new Kubernetes/Ray cluster mode estimates the largest model and concurrent sessions a cluster can serve."
-          }
-        },
-        {
-          "id": "69e96b91552f5a09de216d4948aab174a73d92c3",
-          "title": "AlexsJones 投稿项目：llmfit / AlexsJones /      llmfit",
-          "title_zh": "AlexsJones 投稿项目：llmfit",
-          "title_en": "AlexsJones /      llmfit",
-          "title_original": "AlexsJones /      llmfit",
-          "summary": null,
-          "recommend_reason_zh": "给AI模型挑选头疼？llmfit用一条命令检测你的RAM、CPU、GPU，从数百个模型中评分出最适合你硬件的模型，还支持多GPU、MoE架构，实测生成真实tok/s数据并分享。",
-          "url": "https://github.com/AlexsJones/llmfit",
-          "source": "github",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-13T16:01:43.535000Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": "llmfit checks RAM, CPU and GPU with a single command, scores hundreds of models against your hardware, supports multi-GPU and MoE setups, and shares measured real tok/s results."
-          }
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "GitHub Trending",
-        "github"
-      ],
-      "items": [
-        {
-          "id": "798a819c189c063fd360cef7713cd3c947016238",
-          "title": "AlexsJones/llmfit — 数百个模型和供应商，一条命令就能查出你的硬件能跑哪些。 / AlexsJones/llmfit — Hundreds of models & providers. One command to find what runs on your hardware.",
-          "title_zh": "AlexsJones/llmfit — 数百个模型和供应商，一条命令就能查出你的硬件能跑哪些。",
-          "title_en": "AlexsJones/llmfit — Hundreds of models & providers. One command to find what runs on your hardware.",
-          "title_original": "AlexsJones/llmfit — Hundreds of models & providers. One command to find what runs on your hardware.",
-          "summary": "Hundreds of models & providers. One command to find what runs on your hardware.",
-          "recommend_reason_zh": "AlexsJones/llmfit 检测 CPU、RAM、GPU 与 VRAM，为数百个开源 LLM 推荐可跑模型，并新增 Kubernetes/Ray 集群模式，测算集群能服务的最大模型与并发会话数。",
-          "url": "https://github.com/AlexsJones/llmfit",
-          "source": "GitHub Trending",
-          "source_name": "GitHub Trending",
-          "site_id": "github_trending",
-          "published_at": null,
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": "AlexsJones/llmfit scans CPU, RAM, GPU and VRAM to match hundreds of open-source LLMs to your hardware, and its new Kubernetes/Ray cluster mode estimates the largest model and concurrent sessions a cluster can serve."
-          }
-        },
-        {
-          "id": "69e96b91552f5a09de216d4948aab174a73d92c3",
-          "title": "AlexsJones 投稿项目：llmfit / AlexsJones /      llmfit",
-          "title_zh": "AlexsJones 投稿项目：llmfit",
-          "title_en": "AlexsJones /      llmfit",
-          "title_original": "AlexsJones /      llmfit",
-          "summary": null,
-          "recommend_reason_zh": "给AI模型挑选头疼？llmfit用一条命令检测你的RAM、CPU、GPU，从数百个模型中评分出最适合你硬件的模型，还支持多GPU、MoE架构，实测生成真实tok/s数据并分享。",
-          "url": "https://github.com/AlexsJones/llmfit",
-          "source": "github",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-13T16:01:43.535000Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": "llmfit checks RAM, CPU and GPU with a single command, scores hundreds of models against your hardware, supports multi-GPU and MoE setups, and shares measured real tok/s results."
-          }
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5502,
-      "importance": 0.5502,
-      "importance_score": 0.5502,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.54,
-        "ai_relevance": 0.65,
-        "recency": 0.7553,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-13T15:57:21.969913Z",
-      "latest_at": "2026-12-13T16:01:43.535000Z",
-      "primary_item": {
-        "id": "798a819c189c063fd360cef7713cd3c947016238",
-        "title": "AlexsJones/llmfit — 数百个模型和供应商，一条命令就能查出你的硬件能跑哪些。 / AlexsJones/llmfit — Hundreds of models & providers. One command to find what runs on your hardware.",
-        "title_zh": "AlexsJones/llmfit — 数百个模型和供应商，一条命令就能查出你的硬件能跑哪些。",
-        "title_en": "AlexsJones/llmfit — Hundreds of models & providers. One command to find what runs on your hardware.",
-        "title_original": "AlexsJones/llmfit — Hundreds of models & providers. One command to find what runs on your hardware.",
-        "summary": "Hundreds of models & providers. One command to find what runs on your hardware.",
-        "recommend_reason_zh": "AlexsJones/llmfit 检测 CPU、RAM、GPU 与 VRAM，为数百个开源 LLM 推荐可跑模型，并新增 Kubernetes/Ray 集群模式，测算集群能服务的最大模型与并发会话数。",
-        "url": "https://github.com/AlexsJones/llmfit",
-        "source": "GitHub Trending",
-        "source_name": "GitHub Trending",
-        "en": {
-          "title": null,
-          "summary": null,
-          "reason": "AlexsJones/llmfit scans CPU, RAM, GPU and VRAM to match hundreds of open-source LLMs to your hardware, and its new Kubernetes/Ray cluster mode estimates the largest model and concurrent sessions a cluster can serve."
-        }
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 72,
-      "persona_review": "clone 下来就能查本机能跑哪些模型，省去手动比对显存，小众但实用。",
-      "persona_meta": {
-        "mode": "llm",
-        "model": "deepseek-chat",
-        "scored_at": "2026-12-14T11:32:05.826845Z"
-      }
-    },
-    {
-      "story_id": "story_0a3fc09a84b0",
-      "title": "MiniMax M Plan上线自部署DeepSeek-V4.1-Flash:M4协同使Token成本降低72%",
-      "url": "https://www.aibase.com/news/32864",
-      "primary_url": "https://www.aibase.com/news/32864",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "242adc7f31e8e61e2151643d3d5c62bf98bd514f",
-          "title": "MiniMax M Plan上线自部署DeepSeek-V4.1-Flash:M4协同使Token成本降低72%",
-          "title_zh": "MiniMax M Plan上线自部署DeepSeek-V4.1-Flash:M4协同使Token成本降低72%",
-          "title_en": null,
-          "title_original": "MiniMax M Plan上线自部署DeepSeek-V4.1-Flash:M4协同使Token成本降低72%",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32864",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-14T07:34:31.014852Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "242adc7f31e8e61e2151643d3d5c62bf98bd514f",
-          "title": "MiniMax M Plan上线自部署DeepSeek-V4.1-Flash:M4协同使Token成本降低72%",
-          "title_zh": "MiniMax M Plan上线自部署DeepSeek-V4.1-Flash:M4协同使Token成本降低72%",
-          "title_en": null,
-          "title_original": "MiniMax M Plan上线自部署DeepSeek-V4.1-Flash:M4协同使Token成本降低72%",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32864",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-14T07:34:31.014852Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.758,
-      "importance": 0.758,
-      "importance_score": 0.758,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.9464,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-14T07:34:31.014852Z",
-      "latest_at": "2026-12-14T07:34:31.014852Z",
-      "primary_item": {
-        "id": "242adc7f31e8e61e2151643d3d5c62bf98bd514f",
-        "title": "MiniMax M Plan上线自部署DeepSeek-V4.1-Flash:M4协同使Token成本降低72%",
-        "title_zh": "MiniMax M Plan上线自部署DeepSeek-V4.1-Flash:M4协同使Token成本降低72%",
-        "title_en": null,
-        "title_original": "MiniMax M Plan上线自部署DeepSeek-V4.1-Flash:M4协同使Token成本降低72%",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32864",
-        "source": "AIbase",
-        "source_name": "AIbase",
-        "en": {
-          "title": null,
-          "summary": null,
-          "reason": null
-        }
-      }
-    },
-    {
-      "story_id": "story_050a73184851",
-      "title": "MiniMax宣布M Plan上线DeepSeek Flash，多任务协作最高省77%成本",
-      "url": "https://www.aibase.com/news/32863",
-      "primary_url": "https://www.aibase.com/news/32863",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "0033820146bff41734fef9c5d5630086843f04f3",
-          "title": "MiniMax宣布M Plan上线DeepSeek Flash，多任务协作最高省77%成本",
-          "title_zh": "MiniMax宣布M Plan上线DeepSeek Flash，多任务协作最高省77%成本",
-          "title_en": null,
-          "title_original": "MiniMax宣布M Plan上线DeepSeek Flash，多任务协作最高省77%成本",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32863",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-14T07:34:31.014852Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "0033820146bff41734fef9c5d5630086843f04f3",
-          "title": "MiniMax宣布M Plan上线DeepSeek Flash，多任务协作最高省77%成本",
-          "title_zh": "MiniMax宣布M Plan上线DeepSeek Flash，多任务协作最高省77%成本",
-          "title_en": null,
-          "title_original": "MiniMax宣布M Plan上线DeepSeek Flash，多任务协作最高省77%成本",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32863",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-14T07:34:31.014852Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.758,
-      "importance": 0.758,
-      "importance_score": 0.758,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.9464,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-14T07:34:31.014852Z",
-      "latest_at": "2026-12-14T07:34:31.014852Z",
-      "primary_item": {
-        "id": "0033820146bff41734fef9c5d5630086843f04f3",
-        "title": "MiniMax宣布M Plan上线DeepSeek Flash，多任务协作最高省77%成本",
-        "title_zh": "MiniMax宣布M Plan上线DeepSeek Flash，多任务协作最高省77%成本",
-        "title_en": null,
-        "title_original": "MiniMax宣布M Plan上线DeepSeek Flash，多任务协作最高省77%成本",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32863",
-        "source": "AIbase",
-        "source_name": "AIbase",
         "en": {
           "title": null,
           "summary": null,
