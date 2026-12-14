@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T09:38:25.339573Z",
+  "generated_at": "2026-12-14T11:33:15.048670Z",
   "model": "deepseek-chat",
   "personas": [
     {
@@ -17,30 +17,10 @@
   ],
   "items": [
     {
-      "story_id": "story_a4ed3a5b396a",
-      "title": "AI Hulud：一场针对 AI Agent 的活跃恶意攻击正在蔓延 / AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
-      "url": "https://www.air.security/blog-posts/ai-hulud",
-      "rank": 1,
-      "reviews": {
-        "cynic": {
-          "score": 48,
-          "review": "供应商博客喊“正在蔓延”，受害者数字呢？两个来源其实是同一个 HN。"
-        },
-        "paper-police": {
-          "score": 35,
-          "review": "只有厂商博客自述攻击活动，两处来源实为同一 HN 帖，缺独立复现与 IOC 佐证。"
-        },
-        "pragmatic": {
-          "score": 74,
-          "review": "跑 Agent 的先查依赖和工具调用链，这类攻击专挑插件和凭证下手。"
-        }
-      }
-    },
-    {
       "story_id": "story_57ccc9673be5",
       "title": "AlexsJones/llmfit — 数百个模型和供应商，一条命令就能查出你的硬件能跑哪些。 / AlexsJones/llmfit — Hundreds of models & providers. One command to find what runs on your hardware.",
       "url": "https://github.com/AlexsJones/llmfit",
-      "rank": 2,
+      "rank": 1,
       "reviews": {
         "cynic": {
           "score": 70,
@@ -60,11 +40,23 @@
       "story_id": "story_0a4518227ed1",
       "title": "Gemini Transcribe 1 & Live 1 — Google 的语音转文字，面向实时通话和长录音 / Gemini Transcribe 1 & Live 1 — Google's speech-to-text for live calls and long recordings",
       "url": "https://www.producthunt.com/products/gemini-6",
-      "rank": 3,
+      "rank": 2,
       "reviews": {
         "pragmatic": {
           "score": 68,
           "review": "如果语音转写有现成 API 可用，自建 ASR 就能省下来；先确认价格和延迟，再决定要不要换。"
+        }
+      }
+    },
+    {
+      "story_id": "story_4d7e49ca19d1",
+      "title": "免费 AI 母带处理——浏览器里运行的 AI 母带处理，无需上传即可完成 / Free AI Mastering — AI mastering that runs in your browser – no upload to master",
+      "url": "https://www.producthunt.com/products/free-ai-mastering",
+      "rank": 3,
+      "reviews": {
+        "pragmatic": {
+          "score": 66,
+          "review": "做音乐的直接收藏，免费且不上传；想抄浏览器端本地推理的也可看看它的实现。"
         }
       }
     }

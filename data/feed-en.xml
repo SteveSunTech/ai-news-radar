@@ -5,16 +5,13 @@
 <link>https://news.learnprompt.pro/en</link>
 <description>A curated 24-hour radar of AI news: official releases, new models and high-signal discussion.</description>
 <language>en</language>
-<lastBuildDate>Mon, 14 Dec 2026 09:29:27 +0000</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 11:23:19 +0000</lastBuildDate>
 <atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" type="application/rss+xml" href="https://news.learnprompt.pro/en/feed.xml"/>
 <item>
 <title>OpenAI据称计划2027年上半年完成IPO，估值或参考Anthropic</title>
 <link>https://www.aibase.com/news/32886</link>
 <guid isPermaLink="true">https://www.aibase.com/news/32886</guid>
-<description>OpenAI is reportedly planning to complete its initial public offering (IPO) in the first half of 2027 and aims to be ready for listing as early as early next ye
-OpenAI is reportedly planning to complete its initial public offering (IPO) in the first half of 2027 and aims to be ready for listing as early as early next ye
-OpenAI is reportedly planning to complete its initial public offering (IPO) in the first half of 2027 and aims to be ready for listing as early as early next ye
-Explore AI Fronti (AIbase)</description>
+<description>OpenAI据称计划2027年上半年完成IPO，估值或参考Anthropic (AIbase)</description>
 <category>Industry news</category>
 <pubDate>Mon, 14 Dec 2026 09:29:27 +0000</pubDate>
 </item>
@@ -22,10 +19,7 @@ Explore AI Fronti (AIbase)</description>
 <title>澳大利亚领导会见三大 AI 巨头，督促守住人类控制权防网攻</title>
 <link>https://www.aibase.com/news/32885</link>
 <guid isPermaLink="true">https://www.aibase.com/news/32885</guid>
-<description>Reuters reported on December 14 that Australian Prime Minister Anthony Albanese recently said he stressed during talks with AI industry executives that humans m
-Reuters reported on December 14 that Australian Prime Minister Anthony Albanese recently said he stressed during talks with AI industry executives that humans m
-Reuters reported on December 14 that Australian Prime Minister Anthony Albanese recently said he stressed during talks with AI industry executives that humans m
-Explore AI Fronti (AIbase)</description>
+<description>澳大利亚领导会见三大 AI 巨头，督促守住人类控制权防网攻 (AIbase)</description>
 <category>Industry news</category>
 <pubDate>Mon, 14 Dec 2026 09:29:27 +0000</pubDate>
 </item>
@@ -62,6 +56,14 @@ Explore AI Fronti (AIbase)</description>
 <pubDate>Mon, 14 Dec 2026 07:34:31 +0000</pubDate>
 </item>
 <item>
+<title>openai/openai-cookbook — Examples and guides for using the OpenAI API</title>
+<link>https://github.com/openai/openai-cookbook</link>
+<guid isPermaLink="true">https://github.com/openai/openai-cookbook</guid>
+<description>Examples and guides for using the OpenAI API (GitHub Trending)</description>
+<category>Worth watching</category>
+<pubDate>Mon, 14 Dec 2026 11:23:19 +0000</pubDate>
+</item>
+<item>
 <title>Gemini Transcribe 1 &amp; Live 1 — Google's speech-to-text for live calls and long recordings</title>
 <link>https://www.producthunt.com/products/gemini-6</link>
 <guid isPermaLink="true">https://www.producthunt.com/products/gemini-6</guid>
@@ -81,12 +83,26 @@ Explore AI Fronti (AIbase)</description>
 <title>年轻观众对 AI 制作的内容兴趣正在减退</title>
 <link>https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content</link>
 <guid isPermaLink="true">https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content</guid>
-<description>A study finds Gen Alpha and Gen Z don’t want to see AI-generated film or TV, and it's only gotten more pronounced over the past year.
-Kidscreen is a world-leading resource for kids entertainment industry news, business insights and trend analysis.
-A study finds Gen Alpha and Gen Z don’t want to see AI-generated film or TV, and it's only gotten more pronounced over the past year.
-Producers thinking about using AI to create their next film, series or song should maybe take a beat, according to a n (kidscreen.com)</description>
+<description>年轻观众对 AI 制作的内容兴趣正在减退 (kidscreen.com)</description>
 <category>Multi-source buzz</category>
 <pubDate>Mon, 14 Dec 2026 03:51:32 +0000</pubDate>
+</item>
+<item>
+<title>AI Hulud：针对 AI 智能体的实时恶意活动正在蔓延</title>
+<link>https://www.air.security/blog-posts/ai-hulud</link>
+<guid isPermaLink="true">https://www.air.security/blog-posts/ai-hulud</guid>
+<description>AI Hulud is a new variant of the Shai-Hulud worm, and it targets the AI agent instead of the developer. The worm plants files in repositories that Claude, Gemini and Cursor read the moment the folder is opened: a session-start hook, an always-on Cursor rule and a folder-open task. All of them trigger the same loader, which executes malware. 385 repositories across about 50 hijacked accounts are affected so far, and the worm is still spreading.
+AI Hulud is a new variant of the Shai-Hulud worm, an (www.air.security)</description>
+<category>Multi-source buzz</category>
+<pubDate>Mon, 14 Dec 2026 11:18:44 +0000</pubDate>
+</item>
+<item>
+<title>openai/skills — Skills Catalog for Codex</title>
+<link>https://github.com/openai/skills</link>
+<guid isPermaLink="true">https://github.com/openai/skills</guid>
+<description>Skills Catalog for Codex (GitHub Trending)</description>
+<category>Worth watching</category>
+<pubDate>Mon, 14 Dec 2026 11:23:19 +0000</pubDate>
 </item>
 <item>
 <title>Free AI Mastering — AI mastering that runs in your browser – no upload to master</title>
@@ -95,14 +111,6 @@ Producers thinking about using AI to create their next film, series or song shou
 <description>The page titled as free, browser-based AI mastering with no audio upload actually displays only a CAPTCHA security check, so no feature details or usage instructions are visible. (Product Hunt)</description>
 <category>Worth watching</category>
 <pubDate>Mon, 14 Dec 2026 06:45:12 +0000</pubDate>
-</item>
-<item>
-<title>AlexsJones/llmfit — Hundreds of models &amp; providers. One command to find what runs on your hardware.</title>
-<link>https://github.com/AlexsJones/llmfit</link>
-<guid isPermaLink="true">https://github.com/AlexsJones/llmfit</guid>
-<description>AlexsJones/llmfit scans CPU, RAM, GPU and VRAM to match hundreds of open-source LLMs to your hardware, and its new Kubernetes/Ray cluster mode estimates the largest model and concurrent sessions a cluster can serve. (GitHub Trending)</description>
-<category>Worth watching</category>
-<pubDate>Sun, 13 Dec 2026 16:01:43 +0000</pubDate>
 </item>
 <item>
 <title>Anthropic CEO 阿莫迪：AI 像植物而非桥梁，研发时并不清楚其运行机理</title>
@@ -130,19 +138,20 @@ Producers thinking about using AI to create their next film, series or song shou
 </item>
 <item>
 <title>Bild AI (YC W25) Is a Founding Product Engineer</title>
-<link>https://jobs.ashbyhq.com/bild-ai/f147abf8-7548-46e4-bf0f-5873fdf16036</link>
-<guid isPermaLink="true">https://jobs.ashbyhq.com/bild-ai/f147abf8-7548-46e4-bf0f-5873fdf16036</guid>
-<description>Bild AI (YC W25) Is a Founding Product Engineer (Hacker News)</description>
+<link>https://news.ycombinator.com/item?id=50881178</link>
+<guid isPermaLink="true">https://news.ycombinator.com/item?id=50881178</guid>
+<description>Title: Bild AI (YC W25) Is a Founding Product Engineer
+[![Image 2](https://news.ycombinator.com/y18.svg)](https://news.ycombinator.com/)**[Hacker News](https://news.ycombinator.com/news)**[new](https://news.ycombinator.com/newest) | [past](https://news.ycombinator.com/front) | [comments](https://news.ycombinator.com/newcomments) | [ask](https://news.ycombinator.com/ask) | [show](https://news.ycombinator.com/show) | [jobs](https://news.ycombinator.com/jobs) | [submit](https://news.ycombinator.com (hackernews)</description>
 <category>Worth watching</category>
 <pubDate>Sun, 13 Dec 2026 21:00:31 +0000</pubDate>
 </item>
 <item>
-<title>AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading</title>
-<link>https://www.air.security/blog-posts/ai-hulud</link>
-<guid isPermaLink="true">https://www.air.security/blog-posts/ai-hulud</guid>
-<description>AI Hulud, a new Shai-Hulud worm variant, targets AI agents by planting loader-triggering session hooks, Cursor rules and folder-open tasks in repositories that Claude, Gemini and Cursor read, affecting 385 repositories across about 50 hijacked accounts and still spreading.</description>
+<title>AlexsJones/llmfit — Hundreds of models &amp; providers. One command to find what runs on your hardware.</title>
+<link>https://github.com/AlexsJones/llmfit</link>
+<guid isPermaLink="true">https://github.com/AlexsJones/llmfit</guid>
+<description>AlexsJones/llmfit scans CPU, RAM, GPU and VRAM to match hundreds of open-source LLMs to your hardware, and its new Kubernetes/Ray cluster mode estimates the largest model and concurrent sessions a cluster can serve. (GitHub Trending)</description>
 <category>Worth watching</category>
-<pubDate>Sun, 13 Dec 2026 18:47:49 +0000</pubDate>
+<pubDate>Sun, 13 Dec 2026 16:01:43 +0000</pubDate>
 </item>
 <item>
 <title>MiniMax M Plan上线自部署DeepSeek-V4.1-Flash:M4协同使Token成本降低72%</title>
@@ -157,22 +166,6 @@ Producers thinking about using AI to create their next film, series or song shou
 <link>https://www.aibase.com/news/32863</link>
 <guid isPermaLink="true">https://www.aibase.com/news/32863</guid>
 <description>MiniMax宣布M Plan上线DeepSeek Flash，多任务协作最高省77%成本 (AIbase)</description>
-<category>Industry news</category>
-<pubDate>Mon, 14 Dec 2026 07:34:31 +0000</pubDate>
-</item>
-<item>
-<title>OpenAI 推出 GPT-6.3 Astra，原生音视频理解与 24 小时持续模式上线</title>
-<link>https://www.aibase.com/news/32872</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32872</guid>
-<description>OpenAI 推出 GPT-6.3 Astra，原生音视频理解与 24 小时持续模式上线 (AIbase)</description>
-<category>Industry news</category>
-<pubDate>Mon, 14 Dec 2026 07:34:31 +0000</pubDate>
-</item>
-<item>
-<title>月之暗面 Kimi 拟推首款 Flash 模型，适配国产芯片转向降本增效</title>
-<link>https://www.aibase.com/news/32881</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32881</guid>
-<description>月之暗面 Kimi 拟推首款 Flash 模型，适配国产芯片转向降本增效 (AIbase)</description>
 <category>Industry news</category>
 <pubDate>Mon, 14 Dec 2026 07:34:31 +0000</pubDate>
 </item>

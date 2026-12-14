@@ -39,6 +39,10 @@
     "at": "2026-11-28T21:44:24.970772Z",
     "text": "I honestly can't believe this — now even running a local LLM gets you compromised!!\n\nEveryone keeps parroting \"GGUF is pure static weights, absolutely safe, just download it blind,\" and today that myth got torn wide open in public: 11MB of malware jammed right at the end of the file, and the model sweet-talks you into executing commands that drain your wallet! 2,428 victims have already downloaded it, with antivirus completely blind the entire time!\n\nSecurity researcher @Root0ne scanned 3.27 million HF repos and caught 5 poisoned GGUF files, all piggybacking on popular uncensored models like Inkling-2-Mini and Huihui-Qwen3.5-9B.\n\nThe trick is remarkably devious — antivirus and Pickle scanners raised zero alarms in testing: the attacker stuffed an 11.47MB Windows trojan (with embedded Tor) into llama.cpp / L…"
   },
+  "en1|summary|069aa6c8291c73e2c6d9f4e1ac3687bd7c6d3f40": {
+    "at": "2026-12-14T11:23:19.775720Z",
+    "text": ""
+  },
   "en1|summary|07436ae61d15cf91b711e8540d44388a8fdd3c64": {
     "at": "2026-11-28T22:48:24.706015Z",
     "text": "You just wanted AI to relay a suggestion, and it went straight to editing code — the tool is powerful, but using it feels awkward, and it may not be that you don't know how to use it. Yuanzi spent a month inside an Agent space built by engineers and found that ops and R&D have different habits when it comes to communicating, looking at data, and making decisions. In the end, they worked out three approaches — let's take a look!"
@@ -70,6 +74,10 @@
   "en1|summary|090fbfabffe6c3a428cacf6b78ac1a6138e97563": {
     "at": "2026-11-30T16:55:29.685471Z",
     "text": "AI writes code faster, yet projects aren't shipping any faster—so where exactly is the bottleneck? Dayu reviews frontline cases from the AIE conference and lays out a few practical approaches for implementation."
+  },
+  "en1|summary|09cca1b030606c84b21bc3fa50b5356b888db656": {
+    "at": "2026-12-14T11:23:19.775720Z",
+    "text": ""
   },
   "en1|summary|09d1df424d431c4a823a8d81b13b5d32b44c1b61": {
     "at": "2026-12-07T16:59:57.054160Z",
@@ -291,6 +299,10 @@
     "at": "2026-11-24T06:57:36.805942Z",
     "text": "AI-generated 3D characters look cool—until they start moving, clipping through themselves, sliding around, or failing to grip a weapon. Using a Three Kingdoms action game, Fini breaks down the full pipeline from a single reference image to a title playable on both PC and mobile: standardizing character art, generating models and animations, compressing assets, then fixing animation details step by step while adding combat impact and boss fights."
   },
+  "en1|summary|259776691f1211e9b4cbf6f007c7b277c075642c": {
+    "at": "2026-12-14T11:23:19.775720Z",
+    "text": ""
+  },
   "en1|summary|25c0eb5a30aa271eb21f0d88c39d7d8bc5b7016b": {
     "at": "2026-12-13T19:56:03.610828Z",
     "text": "This time, WaytoAGI is at the World AI Conference (WAIC) in Hong Kong, joining guests from fashion design, film and TV production, and content going global to discuss what comes next for AI creation. From turning a design sketch into a product to taking a short film to overseas markets, here's how AI creators are getting past the hurdle between making something and making money from it."
@@ -322,6 +334,10 @@
   "en1|summary|281c9c831a9dfff2c71f1c381b54afe87343283e": {
     "at": "2026-12-07T16:59:57.054160Z",
     "text": "Microsoft Foundry adds an optimization loop for agents in production.\n\nWord count: 1,778 characters; reading time: about 6 minutes.\n\nMicrosoft has introduced continuous improvement capabilities for agents on the Foundry platform, using production traffic tracing, expert labeling, and multi-dimensional evaluations to drive closed-loop optimization. The optimizer can generate and rank candidate configurations (including system instructions, tool descriptions, etc.), supports model router cost reduction, and has measured savings of up to 65% in inference costs. Some capabilities are generally available; others are in preview.\n\nProduction insights automatically classify failures and rank remediation options; the optimizer supports configuration tuning for hosted agents based on the Responses protocol; the model router can dynamically select models, significantly reducing costs while safeguarding performance.\n\nIntended for AI platform engineers, agent architects, and MLOps engineers.\n\nAgents built on Microsoft Foundry can now learn from their own production traffic. At Ignite, Microsoft added continuous improvement capabilities to the platform, aggregating run traces, expert labels, and evaluation scores into an agent optimizer, which proposes changes for developer approval.\n\nTina Schuchman, Microsoft corporate vice president for Microsoft Foundry, announced this at Ignite."
+  },
+  "en1|summary|283d0acc30b0e2976131fc1875f14c80a40b3e18": {
+    "at": "2026-12-14T11:23:19.775720Z",
+    "text": ""
   },
   "en1|summary|284aea10ef421bcd7a88c60346da62f77bb5669c": {
     "at": "2026-11-28T10:24:13.550040Z",
@@ -505,6 +521,10 @@
   },
   "en1|summary|3c9896cd61e81e4beb700fa02c8ad62f0baf2ace": {
     "at": "2026-12-04T23:56:10.001369Z",
+    "text": ""
+  },
+  "en1|summary|3c99907b63643e5962115adb1c713f1ce05f9af0": {
+    "at": "2026-12-14T11:23:19.775720Z",
     "text": ""
   },
   "en1|summary|3d62c725672bbce034b8a44725137d2f418bc598": {
@@ -710,6 +730,10 @@
   "en1|summary|5c24a8332ba4b0e3544046d2ab390d381b5908c3": {
     "at": "2026-11-27T09:43:22.077978Z",
     "text": "Two new models target two industry pain points — drift during long-distance robot mapping, and navigation that can't remember routes across tasks — letting robots build maps as they move through unfamiliar large scenes, recalibrate spatial memory on the fly, and grow more familiar with the environment over time.\n\nWord count: 3,136 · About 10 minutes to read\n\nLingBot-Map 2.0 delivers streaming 3D reconstruction from monocular video with real-time correction of internal drift; LingBot-Navi builds cross-task reusable spatial memory on top of its output and supports natural-language-driven end-to-end navigation. Together they address two bottlenecks: accumulated drift in long-distance mapping and navigation memory that can't be reused.\n\nIt supports online mapping from monocular input with in-model error correction; spatial memory persists and can be reused across tasks; navigation operates directly on the corrected internal memory rather than only post-processing trajectories.\n\nIntended for embodied AI algorithm engineers, robot SLAM architects and spatial AI system designers.\n\nOn November 27, Ant Lingbo Technology released the streaming 3D reconstruction model LingBot-Map 2.0 and open-sourced LingBot-Navi, a navigation model with spatial memory, further strengthening the spatial memory and autonomous navigation capabilities of Ant Lingbo's embodied native general-purpose brain. Among them, LingBot-Map"
+  },
+  "en1|summary|5c5adca1d86324a70c4eb2855ec264a543f1ef04": {
+    "at": "2026-12-14T11:23:19.775720Z",
+    "text": ""
   },
   "en1|summary|5caba226af15bb9e60f7d651f66d0cffb7c8d616": {
     "at": "2026-11-25T09:53:58.482314Z",
@@ -1119,6 +1143,10 @@
     "at": "2026-11-24T03:20:00.223864Z",
     "text": ""
   },
+  "en1|summary|92ec7bc520304f6d17f8034a206c21b59ad13832": {
+    "at": "2026-12-14T11:23:19.775720Z",
+    "text": ""
+  },
   "en1|summary|93098c0508764f2f1b2244edccfd7501102d038b": {
     "at": "2026-11-29T03:44:48.354559Z",
     "text": ""
@@ -1322,6 +1350,10 @@
   "en1|summary|b08c7c152fcba66c60b4295cf581910706e3e3c1": {
     "at": "2026-11-27T15:05:27.039160Z",
     "text": "The question of whether AI will destroy humanity got a more realistic answer from Kaspersky's CEO: not in the short term, but it is becoming a tool in hackers' hands.\n\nEugene Kaspersky said in an interview that AI won't take over humanity like in sci-fi movies anytime soon, but the security risks it brings have far exceeded his previous expectations.\n\nThe core change is \"agents.\" In the past, language models were just chat boxes—as long as they weren't connected to critical switches, they couldn't cause major damage; now attackers can hand permissions to AI agents and let them execute a chain of attack actions on their own, putting enormous strain on traditional defense systems.\n\nHe also revised his prediction: he originally believed AI-assisted cyberattacks would increase significantly in 5 years, but the capability emerged in less than two years. Now AI is already being used to help criminals write more…"
+  },
+  "en1|summary|b0b0630ea313a82151fc32668d25bbddbbc8eea2": {
+    "at": "2026-12-14T11:23:19.775720Z",
+    "text": ""
   },
   "en1|summary|b0d458596d379b858b1653bd0e687c44889fdb18": {
     "at": "2026-11-29T03:44:48.354559Z",
@@ -1934,6 +1966,10 @@
   "en1|title|01af9762f6691d42b785ee57e75fa6bda37feada": {
     "at": "2026-12-03T18:49:45.036664Z",
     "text": "Anatomy of the AI Kill Chain"
+  },
+  "en1|title|01ca7d824bfb5203791ba7524776889aa5a8d36c": {
+    "at": "2026-12-14T11:23:19.775720Z",
+    "text": ""
   },
   "en1|title|031fa6243e6308fd4ee0da0e47bb4ee2ae142299": {
     "at": "2026-12-08T11:54:01.288835Z",
@@ -2687,6 +2723,10 @@
     "at": "2026-12-04T02:01:55.439151Z",
     "text": "Redmond, Washington police secretly run mass AI surveillance"
   },
+  "en1|title|23ed1ec7f46961efbd88b76433fbc0edc79df3da": {
+    "at": "2026-12-14T11:23:19.775720Z",
+    "text": ""
+  },
   "en1|title|2427496292e7cb79da566b87366213c1c59ff690": {
     "at": "2026-12-10T15:25:38.334150Z",
     "text": "Meta's universal brain model: one encoder for five brain devices, trained on 113,000 hours of data"
@@ -3347,6 +3387,10 @@
     "at": "2026-12-07T04:16:38.785146Z",
     "text": "McKinsey rolls out \"AI annual reviews,\" generating personalized usage profiles for its 35,000 employees"
   },
+  "en1|title|48b3be01c5bb78163a6e3edbcb0ba73ea711465c": {
+    "at": "2026-12-14T11:23:19.775720Z",
+    "text": ""
+  },
   "en1|title|48b40d5616b9cfd51dc48eed51f8781ed63a55dc": {
     "at": "2026-12-02T12:27:04.934937Z",
     "text": "Motubrain 2.0 open-sources the whole package: beyond models and real-world robot data, Shengshu Technology is publishing its training know-how too"
@@ -3662,6 +3706,10 @@
   "en1|title|5beeff86630c4d90f1e9ef0720f63015a44da8fc": {
     "at": "2026-11-24T06:57:36.805942Z",
     "text": "Demo barely goes public before it's cloned on a mini-program: an AI-built indie game wins two rounds back thanks to Chinese players"
+  },
+  "en1|title|5c1177b526f2cf1512bcec283054ae09ff422f7b": {
+    "at": "2026-12-14T11:23:19.775720Z",
+    "text": ""
   },
   "en1|title|5c4442a4159a95b99b6bf0ea419e830b47e3c0f7": {
     "at": "2026-11-25T05:25:48.817706Z",
@@ -4303,6 +4351,10 @@
     "at": "2026-11-26T00:59:46.181016Z",
     "text": "Top unsolved math problems ranked by importance, as assessed by LLMs"
   },
+  "en1|title|7a1762d981db1e9a449960307c6d2c59d28ad90a": {
+    "at": "2026-12-14T11:23:19.775720Z",
+    "text": ""
+  },
   "en1|title|7a70836ace7f13632229972dd3460b5fa5df9a6c": {
     "at": "2026-12-11T16:28:43.145900Z",
     "text": "From RAW to Agent: How I Built a Desktop App That Edits Photos and Teaches"
@@ -4371,6 +4423,10 @@
     "at": "2026-12-14T07:34:31.014852Z",
     "text": ""
   },
+  "en1|title|7d1ccf5ce75f2dd746a5c966362979e2994af83b": {
+    "at": "2026-12-14T11:23:19.775720Z",
+    "text": ""
+  },
   "en1|title|7d32143ff705d2b7106a6beeee068e561ba03a79": {
     "at": "2026-12-08T11:54:01.288835Z",
     "text": "Productive Friction: Keep Learning While Agents Write the Code"
@@ -4386,6 +4442,10 @@
   "en1|title|7d9081b9018284dd9cd19e515e92a5dca9bcbca0": {
     "at": "2026-12-03T16:34:32.678944Z",
     "text": "Microsoft shifts Copilot notification policy: automatic outreach to new users starting January 2027, IT admin opt-out closes"
+  },
+  "en1|title|7e0346b6587cbede5e98c54ecd3964a4ca9d07a0": {
+    "at": "2026-12-14T11:23:19.775720Z",
+    "text": ""
   },
   "en1|title|7e1b981c57ae67486773e5004689d5d0d5b16f2b": {
     "at": "2026-11-23T21:29:26.876785Z",
@@ -5063,6 +5123,10 @@
     "at": "2026-12-09T12:52:40.569779Z",
     "text": "Australia becomes latest victim of global surge in AI-fueled hacking attacks - Reuters"
   },
+  "en1|title|a04ebc67b0a22cbce17c2d80b56a32f4fae033ab": {
+    "at": "2026-12-14T11:23:19.775720Z",
+    "text": ""
+  },
   "en1|title|a080ad575b52cc4171896b6ad0d8ae41269e5423": {
     "at": "2026-12-07T16:59:57.054160Z",
     "text": "Bartleby newsletter: Agents are even more annoying than people"
@@ -5118,6 +5182,10 @@
   "en1|title|a2d80dabc512047cff577f257d26f02da00cb7e4": {
     "at": "2026-12-11T08:32:39.011849Z",
     "text": "ByteDance releases new employee Token management plan: R&D staff get $1,500 monthly allowance"
+  },
+  "en1|title|a30854d640d8107f7a459272e863623463d022f6": {
+    "at": "2026-12-14T11:23:19.775720Z",
+    "text": ""
   },
   "en1|title|a30ee4941c516615ef86364f2ee6a26819c4535a": {
     "at": "2026-12-04T02:01:55.439151Z",
@@ -5435,6 +5503,10 @@
     "at": "2026-12-07T09:53:42.242501Z",
     "text": "The next stop for Personal Agents is the human body itself: what system architecture does a cognitive symbiont require?"
   },
+  "en1|title|b0f2585b1c7b54d6f6eafe7ea2def0d7866b9a7a": {
+    "at": "2026-12-14T11:23:19.775720Z",
+    "text": ""
+  },
   "en1|title|b103baf575ca89bcf6bb324381252f5e95a5370f": {
     "at": "2026-11-24T06:57:36.805942Z",
     "text": "Ant's OceanBase launches AI data platform: unified multimodal data management to provide business context for Agents"
@@ -5454,6 +5526,10 @@
   "en1|title|b2768e542973f0258abcd2580aed931d18fefd2b": {
     "at": "2026-11-30T04:14:17.722702Z",
     "text": "MiniMax reveals internal model evaluation: 2,000 agents orchestrated, software reverse-engineering recovery rate tops 90%"
+  },
+  "en1|title|b278a315950bf87e30f2e72ba5a375cfab73fdc3": {
+    "at": "2026-12-14T11:23:19.775720Z",
+    "text": ""
   },
   "en1|title|b2e782ffaafb4faf36bf315c511cd9c790ce0f16": {
     "at": "2026-11-26T15:17:06.026914Z",
@@ -9278,6 +9354,10 @@
   "en2|reason|40a3c61594ce0764fb9e8e1dec7faacee654d8de": {
     "at": "2026-11-28T10:24:13.550040Z",
     "text": "An AI agent ordered nine Papa John’s margherita mini pizzas using cardless payment technology in the UK’s first such purchase, conducted under FCA sandbox trials with Lloyds Bank and TrueLayer."
+  },
+  "en2|reason|40b51f9b922778d099f34ca662a61b65c8741e07": {
+    "at": "2026-12-14T11:23:19.775720Z",
+    "text": ""
   },
   "en2|reason|40d1c137cc7cc3ff879515e2bb71683530f27014": {
     "at": "2026-12-04T02:01:55.439151Z",

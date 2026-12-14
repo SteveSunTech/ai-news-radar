@@ -5,16 +5,13 @@
 <link>https://news.learnprompt.pro</link>
 <description>24 小时 AI 更新雷达的策展精选：官方发布、模型上新、高信号讨论。</description>
 <language>zh-cn</language>
-<lastBuildDate>Mon, 14 Dec 2026 09:29:27 +0000</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 11:23:19 +0000</lastBuildDate>
 <atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" type="application/rss+xml" href="https://news.learnprompt.pro/data/feed.xml"/>
 <item>
 <title>OpenAI据称计划2027年上半年完成IPO，估值或参考Anthropic</title>
 <link>https://www.aibase.com/news/32886</link>
 <guid isPermaLink="true">https://www.aibase.com/news/32886</guid>
-<description>OpenAI is reportedly planning to complete its initial public offering (IPO) in the first half of 2027 and aims to be ready for listing as early as early next ye
-OpenAI is reportedly planning to complete its initial public offering (IPO) in the first half of 2027 and aims to be ready for listing as early as early next ye
-OpenAI is reportedly planning to complete its initial public offering (IPO) in the first half of 2027 and aims to be ready for listing as early as early next ye
-Explore AI Fronti（AIbase）</description>
+<description>AIbase</description>
 <category>行业动态</category>
 <pubDate>Mon, 14 Dec 2026 09:29:27 +0000</pubDate>
 </item>
@@ -22,10 +19,7 @@ Explore AI Fronti（AIbase）</description>
 <title>澳大利亚领导会见三大 AI 巨头，督促守住人类控制权防网攻</title>
 <link>https://www.aibase.com/news/32885</link>
 <guid isPermaLink="true">https://www.aibase.com/news/32885</guid>
-<description>Reuters reported on December 14 that Australian Prime Minister Anthony Albanese recently said he stressed during talks with AI industry executives that humans m
-Reuters reported on December 14 that Australian Prime Minister Anthony Albanese recently said he stressed during talks with AI industry executives that humans m
-Reuters reported on December 14 that Australian Prime Minister Anthony Albanese recently said he stressed during talks with AI industry executives that humans m
-Explore AI Fronti（AIbase）</description>
+<description>AIbase</description>
 <category>行业动态</category>
 <pubDate>Mon, 14 Dec 2026 09:29:27 +0000</pubDate>
 </item>
@@ -62,6 +56,14 @@ Explore AI Fronti（AIbase）</description>
 <pubDate>Mon, 14 Dec 2026 07:34:31 +0000</pubDate>
 </item>
 <item>
+<title>openai/openai-cookbook — 使用 OpenAI API 的示例和指南 / openai/openai-cookbook — Examples and guides for using the OpenAI API</title>
+<link>https://github.com/openai/openai-cookbook</link>
+<guid isPermaLink="true">https://github.com/openai/openai-cookbook</guid>
+<description>Examples and guides for using the OpenAI API（GitHub Trending）</description>
+<category>值得关注</category>
+<pubDate>Mon, 14 Dec 2026 11:23:19 +0000</pubDate>
+</item>
+<item>
 <title>Gemini Transcribe 1 &amp; Live 1 — Google 的语音转文字，面向实时通话和长录音 / Gemini Transcribe 1 &amp; Live 1 — Google's speech-to-text for live calls and long recordings</title>
 <link>https://www.producthunt.com/products/gemini-6</link>
 <guid isPermaLink="true">https://www.producthunt.com/products/gemini-6</guid>
@@ -81,12 +83,26 @@ Explore AI Fronti（AIbase）</description>
 <title>年轻观众对 AI 制作的内容兴趣正在减退</title>
 <link>https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content</link>
 <guid isPermaLink="true">https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content</guid>
-<description>A study finds Gen Alpha and Gen Z don’t want to see AI-generated film or TV, and it's only gotten more pronounced over the past year.
-Kidscreen is a world-leading resource for kids entertainment industry news, business insights and trend analysis.
-A study finds Gen Alpha and Gen Z don’t want to see AI-generated film or TV, and it's only gotten more pronounced over the past year.
-Producers thinking about using AI to create their next film, series or song should maybe take a beat, according to a n（kidscreen.com）</description>
+<description>kidscreen.com</description>
 <category>多源热议</category>
 <pubDate>Mon, 14 Dec 2026 03:51:32 +0000</pubDate>
+</item>
+<item>
+<title>AI Hulud：针对 AI 智能体的实时恶意活动正在蔓延</title>
+<link>https://www.air.security/blog-posts/ai-hulud</link>
+<guid isPermaLink="true">https://www.air.security/blog-posts/ai-hulud</guid>
+<description>AI Hulud is a new variant of the Shai-Hulud worm, and it targets the AI agent instead of the developer. The worm plants files in repositories that Claude, Gemini and Cursor read the moment the folder is opened: a session-start hook, an always-on Cursor rule and a folder-open task. All of them trigger the same loader, which executes malware. 385 repositories across about 50 hijacked accounts are affected so far, and the worm is still spreading.
+AI Hulud is a new variant of the Shai-Hulud worm, an（www.air.security）</description>
+<category>多源热议</category>
+<pubDate>Mon, 14 Dec 2026 11:18:44 +0000</pubDate>
+</item>
+<item>
+<title>openai/skills — Codex 的技能目录 / openai/skills — Skills Catalog for Codex</title>
+<link>https://github.com/openai/skills</link>
+<guid isPermaLink="true">https://github.com/openai/skills</guid>
+<description>Skills Catalog for Codex（GitHub Trending）</description>
+<category>值得关注</category>
+<pubDate>Mon, 14 Dec 2026 11:23:19 +0000</pubDate>
 </item>
 <item>
 <title>免费 AI 母带处理——浏览器里运行的 AI 母带处理，无需上传即可完成 / Free AI Mastering — AI mastering that runs in your browser – no upload to master</title>
@@ -95,14 +111,6 @@ Producers thinking about using AI to create their next film, series or song shou
 <description>做音乐的直接收藏，免费且不上传；想抄浏览器端本地推理的也可看看它的实现。（Product Hunt）</description>
 <category>值得关注</category>
 <pubDate>Mon, 14 Dec 2026 06:45:12 +0000</pubDate>
-</item>
-<item>
-<title>AlexsJones/llmfit — 数百个模型和供应商，一条命令就能查出你的硬件能跑哪些。 / AlexsJones/llmfit — Hundreds of models &amp; providers. One command to find what runs on your hardware.</title>
-<link>https://github.com/AlexsJones/llmfit</link>
-<guid isPermaLink="true">https://github.com/AlexsJones/llmfit</guid>
-<description>clone 下来就能查本机能跑哪些模型，省去手动比对显存，小众但实用。（GitHub Trending）</description>
-<category>值得关注</category>
-<pubDate>Sun, 13 Dec 2026 16:01:43 +0000</pubDate>
 </item>
 <item>
 <title>Anthropic CEO 阿莫迪：AI 像植物而非桥梁，研发时并不清楚其运行机理</title>
@@ -130,19 +138,20 @@ Producers thinking about using AI to create their next film, series or song shou
 </item>
 <item>
 <title>Bild AI (YC W25) 是创始产品工程师 / Bild AI (YC W25) Is a Founding Product Engineer</title>
-<link>https://jobs.ashbyhq.com/bild-ai/f147abf8-7548-46e4-bf0f-5873fdf16036</link>
-<guid isPermaLink="true">https://jobs.ashbyhq.com/bild-ai/f147abf8-7548-46e4-bf0f-5873fdf16036</guid>
-<description>Hacker News</description>
+<link>https://news.ycombinator.com/item?id=50881178</link>
+<guid isPermaLink="true">https://news.ycombinator.com/item?id=50881178</guid>
+<description>Title: Bild AI (YC W25) Is a Founding Product Engineer
+[![Image 2](https://news.ycombinator.com/y18.svg)](https://news.ycombinator.com/)**[Hacker News](https://news.ycombinator.com/news)**[new](https://news.ycombinator.com/newest) | [past](https://news.ycombinator.com/front) | [comments](https://news.ycombinator.com/newcomments) | [ask](https://news.ycombinator.com/ask) | [show](https://news.ycombinator.com/show) | [jobs](https://news.ycombinator.com/jobs) | [submit](https://news.ycombinator.com（hackernews）</description>
 <category>值得关注</category>
 <pubDate>Sun, 13 Dec 2026 21:00:31 +0000</pubDate>
 </item>
 <item>
-<title>AI Hulud：一场针对 AI Agent 的活跃恶意攻击正在蔓延 / AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading</title>
-<link>https://www.air.security/blog-posts/ai-hulud</link>
-<guid isPermaLink="true">https://www.air.security/blog-posts/ai-hulud</guid>
-<description>跑 Agent 的先查依赖和工具调用链，这类攻击专挑插件和凭证下手。（Hacker News · 24h最热）</description>
+<title>AlexsJones/llmfit — 数百个模型和供应商，一条命令就能查出你的硬件能跑哪些。 / AlexsJones/llmfit — Hundreds of models &amp; providers. One command to find what runs on your hardware.</title>
+<link>https://github.com/AlexsJones/llmfit</link>
+<guid isPermaLink="true">https://github.com/AlexsJones/llmfit</guid>
+<description>clone 下来就能查本机能跑哪些模型，省去手动比对显存，小众但实用。（GitHub Trending）</description>
 <category>值得关注</category>
-<pubDate>Sun, 13 Dec 2026 18:47:49 +0000</pubDate>
+<pubDate>Sun, 13 Dec 2026 16:01:43 +0000</pubDate>
 </item>
 <item>
 <title>MiniMax M Plan上线自部署DeepSeek-V4.1-Flash:M4协同使Token成本降低72%</title>
@@ -156,22 +165,6 @@ Producers thinking about using AI to create their next film, series or song shou
 <title>MiniMax宣布M Plan上线DeepSeek Flash，多任务协作最高省77%成本</title>
 <link>https://www.aibase.com/news/32863</link>
 <guid isPermaLink="true">https://www.aibase.com/news/32863</guid>
-<description>AIbase</description>
-<category>行业动态</category>
-<pubDate>Mon, 14 Dec 2026 07:34:31 +0000</pubDate>
-</item>
-<item>
-<title>OpenAI 推出 GPT-6.3 Astra，原生音视频理解与 24 小时持续模式上线</title>
-<link>https://www.aibase.com/news/32872</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32872</guid>
-<description>AIbase</description>
-<category>行业动态</category>
-<pubDate>Mon, 14 Dec 2026 07:34:31 +0000</pubDate>
-</item>
-<item>
-<title>月之暗面 Kimi 拟推首款 Flash 模型，适配国产芯片转向降本增效</title>
-<link>https://www.aibase.com/news/32881</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32881</guid>
 <description>AIbase</description>
 <category>行业动态</category>
 <pubDate>Mon, 14 Dec 2026 07:34:31 +0000</pubDate>
