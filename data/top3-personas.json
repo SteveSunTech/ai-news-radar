@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T20:06:30.314369Z",
-  "model": "deepseek-v4-flash",
+  "generated_at": "2026-12-14T07:41:41.838793Z",
+  "model": "deepseek-chat",
   "personas": [
     {
       "id": "cynic",
@@ -17,30 +17,10 @@
   ],
   "items": [
     {
-      "story_id": "story_c2204d32305e",
-      "title": "GitHub Copilot 中的决策模型 / Decision models in GitHub Copilot",
-      "url": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk",
-      "rank": 1,
-      "reviews": {
-        "cynic": {
-          "score": 62,
-          "review": "叫“决策模型”，changelog 里连延迟、价格、默认值都没写，先讲清它到底决策了啥。"
-        },
-        "paper-police": {
-          "score": 34,
-          "review": "官方 changelog 只说明功能上线，无评测数据、无第三方实测，证据仅止于自家公告。"
-        },
-        "pragmatic": {
-          "score": 74,
-          "review": "Copilot CLI/SDK 新增决策模型自动选模，常用 Agent 的先确认默认行为改动和计费方式。"
-        }
-      }
-    },
-    {
       "story_id": "story_a4ed3a5b396a",
       "title": "AI Hulud：一场针对 AI Agent 的活跃恶意攻击正在蔓延 / AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
       "url": "https://www.air.security/blog-posts/ai-hulud",
-      "rank": 2,
+      "rank": 1,
       "reviews": {
         "cynic": {
           "score": 48,
@@ -60,7 +40,7 @@
       "story_id": "story_57ccc9673be5",
       "title": "AlexsJones/llmfit — 数百个模型和供应商，一条命令就能查出你的硬件能跑哪些。 / AlexsJones/llmfit — Hundreds of models & providers. One command to find what runs on your hardware.",
       "url": "https://github.com/AlexsJones/llmfit",
-      "rank": 3,
+      "rank": 2,
       "reviews": {
         "cynic": {
           "score": 70,
@@ -73,6 +53,18 @@
         "pragmatic": {
           "score": 72,
           "review": "clone 下来就能查本机能跑哪些模型，省去手动比对显存，小众但实用。"
+        }
+      }
+    },
+    {
+      "story_id": "story_0a4518227ed1",
+      "title": "Gemini Transcribe 1 & Live 1 — Google 的语音转文字，面向实时通话和长录音 / Gemini Transcribe 1 & Live 1 — Google's speech-to-text for live calls and long recordings",
+      "url": "https://www.producthunt.com/products/gemini-6",
+      "rank": 3,
+      "reviews": {
+        "pragmatic": {
+          "score": 68,
+          "review": "如果语音转写有现成 API 可用，自建 ASR 就能省下来；先确认价格和延迟，再决定要不要换。"
         }
       }
     }

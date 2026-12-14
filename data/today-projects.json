@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T19:59:44.529421Z",
+  "generated_at": "2026-12-14T07:38:15.491415Z",
   "date": "2026-12-14",
   "total_items": 4,
   "items": [
@@ -15,21 +15,21 @@
       "published_at": null,
       "updated_at": null,
       "recency_basis": null,
-      "observed_at": "2026-12-13T19:56:03.610828Z"
+      "observed_at": "2026-12-14T07:34:31.014852Z"
     },
     {
-      "id": "project_3dd6bdec0bad",
-      "project_name": "SoftSync",
-      "url": "https://www.producthunt.com/products/softsync",
-      "summary": "The all-in-one AI CRM for growth",
+      "id": "project_33d892f8268c",
+      "project_name": "Oriancy StackGuard",
+      "url": "https://www.producthunt.com/products/oriancy-stackguard",
+      "summary": "Offline AST security linter + Auto-Fix for MCP & Docker",
       "site_id": "producthunt",
       "site_name": "Product Hunt",
-      "recommend_reason_zh": "SoftSync 是一款面向增长的一体化 AI CRM，把客户关系管理集中到一处，想了解 AI 如何支撑销售与客户运营，值得打开体验。",
-      "recommend_reason_en": "SoftSync is an all-in-one AI CRM for growth, worth opening if you want a single place to organize customer relationships and support growth efforts.",
-      "published_at": "2026-11-08T21:40:23Z",
-      "updated_at": "2026-12-13T19:52:15Z",
+      "recommend_reason_zh": "体验它主打的「Offline AST security linter + Auto-Fix for MCP & Docker」，看看是否解决你当前的问题。",
+      "recommend_reason_en": "Try what it promises (\"Offline AST security linter + Auto-Fix for MCP & Docker\") and see whether it solves a problem you have right now.",
+      "published_at": "2026-12-11T16:56:59Z",
+      "updated_at": "2026-12-14T06:21:24Z",
       "recency_basis": "updated_at",
-      "observed_at": "2026-12-13T19:59:34.407614Z"
+      "observed_at": "2026-12-14T07:38:04.581136Z"
     },
     {
       "id": "project_dbd5adafc407",
@@ -43,21 +43,21 @@
       "published_at": null,
       "updated_at": null,
       "recency_basis": null,
-      "observed_at": "2026-12-13T19:56:03.610828Z"
+      "observed_at": "2026-12-14T07:34:31.014852Z"
     },
     {
-      "id": "project_eb66c34e41d9",
-      "project_name": "Gemini Transcribe 1 & Live 1",
-      "url": "https://www.producthunt.com/products/gemini-6",
-      "summary": "Google's speech-to-text for live calls and long recordings",
+      "id": "project_39a519d494db",
+      "project_name": "yPrompt",
+      "url": "https://www.producthunt.com/products/yprompt",
+      "summary": "Read your script right next to the camera",
       "site_id": "producthunt",
       "site_name": "Product Hunt",
-      "recommend_reason_zh": "Gemini Transcribe 1 & Live 1 能把实时通话和长录音转成文字，适合打开体验谷歌语音转写。",
-      "recommend_reason_en": "Gemini Transcribe 1 & Live 1 offers Google speech-to-text for live calls and long recordings, making it worth opening to explore transcription for real-time conversations and extended audio.",
-      "published_at": "2026-12-10T17:12:43Z",
-      "updated_at": "2026-12-13T19:22:57Z",
+      "recommend_reason_zh": "体验它主打的「Read your script right next to the camera」，看看是否解决你当前的问题。",
+      "recommend_reason_en": "Try what it promises (\"Read your script right next to the camera\") and see whether it solves a problem you have right now.",
+      "published_at": "2026-12-07T19:38:17Z",
+      "updated_at": "2026-12-13T21:16:27Z",
       "recency_basis": "updated_at",
-      "observed_at": "2026-12-13T19:59:34.407614Z"
+      "observed_at": "2026-12-14T07:38:04.581136Z"
     }
   ],
   "sources": [
@@ -66,15 +66,15 @@
       "site_name": "GitHub Trending",
       "ok": true,
       "item_count": 12,
-      "duration_ms": 1199,
+      "duration_ms": 1247,
       "error": null
     },
     {
       "site_id": "producthunt",
       "site_name": "Product Hunt",
       "ok": true,
-      "item_count": 50,
-      "duration_ms": 122,
+      "item_count": 49,
+      "duration_ms": 144,
       "error": null
     }
   ]
