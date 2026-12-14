@@ -5,19 +5,88 @@
 <link>https://news.learnprompt.pro</link>
 <description>24 小时 AI 更新雷达的策展精选：官方发布、模型上新、高信号讨论。</description>
 <language>zh-cn</language>
-<lastBuildDate>Mon, 14 Dec 2026 17:24:26 +0000</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 21:23:37 +0000</lastBuildDate>
 <atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" type="application/rss+xml" href="https://news.learnprompt.pro/data/feed.xml"/>
+<item>
+<title>认识一下 Skydive / Meet Skydive</title>
+<link>https://openai.com/index/meet-skydive</link>
+<guid isPermaLink="true">https://openai.com/index/meet-skydive</guid>
+<description>Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.
+Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.
+Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.
+December 14, 2026
+Use your computer at the speed of thought.
+Skydive is a new interface for your computer that turns words in（OpenAI News）</description>
+<category>官方更新</category>
+<pubDate>Mon, 14 Dec 2026 19:34:36 +0000</pubDate>
+</item>
+<item>
+<title>npm 将结束使用绕过 2FA 代币的直接发布 / npm to end direct publishing with bypass-2FA tokens</title>
+<link>https://blog.github.com/changelog/2026-12-14-npm-ending-bypass-2fa-direct-publishing-feb-28-2027-whats-next-ga</link>
+<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-14-npm-ending-bypass-2fa-direct-publishing-feb-28-2027-whats-next-ga</guid>
+<description>npm is targeting February 28, 2027, to end direct publishing with granular access tokens (GATs) that bypass two-factor authentication (2FA). When the change takes effect, npm will automatically expir…
+npm is targeting February 28, 2027, to end direct publishing with granular access tokens (GATs) that bypass two-factor authentication (2FA). When the change takes effect, npm will automatically expir…
+December 14, 2026 • 1 minute read
+npm is targeting February 28, 2027 , to end direct publishing wi（GitHub Changelog）</description>
+<category>官方更新</category>
+<pubDate>Mon, 14 Dec 2026 20:10:38 +0000</pubDate>
+</item>
+<item>
+<title>Skydive in the ChatGPT desktop app for Mac</title>
+<link>https://developers.openai.com/codex/changelog</link>
+<guid isPermaLink="true">https://developers.openai.com/codex/changelog</guid>
+<description>Latest updates to ChatGPT and Codex
+Latest updates to ChatGPT and Codex
+Latest updates to ChatGPT and Codex
+Latest updates to ChatGPT and Codex
+You can now ask a question, create a file, and take action on the web in the same ChatGPT conversation. Start on Instant and let ChatGPT switch to higher reasoning for complex tasks, or select the model name in the message box to choose a level yourself.
+The update is rolling out on the web, desktop, and mobile for Plus, Pro, and Business users. On these（OpenAI Codex Changelog）</description>
+<category>官方更新</category>
+<pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+</item>
 <item>
 <title>OpenAI 携手 NORAD 为“NORAD Tracks Santa”带来更多节日魔力 / OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”</title>
 <link>https://openai.com/index/norad-tracks-santa-2026</link>
 <guid isPermaLink="true">https://openai.com/index/norad-tracks-santa-2026</guid>
-<description>Explore three holiday activities from OpenAI and NORAD in ChatGPT. Design an elf outfit, turn a toy idea into a coloring page, or create a holiday story.
-Explore three holiday activities from OpenAI and NORAD in ChatGPT. Design an elf outfit, turn a toy idea into a coloring page, or create a holiday story.
-Explore three holiday activities from OpenAI and NORAD in ChatGPT. Design an elf outfit, turn a toy idea into a coloring page, or create a holiday story.
-December 14, 2026
-Every December, mill（OpenAI News）</description>
+<description>OpenAI News</description>
 <category>官方更新</category>
-<pubDate>Mon, 14 Dec 2026 17:24:26 +0000</pubDate>
+<pubDate>Mon, 14 Dec 2026 20:00:00 +0000</pubDate>
+</item>
+<item>
+<title>包防火墙现在支持 Python 包 / Package firewall now supports Python packages</title>
+<link>https://blog.github.com/changelog/2026-12-14-package-firewall-now-supports-pypi-packages</link>
+<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-14-package-firewall-now-supports-pypi-packages</guid>
+<description>GitHub package firewall now checks Python packages pulled from PyPI against your enterprise's policy, extending the protection that previously covered only npm packages.
+GitHub package firewall now checks Python packages pulled from PyPI against your enterprise's policy, extending the protection that previously covered only npm packages.
+December 14, 2026 • 1 minute read
+GitHub package firewall now checks Python packages pulled from PyPI against your enterprise's policy, extending the protection（GitHub Changelog）</description>
+<category>官方更新</category>
+<pubDate>Mon, 14 Dec 2026 18:23:16 +0000</pubDate>
+</item>
+<item>
+<title>Chat and Work are now in one place</title>
+<link>https://developers.openai.com/codex/changelog</link>
+<guid isPermaLink="true">https://developers.openai.com/codex/changelog</guid>
+<description>Latest updates to ChatGPT and Codex
+Latest updates to ChatGPT and Codex
+Latest updates to ChatGPT and Codex
+Latest updates to ChatGPT and Codex
+You can now ask a question, create a file, and take action on the web in the same ChatGPT conversation. Start on Instant and let ChatGPT switch to higher reasoning for complex tasks, or select the model name in the message box to choose a level yourself.
+The update is rolling out on the web, desktop, and mobile for Plus, Pro, and Business users. On these（OpenAI Codex Changelog）</description>
+<category>官方更新</category>
+<pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+<item>
+<title>At CodeRabbit, a designer turns ideas into software with Codex</title>
+<link>https://openai.com/business/customer-stories/coderabbit-design-production-codex</link>
+<guid isPermaLink="true">https://openai.com/business/customer-stories/coderabbit-design-production-codex</guid>
+<description>From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.
+From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.
+From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.
+December 14, 2026
+From her first pull request to an animation that customers love, Isabel（OpenAI News）</description>
+<category>官方更新</category>
+<pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 <item>
 <title>OpenAI据称计划2027年上半年完成IPO，估值或参考Anthropic</title>
@@ -65,7 +134,7 @@ Every December, mill（OpenAI News）</description>
 <guid isPermaLink="true">https://www.producthunt.com/products/reply-io</guid>
 <description>A GTM team of nine specialists inside your AI agent（Product Hunt）</description>
 <category>值得关注</category>
-<pubDate>Mon, 14 Dec 2026 17:26:50 +0000</pubDate>
+<pubDate>Mon, 14 Dec 2026 21:24:11 +0000</pubDate>
 </item>
 <item>
 <title>AI 筛查揪出 500 篇“随机数论文”，含诺奖得主研究且占比疑翻倍</title>
@@ -76,7 +145,7 @@ Every December, mill（OpenAI News）</description>
 <pubDate>Mon, 14 Dec 2026 07:34:31 +0000</pubDate>
 </item>
 <item>
-<title>openai/openai-cookbook — 使用 OpenAI API 的示例和指南 / openai/openai-cookbook — Examples and guides for using the OpenAI API</title>
+<title>openai/openai-cookbook — Examples and guides for using the OpenAI API</title>
 <link>https://github.com/openai/openai-cookbook</link>
 <guid isPermaLink="true">https://github.com/openai/openai-cookbook</guid>
 <description>Examples and guides for using the OpenAI API（GitHub Trending）</description>
@@ -84,12 +153,15 @@ Every December, mill（OpenAI News）</description>
 <pubDate>Mon, 14 Dec 2026 11:23:19 +0000</pubDate>
 </item>
 <item>
-<title>AI是否会失控?Anthropic CEO回应模型发布与人类生存风险</title>
-<link>https://www.aibase.com/news/32868</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32868</guid>
-<description>AIbase</description>
-<category>行业动态</category>
-<pubDate>Mon, 14 Dec 2026 07:34:31 +0000</pubDate>
+<title>使用一小时后，DeepSeek v4.1 Flash 1214</title>
+<link>https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214</link>
+<guid isPermaLink="true">https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214</guid>
+<description>DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. $0.018 per million input tokens, $0.45 per million output tokens.
+DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. $0.018 per million input tokens, $0.45 per million output tokens.
+DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. $0.018 per million input tokens, $0.45 per million output tokens.
+deepseek / deepseek-（openrouter.ai）</description>
+<category>多源热议</category>
+<pubDate>Mon, 14 Dec 2026 19:02:48 +0000</pubDate>
 </item>
 <item>
 <title>年轻观众对 AI 制作的内容兴趣正在减退</title>
@@ -100,82 +172,32 @@ Every December, mill（OpenAI News）</description>
 <pubDate>Mon, 14 Dec 2026 03:51:32 +0000</pubDate>
 </item>
 <item>
-<title>AI Hulud：针对 AI 智能体的实时恶意活动正在蔓延</title>
-<link>https://www.air.security/blog-posts/ai-hulud</link>
-<guid isPermaLink="true">https://www.air.security/blog-posts/ai-hulud</guid>
-<description>www.air.security</description>
-<category>多源热议</category>
-<pubDate>Mon, 14 Dec 2026 11:18:44 +0000</pubDate>
+<title>AI是否会失控?Anthropic CEO回应模型发布与人类生存风险</title>
+<link>https://www.aibase.com/news/32868</link>
+<guid isPermaLink="true">https://www.aibase.com/news/32868</guid>
+<description>AIbase</description>
+<category>行业动态</category>
+<pubDate>Mon, 14 Dec 2026 07:34:31 +0000</pubDate>
 </item>
 <item>
-<title>openai/skills — Codex 的技能目录 / openai/skills — Skills Catalog for Codex</title>
+<title>Gemini 智能体</title>
+<link>https://gemini.google/overview/agent</link>
+<guid isPermaLink="true">https://gemini.google/overview/agent</guid>
+<description>Meet the new Gemini agent: personal, proactive, and powerful. Get morning briefs, delegate tasks, and stay ahead effortlessly.
+Meet the new Gemini agent: personal, proactive, and powerful. Get morning briefs, delegate tasks, and stay ahead effortlessly.
+Meet the new Gemini agent: personal, proactive, and powerful. Get morning briefs, delegate tasks, and stay ahead effortlessly.
+Personal, proactive, and powerful. Now in one continuous conversation.
+Talk things through, show what you see with your（gemini.google）</description>
+<category>值得关注</category>
+<pubDate>Mon, 14 Dec 2026 19:18:48 +0000</pubDate>
+</item>
+<item>
+<title>openai/skills — Skills Catalog for Codex</title>
 <link>https://github.com/openai/skills</link>
 <guid isPermaLink="true">https://github.com/openai/skills</guid>
 <description>Skills Catalog for Codex（GitHub Trending）</description>
 <category>值得关注</category>
 <pubDate>Mon, 14 Dec 2026 11:23:19 +0000</pubDate>
-</item>
-<item>
-<title>Ask HN: 你如何应对 AI 焦虑？</title>
-<link>https://news.ycombinator.com/item?id=50890747</link>
-<guid isPermaLink="true">https://news.ycombinator.com/item?id=50890747</guid>
-<description>One thing engineers always overestimate is non-engineers lack of interest in building and maintaining things themselves. Just as I could (in theory) watch youtube videos to figure out how to paint and decorate my house, I still prefer to pay (and blame) someone else whose job it is to do these things day in, day out. It will be the same with software. There is definitely a period of adjustment, but for me building and maintaining software requires the same intellectual muscles it always has, and（news.ycombinator.com）</description>
-<category>值得关注</category>
-<pubDate>Mon, 14 Dec 2026 16:06:41 +0000</pubDate>
-</item>
-<item>
-<title>Show HN：DevBeacon – 从 Mac 平台查看哪些 AI 编码代理需要您 / Show HN: DevBeacon – See which AI coding agents need you, from the Mac notch</title>
-<link>https://www.mjanssen.nl/devbeacon</link>
-<guid isPermaLink="true">https://www.mjanssen.nl/devbeacon</guid>
-<description>See which agent needs you, review repository changes on Mac and catch up from your iPhone Home Screen or Lock Screen.
-Track Grok Build, Claude Code, Codex, Antigravity, Pi and Mistral Vibe on Mac. Check active tools, Git changes and usage limits, or follow sessions with iPhone widgets.
-See who’s working, who’s finished and who needs you from the notch or menu bar on your Mac. Open a session to check the active tool, review Git changes or jump back into your editor.
-Mac pricing Download the iPhon（Hacker News）</description>
-<category>值得关注</category>
-<pubDate>Mon, 14 Dec 2026 15:15:28 +0000</pubDate>
-</item>
-<item>
-<title>DeepSeek v4.1 使用一小时后 Flash 1214 / DeepSeek v4.1 Flash 1214 after an hour of use</title>
-<link>https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214</link>
-<guid isPermaLink="true">https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214</guid>
-<description>DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. $0.018 per million input tokens, $0.45 per million output tokens.
-DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. $0.018 per million input tokens, $0.45 per million output tokens.
-DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. $0.018 per million input tokens, $0.45 per million output tokens.
-deepseek / deepseek-（Hacker News · 24h最热）</description>
-<category>值得关注</category>
-<pubDate>Mon, 14 Dec 2026 13:59:18 +0000</pubDate>
-</item>
-<item>
-<title>DeepSeek-v4.1-Flash-1214</title>
-<link>https://api-docs.deepseek.com/zh-cn/updates</link>
-<guid isPermaLink="true">https://api-docs.deepseek.com/zh-cn/updates</guid>
-<description>api-docs.deepseek.com</description>
-<category>值得关注</category>
-<pubDate>Mon, 14 Dec 2026 13:10:40 +0000</pubDate>
-</item>
-<item>
-<title>Anthropic CEO 阿莫迪：AI 像植物而非桥梁，研发时并不清楚其运行机理</title>
-<link>https://www.aibase.com/news/32869</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32869</guid>
-<description>AIbase</description>
-<category>行业动态</category>
-<pubDate>Mon, 14 Dec 2026 07:34:31 +0000</pubDate>
-</item>
-<item>
-<title>AI每15天就能写出相当于整个公共互联网的内容</title>
-<link>https://www.sid.ai/research/llm-output-vs-human-text</link>
-<guid isPermaLink="true">https://www.sid.ai/research/llm-output-vs-human-text</guid>
-<description>www.sid.ai</description>
-<category>多源热议</category>
-<pubDate>Sun, 13 Dec 2026 20:23:46 +0000</pubDate>
-</item>
-<item>
-<title>GPT-6.2 Astra 遇冷大客户砍单 95%，甲骨文财报前夜面临订单承压考验</title>
-<link>https://www.aibase.com/news/32862</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32862</guid>
-<description>AIbase</description>
-<category>行业动态</category>
-<pubDate>Mon, 14 Dec 2026 07:34:31 +0000</pubDate>
 </item>
 </channel>
 </rss>
