@@ -5,52 +5,40 @@
 <link>https://news.learnprompt.pro</link>
 <description>24 小时 AI 更新雷达的策展精选：官方发布、模型上新、高信号讨论。</description>
 <language>zh-cn</language>
-<lastBuildDate>Tue, 15 Dec 2026 21:24:55 +0000</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 23:21:34 +0000</lastBuildDate>
 <atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" type="application/rss+xml" href="https://news.learnprompt.pro/data/feed.xml"/>
 <item>
 <title>NVIDIA Kumo-Labs 表格语言预测模型为LLM带来表格情境学习 / NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs</title>
 <link>https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model</link>
 <guid isPermaLink="true">https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model</guid>
-<description>A Blog post by NVIDIA on Hugging Face
-A Blog post by NVIDIA on Hugging Face
-NVIDIA Kumo-Labs Tabular Language Prediction (TLP) is a multimodal large language model that uses NVIDIA Kumo Tabular, a tabular foundation model (TFM) encoder to make predictions on tabular data.
-It accepts a table together with text describing its columns, contents, and prediction task. It combines these descriptions with knowledge learned during LLM pretraining to guide predictions. In our evaluations, providing relev（Hugging Face Blog）</description>
+<description>Hugging Face Blog</description>
 <category>官方更新</category>
 <pubDate>Tue, 15 Dec 2026 18:00:53 +0000</pubDate>
 </item>
 <item>
-<title>数据驻留在印度和巴西的 GitHub Enterprise Cloud 已正式推出 / GitHub Enterprise Cloud with data residency in India and Brazil is generally available</title>
-<link>https://blog.github.com/changelog/2026-12-15-github-enterprise-cloud-with-data-residency-in-brazil-is-generally-available</link>
-<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-15-github-enterprise-cloud-with-data-residency-in-brazil-is-generally-available</guid>
-<description>GitHub Enterprise Cloud with data residency in Brazil and India is now generally available, allowing GitHub Enterprise Cloud customers greater flexibility in choosing where their code and repository…
-GitHub Enterprise Cloud with data residency in Brazil and India is now generally available, allowing GitHub Enterprise Cloud customers greater flexibility in choosing where their code and repository…
+<title>GitHub Copilot 模型已于 2026 年 12 月 14 日弃用 / GitHub Copilot models deprecated on December 14, 2026</title>
+<link>https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026</link>
+<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026</guid>
+<description>As of December 14, 2026, we have deprecated the following models across most GitHub Copilot experiences, including Copilot Chat, inline edits, ask and agent modes, and code completions. Claude Haiku…
+As of December 14, 2026, we have deprecated the following models across most GitHub Copilot experiences, including Copilot Chat, inline edits, ask and agent modes, and code completions. Claude Haiku…
 December 15, 2026 • 1 minute read
-GitHub Enterprise Cloud with data residency in Brazil and India is（GitHub Changelog）</description>
+As of December 14, 2026, we have deprecated the following models a（GitHub Changelog）</description>
 <category>官方更新</category>
-<pubDate>Tue, 15 Dec 2026 21:10:27 +0000</pubDate>
+<pubDate>Tue, 15 Dec 2026 21:59:30 +0000</pubDate>
 </item>
 <item>
 <title>The judgement bubble</title>
 <link>https://openai.com/index/the-judgement-bubble</link>
 <guid isPermaLink="true">https://openai.com/index/the-judgement-bubble</guid>
-<description>Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.
-Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.
-Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.
-December 15, 2026
-What superintelligence cannot do for us.
-By Hemanth Asirvatham（OpenAI News）</description>
+<description>OpenAI News</description>
 <category>官方更新</category>
 <pubDate>Tue, 15 Dec 2026 18:00:00 +0000</pubDate>
 </item>
 <item>
-<title>Gemini 4 如何帮助科学家加速他们的研究 / How Gemini 4 is helping scientists accelerate their research</title>
+<title>How Gemini 4 is helping scientists accelerate their research</title>
 <link>https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science</link>
 <guid isPermaLink="true">https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science</guid>
-<description>See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.
-Gemini 4 in Google Antigravity speeds up scientific research across quantum physics, protein design, and simulation. Read the full report.
-See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.
-Dec 15, 2026
-From a formally verified quantum proof and faster open-source simulators to co（Google AI Blog）</description>
+<description>Google AI Blog</description>
 <category>官方更新</category>
 <pubDate>Tue, 15 Dec 2026 17:30:00 +0000</pubDate>
 </item>
@@ -66,11 +54,7 @@ From a formally verified quantum proof and faster open-source simulators to co�
 <title>Lyria 4：将音乐生成发展为联合制作 / Lyria 4: Evolving music generation into co-production</title>
 <link>https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production</link>
 <guid isPermaLink="true">https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production</guid>
-<description>Lyria 4, our best music model yet, brings deep musical understanding, studio-grade sound, and targeted editing to music AI.
-Google introduces Lyria 4, a new music AI model offering stem editing and studio-grade audio for co-production. See what's new.
-Lyria 4, our best music model yet, brings deep musical understanding, studio-grade sound, and targeted editing to music AI.
-Dec 15, 2026
-Deep musical understanding, exceptional editing, and studio-grade sound — built to collaborate with musicians f（Google DeepMind）</description>
+<description>Google DeepMind</description>
 <category>官方更新</category>
 <pubDate>Tue, 15 Dec 2026 18:01:30 +0000</pubDate>
 </item>
@@ -83,20 +67,38 @@ Deep musical understanding, exceptional editing, and studio-grade sound — buil
 <pubDate>Tue, 15 Dec 2026 15:47:52 +0000</pubDate>
 </item>
 <item>
-<title>GitHub Copilot now supports computer use in cloud sessions</title>
-<link>https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option</link>
-<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option</guid>
-<description>GitHub Changelog</description>
+<title>Kimi K3.1 Pro 现已在 GitHub Copilot 中提供 / Kimi K3.1 Pro is now available in GitHub Copilot</title>
+<link>https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot</link>
+<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot</guid>
+<description>Kimi K3.1 Pro, Moonshot AI's open-weight model for multi-step coding tasks, is now generally available in GitHub Copilot.
+Kimi K3.1 Pro, Moonshot AI's open-weight model for multi-step coding tasks, is now generally available in GitHub Copilot.
+December 15, 2026 • 1 minute read
+Kimi K3.1 Pro , Moonshot AI's open-weight model for multi-step coding tasks, is now generally available in GitHub Copilot.
+GitHub hosts Kimi K3.1 Pro on Fireworks AI.
+Copilot meters usage in GitHub AI Credits at Moonshot A（GitHub Changelog）</description>
 <category>官方更新</category>
-<pubDate>Tue, 15 Dec 2026 15:42:40 +0000</pubDate>
+<pubDate>Tue, 15 Dec 2026 21:31:11 +0000</pubDate>
+</item>
+<item>
+<title>Codex CLI 0.178.0</title>
+<link>https://developers.openai.com/codex/changelog</link>
+<guid isPermaLink="true">https://developers.openai.com/codex/changelog</guid>
+<description>Latest updates to ChatGPT and Codex
+Latest updates to ChatGPT and Codex
+Latest updates to ChatGPT and Codex
+Latest updates to ChatGPT and Codex
+Full Changelog: rust-v0.177.0...rust-v0.178.0
+Full release on Github
+You can now ask a question, create a file, and take action on the web in the same ChatGPT conversation. Start on Instant and let ChatGPT switch to higher reasoning for complex tasks, or select the model name in the message box to choose a level yourself.
+The update is rolling out on the（OpenAI Codex Changelog）</description>
+<category>官方更新</category>
+<pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 <item>
 <title>动态奇怪的机器编程 / Dynamic Weird Machine Programming</title>
 <link>https://openai.com/index/dynamic-weird-machine-programming</link>
 <guid isPermaLink="true">https://openai.com/index/dynamic-weird-machine-programming</guid>
-<description>OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.
-OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.
-OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than prev（OpenAI News）</description>
+<description>OpenAI News</description>
 <category>官方更新</category>
 <pubDate>Tue, 15 Dec 2026 18:00:00 +0000</pubDate>
 </item>
@@ -104,13 +106,29 @@ OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX
 <title>Google Flow 中更有用的广告素材代理 / A more helpful creative agent in Google Flow</title>
 <link>https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview</link>
 <guid isPermaLink="true">https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview</guid>
-<description>Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.
-Create 60-second multi-shot videos with the new Google Flow agent preview. Plan shots, generate visuals, and mix music. Get the details.
-Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.
-Dec 15, 2026
-Your agent in Google Flow can now tackle longer, multi-step production work, helping you b（Google AI Blog）</description>
+<description>Google AI Blog</description>
 <category>官方更新</category>
 <pubDate>Tue, 15 Dec 2026 18:00:00 +0000</pubDate>
+</item>
+<item>
+<title>Gemini Decision 2: A frontier decision model</title>
+<link>https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model</link>
+<guid isPermaLink="true">https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model</guid>
+<description>Gemini Decision 2: a faster, frontier Decisions API upgrade with big gains in long-context, multimodal, and routing tasks.
+Google releases Gemini Decision 2, delivering faster multimodal routing, lower latency, and 256K context support. See what's new.
+Gemini Decision 2: a faster, frontier Decisions API upgrade with big gains in long-context, multimodal, and routing tasks.
+Dec 15, 2026
+Gemini Decision 2 is frontier on the Artificial Analysis Decision Index, up 13 points, with native text, image,（Google DeepMind）</description>
+<category>官方更新</category>
+<pubDate>Tue, 15 Dec 2026 09:55:26 +0000</pubDate>
+</item>
+<item>
+<title>数据驻留在印度和巴西的 GitHub Enterprise Cloud 已正式推出 / GitHub Enterprise Cloud with data residency in India and Brazil is generally available</title>
+<link>https://blog.github.com/changelog/2026-12-15-github-enterprise-cloud-with-data-residency-in-brazil-is-generally-available</link>
+<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-15-github-enterprise-cloud-with-data-residency-in-brazil-is-generally-available</guid>
+<description>GitHub Changelog</description>
+<category>官方更新</category>
+<pubDate>Tue, 15 Dec 2026 21:10:27 +0000</pubDate>
 </item>
 <item>
 <title>Building Robust and Domain-Adapted Tabular Foundation Models</title>
@@ -119,14 +137,6 @@ Your agent in Google Flow can now tackle longer, multi-step production work, hel
 <description>Hugging Face Blog</description>
 <category>官方更新</category>
 <pubDate>Tue, 15 Dec 2026 15:13:08 +0000</pubDate>
-</item>
-<item>
-<title>New ways to build and test with Copilot in the cloud</title>
-<link>https://blog.github.com/changelog/2026-12-15-new-ways-to-build-and-test-with-copilot-in-the-cloud</link>
-<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-15-new-ways-to-build-and-test-with-copilot-in-the-cloud</guid>
-<description>GitHub Changelog</description>
-<category>官方更新</category>
-<pubDate>Tue, 15 Dec 2026 15:42:40 +0000</pubDate>
 </item>
 <item>
 <title>How scientists really use AI, according to new data</title>
@@ -140,25 +150,17 @@ Your agent in Google Flow can now tackle longer, multi-step production work, hel
 <title>How Meesho lets AI clear low-risk pull requests</title>
 <link>https://openai.com/business/customer-stories/meesho-code-review-codex</link>
 <guid isPermaLink="true">https://openai.com/business/customer-stories/meesho-code-review-codex</guid>
-<description>Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.
-Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.
-Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.
-December 15, 2026
-Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code rev（OpenAI News）</description>
+<description>OpenAI News</description>
 <category>官方更新</category>
 <pubDate>Tue, 15 Dec 2026 08:00:00 +0000</pubDate>
 </item>
 <item>
-<title>GitHub Enterprise Server 3.23 现已全面发布 / GitHub Enterprise Server 3.23 is now generally available</title>
-<link>https://blog.github.com/changelog/2026-12-15-github-enterprise-server-3-23-ga</link>
-<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-15-github-enterprise-server-3-23-ga</guid>
-<description>GitHub Enterprise Server (GHES) 3.23 is now available and introduces new capabilities across the platform. Here are a few highlights in the 3.23 release:
-GitHub Enterprise Server (GHES) 3.23 is now available and introduces new capabilities across the platform. Here are a few highlights in the 3.23 release:
-December 15, 2026 • 2 minutes read
-GitHub Enterprise Server (GHES) 3.23 is now available and introduces new capabilities across the platform. Here are a few highlights in the 3.23 release:
-Whe（GitHub Changelog）</description>
+<title>GitHub Copilot now supports computer use in cloud sessions</title>
+<link>https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option</link>
+<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option</guid>
+<description>GitHub Changelog</description>
 <category>官方更新</category>
-<pubDate>Tue, 15 Dec 2026 20:55:08 +0000</pubDate>
+<pubDate>Tue, 15 Dec 2026 15:42:40 +0000</pubDate>
 </item>
 <item>
 <title>阿里发布实时视频生成世界模型HappyOyster 1.5：指令响应快至 1 秒</title>
@@ -183,24 +185,6 @@ Whe（GitHub Changelog）</description>
 <description>OpenAI News</description>
 <category>官方更新</category>
 <pubDate>Tue, 15 Dec 2026 06:00:00 +0000</pubDate>
-</item>
-<item>
-<title>Introducing Diffusers.js: local image, video and music generation in your browser</title>
-<link>https://huggingface.co/blog/diffusersjs</link>
-<guid isPermaLink="true">https://huggingface.co/blog/diffusersjs</guid>
-<description>We’re on a journey to advance and democratize artificial intelligence through open source and open science.
-We’re on a journey to advance and democratize artificial intelligence through open source and open science.
-Today we're releasing Diffusers.js , a JavaScript library that runs state-of-the-art diffusion models locally, in your browser. You can generate, edit, and upscale images, make short videos and even compose songs, all on your own GPU powered by custom WebGPU kernels. There's no serve（Hugging Face Blog）</description>
-<category>官方更新</category>
-<pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-<item>
-<title>Copilot Automations: easier sharing and new tools</title>
-<link>https://blog.github.com/changelog/2026-12-15-copilot-automations-easier-sharing-and-new-tools</link>
-<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-15-copilot-automations-easier-sharing-and-new-tools</guid>
-<description>GitHub Changelog</description>
-<category>官方更新</category>
-<pubDate>Tue, 15 Dec 2026 15:42:40 +0000</pubDate>
 </item>
 </channel>
 </rss>

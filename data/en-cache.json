@@ -95,6 +95,10 @@
     "at": "2026-12-08T05:41:10.697754Z",
     "text": "Voice models get a new name every week — so which page do you open first when you need to dub something? This piece rounds up recent AI voice models into two tables so you can pick whichever fits your needs."
   },
+  "en1|summary|0acf4f2973444e9b9d951a12933830d7034f8ea2": {
+    "at": "2026-12-15T23:21:34.099097Z",
+    "text": ""
+  },
   "en1|summary|0b33798aa023097c9d539584a386b8edb8efe361": {
     "at": "2026-12-09T07:41:07.937461Z",
     "text": "Migrating from XCTest to Swift Testing: Lessons from Moving ~10,000 Unit Tests\nMigrating from XCTest to Swift Testing: Lessons from Moving ~10,000 Unit Tests\nWord count: 1,136 words\nReading time: about 4 minutes\nDepop migrated roughly 10,000 XCTest unit tests to Swift Testing, leaning on a syntax-conversion tool and a human-led process to significantly cut CI run times. The main driver was Swift Testing's native support for concurrency, parameterized tests, and a single unified standard. AI agents only assisted; they did not replace human decision-making and validation.\nSwift Testing integrates natively with Swift Concurrency, and its cooperative thread pool improves parallel efficiency on small VMs.\nThe migration used the swift-testing-revolutionary tool, which builds on SwiftSyntax to deliver auditable syntax transformations.\nThe team stuck with a human-led approach to avoid the semantic risks and standard deviations that come with AI-generated code.\nIntended for iOS architects, test infrastructure engineers, and CI/CD optimization engineers.\nWith some help from coding agents, Depop moved about 10,000 unit tests from XCTest to Swift Testing, upgrading"
@@ -679,6 +683,10 @@
     "at": "2026-12-13T15:57:21.969913Z",
     "text": "JUST IN: 🇺🇸 President Trump orders US government to use AI to defend against cyberattacks.\nSee the latest updates and join the conversation."
   },
+  "en1|summary|59a830265978945a3a3c8745b3b00d93bb43e809": {
+    "at": "2026-12-15T23:21:34.099097Z",
+    "text": ""
+  },
   "en1|summary|59d74d8f6edd1ffbbfff9e08b423068358cb2263": {
     "at": "2026-11-26T15:17:06.026914Z",
     "text": "Check out the latest updates and join the conversation."
@@ -1255,6 +1263,10 @@
     "at": "2026-11-28T04:44:25.768707Z",
     "text": "Your AI assistant can write code and hold a conversation, but ask it to batch-retouch 50 images or convert a pile of ebooks from one format to another, and it will mostly just stare at you. The reason is simple: these programs were designed from day one for a human with a mouse, and AI has no way in.\n\nI usually write about markets, but here's an open-source detour. One project aims to fill that gap: CLI-Anything, No. 3 on GitHub's daily trending list today, up 668 stars in a single day, with more than 66,000 total. I went through the README and the repo, and read the discussion on X too — here's my take.\n\n1. What problem does it solve\n\nProfessional software's entry points are windows, buttons and menus, and its default user is a person sitting in front of a screen. An agent (an AI that can call tools and do work on its own) trying to use them used to imitate a human: take a screenshot, find the button in the image, click it. It works, but it's fragile…"
   },
+  "en1|summary|aa08a63e9b54d9f9b1786f94a4f5533f9cc39840": {
+    "at": "2026-12-15T23:21:34.099097Z",
+    "text": ""
+  },
   "en1|summary|ab6bcce186558626680b847287b26d19ed1c0fac": {
     "at": "2026-11-25T05:25:48.817706Z",
     "text": ""
@@ -1390,6 +1402,10 @@
   "en1|summary|bb6d61b6d1d3418d6f58776de67c67ca564ea6d3": {
     "at": "2026-12-05T14:22:02.470780Z",
     "text": "Today's freebies roundup · Dec 5, evening\n\n1. Running Qwen4 35B on ModelScope's free compute — 128K context works\nAMD MI308X, 192G VRAM, vLLM deploying Qwen4-35B-A3B-Instruct-FP8, roughly 113 tokens/s at 8K context\nFree compute is capped at 8 hours and auto-sleeps after long idle periods; whether it restarts after sleeping is a gamble, with many users reporting failed machine startups and repeated captcha prompts\nhttps://t.co/qerLv3vkZE\n\n2. codex-worker-mcp | Antigravity plugin: local Codex CLI does the work, Gemini only handles planning and orchestration, no reverse proxy, zero risk-control flags | pure Python, zero dependencies, supports 100 concurrent…"
+  },
+  "en1|summary|bbf285468dcaa684a83ebbeef1b123b5431e2e4b": {
+    "at": "2026-12-15T23:21:34.099097Z",
+    "text": ""
   },
   "en1|summary|bc252e91091d2ebc731029c1f095ca250c298f29": {
     "at": "2026-12-10T06:53:29.950694Z",
@@ -5698,6 +5714,10 @@
   "en1|title|c1025fb5ff1669f846baeae61ae889a048d6d44b": {
     "at": "2026-12-01T17:27:01.809577Z",
     "text": "Burnham says cyberattack on UK welfare department was carried out using AI tools - Euronews.com"
+  },
+  "en1|title|c1475e65f2fd90c73961dc1153825d81359649e4": {
+    "at": "2026-12-15T23:21:34.099097Z",
+    "text": ""
   },
   "en1|title|c167ec139dc1eb9b28c24451caf4f54daed9dd03": {
     "at": "2026-12-11T16:28:43.145900Z",
