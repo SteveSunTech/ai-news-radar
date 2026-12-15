@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T23:21:15.433200Z",
+  "generated_at": "2026-12-15T01:25:57.573035Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
@@ -59,7 +59,7 @@
           "title_zh": "认识一下 Skydive",
           "title_en": "Skydive",
           "title_original": "Skydive",
-          "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.\nSkydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.\nSkydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.\nDecember 14, 2026\nUse your computer at the speed of thought.\nSkydive is a new interface for your computer that turns words in",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://openai.com/index/meet-skydive",
           "source": "Hacker News · 24h最热",
@@ -130,7 +130,7 @@
           "title_zh": "认识一下 Skydive",
           "title_en": "Skydive",
           "title_original": "Skydive",
-          "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.\nSkydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.\nSkydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.\nDecember 14, 2026\nUse your computer at the speed of thought.\nSkydive is a new interface for your computer that turns words in",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://openai.com/index/meet-skydive",
           "source": "Hacker News · 24h最热",
@@ -148,15 +148,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.8886,
-      "importance": 0.8886,
-      "importance_score": 0.8886,
+      "score": 0.8837,
+      "importance": 0.8837,
+      "importance_score": 0.8837,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.9256,
+        "recency": 0.8982,
         "story_heat": 0.5
       },
       "category": "official",
@@ -200,7 +200,7 @@
           "title_zh": "程序推理：将请求编译成自验证程序",
           "title_en": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
           "title_original": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
-          "summary": "A Blog post by IBM Research on Hugging Face\nA Blog post by IBM Research on Hugging Face\nGranite technology demonstration · IBM Research\nA language model can get the substance of a request right and still miss a checkable requirement. For example, a sentence may exceed a word limit, items may appear in the wrong order, or a total may not match the values in a table. Detecting and correcting these mistakes falls to the application or agent harness, which must check the returned answer and decide h",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
           "source": "Hugging Face Blog",
@@ -227,7 +227,7 @@
           "title_zh": "程序推理：将请求编译成自验证程序",
           "title_en": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
           "title_original": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
-          "summary": "A Blog post by IBM Research on Hugging Face\nA Blog post by IBM Research on Hugging Face\nGranite technology demonstration · IBM Research\nA language model can get the substance of a request right and still miss a checkable requirement. For example, a sentence may exceed a word limit, items may appear in the wrong order, or a total may not match the values in a table. Detecting and correcting these mistakes falls to the application or agent harness, which must check the returned answer and decide h",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
           "source": "Hugging Face Blog",
@@ -245,15 +245,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8561,
-      "importance": 0.8561,
-      "importance_score": 0.8561,
+      "score": 0.8509,
+      "importance": 0.8509,
+      "importance_score": 0.8509,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.95,
-        "recency": 0.9782,
+        "recency": 0.9493,
         "story_heat": 0.0
       },
       "category": "official",
@@ -270,7 +270,7 @@
         "title_zh": "程序推理：将请求编译成自验证程序",
         "title_en": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
         "title_original": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
-        "summary": "A Blog post by IBM Research on Hugging Face\nA Blog post by IBM Research on Hugging Face\nGranite technology demonstration · IBM Research\nA language model can get the substance of a request right and still miss a checkable requirement. For example, a sentence may exceed a word limit, items may appear in the wrong order, or a total may not match the values in a table. Detecting and correcting these mistakes falls to the application or agent harness, which must check the returned answer and decide h",
+        "summary": null,
         "recommend_reason_zh": null,
         "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
         "source": "Hugging Face Blog",
@@ -341,15 +341,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8359,
-      "importance": 0.8359,
-      "importance_score": 0.8359,
+      "score": 0.8308,
+      "importance": 0.8308,
+      "importance_score": 0.8308,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.9552,
+        "recency": 0.9269,
         "story_heat": 0.0
       },
       "category": "official",
@@ -370,102 +370,6 @@
         "recommend_reason_zh": null,
         "url": "https://blog.github.com/changelog/2026-12-14-npm-ending-bypass-2fa-direct-publishing-feb-28-2027-whats-next-ga",
         "source": "GitHub Changelog",
-        "source_name": "Official AI Updates",
-        "en": {
-          "title": null,
-          "summary": null,
-          "reason": null
-        }
-      }
-    },
-    {
-      "story_id": "story_4682101ef5bf",
-      "title": "Skydive in the ChatGPT desktop app for Mac",
-      "url": "https://developers.openai.com/codex/changelog",
-      "primary_url": "https://developers.openai.com/codex/changelog",
-      "source": "OpenAI Codex Changelog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "2b888eba37149995506846392b5fa23e0076d267",
-          "title": "Skydive in the ChatGPT desktop app for Mac",
-          "title_zh": null,
-          "title_en": "Skydive in the ChatGPT desktop app for Mac",
-          "title_original": "Skydive in the ChatGPT desktop app for Mac",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://developers.openai.com/codex/changelog",
-          "source": "OpenAI Codex Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-14T00:00:00Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "OpenAI Codex Changelog"
-      ],
-      "items": [
-        {
-          "id": "2b888eba37149995506846392b5fa23e0076d267",
-          "title": "Skydive in the ChatGPT desktop app for Mac",
-          "title_zh": null,
-          "title_en": "Skydive in the ChatGPT desktop app for Mac",
-          "title_original": "Skydive in the ChatGPT desktop app for Mac",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://developers.openai.com/codex/changelog",
-          "source": "OpenAI Codex Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-14T00:00:00Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8185,
-      "importance": 0.8185,
-      "importance_score": 0.8185,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 1.0,
-        "recency": 0.7137,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-14T00:00:00Z",
-      "latest_at": "2026-12-14T00:00:00Z",
-      "primary_item": {
-        "id": "2b888eba37149995506846392b5fa23e0076d267",
-        "title": "Skydive in the ChatGPT desktop app for Mac",
-        "title_zh": null,
-        "title_en": "Skydive in the ChatGPT desktop app for Mac",
-        "title_original": "Skydive in the ChatGPT desktop app for Mac",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://developers.openai.com/codex/changelog",
-        "source": "OpenAI Codex Changelog",
         "source_name": "Official AI Updates",
         "en": {
           "title": null,
@@ -533,15 +437,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8435,
-      "importance": 0.8435,
-      "importance_score": 0.8435,
+      "score": 0.8384,
+      "importance": 0.8384,
+      "importance_score": 0.8384,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.9527,
+        "recency": 0.9245,
         "story_heat": 0.0
       },
       "category": "official",
@@ -572,7 +476,7 @@
     },
     {
       "story_id": "story_049240b15ece",
-      "title": "包防火墙现在支持 Python 包 / Package firewall now supports Python packages",
+      "title": "Package firewall now supports Python packages",
       "url": "https://blog.github.com/changelog/2026-12-14-package-firewall-now-supports-pypi-packages",
       "primary_url": "https://blog.github.com/changelog/2026-12-14-package-firewall-now-supports-pypi-packages",
       "source": "GitHub Changelog",
@@ -580,8 +484,8 @@
       "sources": [
         {
           "id": "4f8c02fd9729757966b6d923e664c7b92170b352",
-          "title": "包防火墙现在支持 Python 包 / Package firewall now supports Python packages",
-          "title_zh": "包防火墙现在支持 Python 包",
+          "title": "Package firewall now supports Python packages",
+          "title_zh": null,
           "title_en": "Package firewall now supports Python packages",
           "title_original": "Package firewall now supports Python packages",
           "summary": null,
@@ -607,8 +511,8 @@
       "items": [
         {
           "id": "4f8c02fd9729757966b6d923e664c7b92170b352",
-          "title": "包防火墙现在支持 Python 包 / Package firewall now supports Python packages",
-          "title_zh": "包防火墙现在支持 Python 包",
+          "title": "Package firewall now supports Python packages",
+          "title_zh": null,
           "title_en": "Package firewall now supports Python packages",
           "title_original": "Package firewall now supports Python packages",
           "summary": null,
@@ -629,15 +533,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8315,
-      "importance": 0.8315,
-      "importance_score": 0.8315,
+      "score": 0.8266,
+      "importance": 0.8266,
+      "importance_score": 0.8266,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.9308,
+        "recency": 0.9033,
         "story_heat": 0.0
       },
       "category": "official",
@@ -650,110 +554,14 @@
       "latest_at": "2026-12-14T18:23:16Z",
       "primary_item": {
         "id": "4f8c02fd9729757966b6d923e664c7b92170b352",
-        "title": "包防火墙现在支持 Python 包 / Package firewall now supports Python packages",
-        "title_zh": "包防火墙现在支持 Python 包",
+        "title": "Package firewall now supports Python packages",
+        "title_zh": null,
         "title_en": "Package firewall now supports Python packages",
         "title_original": "Package firewall now supports Python packages",
         "summary": null,
         "recommend_reason_zh": null,
         "url": "https://blog.github.com/changelog/2026-12-14-package-firewall-now-supports-pypi-packages",
         "source": "GitHub Changelog",
-        "source_name": "Official AI Updates",
-        "en": {
-          "title": null,
-          "summary": null,
-          "reason": null
-        }
-      }
-    },
-    {
-      "story_id": "story_efc6b6dd5e58",
-      "title": "Chat and Work are now in one place",
-      "url": "https://developers.openai.com/codex/changelog",
-      "primary_url": "https://developers.openai.com/codex/changelog",
-      "source": "OpenAI Codex Changelog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "61efa2950d855e3bdc7abcce33ae929fbec07c18",
-          "title": "Chat and Work are now in one place",
-          "title_zh": null,
-          "title_en": "Chat and Work are now in one place",
-          "title_original": "Chat and Work are now in one place",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://developers.openai.com/codex/changelog",
-          "source": "OpenAI Codex Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-14T00:00:00Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "OpenAI Codex Changelog"
-      ],
-      "items": [
-        {
-          "id": "61efa2950d855e3bdc7abcce33ae929fbec07c18",
-          "title": "Chat and Work are now in one place",
-          "title_zh": null,
-          "title_en": "Chat and Work are now in one place",
-          "title_original": "Chat and Work are now in one place",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://developers.openai.com/codex/changelog",
-          "source": "OpenAI Codex Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-14T00:00:00Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8145,
-      "importance": 0.8145,
-      "importance_score": 0.8145,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.98,
-        "recency": 0.7137,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-14T00:00:00Z",
-      "latest_at": "2026-12-14T00:00:00Z",
-      "primary_item": {
-        "id": "61efa2950d855e3bdc7abcce33ae929fbec07c18",
-        "title": "Chat and Work are now in one place",
-        "title_zh": null,
-        "title_en": "Chat and Work are now in one place",
-        "title_original": "Chat and Work are now in one place",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://developers.openai.com/codex/changelog",
-        "source": "OpenAI Codex Changelog",
         "source_name": "Official AI Updates",
         "en": {
           "title": null,
@@ -776,7 +584,7 @@
           "title_zh": null,
           "title_en": "Is insurance the answer?",
           "title_original": "Is insurance the answer?",
-          "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.\nDean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.\nDean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.\nDecember 14, 2026\nBy Dean Ball\nAuthor’s note: This post reflec",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://openai.com/index/is-insurance-the-answer",
           "source": "OpenAI News",
@@ -803,7 +611,7 @@
           "title_zh": null,
           "title_en": "Is insurance the answer?",
           "title_original": "Is insurance the answer?",
-          "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.\nDean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.\nDean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.\nDecember 14, 2026\nBy Dean Ball\nAuthor’s note: This post reflec",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://openai.com/index/is-insurance-the-answer",
           "source": "OpenAI News",
@@ -821,15 +629,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8386,
-      "importance": 0.8386,
-      "importance_score": 0.8386,
+      "score": 0.8337,
+      "importance": 0.8337,
+      "importance_score": 0.8337,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.9256,
+        "recency": 0.8982,
         "story_heat": 0.0
       },
       "category": "official",
@@ -846,7 +654,7 @@
         "title_zh": null,
         "title_en": "Is insurance the answer?",
         "title_original": "Is insurance the answer?",
-        "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.\nDean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.\nDean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.\nDecember 14, 2026\nBy Dean Ball\nAuthor’s note: This post reflec",
+        "summary": null,
         "recommend_reason_zh": null,
         "url": "https://openai.com/index/is-insurance-the-answer",
         "source": "OpenAI News",
@@ -859,26 +667,26 @@
       }
     },
     {
-      "story_id": "story_2d13bad573f4",
-      "title": "OpenAI据称计划2027年上半年完成IPO，估值或参考Anthropic",
-      "url": "https://www.aibase.com/news/32886",
-      "primary_url": "https://www.aibase.com/news/32886",
+      "story_id": "story_6a64ff5acd1d",
+      "title": "Apple 智能15日在华正式上线:接入阿里巴巴千问，覆盖 iPhone、iPad 与 Mac",
+      "url": "https://www.aibase.com/news/32893",
+      "primary_url": "https://www.aibase.com/news/32893",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "169a88bb4216341b40679fb52b2acd8302e4d1e9",
-          "title": "OpenAI据称计划2027年上半年完成IPO，估值或参考Anthropic",
-          "title_zh": "OpenAI据称计划2027年上半年完成IPO，估值或参考Anthropic",
+          "id": "a9639be9bbb58f79a5fc9836766622f3082227fa",
+          "title": "Apple 智能15日在华正式上线:接入阿里巴巴千问，覆盖 iPhone、iPad 与 Mac",
+          "title_zh": "Apple 智能15日在华正式上线:接入阿里巴巴千问，覆盖 iPhone、iPad 与 Mac",
           "title_en": null,
-          "title_original": "OpenAI据称计划2027年上半年完成IPO，估值或参考Anthropic",
-          "summary": null,
+          "title_original": "Apple 智能15日在华正式上线:接入阿里巴巴千问，覆盖 iPhone、iPad 与 Mac",
+          "summary": "On December 15, Apple officially launched Apple Intelligence in China, supporting eligible iPhone, iPad, and Mac models, and integrated with Alibaba's Qwen.The\nOn December 15, Apple officially launched Apple Intelligence in China, supporting eligible iPhone, iPad, and Mac models, and integrated with Alibaba's Qwen.The\nOn December 15, Apple officially launched Apple Intelligence in China, supporting eligible iPhone, iPad, and Mac models, and integrated with Alibaba's Qwen.The\nExplore AI Frontiers",
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32886",
+          "url": "https://www.aibase.com/news/32893",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-14T09:29:27.623626Z",
+          "published_at": "2026-12-15T01:25:57.573035Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
@@ -894,18 +702,18 @@
       ],
       "items": [
         {
-          "id": "169a88bb4216341b40679fb52b2acd8302e4d1e9",
-          "title": "OpenAI据称计划2027年上半年完成IPO，估值或参考Anthropic",
-          "title_zh": "OpenAI据称计划2027年上半年完成IPO，估值或参考Anthropic",
+          "id": "a9639be9bbb58f79a5fc9836766622f3082227fa",
+          "title": "Apple 智能15日在华正式上线:接入阿里巴巴千问，覆盖 iPhone、iPad 与 Mac",
+          "title_zh": "Apple 智能15日在华正式上线:接入阿里巴巴千问，覆盖 iPhone、iPad 与 Mac",
           "title_en": null,
-          "title_original": "OpenAI据称计划2027年上半年完成IPO，估值或参考Anthropic",
-          "summary": null,
+          "title_original": "Apple 智能15日在华正式上线:接入阿里巴巴千问，覆盖 iPhone、iPad 与 Mac",
+          "summary": "On December 15, Apple officially launched Apple Intelligence in China, supporting eligible iPhone, iPad, and Mac models, and integrated with Alibaba's Qwen.The\nOn December 15, Apple officially launched Apple Intelligence in China, supporting eligible iPhone, iPad, and Mac models, and integrated with Alibaba's Qwen.The\nOn December 15, Apple officially launched Apple Intelligence in China, supporting eligible iPhone, iPad, and Mac models, and integrated with Alibaba's Qwen.The\nExplore AI Frontiers",
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32886",
+          "url": "https://www.aibase.com/news/32893",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-14T09:29:27.623626Z",
+          "published_at": "2026-12-15T01:25:57.573035Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
@@ -917,32 +725,128 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7349,
-      "importance": 0.7349,
-      "importance_score": 0.7349,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8186,
+        "recency": 1.0,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance"
+        "high_ai_relevance",
+        "high_importance"
       ],
-      "earliest_at": "2026-12-14T09:29:27.623626Z",
-      "latest_at": "2026-12-14T09:29:27.623626Z",
+      "earliest_at": "2026-12-15T01:25:57.573035Z",
+      "latest_at": "2026-12-15T01:25:57.573035Z",
       "primary_item": {
-        "id": "169a88bb4216341b40679fb52b2acd8302e4d1e9",
-        "title": "OpenAI据称计划2027年上半年完成IPO，估值或参考Anthropic",
-        "title_zh": "OpenAI据称计划2027年上半年完成IPO，估值或参考Anthropic",
+        "id": "a9639be9bbb58f79a5fc9836766622f3082227fa",
+        "title": "Apple 智能15日在华正式上线:接入阿里巴巴千问，覆盖 iPhone、iPad 与 Mac",
+        "title_zh": "Apple 智能15日在华正式上线:接入阿里巴巴千问，覆盖 iPhone、iPad 与 Mac",
         "title_en": null,
-        "title_original": "OpenAI据称计划2027年上半年完成IPO，估值或参考Anthropic",
-        "summary": null,
+        "title_original": "Apple 智能15日在华正式上线:接入阿里巴巴千问，覆盖 iPhone、iPad 与 Mac",
+        "summary": "On December 15, Apple officially launched Apple Intelligence in China, supporting eligible iPhone, iPad, and Mac models, and integrated with Alibaba's Qwen.The\nOn December 15, Apple officially launched Apple Intelligence in China, supporting eligible iPhone, iPad, and Mac models, and integrated with Alibaba's Qwen.The\nOn December 15, Apple officially launched Apple Intelligence in China, supporting eligible iPhone, iPad, and Mac models, and integrated with Alibaba's Qwen.The\nExplore AI Frontiers",
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32886",
+        "url": "https://www.aibase.com/news/32893",
+        "source": "AIbase",
+        "source_name": "AIbase",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": null
+        }
+      }
+    },
+    {
+      "story_id": "story_49f1afbe05e1",
+      "title": "Cloudflare 签下超 86 亿美元 AI 大单：7 年期 CPU 算力合作加速落地",
+      "url": "https://www.aibase.com/news/32894",
+      "primary_url": "https://www.aibase.com/news/32894",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "6570f808726fbff00cf123548e4378a837c075d0",
+          "title": "Cloudflare 签下超 86 亿美元 AI 大单：7 年期 CPU 算力合作加速落地",
+          "title_zh": "Cloudflare 签下超 86 亿美元 AI 大单：7 年期 CPU 算力合作加速落地",
+          "title_en": null,
+          "title_original": "Cloudflare 签下超 86 亿美元 AI 大单：7 年期 CPU 算力合作加速落地",
+          "summary": "Cloudflare announced on the 14th local time that it has reached a seven-year CPU compute infrastructure deal worth more than US$8.6 billion (approximately RMB 5\nCloudflare announced on the 14th local time that it has reached a seven-year CPU compute infrastructure deal worth more than US$8.6 billion (approximately RMB 5\nCloudflare announced on the 14th local time that it has reached a seven-year CPU compute infrastructure deal worth more than US$8.6 billion (approximately RMB 5\nExplore AI Fronti",
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32894",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-15T01:25:57.573035Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "6570f808726fbff00cf123548e4378a837c075d0",
+          "title": "Cloudflare 签下超 86 亿美元 AI 大单：7 年期 CPU 算力合作加速落地",
+          "title_zh": "Cloudflare 签下超 86 亿美元 AI 大单：7 年期 CPU 算力合作加速落地",
+          "title_en": null,
+          "title_original": "Cloudflare 签下超 86 亿美元 AI 大单：7 年期 CPU 算力合作加速落地",
+          "summary": "Cloudflare announced on the 14th local time that it has reached a seven-year CPU compute infrastructure deal worth more than US$8.6 billion (approximately RMB 5\nCloudflare announced on the 14th local time that it has reached a seven-year CPU compute infrastructure deal worth more than US$8.6 billion (approximately RMB 5\nCloudflare announced on the 14th local time that it has reached a seven-year CPU compute infrastructure deal worth more than US$8.6 billion (approximately RMB 5\nExplore AI Fronti",
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32894",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-15T01:25:57.573035Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-15T01:25:57.573035Z",
+      "latest_at": "2026-12-15T01:25:57.573035Z",
+      "primary_item": {
+        "id": "6570f808726fbff00cf123548e4378a837c075d0",
+        "title": "Cloudflare 签下超 86 亿美元 AI 大单：7 年期 CPU 算力合作加速落地",
+        "title_zh": "Cloudflare 签下超 86 亿美元 AI 大单：7 年期 CPU 算力合作加速落地",
+        "title_en": null,
+        "title_original": "Cloudflare 签下超 86 亿美元 AI 大单：7 年期 CPU 算力合作加速落地",
+        "summary": "Cloudflare announced on the 14th local time that it has reached a seven-year CPU compute infrastructure deal worth more than US$8.6 billion (approximately RMB 5\nCloudflare announced on the 14th local time that it has reached a seven-year CPU compute infrastructure deal worth more than US$8.6 billion (approximately RMB 5\nCloudflare announced on the 14th local time that it has reached a seven-year CPU compute infrastructure deal worth more than US$8.6 billion (approximately RMB 5\nExplore AI Fronti",
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/32894",
         "source": "AIbase",
         "source_name": "AIbase",
         "en": {
@@ -966,7 +870,7 @@
           "title_zh": null,
           "title_en": "Preserving human understanding in the age of superintelligence",
           "title_original": "Preserving human understanding in the age of superintelligence",
-          "summary": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.\nOpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.\nOpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.\nDecember 14, 2026\nBy Kai Chen (Head of Alignment) and OpenAI\nMuch has been said about AI ushering in an era",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://openai.com/index/preserving-human-understanding",
           "source": "OpenAI News",
@@ -993,7 +897,7 @@
           "title_zh": null,
           "title_en": "Preserving human understanding in the age of superintelligence",
           "title_original": "Preserving human understanding in the age of superintelligence",
-          "summary": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.\nOpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.\nOpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.\nDecember 14, 2026\nBy Kai Chen (Head of Alignment) and OpenAI\nMuch has been said about AI ushering in an era",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://openai.com/index/preserving-human-understanding",
           "source": "OpenAI News",
@@ -1011,15 +915,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8248,
-      "importance": 0.8248,
-      "importance_score": 0.8248,
+      "score": 0.8203,
+      "importance": 0.8203,
+      "importance_score": 0.8203,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.8488,
+        "recency": 0.8237,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1036,7 +940,7 @@
         "title_zh": null,
         "title_en": "Preserving human understanding in the age of superintelligence",
         "title_original": "Preserving human understanding in the age of superintelligence",
-        "summary": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.\nOpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.\nOpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.\nDecember 14, 2026\nBy Kai Chen (Head of Alignment) and OpenAI\nMuch has been said about AI ushering in an era",
+        "summary": null,
         "recommend_reason_zh": null,
         "url": "https://openai.com/index/preserving-human-understanding",
         "source": "OpenAI News",
@@ -1049,26 +953,26 @@
       }
     },
     {
-      "story_id": "story_90e3aaac201d",
-      "title": "澳大利亚领导会见三大 AI 巨头，督促守住人类控制权防网攻",
-      "url": "https://www.aibase.com/news/32885",
-      "primary_url": "https://www.aibase.com/news/32885",
+      "story_id": "story_4b8243f9607c",
+      "title": "Epic 高管称 AI 数月可做媲美《GTA 6》游戏，行业质疑声四起",
+      "url": "https://www.aibase.com/news/32889",
+      "primary_url": "https://www.aibase.com/news/32889",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "094d7b7970a4d4619febe7f8659767d69a54dbf9",
-          "title": "澳大利亚领导会见三大 AI 巨头，督促守住人类控制权防网攻",
-          "title_zh": "澳大利亚领导会见三大 AI 巨头，督促守住人类控制权防网攻",
+          "id": "2af57835f70a23cfcb6efb0a040410fc92977eb5",
+          "title": "Epic 高管称 AI 数月可做媲美《GTA 6》游戏，行业质疑声四起",
+          "title_zh": "Epic 高管称 AI 数月可做媲美《GTA 6》游戏，行业质疑声四起",
           "title_en": null,
-          "title_original": "澳大利亚领导会见三大 AI 巨头，督促守住人类控制权防网攻",
-          "summary": null,
+          "title_original": "Epic 高管称 AI 数月可做媲美《GTA 6》游戏，行业质疑声四起",
+          "summary": "Epic Games Chief Operating Officer Daniel Vogel recently said that with generative AI and the newly released GPT-6.3 Astra model, developers could build an open\nEpic Games Chief Operating Officer Daniel Vogel recently said that with generative AI and the newly released GPT-6.3 Astra model, developers could build an open\nEpic Games Chief Operating Officer Daniel Vogel recently said that with generative AI and the newly released GPT-6.3 Astra model, developers could build an open\nExplore AI Fronti",
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32885",
+          "url": "https://www.aibase.com/news/32889",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-14T09:29:27.623626Z",
+          "published_at": "2026-12-15T01:25:57.573035Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
@@ -1084,18 +988,18 @@
       ],
       "items": [
         {
-          "id": "094d7b7970a4d4619febe7f8659767d69a54dbf9",
-          "title": "澳大利亚领导会见三大 AI 巨头，督促守住人类控制权防网攻",
-          "title_zh": "澳大利亚领导会见三大 AI 巨头，督促守住人类控制权防网攻",
+          "id": "2af57835f70a23cfcb6efb0a040410fc92977eb5",
+          "title": "Epic 高管称 AI 数月可做媲美《GTA 6》游戏，行业质疑声四起",
+          "title_zh": "Epic 高管称 AI 数月可做媲美《GTA 6》游戏，行业质疑声四起",
           "title_en": null,
-          "title_original": "澳大利亚领导会见三大 AI 巨头，督促守住人类控制权防网攻",
-          "summary": null,
+          "title_original": "Epic 高管称 AI 数月可做媲美《GTA 6》游戏，行业质疑声四起",
+          "summary": "Epic Games Chief Operating Officer Daniel Vogel recently said that with generative AI and the newly released GPT-6.3 Astra model, developers could build an open\nEpic Games Chief Operating Officer Daniel Vogel recently said that with generative AI and the newly released GPT-6.3 Astra model, developers could build an open\nEpic Games Chief Operating Officer Daniel Vogel recently said that with generative AI and the newly released GPT-6.3 Astra model, developers could build an open\nExplore AI Fronti",
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32885",
+          "url": "https://www.aibase.com/news/32889",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-14T09:29:27.623626Z",
+          "published_at": "2026-12-15T01:25:57.573035Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
@@ -1107,222 +1011,33 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7349,
-      "importance": 0.7349,
-      "importance_score": 0.7349,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8186,
+        "recency": 1.0,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-14T09:29:27.623626Z",
-      "latest_at": "2026-12-14T09:29:27.623626Z",
-      "primary_item": {
-        "id": "094d7b7970a4d4619febe7f8659767d69a54dbf9",
-        "title": "澳大利亚领导会见三大 AI 巨头，督促守住人类控制权防网攻",
-        "title_zh": "澳大利亚领导会见三大 AI 巨头，督促守住人类控制权防网攻",
-        "title_en": null,
-        "title_original": "澳大利亚领导会见三大 AI 巨头，督促守住人类控制权防网攻",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32885",
-        "source": "AIbase",
-        "source_name": "AIbase",
-        "en": {
-          "title": null,
-          "summary": null,
-          "reason": null
-        }
-      }
-    },
-    {
-      "story_id": "story_d97581ab6fb3",
-      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
-      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
-      "primary_url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
-      "source": "OpenAI News",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "62a24274a19a59b6e443880c17d053146c69123f",
-          "title": "At CodeRabbit, a designer turns ideas into software with Codex",
-          "title_zh": null,
-          "title_en": "At CodeRabbit, a designer turns ideas into software with Codex",
-          "title_original": "At CodeRabbit, a designer turns ideas into software with Codex",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
-          "source": "OpenAI News",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-14T00:00:00Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "OpenAI News"
-      ],
-      "items": [
-        {
-          "id": "62a24274a19a59b6e443880c17d053146c69123f",
-          "title": "At CodeRabbit, a designer turns ideas into software with Codex",
-          "title_zh": null,
-          "title_en": "At CodeRabbit, a designer turns ideas into software with Codex",
-          "title_original": "At CodeRabbit, a designer turns ideas into software with Codex",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
-          "source": "OpenAI News",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-14T00:00:00Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8085,
-      "importance": 0.8085,
-      "importance_score": 0.8085,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.95,
-        "recency": 0.7137,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-14T00:00:00Z",
-      "latest_at": "2026-12-14T00:00:00Z",
+      "earliest_at": "2026-12-15T01:25:57.573035Z",
+      "latest_at": "2026-12-15T01:25:57.573035Z",
       "primary_item": {
-        "id": "62a24274a19a59b6e443880c17d053146c69123f",
-        "title": "At CodeRabbit, a designer turns ideas into software with Codex",
-        "title_zh": null,
-        "title_en": "At CodeRabbit, a designer turns ideas into software with Codex",
-        "title_original": "At CodeRabbit, a designer turns ideas into software with Codex",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
-        "source": "OpenAI News",
-        "source_name": "Official AI Updates",
-        "en": {
-          "title": null,
-          "summary": null,
-          "reason": null
-        }
-      }
-    },
-    {
-      "story_id": "story_03af7810b76d",
-      "title": "让AI黑客沉迷玩游戏?安全公司用电子游戏陷阱干扰攻击智能体",
-      "url": "https://www.aibase.com/news/32883",
-      "primary_url": "https://www.aibase.com/news/32883",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "459a7cf147698b2176a9255427c5c17a88a181f2",
-          "title": "让AI黑客沉迷玩游戏?安全公司用电子游戏陷阱干扰攻击智能体",
-          "title_zh": "让AI黑客沉迷玩游戏?安全公司用电子游戏陷阱干扰攻击智能体",
-          "title_en": null,
-          "title_original": "让AI黑客沉迷玩游戏?安全公司用电子游戏陷阱干扰攻击智能体",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32883",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-14T08:30:05.401153Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "459a7cf147698b2176a9255427c5c17a88a181f2",
-          "title": "让AI黑客沉迷玩游戏?安全公司用电子游戏陷阱干扰攻击智能体",
-          "title_zh": "让AI黑客沉迷玩游戏?安全公司用电子游戏陷阱干扰攻击智能体",
-          "title_en": null,
-          "title_original": "让AI黑客沉迷玩游戏?安全公司用电子游戏陷阱干扰攻击智能体",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32883",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-14T08:30:05.401153Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7329,
-      "importance": 0.7329,
-      "importance_score": 0.7329,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.807,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-14T08:30:05.401153Z",
-      "latest_at": "2026-12-14T08:30:05.401153Z",
-      "primary_item": {
-        "id": "459a7cf147698b2176a9255427c5c17a88a181f2",
-        "title": "让AI黑客沉迷玩游戏?安全公司用电子游戏陷阱干扰攻击智能体",
-        "title_zh": "让AI黑客沉迷玩游戏?安全公司用电子游戏陷阱干扰攻击智能体",
+        "id": "2af57835f70a23cfcb6efb0a040410fc92977eb5",
+        "title": "Epic 高管称 AI 数月可做媲美《GTA 6》游戏，行业质疑声四起",
+        "title_zh": "Epic 高管称 AI 数月可做媲美《GTA 6》游戏，行业质疑声四起",
         "title_en": null,
-        "title_original": "让AI黑客沉迷玩游戏?安全公司用电子游戏陷阱干扰攻击智能体",
-        "summary": null,
+        "title_original": "Epic 高管称 AI 数月可做媲美《GTA 6》游戏，行业质疑声四起",
+        "summary": "Epic Games Chief Operating Officer Daniel Vogel recently said that with generative AI and the newly released GPT-6.3 Astra model, developers could build an open\nEpic Games Chief Operating Officer Daniel Vogel recently said that with generative AI and the newly released GPT-6.3 Astra model, developers could build an open\nEpic Games Chief Operating Officer Daniel Vogel recently said that with generative AI and the newly released GPT-6.3 Astra model, developers could build an open\nExplore AI Fronti",
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32883",
+        "url": "https://www.aibase.com/news/32889",
         "source": "AIbase",
         "source_name": "AIbase",
         "en": {
@@ -1333,26 +1048,26 @@
       }
     },
     {
-      "story_id": "story_223fe231049e",
-      "title": "韩国推出“全民 AI”免费服务，免装 App 多渠道直达本土大模型",
-      "url": "https://www.aibase.com/news/32882",
-      "primary_url": "https://www.aibase.com/news/32882",
+      "story_id": "story_86f25b3d10a3",
+      "title": "OpenAI发布桌面端语音控电脑功能Skydive，交互速度提升17倍",
+      "url": "https://www.aibase.com/news/32890",
+      "primary_url": "https://www.aibase.com/news/32890",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "6d18b7471f7e934d85c7f43d7fe4ea51acbb345a",
-          "title": "韩国推出“全民 AI”免费服务，免装 App 多渠道直达本土大模型",
-          "title_zh": "韩国推出“全民 AI”免费服务，免装 App 多渠道直达本土大模型",
+          "id": "c9f885c60702421cf273281098f593489d0e1524",
+          "title": "OpenAI发布桌面端语音控电脑功能Skydive，交互速度提升17倍",
+          "title_zh": "OpenAI发布桌面端语音控电脑功能Skydive，交互速度提升17倍",
           "title_en": null,
-          "title_original": "韩国推出“全民 AI”免费服务，免装 App 多渠道直达本土大模型",
-          "summary": null,
+          "title_original": "OpenAI发布桌面端语音控电脑功能Skydive，交互速度提升17倍",
+          "summary": "On December 14, OpenAI announced the launch of Skydive, a new voice-controlled computer feature for the desktop ChatGPT app. The product allows users to directl\nOn December 14, OpenAI announced the launch of Skydive, a new voice-controlled computer feature for the desktop ChatGPT app. The product allows users to directl\nOn December 14, OpenAI announced the launch of Skydive, a new voice-controlled computer feature for the desktop ChatGPT app. The product allows users to directl\nExplore AI Fronti",
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32882",
+          "url": "https://www.aibase.com/news/32890",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-14T08:30:05.401153Z",
+          "published_at": "2026-12-15T01:25:57.573035Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
@@ -1368,18 +1083,18 @@
       ],
       "items": [
         {
-          "id": "6d18b7471f7e934d85c7f43d7fe4ea51acbb345a",
-          "title": "韩国推出“全民 AI”免费服务，免装 App 多渠道直达本土大模型",
-          "title_zh": "韩国推出“全民 AI”免费服务，免装 App 多渠道直达本土大模型",
+          "id": "c9f885c60702421cf273281098f593489d0e1524",
+          "title": "OpenAI发布桌面端语音控电脑功能Skydive，交互速度提升17倍",
+          "title_zh": "OpenAI发布桌面端语音控电脑功能Skydive，交互速度提升17倍",
           "title_en": null,
-          "title_original": "韩国推出“全民 AI”免费服务，免装 App 多渠道直达本土大模型",
-          "summary": null,
+          "title_original": "OpenAI发布桌面端语音控电脑功能Skydive，交互速度提升17倍",
+          "summary": "On December 14, OpenAI announced the launch of Skydive, a new voice-controlled computer feature for the desktop ChatGPT app. The product allows users to directl\nOn December 14, OpenAI announced the launch of Skydive, a new voice-controlled computer feature for the desktop ChatGPT app. The product allows users to directl\nOn December 14, OpenAI announced the launch of Skydive, a new voice-controlled computer feature for the desktop ChatGPT app. The product allows users to directl\nExplore AI Fronti",
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32882",
+          "url": "https://www.aibase.com/news/32890",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-14T08:30:05.401153Z",
+          "published_at": "2026-12-15T01:25:57.573035Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
@@ -1391,32 +1106,33 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7329,
-      "importance": 0.7329,
-      "importance_score": 0.7329,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.807,
+        "recency": 1.0,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance"
+        "high_ai_relevance",
+        "high_importance"
       ],
-      "earliest_at": "2026-12-14T08:30:05.401153Z",
-      "latest_at": "2026-12-14T08:30:05.401153Z",
+      "earliest_at": "2026-12-15T01:25:57.573035Z",
+      "latest_at": "2026-12-15T01:25:57.573035Z",
       "primary_item": {
-        "id": "6d18b7471f7e934d85c7f43d7fe4ea51acbb345a",
-        "title": "韩国推出“全民 AI”免费服务，免装 App 多渠道直达本土大模型",
-        "title_zh": "韩国推出“全民 AI”免费服务，免装 App 多渠道直达本土大模型",
+        "id": "c9f885c60702421cf273281098f593489d0e1524",
+        "title": "OpenAI发布桌面端语音控电脑功能Skydive，交互速度提升17倍",
+        "title_zh": "OpenAI发布桌面端语音控电脑功能Skydive，交互速度提升17倍",
         "title_en": null,
-        "title_original": "韩国推出“全民 AI”免费服务，免装 App 多渠道直达本土大模型",
-        "summary": null,
+        "title_original": "OpenAI发布桌面端语音控电脑功能Skydive，交互速度提升17倍",
+        "summary": "On December 14, OpenAI announced the launch of Skydive, a new voice-controlled computer feature for the desktop ChatGPT app. The product allows users to directl\nOn December 14, OpenAI announced the launch of Skydive, a new voice-controlled computer feature for the desktop ChatGPT app. The product allows users to directl\nOn December 14, OpenAI announced the launch of Skydive, a new voice-controlled computer feature for the desktop ChatGPT app. The product allows users to directl\nExplore AI Fronti",
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32882",
+        "url": "https://www.aibase.com/news/32890",
         "source": "AIbase",
         "source_name": "AIbase",
         "en": {
@@ -1427,26 +1143,26 @@
       }
     },
     {
-      "story_id": "story_9b57471b6bec",
-      "title": "2027年苹果拟推智能眼镜及多款iPhone，Siri将成大会核心",
-      "url": "https://www.aibase.com/news/32866",
-      "primary_url": "https://www.aibase.com/news/32866",
+      "story_id": "story_4ef1369cf5ff",
+      "title": "劲酒母公司宣布不因 AI 裁员降薪：1.7 万员工拟缩短工时、多旅游",
+      "url": "https://www.aibase.com/news/32891",
+      "primary_url": "https://www.aibase.com/news/32891",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "3e3c10b10372cbbb3fa9059a6a4787601e3ca6f3",
-          "title": "2027年苹果拟推智能眼镜及多款iPhone，Siri将成大会核心",
-          "title_zh": "2027年苹果拟推智能眼镜及多款iPhone，Siri将成大会核心",
+          "id": "c8f573698817da30c3a8cb1e64499293775d06ef",
+          "title": "劲酒母公司宣布不因 AI 裁员降薪：1.7 万员工拟缩短工时、多旅游",
+          "title_zh": "劲酒母公司宣布不因 AI 裁员降薪：1.7 万员工拟缩短工时、多旅游",
           "title_en": null,
-          "title_original": "2027年苹果拟推智能眼镜及多款iPhone，Siri将成大会核心",
-          "summary": null,
+          "title_original": "劲酒母公司宣布不因 AI 裁员降薪：1.7 万员工拟缩短工时、多旅游",
+          "summary": "Jing Brand, based in Daye, Hubei, announced its development plan for the AI era at an all-staff morning meeting. It made clear that, without cutting jobs or sal\nJing Brand, based in Daye, Hubei, announced its development plan for the AI era at an all-staff morning meeting. It made clear that, without cutting jobs or sal\nJing Brand, based in Daye, Hubei, announced its development plan for the AI era at an all-staff morning meeting. It made clear that, without cutting jobs or sal\nExplore AI Fronti",
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32866",
+          "url": "https://www.aibase.com/news/32891",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-14T07:34:31.014852Z",
+          "published_at": "2026-12-15T01:25:57.573035Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
@@ -1462,18 +1178,18 @@
       ],
       "items": [
         {
-          "id": "3e3c10b10372cbbb3fa9059a6a4787601e3ca6f3",
-          "title": "2027年苹果拟推智能眼镜及多款iPhone，Siri将成大会核心",
-          "title_zh": "2027年苹果拟推智能眼镜及多款iPhone，Siri将成大会核心",
+          "id": "c8f573698817da30c3a8cb1e64499293775d06ef",
+          "title": "劲酒母公司宣布不因 AI 裁员降薪：1.7 万员工拟缩短工时、多旅游",
+          "title_zh": "劲酒母公司宣布不因 AI 裁员降薪：1.7 万员工拟缩短工时、多旅游",
           "title_en": null,
-          "title_original": "2027年苹果拟推智能眼镜及多款iPhone，Siri将成大会核心",
-          "summary": null,
+          "title_original": "劲酒母公司宣布不因 AI 裁员降薪：1.7 万员工拟缩短工时、多旅游",
+          "summary": "Jing Brand, based in Daye, Hubei, announced its development plan for the AI era at an all-staff morning meeting. It made clear that, without cutting jobs or sal\nJing Brand, based in Daye, Hubei, announced its development plan for the AI era at an all-staff morning meeting. It made clear that, without cutting jobs or sal\nJing Brand, based in Daye, Hubei, announced its development plan for the AI era at an all-staff morning meeting. It made clear that, without cutting jobs or sal\nExplore AI Fronti",
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32866",
+          "url": "https://www.aibase.com/news/32891",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-14T07:34:31.014852Z",
+          "published_at": "2026-12-15T01:25:57.573035Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
@@ -1485,32 +1201,223 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7309,
-      "importance": 0.7309,
-      "importance_score": 0.7309,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.7962,
+        "recency": 1.0,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance"
+        "high_ai_relevance",
+        "high_importance"
       ],
-      "earliest_at": "2026-12-14T07:34:31.014852Z",
-      "latest_at": "2026-12-14T07:34:31.014852Z",
+      "earliest_at": "2026-12-15T01:25:57.573035Z",
+      "latest_at": "2026-12-15T01:25:57.573035Z",
       "primary_item": {
-        "id": "3e3c10b10372cbbb3fa9059a6a4787601e3ca6f3",
-        "title": "2027年苹果拟推智能眼镜及多款iPhone，Siri将成大会核心",
-        "title_zh": "2027年苹果拟推智能眼镜及多款iPhone，Siri将成大会核心",
+        "id": "c8f573698817da30c3a8cb1e64499293775d06ef",
+        "title": "劲酒母公司宣布不因 AI 裁员降薪：1.7 万员工拟缩短工时、多旅游",
+        "title_zh": "劲酒母公司宣布不因 AI 裁员降薪：1.7 万员工拟缩短工时、多旅游",
         "title_en": null,
-        "title_original": "2027年苹果拟推智能眼镜及多款iPhone，Siri将成大会核心",
-        "summary": null,
+        "title_original": "劲酒母公司宣布不因 AI 裁员降薪：1.7 万员工拟缩短工时、多旅游",
+        "summary": "Jing Brand, based in Daye, Hubei, announced its development plan for the AI era at an all-staff morning meeting. It made clear that, without cutting jobs or sal\nJing Brand, based in Daye, Hubei, announced its development plan for the AI era at an all-staff morning meeting. It made clear that, without cutting jobs or sal\nJing Brand, based in Daye, Hubei, announced its development plan for the AI era at an all-staff morning meeting. It made clear that, without cutting jobs or sal\nExplore AI Fronti",
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32866",
+        "url": "https://www.aibase.com/news/32891",
+        "source": "AIbase",
+        "source_name": "AIbase",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": null
+        }
+      }
+    },
+    {
+      "story_id": "story_951689421925",
+      "title": "微软医疗 AI 语音模型交出亮眼成绩单：成本暴降 83%、术语准度飙升 20%",
+      "url": "https://www.aibase.com/news/32888",
+      "primary_url": "https://www.aibase.com/news/32888",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "a5820cf71ec1046b39a8da562b688fc570dbe4f3",
+          "title": "微软医疗 AI 语音模型交出亮眼成绩单：成本暴降 83%、术语准度飙升 20%",
+          "title_zh": "微软医疗 AI 语音模型交出亮眼成绩单：成本暴降 83%、术语准度飙升 20%",
+          "title_en": null,
+          "title_original": "微软医疗 AI 语音模型交出亮眼成绩单：成本暴降 83%、术语准度飙升 20%",
+          "summary": "Microsoft announced on December 14 that it has fully launched a healthcare-specific optimized version of MAI Transcribe globally across its Dragon Copilot platf\nMicrosoft announced on December 14 that it has fully launched a healthcare-specific optimized version of MAI Transcribe globally across its Dragon Copilot platf\nMicrosoft announced on December 14 that it has fully launched a healthcare-specific optimized version of MAI Transcribe globally across its Dragon Copilot platf\nExplore AI Fronti",
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32888",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-15T01:25:57.573035Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "a5820cf71ec1046b39a8da562b688fc570dbe4f3",
+          "title": "微软医疗 AI 语音模型交出亮眼成绩单：成本暴降 83%、术语准度飙升 20%",
+          "title_zh": "微软医疗 AI 语音模型交出亮眼成绩单：成本暴降 83%、术语准度飙升 20%",
+          "title_en": null,
+          "title_original": "微软医疗 AI 语音模型交出亮眼成绩单：成本暴降 83%、术语准度飙升 20%",
+          "summary": "Microsoft announced on December 14 that it has fully launched a healthcare-specific optimized version of MAI Transcribe globally across its Dragon Copilot platf\nMicrosoft announced on December 14 that it has fully launched a healthcare-specific optimized version of MAI Transcribe globally across its Dragon Copilot platf\nMicrosoft announced on December 14 that it has fully launched a healthcare-specific optimized version of MAI Transcribe globally across its Dragon Copilot platf\nExplore AI Fronti",
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32888",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-15T01:25:57.573035Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-15T01:25:57.573035Z",
+      "latest_at": "2026-12-15T01:25:57.573035Z",
+      "primary_item": {
+        "id": "a5820cf71ec1046b39a8da562b688fc570dbe4f3",
+        "title": "微软医疗 AI 语音模型交出亮眼成绩单：成本暴降 83%、术语准度飙升 20%",
+        "title_zh": "微软医疗 AI 语音模型交出亮眼成绩单：成本暴降 83%、术语准度飙升 20%",
+        "title_en": null,
+        "title_original": "微软医疗 AI 语音模型交出亮眼成绩单：成本暴降 83%、术语准度飙升 20%",
+        "summary": "Microsoft announced on December 14 that it has fully launched a healthcare-specific optimized version of MAI Transcribe globally across its Dragon Copilot platf\nMicrosoft announced on December 14 that it has fully launched a healthcare-specific optimized version of MAI Transcribe globally across its Dragon Copilot platf\nMicrosoft announced on December 14 that it has fully launched a healthcare-specific optimized version of MAI Transcribe globally across its Dragon Copilot platf\nExplore AI Fronti",
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/32888",
+        "source": "AIbase",
+        "source_name": "AIbase",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": null
+        }
+      }
+    },
+    {
+      "story_id": "story_44d04339125a",
+      "title": "资金已备至2030年，甲骨文用6380亿美元RPO回应AI泡沫质疑",
+      "url": "https://www.aibase.com/news/32892",
+      "primary_url": "https://www.aibase.com/news/32892",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "4688882e6700464c2472ef77ba32489be6f7fd6e",
+          "title": "资金已备至2030年，甲骨文用6380亿美元RPO回应AI泡沫质疑",
+          "title_zh": "资金已备至2030年，甲骨文用6380亿美元RPO回应AI泡沫质疑",
+          "title_en": null,
+          "title_original": "资金已备至2030年，甲骨文用6380亿美元RPO回应AI泡沫质疑",
+          "summary": "On December 14, Oracle confirmed while releasing its\nOn December 14, Oracle confirmed while releasing its\nOn December 14, Oracle confirmed while releasing its\nExplore AI Frontiers, Master Industry Trends\nYour Daily AI Brief - Never Miss What's Next\nSmart Product Discovery - Comprehensive Market Intelligence\nAI Product Power Rankings - Performance, Buzz & Trends\nSubmit Your AI Product - Amplify Reach & Drive Growth\nDiscover The Best AI Websites & Tools\nOwn your own GEO system and become a profess",
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32892",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-15T01:25:57.573035Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "4688882e6700464c2472ef77ba32489be6f7fd6e",
+          "title": "资金已备至2030年，甲骨文用6380亿美元RPO回应AI泡沫质疑",
+          "title_zh": "资金已备至2030年，甲骨文用6380亿美元RPO回应AI泡沫质疑",
+          "title_en": null,
+          "title_original": "资金已备至2030年，甲骨文用6380亿美元RPO回应AI泡沫质疑",
+          "summary": "On December 14, Oracle confirmed while releasing its\nOn December 14, Oracle confirmed while releasing its\nOn December 14, Oracle confirmed while releasing its\nExplore AI Frontiers, Master Industry Trends\nYour Daily AI Brief - Never Miss What's Next\nSmart Product Discovery - Comprehensive Market Intelligence\nAI Product Power Rankings - Performance, Buzz & Trends\nSubmit Your AI Product - Amplify Reach & Drive Growth\nDiscover The Best AI Websites & Tools\nOwn your own GEO system and become a profess",
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32892",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-15T01:25:57.573035Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-15T01:25:57.573035Z",
+      "latest_at": "2026-12-15T01:25:57.573035Z",
+      "primary_item": {
+        "id": "4688882e6700464c2472ef77ba32489be6f7fd6e",
+        "title": "资金已备至2030年，甲骨文用6380亿美元RPO回应AI泡沫质疑",
+        "title_zh": "资金已备至2030年，甲骨文用6380亿美元RPO回应AI泡沫质疑",
+        "title_en": null,
+        "title_original": "资金已备至2030年，甲骨文用6380亿美元RPO回应AI泡沫质疑",
+        "summary": "On December 14, Oracle confirmed while releasing its\nOn December 14, Oracle confirmed while releasing its\nOn December 14, Oracle confirmed while releasing its\nExplore AI Frontiers, Master Industry Trends\nYour Daily AI Brief - Never Miss What's Next\nSmart Product Discovery - Comprehensive Market Intelligence\nAI Product Power Rankings - Performance, Buzz & Trends\nSubmit Your AI Product - Amplify Reach & Drive Growth\nDiscover The Best AI Websites & Tools\nOwn your own GEO system and become a profess",
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/32892",
         "source": "AIbase",
         "source_name": "AIbase",
         "en": {
@@ -1622,15 +1529,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5892,
-      "importance": 0.5892,
-      "importance_score": 0.5892,
+      "score": 0.584,
+      "importance": 0.584,
+      "importance_score": 0.584,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.54,
         "ai_relevance": 0.65,
-        "recency": 0.9722,
+        "recency": 0.9435,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1650,100 +1557,6 @@
         "url": "https://www.producthunt.com/products/reply-io",
         "source": "Product Hunt",
         "source_name": "Product Hunt",
-        "en": {
-          "title": null,
-          "summary": null,
-          "reason": null
-        }
-      }
-    },
-    {
-      "story_id": "story_e39f8a143170",
-      "title": "AI 筛查揪出 500 篇“随机数论文”，含诺奖得主研究且占比疑翻倍",
-      "url": "https://www.aibase.com/news/32871",
-      "primary_url": "https://www.aibase.com/news/32871",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "2f11d7a5aed9545441e5f71af0650865265fe3ea",
-          "title": "AI 筛查揪出 500 篇“随机数论文”，含诺奖得主研究且占比疑翻倍",
-          "title_zh": "AI 筛查揪出 500 篇“随机数论文”，含诺奖得主研究且占比疑翻倍",
-          "title_en": null,
-          "title_original": "AI 筛查揪出 500 篇“随机数论文”，含诺奖得主研究且占比疑翻倍",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32871",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-14T07:34:31.014852Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "2f11d7a5aed9545441e5f71af0650865265fe3ea",
-          "title": "AI 筛查揪出 500 篇“随机数论文”，含诺奖得主研究且占比疑翻倍",
-          "title_zh": "AI 筛查揪出 500 篇“随机数论文”，含诺奖得主研究且占比疑翻倍",
-          "title_en": null,
-          "title_original": "AI 筛查揪出 500 篇“随机数论文”，含诺奖得主研究且占比疑翻倍",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32871",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-14T07:34:31.014852Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7309,
-      "importance": 0.7309,
-      "importance_score": 0.7309,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.7962,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-14T07:34:31.014852Z",
-      "latest_at": "2026-12-14T07:34:31.014852Z",
-      "primary_item": {
-        "id": "2f11d7a5aed9545441e5f71af0650865265fe3ea",
-        "title": "AI 筛查揪出 500 篇“随机数论文”，含诺奖得主研究且占比疑翻倍",
-        "title_zh": "AI 筛查揪出 500 篇“随机数论文”，含诺奖得主研究且占比疑翻倍",
-        "title_en": null,
-        "title_original": "AI 筛查揪出 500 篇“随机数论文”，含诺奖得主研究且占比疑翻倍",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32871",
-        "source": "AIbase",
-        "source_name": "AIbase",
         "en": {
           "title": null,
           "summary": null,
@@ -1853,15 +1666,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5656,
-      "importance": 0.5656,
-      "importance_score": 0.5656,
+      "score": 0.5612,
+      "importance": 0.5612,
+      "importance_score": 0.5612,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.54,
         "ai_relevance": 0.65,
-        "recency": 0.8413,
+        "recency": 0.8164,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1881,6 +1694,101 @@
         "url": "https://github.com/openai/openai-cookbook",
         "source": "GitHub Trending",
         "source_name": "GitHub Trending",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": null
+        }
+      }
+    },
+    {
+      "story_id": "story_7400d0957953",
+      "title": "韩国“全民 AI”今日上线：主打本土自研与免费开放，性能号称达付费 AI 九成",
+      "url": "https://www.aibase.com/news/32887",
+      "primary_url": "https://www.aibase.com/news/32887",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "a5abc40a892031bd1b0b0560b3dff68f6e1e4844",
+          "title": "韩国“全民 AI”今日上线：主打本土自研与免费开放，性能号称达付费 AI 九成",
+          "title_zh": "韩国“全民 AI”今日上线：主打本土自研与免费开放，性能号称达付费 AI 九成",
+          "title_en": null,
+          "title_original": "韩国“全民 AI”今日上线：主打本土自研与免费开放，性能号称达付费 AI 九成",
+          "summary": "South Korean President Lee Jae-myung announced on X that South Korea’s independently developed artificial intelligence model, “AI for All,” will officially laun\nSouth Korean President Lee Jae-myung announced on X that South Korea’s independently developed artificial intelligence model, “AI for All,” will officially laun\nSouth Korean President Lee Jae-myung announced on X that South Korea’s independently developed artificial intelligence model, “AI for All,” will officially laun\nExplore AI Fronti",
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32887",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-15T01:25:57.573035Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "a5abc40a892031bd1b0b0560b3dff68f6e1e4844",
+          "title": "韩国“全民 AI”今日上线：主打本土自研与免费开放，性能号称达付费 AI 九成",
+          "title_zh": "韩国“全民 AI”今日上线：主打本土自研与免费开放，性能号称达付费 AI 九成",
+          "title_en": null,
+          "title_original": "韩国“全民 AI”今日上线：主打本土自研与免费开放，性能号称达付费 AI 九成",
+          "summary": "South Korean President Lee Jae-myung announced on X that South Korea’s independently developed artificial intelligence model, “AI for All,” will officially laun\nSouth Korean President Lee Jae-myung announced on X that South Korea’s independently developed artificial intelligence model, “AI for All,” will officially laun\nSouth Korean President Lee Jae-myung announced on X that South Korea’s independently developed artificial intelligence model, “AI for All,” will officially laun\nExplore AI Fronti",
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32887",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-15T01:25:57.573035Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-15T01:25:57.573035Z",
+      "latest_at": "2026-12-15T01:25:57.573035Z",
+      "primary_item": {
+        "id": "a5abc40a892031bd1b0b0560b3dff68f6e1e4844",
+        "title": "韩国“全民 AI”今日上线：主打本土自研与免费开放，性能号称达付费 AI 九成",
+        "title_zh": "韩国“全民 AI”今日上线：主打本土自研与免费开放，性能号称达付费 AI 九成",
+        "title_en": null,
+        "title_original": "韩国“全民 AI”今日上线：主打本土自研与免费开放，性能号称达付费 AI 九成",
+        "summary": "South Korean President Lee Jae-myung announced on X that South Korea’s independently developed artificial intelligence model, “AI for All,” will officially laun\nSouth Korean President Lee Jae-myung announced on X that South Korea’s independently developed artificial intelligence model, “AI for All,” will officially laun\nSouth Korean President Lee Jae-myung announced on X that South Korea’s independently developed artificial intelligence model, “AI for All,” will officially laun\nExplore AI Fronti",
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/32887",
+        "source": "AIbase",
+        "source_name": "AIbase",
         "en": {
           "title": null,
           "summary": null,
@@ -2033,15 +1941,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5599,
-      "importance": 0.5599,
-      "importance_score": 0.5599,
+      "score": 0.5549,
+      "importance": 0.5549,
+      "importance_score": 0.5549,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9397,
+        "recency": 0.9119,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -2256,15 +2164,15 @@
       ],
       "item_count": 4,
       "duplicate_count": 4,
-      "score": 0.5516,
-      "importance": 0.5516,
-      "importance_score": 0.5516,
+      "score": 0.5476,
+      "importance": 0.5476,
+      "importance_score": 0.5476,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.7546,
+        "recency": 0.7323,
         "story_heat": 0.75
       },
       "category": "multi_source",
@@ -2284,6 +2192,143 @@
         "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content",
         "source": "kidscreen.com",
         "source_name": "Buzzing",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": null
+        }
+      }
+    },
+    {
+      "story_id": "story_431e290f9d37",
+      "title": "GPT-6.3 Astra 是视频创作和 3D 建模领域的野兽 / GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast",
+      "primary_url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast",
+      "source": "Hacker News",
+      "source_name": "TechURLs",
+      "sources": [
+        {
+          "id": "55ecee986e1be5597809c96ba8752df4e60efe00",
+          "title": "GPT-6.3 Astra 是视频创作和 3D 建模领域的野兽 / GPT-6.3 Astra is a beast at video creation and 3D modeling",
+          "title_zh": "GPT-6.3 Astra 是视频创作和 3D 建模领域的野兽",
+          "title_en": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+          "title_original": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-15T00:41:50Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "ce2856cda178255b333efa8e4b5eec5b31811e99",
+          "title": "GPT-6.3 Astra 是视频创作和 3D 建模领域的野兽 / GPT-6.3 Astra is a beast at video creation and 3D modeling",
+          "title_zh": "GPT-6.3 Astra 是视频创作和 3D 建模领域的野兽",
+          "title_en": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+          "title_original": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+          "summary": "It fascinates me that because code is now cheap and disposable, code is now the solution to every problem, even when that would ordinarily make no sense or be considered a waste.\nreply\nIt probably never occurred to the high schooler\n  that a custom built Boeing materialized in the backyard\n  when all he intended was a new flight stick design\nreply\nhttps://xkcd.com/505/\nreply\nI don't know why. I guess just because it really makes you think about how long it would take lol.\nreply\nGPT-6.3 Astra (17",
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50899404",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-15T00:41:50Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News",
+        "hackernews"
+      ],
+      "items": [
+        {
+          "id": "55ecee986e1be5597809c96ba8752df4e60efe00",
+          "title": "GPT-6.3 Astra 是视频创作和 3D 建模领域的野兽 / GPT-6.3 Astra is a beast at video creation and 3D modeling",
+          "title_zh": "GPT-6.3 Astra 是视频创作和 3D 建模领域的野兽",
+          "title_en": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+          "title_original": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-15T00:41:50Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "ce2856cda178255b333efa8e4b5eec5b31811e99",
+          "title": "GPT-6.3 Astra 是视频创作和 3D 建模领域的野兽 / GPT-6.3 Astra is a beast at video creation and 3D modeling",
+          "title_zh": "GPT-6.3 Astra 是视频创作和 3D 建模领域的野兽",
+          "title_en": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+          "title_original": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+          "summary": "It fascinates me that because code is now cheap and disposable, code is now the solution to every problem, even when that would ordinarily make no sense or be considered a waste.\nreply\nIt probably never occurred to the high schooler\n  that a custom built Boeing materialized in the backyard\n  when all he intended was a new flight stick design\nreply\nhttps://xkcd.com/505/\nreply\nI don't know why. I guess just because it really makes you think about how long it would take lol.\nreply\nGPT-6.3 Astra (17",
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50899404",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-15T00:41:50Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5439,
+      "importance": 0.5439,
+      "importance_score": 0.5439,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9894,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-15T00:41:50Z",
+      "latest_at": "2026-12-15T00:41:50Z",
+      "primary_item": {
+        "id": "55ecee986e1be5597809c96ba8752df4e60efe00",
+        "title": "GPT-6.3 Astra 是视频创作和 3D 建模领域的野兽 / GPT-6.3 Astra is a beast at video creation and 3D modeling",
+        "title_zh": "GPT-6.3 Astra 是视频创作和 3D 建模领域的野兽",
+        "title_en": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+        "title_original": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast",
+        "source": "Hacker News",
+        "source_name": "TechURLs",
         "en": {
           "title": null,
           "summary": null,
