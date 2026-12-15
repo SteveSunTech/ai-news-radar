@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T02:32:32.817195Z",
+  "generated_at": "2026-12-15T03:31:04.551369Z",
   "date": "2026-12-15",
   "total_items": 4,
   "items": [
@@ -15,21 +15,21 @@
       "published_at": null,
       "updated_at": null,
       "recency_basis": null,
-      "observed_at": "2026-12-15T02:28:48.044227Z"
+      "observed_at": "2026-12-15T03:26:43.652865Z"
     },
     {
-      "id": "project_9cfe66ec8d39",
-      "project_name": "Arcjet",
-      "url": "https://www.producthunt.com/products/arcjet",
-      "summary": "One set of rules for every AI agent your company runs",
+      "id": "project_f0e05587d461",
+      "project_name": "DFIRST",
+      "url": "https://www.producthunt.com/products/dfirst",
+      "summary": "One shared Claude Code agent for marketing teams",
       "site_id": "producthunt",
       "site_name": "Product Hunt",
-      "recommend_reason_zh": "体验它主打的「One set of rules for every AI agent your company runs」，看看是否解决你当前的问题。",
-      "recommend_reason_en": "Try what it promises (\"One set of rules for every AI agent your company runs\") and see whether it solves a problem you have right now.",
-      "published_at": "2026-12-08T19:31:55Z",
-      "updated_at": "2026-12-15T02:25:44Z",
+      "recommend_reason_zh": "体验它主打的「One shared Claude Code agent for marketing teams」，看看是否解决你当前的问题。",
+      "recommend_reason_en": "Try what it promises (\"One shared Claude Code agent for marketing teams\") and see whether it solves a problem you have right now.",
+      "published_at": "2026-11-30T20:20:48Z",
+      "updated_at": "2026-12-15T03:19:25Z",
       "recency_basis": "updated_at",
-      "observed_at": "2026-12-15T02:32:22.147289Z"
+      "observed_at": "2026-12-15T03:30:55.233930Z"
     },
     {
       "id": "project_c4764ac37ccd",
@@ -43,21 +43,21 @@
       "published_at": null,
       "updated_at": null,
       "recency_basis": null,
-      "observed_at": "2026-12-15T02:28:48.044227Z"
+      "observed_at": "2026-12-15T03:26:43.652865Z"
     },
     {
-      "id": "project_f0e05587d461",
-      "project_name": "DFIRST",
-      "url": "https://www.producthunt.com/products/dfirst",
-      "summary": "One shared Claude Code agent for marketing teams",
+      "id": "project_dbfcd84d5d39",
+      "project_name": "Enio",
+      "url": "https://www.producthunt.com/products/enio",
+      "summary": "A local AI agent that does things on your computer",
       "site_id": "producthunt",
       "site_name": "Product Hunt",
-      "recommend_reason_zh": "体验它主打的「One shared Claude Code agent for marketing teams」，看看是否解决你当前的问题。",
-      "recommend_reason_en": "Try what it promises (\"One shared Claude Code agent for marketing teams\") and see whether it solves a problem you have right now.",
-      "published_at": "2026-11-30T20:20:48Z",
-      "updated_at": "2026-12-15T02:27:21Z",
+      "recommend_reason_zh": "体验它主打的「A local AI agent that does things on your computer」，看看是否解决你当前的问题。",
+      "recommend_reason_en": "Try what it promises (\"A local AI agent that does things on your computer\") and see whether it solves a problem you have right now.",
+      "published_at": "2026-12-14T02:34:25Z",
+      "updated_at": "2026-12-15T03:03:02Z",
       "recency_basis": "updated_at",
-      "observed_at": "2026-12-15T02:32:22.147289Z"
+      "observed_at": "2026-12-15T03:30:55.233930Z"
     }
   ],
   "sources": [
@@ -66,7 +66,7 @@
       "site_name": "GitHub Trending",
       "ok": true,
       "item_count": 13,
-      "duration_ms": 321,
+      "duration_ms": 244,
       "error": null
     },
     {
@@ -74,7 +74,7 @@
       "site_name": "Product Hunt",
       "ok": true,
       "item_count": 50,
-      "duration_ms": 164,
+      "duration_ms": 127,
       "error": null
     }
   ]
