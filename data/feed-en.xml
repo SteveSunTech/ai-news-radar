@@ -5,8 +5,31 @@
 <link>https://news.learnprompt.pro/en</link>
 <description>A curated 24-hour radar of AI news: official releases, new models and high-signal discussion.</description>
 <language>en</language>
-<lastBuildDate>Tue, 15 Dec 2026 11:22:31 +0000</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 17:23:56 +0000</lastBuildDate>
 <atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" type="application/rss+xml" href="https://news.learnprompt.pro/en/feed.xml"/>
+<item>
+<title>Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation</title>
+<link>https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm</link>
+<guid isPermaLink="true">https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm</guid>
+<description>A Blog post by Multiverse Computing on Hugging Face
+A Blog post by Multiverse Computing on Hugging Face
+In our first post we said Ash is built for the edge. Here it is, driving a real arm from a Jetson Orin Nano Super (8 GB), on tasks it learned in simulation.
+We fine-tuned Ash-Droid for the SO-101, a low-cost open-source robot arm. It picks up a pen and puts it in a mug. It hands a snack bar to a person. We did no teleoperation ourselves: the two tasks come from a custom MuJoCo simulation, a sc (Hugging Face Blog)</description>
+<category>Official update</category>
+<pubDate>Tue, 15 Dec 2026 15:47:52 +0000</pubDate>
+</item>
+<item>
+<title>GitHub Copilot now supports computer use in cloud sessions</title>
+<link>https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option</link>
+<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option</guid>
+<description>You can now ask GitHub Copilot to run, test, and debug applications in the cloud without setting them up on your machine.
+You can now ask GitHub Copilot to run, test, and debug applications in the cloud without setting them up on your machine.
+December 15, 2026 • 1 minute read
+You can now ask GitHub Copilot to run, test, and debug applications in the cloud without setting them up on your machine.
+With computer use, Copilot can interact directly with desktop applications and use the preinstalled (GitHub Changelog)</description>
+<category>Official update</category>
+<pubDate>Tue, 15 Dec 2026 15:42:40 +0000</pubDate>
+</item>
 <item>
 <title>Meet Skydive</title>
 <link>https://openai.com/index/meet-skydive</link>
@@ -16,20 +39,113 @@
 <pubDate>Mon, 14 Dec 2026 19:34:36 +0000</pubDate>
 </item>
 <item>
-<title>Programmatic Inference: Compiling Requests into Self-Verifying Programs</title>
-<link>https://huggingface.co/blog/ibm-research/programmatic-inference</link>
-<guid isPermaLink="true">https://huggingface.co/blog/ibm-research/programmatic-inference</guid>
-<description>Programmatic Inference: Compiling Requests into Self-Verifying Programs (Hugging Face Blog)</description>
+<title>How GitHub Copilot Fusion can save energy on coding agent tasks</title>
+<link>https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks</link>
+<guid isPermaLink="true">https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks</guid>
+<description>In a new analysis with Microsoft's AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1.
+In a new analysis with Microsoft's AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1.
+Learn about artificial intelligence and machine learning across the GitHub ecosystem and the wider industry.
+Learn how to build with generative AI.
+Change how you work with GitHub Copilot.
+E (GitHub AI &amp; ML)</description>
 <category>Official update</category>
-<pubDate>Mon, 14 Dec 2026 21:49:44 +0000</pubDate>
+<pubDate>Tue, 15 Dec 2026 16:00:00 +0000</pubDate>
 </item>
 <item>
-<title>npm to end direct publishing with bypass-2FA tokens</title>
-<link>https://blog.github.com/changelog/2026-12-14-npm-ending-bypass-2fa-direct-publishing-feb-28-2027-whats-next-ga</link>
-<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-14-npm-ending-bypass-2fa-direct-publishing-feb-28-2027-whats-next-ga</guid>
-<description>npm to end direct publishing with bypass-2FA tokens (GitHub Changelog)</description>
+<title>How scientists really use AI, according to new data</title>
+<link>https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026</link>
+<guid isPermaLink="true">https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026</guid>
+<description>New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new questions.
+New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new questions.
+New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new questions.
+Dec 15, 2026
+Google, Google DeepMind, and MIT FutureTech analyzed over 1 million scientific AI interactions, 185,000 Google Anti (Google AI Blog)</description>
 <category>Official update</category>
-<pubDate>Mon, 14 Dec 2026 20:10:38 +0000</pubDate>
+<pubDate>Tue, 15 Dec 2026 15:00:00 +0000</pubDate>
+</item>
+<item>
+<title>Building Robust and Domain-Adapted Tabular Foundation Models</title>
+<link>https://huggingface.co/blog/ibm-research/rad-tfm</link>
+<guid isPermaLink="true">https://huggingface.co/blog/ibm-research/rad-tfm</guid>
+<description>A Blog post by IBM Research on Hugging Face
+A Blog post by IBM Research on Hugging Face
+Identifying and addressing systematic model weaknesses through adaptive synthetic data generation
+Tabular foundation models are transforming predictive machine learning, offering the potential to replace hundreds of individually trained models with a single, general-purpose foundation model. Across domains such as healthcare, finance, and engineering, TFMs offer the promise of both stronger predictive perform (Hugging Face Blog)</description>
+<category>Official update</category>
+<pubDate>Tue, 15 Dec 2026 15:13:08 +0000</pubDate>
+</item>
+<item>
+<title>New ways to build and test with Copilot in the cloud</title>
+<link>https://blog.github.com/changelog/2026-12-15-new-ways-to-build-and-test-with-copilot-in-the-cloud</link>
+<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-15-new-ways-to-build-and-test-with-copilot-in-the-cloud</guid>
+<description>You can now work more directly with GitHub Copilot agent sessions running in cloud sandboxes. With filesystem access, a terminal, port forwarding, and Tailscale connectivity, you can inspect Copilot'…
+You can now work more directly with GitHub Copilot agent sessions running in cloud sandboxes. With filesystem access, a terminal, port forwarding, and Tailscale connectivity, you can inspect Copilot'…
+December 15, 2026 • 3 minutes read
+You can now work more directly with GitHub Copilot agent sessio (GitHub Changelog)</description>
+<category>Official update</category>
+<pubDate>Tue, 15 Dec 2026 15:42:40 +0000</pubDate>
+</item>
+<item>
+<title>3 things we learned from 60 million AI interactions</title>
+<link>https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026</link>
+<guid isPermaLink="true">https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026</guid>
+<description>AI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work. Here’s what else our latest ATLAS data shows.
+Google's new ATLAS report analyzes 60 million interactions to reveal how AI shapes jobs and daily life worldwide. Read the full report.
+AI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work. Here’s what else our latest ATLAS data shows.
+Dec 15, 2026
+Our latest AI &amp; Economy ATLAS report analyzes 60 million de-identified inte (Google AI Blog)</description>
+<category>Official update</category>
+<pubDate>Tue, 15 Dec 2026 14:00:00 +0000</pubDate>
+</item>
+<item>
+<title>AI use is accelerating. So is the gap between companies.</title>
+<link>https://openai.com/index/enterprise-ai-in-2027</link>
+<guid isPermaLink="true">https://openai.com/index/enterprise-ai-in-2027</guid>
+<description>Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.
+Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.
+Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises (OpenAI News)</description>
+<category>Official update</category>
+<pubDate>Tue, 15 Dec 2026 06:00:00 +0000</pubDate>
+</item>
+<item>
+<title>Copilot code review: Max, Adaptive, security scans generally available, new 30% off discount</title>
+<link>https://blog.github.com/changelog/2026-12-15-copilot-code-review-max-adaptive-security-scans-and-holiday-discount</link>
+<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-15-copilot-code-review-max-adaptive-security-scans-and-holiday-discount</guid>
+<description>In this changelog, five features in Copilot Code Review including Adaptive review effort, Max review effort, and Secret Protection AI Scan, are now generally available. A new 30% off discount for aut…
+In this changelog, five features in Copilot Code Review including Adaptive review effort, Max review effort, and Secret Protection AI Scan, are now generally available. A new 30% off discount for aut…
+December 15, 2026 • 4 minutes read
+In this changelog, five features in Copilot Code Review includi (GitHub Changelog)</description>
+<category>Official update</category>
+<pubDate>Tue, 15 Dec 2026 15:42:40 +0000</pubDate>
+</item>
+<item>
+<title>Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB</title>
+<link>https://huggingface.co/blog/phonon-small</link>
+<guid isPermaLink="true">https://huggingface.co/blog/phonon-small</guid>
+<description>We’re on a journey to advance and democratize artificial intelligence through open source and open science.
+We’re on a journey to advance and democratize artificial intelligence through open source and open science.
+On October 20, we released Gradium Phonon, open-source text-to-speech that runs with no server and no network. Many of you told us 31M parameters is still too much for microcontrollers, wearables, toys, cars, browsers and older phones. Today we open-source three much smaller English (Hugging Face Blog)</description>
+<category>Official update</category>
+<pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+<item>
+<title>Copilot Automations: easier sharing and new tools</title>
+<link>https://blog.github.com/changelog/2026-12-15-copilot-automations-easier-sharing-and-new-tools</link>
+<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-15-copilot-automations-easier-sharing-and-new-tools</guid>
+<description>You can now copy automations between repositories and share them with others using a link. Automations can also work with issue and pull request artifacts and switch between branches.
+You can now copy automations between repositories and share them with others using a link. Automations can also work with issue and pull request artifacts and switch between branches.
+December 15, 2026 • 2 minutes read
+You can now copy automations between repositories and share them with others using a link. Automa (GitHub Changelog)</description>
+<category>Official update</category>
+<pubDate>Tue, 15 Dec 2026 15:42:40 +0000</pubDate>
+</item>
+<item>
+<title>阿里发布实时视频生成世界模型HappyOyster 1.5：指令响应快至 1 秒</title>
+<link>https://www.aibase.com/news/32912</link>
+<guid isPermaLink="true">https://www.aibase.com/news/32912</guid>
+<description>阿里发布实时视频生成世界模型HappyOyster 1.5：指令响应快至 1 秒 (AIbase)</description>
+<category>Industry news</category>
+<pubDate>Tue, 15 Dec 2026 11:22:31 +0000</pubDate>
 </item>
 <item>
 <title>OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”</title>
@@ -40,31 +156,23 @@
 <pubDate>Mon, 14 Dec 2026 20:00:00 +0000</pubDate>
 </item>
 <item>
-<title>Package firewall now supports Python packages</title>
-<link>https://blog.github.com/changelog/2026-12-14-package-firewall-now-supports-pypi-packages</link>
-<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-14-package-firewall-now-supports-pypi-packages</guid>
-<description>Package firewall now supports Python packages (GitHub Changelog)</description>
+<title>Agent Merge in the cloud adds review fixes and easier rollout</title>
+<link>https://blog.github.com/changelog/2026-12-15-agent-merge-in-the-cloud-adds-review-fixes-and-easier-rollout-at-scale</link>
+<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-15-agent-merge-in-the-cloud-adds-review-fixes-and-easier-rollout-at-scale</guid>
+<description>With Agent Merge, Copilot watches your pull request and automatically fixes blockers that stand in the way of merging, so pull requests merge more quickly. Agent Merge is available in the cloud, and…
+With Agent Merge, Copilot watches your pull request and automatically fixes blockers that stand in the way of merging, so pull requests merge more quickly. Agent Merge is available in the cloud, and…
+December 15, 2026 • 2 minutes read
+With Agent Merge, Copilot watches your pull request and automatic (GitHub Changelog)</description>
 <category>Official update</category>
-<pubDate>Mon, 14 Dec 2026 18:23:16 +0000</pubDate>
+<pubDate>Tue, 15 Dec 2026 15:42:40 +0000</pubDate>
 </item>
 <item>
-<title>阿里发布实时视频生成世界模型HappyOyster 1.5：指令响应快至 1 秒</title>
-<link>https://www.aibase.com/news/32912</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32912</guid>
-<description>On December 15, Alibaba ATH announced the launch of HappyOyster 1.5, a new-generation real-time video generation world model. Officially positioned as "the worl
-On December 15, Alibaba ATH announced the launch of HappyOyster 1.5, a new-generation real-time video generation world model. Officially positioned as "the worl
-On December 15, Alibaba ATH announced the launch of HappyOyster 1.5, a new-generation real-time video generation world model. Officially positioned as "the worl
-Explore AI Fronti (AIbase)</description>
-<category>Industry news</category>
-<pubDate>Tue, 15 Dec 2026 11:22:31 +0000</pubDate>
-</item>
-<item>
-<title>Is insurance the answer?</title>
-<link>https://openai.com/index/is-insurance-the-answer</link>
-<guid isPermaLink="true">https://openai.com/index/is-insurance-the-answer</guid>
-<description>Is insurance the answer? (OpenAI News)</description>
+<title>Programmatic Inference: Compiling Requests into Self-Verifying Programs</title>
+<link>https://huggingface.co/blog/ibm-research/programmatic-inference</link>
+<guid isPermaLink="true">https://huggingface.co/blog/ibm-research/programmatic-inference</guid>
+<description>Programmatic Inference: Compiling Requests into Self-Verifying Programs (Hugging Face Blog)</description>
 <category>Official update</category>
-<pubDate>Mon, 14 Dec 2026 18:00:00 +0000</pubDate>
+<pubDate>Mon, 14 Dec 2026 21:49:44 +0000</pubDate>
 </item>
 <item>
 <title>美团发布AI浏览器Tabbit2.0“页问”，引入本地任务模式与零代码应用生成</title>
@@ -75,12 +183,23 @@ Explore AI Fronti (AIbase)</description>
 <pubDate>Tue, 15 Dec 2026 08:28:38 +0000</pubDate>
 </item>
 <item>
-<title>Preserving human understanding in the age of superintelligence</title>
-<link>https://openai.com/index/preserving-human-understanding</link>
-<guid isPermaLink="true">https://openai.com/index/preserving-human-understanding</guid>
-<description>Preserving human understanding in the age of superintelligence (OpenAI News)</description>
+<title>Is insurance the answer?</title>
+<link>https://openai.com/index/is-insurance-the-answer</link>
+<guid isPermaLink="true">https://openai.com/index/is-insurance-the-answer</guid>
+<description>Is insurance the answer? (OpenAI News)</description>
 <category>Official update</category>
-<pubDate>Mon, 14 Dec 2026 12:00:00 +0000</pubDate>
+<pubDate>Mon, 14 Dec 2026 18:00:00 +0000</pubDate>
+</item>
+<item>
+<title>GitHub Noodles is in technical preview</title>
+<link>https://blog.github.com/changelog/2026-12-15-github-noodles-in-technical-preview</link>
+<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-15-github-noodles-in-technical-preview</guid>
+<description>GitHub became the system of record for code through commits, pull requests, reviews, and checks. Those primitives gave teams a shared way to trust software together.
+GitHub became the system of record for code through commits, pull requests, reviews, and checks. Those primitives gave teams a shared way to trust software together.
+December 15, 2026 • 2 minutes read
+GitHub became the system of record for code through commits, pull requests, reviews, and checks. Those primitives gave teams a shared (GitHub Changelog)</description>
+<category>Official update</category>
+<pubDate>Tue, 15 Dec 2026 15:42:40 +0000</pubDate>
 </item>
 <item>
 <title>腾讯混元上线Hy3D3.6flash:20秒生成几何 调用成本节省60%</title>
@@ -89,86 +208,6 @@ Explore AI Fronti (AIbase)</description>
 <description>腾讯混元上线Hy3D3.6flash:20秒生成几何 调用成本节省60% (AIbase)</description>
 <category>Industry news</category>
 <pubDate>Tue, 15 Dec 2026 08:28:38 +0000</pubDate>
-</item>
-<item>
-<title>OpenAI 推 Skydive：实时视频流赋能 ChatGPT，电脑操作提速超 10 倍</title>
-<link>https://www.aibase.com/news/32906</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32906</guid>
-<description>OpenAI 推 Skydive：实时视频流赋能 ChatGPT，电脑操作提速超 10 倍 (AIbase)</description>
-<category>Industry news</category>
-<pubDate>Tue, 15 Dec 2026 06:34:51 +0000</pubDate>
-</item>
-<item>
-<title>即梦 AI 上线可灵 4.5 预览版：字节与快手再深化模型合作</title>
-<link>https://www.aibase.com/news/32907</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32907</guid>
-<description>即梦 AI 上线可灵 4.5 预览版：字节与快手再深化模型合作 (AIbase)</description>
-<category>Industry news</category>
-<pubDate>Tue, 15 Dec 2026 06:34:51 +0000</pubDate>
-</item>
-<item>
-<title>Jason AI 2.0 — A GTM team of nine specialists inside your AI agent</title>
-<link>https://www.producthunt.com/products/reply-io</link>
-<guid isPermaLink="true">https://www.producthunt.com/products/reply-io</guid>
-<description>A GTM team of nine specialists inside your AI agent (Product Hunt)</description>
-<category>Multi-source buzz</category>
-<pubDate>Tue, 15 Dec 2026 11:24:41 +0000</pubDate>
-</item>
-<item>
-<title>字节跳动发布Seed3D3.0:新增多视图参考和部件级精修</title>
-<link>https://www.aibase.com/news/32908</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32908</guid>
-<description>字节跳动发布Seed3D3.0:新增多视图参考和部件级精修 (AIbase)</description>
-<category>Industry news</category>
-<pubDate>Tue, 15 Dec 2026 06:34:51 +0000</pubDate>
-</item>
-<item>
-<title>openai/plugins — OpenAI Plugins</title>
-<link>https://github.com/openai/plugins</link>
-<guid isPermaLink="true">https://github.com/openai/plugins</guid>
-<description>OpenAI Plugins (GitHub Trending)</description>
-<category>Worth watching</category>
-<pubDate>Tue, 15 Dec 2026 11:22:31 +0000</pubDate>
-</item>
-<item>
-<title>近50家头部AI创作工具上线WorkBuddy，一站式工作台全贯通</title>
-<link>https://www.aibase.com/news/32905</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32905</guid>
-<description>近50家头部AI创作工具上线WorkBuddy，一站式工作台全贯通 (AIbase)</description>
-<category>Industry news</category>
-<pubDate>Tue, 15 Dec 2026 06:34:51 +0000</pubDate>
-</item>
-<item>
-<title>对 Alpöge–Anonymous–Claude Lean 证明的验证</title>
-<link>https://math.mit.edu/~drew/alpoge-anon-claude/index.html</link>
-<guid isPermaLink="true">https://math.mit.edu/~drew/alpoge-anon-claude/index.html</guid>
-<description>对 Alpöge–Anonymous–Claude Lean 证明的验证 (math.mit.edu)</description>
-<category>Multi-source buzz</category>
-<pubDate>Tue, 15 Dec 2026 08:37:37 +0000</pubDate>
-</item>
-<item>
-<title>等着看 AI 将注意力转向人文和社会科学领域的论文</title>
-<link>https://twitter.com/paulg/status/2132515722815316160</link>
-<guid isPermaLink="true">https://twitter.com/paulg/status/2132515722815316160</guid>
-<description>等着看 AI 将注意力转向人文和社会科学领域的论文 (twitter.com)</description>
-<category>Multi-source buzz</category>
-<pubDate>Tue, 15 Dec 2026 03:50:48 +0000</pubDate>
-</item>
-<item>
-<title>GPT-6.3 Astra 在视频创作和 3D 建模方面表现强悍</title>
-<link>https://simonwillison.net/2026/Dec/13/astra-is-a-beast</link>
-<guid isPermaLink="true">https://simonwillison.net/2026/Dec/13/astra-is-a-beast</guid>
-<description>GPT-6.3 Astra 在视频创作和 3D 建模方面表现强悍 (simonwillison.net)</description>
-<category>Multi-source buzz</category>
-<pubDate>Tue, 15 Dec 2026 02:30:49 +0000</pubDate>
-</item>
-<item>
-<title>可灵上线 Kling 4.5 Preview：45 秒直出与 1.6 万词提示词赋能叙事</title>
-<link>https://www.aibase.com/news/32904</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32904</guid>
-<description>可灵上线 Kling 4.5 Preview：45 秒直出与 1.6 万词提示词赋能叙事 (AIbase)</description>
-<category>Industry news</category>
-<pubDate>Tue, 15 Dec 2026 05:25:02 +0000</pubDate>
 </item>
 </channel>
 </rss>
