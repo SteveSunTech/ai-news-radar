@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T05:25:02.007138Z",
+  "generated_at": "2026-12-15T06:34:51.567184Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
@@ -148,15 +148,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.8746,
-      "importance": 0.8746,
-      "importance_score": 0.8746,
+      "score": 0.8721,
+      "importance": 0.8721,
+      "importance_score": 0.8721,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.848,
+        "recency": 0.8339,
         "story_heat": 0.5
       },
       "category": "official",
@@ -245,15 +245,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8413,
-      "importance": 0.8413,
-      "importance_score": 0.8413,
+      "score": 0.8386,
+      "importance": 0.8386,
+      "importance_score": 0.8386,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.95,
-        "recency": 0.8962,
+        "recency": 0.8813,
         "story_heat": 0.0
       },
       "category": "official",
@@ -341,15 +341,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8215,
-      "importance": 0.8215,
-      "importance_score": 0.8215,
+      "score": 0.8189,
+      "importance": 0.8189,
+      "importance_score": 0.8189,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.8751,
+        "recency": 0.8605,
         "story_heat": 0.0
       },
       "category": "official",
@@ -437,15 +437,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8291,
-      "importance": 0.8291,
-      "importance_score": 0.8291,
+      "score": 0.8265,
+      "importance": 0.8265,
+      "importance_score": 0.8265,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.8729,
+        "recency": 0.8583,
         "story_heat": 0.0
       },
       "category": "official",
@@ -533,15 +533,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8175,
-      "importance": 0.8175,
-      "importance_score": 0.8175,
+      "score": 0.8149,
+      "importance": 0.8149,
+      "importance_score": 0.8149,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.8528,
+        "recency": 0.8386,
         "story_heat": 0.0
       },
       "category": "official",
@@ -571,26 +571,26 @@
       }
     },
     {
-      "story_id": "story_794c7b062cde",
-      "title": "可灵上线 Kling 4.5 Preview：45 秒直出与 1.6 万词提示词赋能叙事",
-      "url": "https://www.aibase.com/news/32904",
-      "primary_url": "https://www.aibase.com/news/32904",
+      "story_id": "story_0721cefa378a",
+      "title": "OpenAI 推 Skydive：实时视频流赋能 ChatGPT，电脑操作提速超 10 倍",
+      "url": "https://www.aibase.com/news/32906",
+      "primary_url": "https://www.aibase.com/news/32906",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "0b9d82704bc30ca1d48289b6b404f7b9afd752bb",
-          "title": "可灵上线 Kling 4.5 Preview：45 秒直出与 1.6 万词提示词赋能叙事",
-          "title_zh": "可灵上线 Kling 4.5 Preview：45 秒直出与 1.6 万词提示词赋能叙事",
+          "id": "414600052af2cce023b5b1957a739da5148ca9b1",
+          "title": "OpenAI 推 Skydive：实时视频流赋能 ChatGPT，电脑操作提速超 10 倍",
+          "title_zh": "OpenAI 推 Skydive：实时视频流赋能 ChatGPT，电脑操作提速超 10 倍",
           "title_en": null,
-          "title_original": "可灵上线 Kling 4.5 Preview：45 秒直出与 1.6 万词提示词赋能叙事",
-          "summary": "Kling AI has announced early access to the video model Kling 4.5 Preview for members, and is opening API access to select enterprise customers and developers, w\nKling AI has announced early access to the video model Kling 4.5 Preview for members, and is opening API access to select enterprise customers and developers, w\nKling AI has announced early access to the video model Kling 4.5 Preview for members, and is opening API access to select enterprise customers and developers, w\nExplore AI Fronti",
+          "title_original": "OpenAI 推 Skydive：实时视频流赋能 ChatGPT，电脑操作提速超 10 倍",
+          "summary": "OpenAI recently announced the launch of Skydive, a new ChatGPT feature. Leveraging advances in speed, accuracy, and alignment from the GPT-6 model family, it ma\nOpenAI recently announced the launch of Skydive, a new ChatGPT feature. Leveraging advances in speed, accuracy, and alignment from the GPT-6 model family, it ma\nOpenAI recently announced the launch of Skydive, a new ChatGPT feature. Leveraging advances in speed, accuracy, and alignment from the GPT-6 model family, it ma\nExplore AI Fronti",
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32904",
+          "url": "https://www.aibase.com/news/32906",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-15T05:25:02.007138Z",
+          "published_at": "2026-12-15T06:34:51.567184Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
@@ -606,18 +606,18 @@
       ],
       "items": [
         {
-          "id": "0b9d82704bc30ca1d48289b6b404f7b9afd752bb",
-          "title": "可灵上线 Kling 4.5 Preview：45 秒直出与 1.6 万词提示词赋能叙事",
-          "title_zh": "可灵上线 Kling 4.5 Preview：45 秒直出与 1.6 万词提示词赋能叙事",
+          "id": "414600052af2cce023b5b1957a739da5148ca9b1",
+          "title": "OpenAI 推 Skydive：实时视频流赋能 ChatGPT，电脑操作提速超 10 倍",
+          "title_zh": "OpenAI 推 Skydive：实时视频流赋能 ChatGPT，电脑操作提速超 10 倍",
           "title_en": null,
-          "title_original": "可灵上线 Kling 4.5 Preview：45 秒直出与 1.6 万词提示词赋能叙事",
-          "summary": "Kling AI has announced early access to the video model Kling 4.5 Preview for members, and is opening API access to select enterprise customers and developers, w\nKling AI has announced early access to the video model Kling 4.5 Preview for members, and is opening API access to select enterprise customers and developers, w\nKling AI has announced early access to the video model Kling 4.5 Preview for members, and is opening API access to select enterprise customers and developers, w\nExplore AI Fronti",
+          "title_original": "OpenAI 推 Skydive：实时视频流赋能 ChatGPT，电脑操作提速超 10 倍",
+          "summary": "OpenAI recently announced the launch of Skydive, a new ChatGPT feature. Leveraging advances in speed, accuracy, and alignment from the GPT-6 model family, it ma\nOpenAI recently announced the launch of Skydive, a new ChatGPT feature. Leveraging advances in speed, accuracy, and alignment from the GPT-6 model family, it ma\nOpenAI recently announced the launch of Skydive, a new ChatGPT feature. Leveraging advances in speed, accuracy, and alignment from the GPT-6 model family, it ma\nExplore AI Fronti",
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32904",
+          "url": "https://www.aibase.com/news/32906",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-15T05:25:02.007138Z",
+          "published_at": "2026-12-15T06:34:51.567184Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
@@ -645,17 +645,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-15T05:25:02.007138Z",
-      "latest_at": "2026-12-15T05:25:02.007138Z",
+      "earliest_at": "2026-12-15T06:34:51.567184Z",
+      "latest_at": "2026-12-15T06:34:51.567184Z",
       "primary_item": {
-        "id": "0b9d82704bc30ca1d48289b6b404f7b9afd752bb",
-        "title": "可灵上线 Kling 4.5 Preview：45 秒直出与 1.6 万词提示词赋能叙事",
-        "title_zh": "可灵上线 Kling 4.5 Preview：45 秒直出与 1.6 万词提示词赋能叙事",
+        "id": "414600052af2cce023b5b1957a739da5148ca9b1",
+        "title": "OpenAI 推 Skydive：实时视频流赋能 ChatGPT，电脑操作提速超 10 倍",
+        "title_zh": "OpenAI 推 Skydive：实时视频流赋能 ChatGPT，电脑操作提速超 10 倍",
         "title_en": null,
-        "title_original": "可灵上线 Kling 4.5 Preview：45 秒直出与 1.6 万词提示词赋能叙事",
-        "summary": "Kling AI has announced early access to the video model Kling 4.5 Preview for members, and is opening API access to select enterprise customers and developers, w\nKling AI has announced early access to the video model Kling 4.5 Preview for members, and is opening API access to select enterprise customers and developers, w\nKling AI has announced early access to the video model Kling 4.5 Preview for members, and is opening API access to select enterprise customers and developers, w\nExplore AI Fronti",
+        "title_original": "OpenAI 推 Skydive：实时视频流赋能 ChatGPT，电脑操作提速超 10 倍",
+        "summary": "OpenAI recently announced the launch of Skydive, a new ChatGPT feature. Leveraging advances in speed, accuracy, and alignment from the GPT-6 model family, it ma\nOpenAI recently announced the launch of Skydive, a new ChatGPT feature. Leveraging advances in speed, accuracy, and alignment from the GPT-6 model family, it ma\nOpenAI recently announced the launch of Skydive, a new ChatGPT feature. Leveraging advances in speed, accuracy, and alignment from the GPT-6 model family, it ma\nExplore AI Fronti",
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32904",
+        "url": "https://www.aibase.com/news/32906",
         "source": "AIbase",
         "source_name": "AIbase",
         "en": {
@@ -724,15 +724,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8246,
-      "importance": 0.8246,
-      "importance_score": 0.8246,
+      "score": 0.8221,
+      "importance": 0.8221,
+      "importance_score": 0.8221,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.848,
+        "recency": 0.8339,
         "story_heat": 0.0
       },
       "category": "official",
@@ -762,26 +762,26 @@
       }
     },
     {
-      "story_id": "story_0c8c1b5bbebd",
-      "title": "英国 CMA 出台临时措施：要求 Meta 向第三方 AI 智能体开放 WhatsApp",
-      "url": "https://www.aibase.com/news/32903",
-      "primary_url": "https://www.aibase.com/news/32903",
+      "story_id": "story_aa69703d86a3",
+      "title": "即梦 AI 上线可灵 4.5 预览版：字节与快手再深化模型合作",
+      "url": "https://www.aibase.com/news/32907",
+      "primary_url": "https://www.aibase.com/news/32907",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "8eca3881ae244de47ec9a6e2697834b0be16e434",
-          "title": "英国 CMA 出台临时措施：要求 Meta 向第三方 AI 智能体开放 WhatsApp",
-          "title_zh": "英国 CMA 出台临时措施：要求 Meta 向第三方 AI 智能体开放 WhatsApp",
+          "id": "0c8beac3d29021fb638b0241cf5c793f5a91884a",
+          "title": "即梦 AI 上线可灵 4.5 预览版：字节与快手再深化模型合作",
+          "title_zh": "即梦 AI 上线可灵 4.5 预览版：字节与快手再深化模型合作",
           "title_en": null,
-          "title_original": "英国 CMA 出台临时措施：要求 Meta 向第三方 AI 智能体开放 WhatsApp",
-          "summary": "The UK Competition and Markets Authority (CMA) announced interim measures on the 14th local time, requiring Meta to open WhatsApp to third-party AI agents. Thes\nThe UK Competition and Markets Authority (CMA) announced interim measures on the 14th local time, requiring Meta to open WhatsApp to third-party AI agents. Thes\nThe UK Competition and Markets Authority (CMA) announced interim measures on the 14th local time, requiring Meta to open WhatsApp to third-party AI agents. Thes\nExplore AI Fronti",
+          "title_original": "即梦 AI 上线可灵 4.5 预览版：字节与快手再深化模型合作",
+          "summary": "Jimeng AI, ByteDance's intelligent creation platform, recently integrated Kuaishou's Kling AI latest video generation model, Kling 4.5 Preview. Following its ea\nJimeng AI, ByteDance's intelligent creation platform, recently integrated Kuaishou's Kling AI latest video generation model, Kling 4.5 Preview. Following its ea\nJimeng AI, ByteDance's intelligent creation platform, recently integrated Kuaishou's Kling AI latest video generation model, Kling 4.5 Preview. Following its ea\nExplore AI Fronti",
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32903",
+          "url": "https://www.aibase.com/news/32907",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-15T05:25:02.007138Z",
+          "published_at": "2026-12-15T06:34:51.567184Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
@@ -797,18 +797,18 @@
       ],
       "items": [
         {
-          "id": "8eca3881ae244de47ec9a6e2697834b0be16e434",
-          "title": "英国 CMA 出台临时措施：要求 Meta 向第三方 AI 智能体开放 WhatsApp",
-          "title_zh": "英国 CMA 出台临时措施：要求 Meta 向第三方 AI 智能体开放 WhatsApp",
+          "id": "0c8beac3d29021fb638b0241cf5c793f5a91884a",
+          "title": "即梦 AI 上线可灵 4.5 预览版：字节与快手再深化模型合作",
+          "title_zh": "即梦 AI 上线可灵 4.5 预览版：字节与快手再深化模型合作",
           "title_en": null,
-          "title_original": "英国 CMA 出台临时措施：要求 Meta 向第三方 AI 智能体开放 WhatsApp",
-          "summary": "The UK Competition and Markets Authority (CMA) announced interim measures on the 14th local time, requiring Meta to open WhatsApp to third-party AI agents. Thes\nThe UK Competition and Markets Authority (CMA) announced interim measures on the 14th local time, requiring Meta to open WhatsApp to third-party AI agents. Thes\nThe UK Competition and Markets Authority (CMA) announced interim measures on the 14th local time, requiring Meta to open WhatsApp to third-party AI agents. Thes\nExplore AI Fronti",
+          "title_original": "即梦 AI 上线可灵 4.5 预览版：字节与快手再深化模型合作",
+          "summary": "Jimeng AI, ByteDance's intelligent creation platform, recently integrated Kuaishou's Kling AI latest video generation model, Kling 4.5 Preview. Following its ea\nJimeng AI, ByteDance's intelligent creation platform, recently integrated Kuaishou's Kling AI latest video generation model, Kling 4.5 Preview. Following its ea\nJimeng AI, ByteDance's intelligent creation platform, recently integrated Kuaishou's Kling AI latest video generation model, Kling 4.5 Preview. Following its ea\nExplore AI Fronti",
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32903",
+          "url": "https://www.aibase.com/news/32907",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-15T05:25:02.007138Z",
+          "published_at": "2026-12-15T06:34:51.567184Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
@@ -836,17 +836,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-15T05:25:02.007138Z",
-      "latest_at": "2026-12-15T05:25:02.007138Z",
+      "earliest_at": "2026-12-15T06:34:51.567184Z",
+      "latest_at": "2026-12-15T06:34:51.567184Z",
       "primary_item": {
-        "id": "8eca3881ae244de47ec9a6e2697834b0be16e434",
-        "title": "英国 CMA 出台临时措施：要求 Meta 向第三方 AI 智能体开放 WhatsApp",
-        "title_zh": "英国 CMA 出台临时措施：要求 Meta 向第三方 AI 智能体开放 WhatsApp",
+        "id": "0c8beac3d29021fb638b0241cf5c793f5a91884a",
+        "title": "即梦 AI 上线可灵 4.5 预览版：字节与快手再深化模型合作",
+        "title_zh": "即梦 AI 上线可灵 4.5 预览版：字节与快手再深化模型合作",
         "title_en": null,
-        "title_original": "英国 CMA 出台临时措施：要求 Meta 向第三方 AI 智能体开放 WhatsApp",
-        "summary": "The UK Competition and Markets Authority (CMA) announced interim measures on the 14th local time, requiring Meta to open WhatsApp to third-party AI agents. Thes\nThe UK Competition and Markets Authority (CMA) announced interim measures on the 14th local time, requiring Meta to open WhatsApp to third-party AI agents. Thes\nThe UK Competition and Markets Authority (CMA) announced interim measures on the 14th local time, requiring Meta to open WhatsApp to third-party AI agents. Thes\nExplore AI Fronti",
+        "title_original": "即梦 AI 上线可灵 4.5 预览版：字节与快手再深化模型合作",
+        "summary": "Jimeng AI, ByteDance's intelligent creation platform, recently integrated Kuaishou's Kling AI latest video generation model, Kling 4.5 Preview. Following its ea\nJimeng AI, ByteDance's intelligent creation platform, recently integrated Kuaishou's Kling AI latest video generation model, Kling 4.5 Preview. Following its ea\nJimeng AI, ByteDance's intelligent creation platform, recently integrated Kuaishou's Kling AI latest video generation model, Kling 4.5 Preview. Following its ea\nExplore AI Fronti",
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32903",
+        "url": "https://www.aibase.com/news/32907",
         "source": "AIbase",
         "source_name": "AIbase",
         "en": {
@@ -915,15 +915,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.812,
-      "importance": 0.812,
-      "importance_score": 0.812,
+      "score": 0.8096,
+      "importance": 0.8096,
+      "importance_score": 0.8096,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.7776,
+        "recency": 0.7647,
         "story_heat": 0.0
       },
       "category": "official",
@@ -945,6 +945,565 @@
         "url": "https://openai.com/index/preserving-human-understanding",
         "source": "OpenAI News",
         "source_name": "Official AI Updates",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": null
+        }
+      }
+    },
+    {
+      "story_id": "story_e10ae7f4d7dd",
+      "title": "字节跳动发布Seed3D3.0:新增多视图参考和部件级精修",
+      "url": "https://www.aibase.com/news/32908",
+      "primary_url": "https://www.aibase.com/news/32908",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "fa0ed559dec4156ab32fcfe4ee96d5c4e56583c3",
+          "title": "字节跳动发布Seed3D3.0:新增多视图参考和部件级精修",
+          "title_zh": "字节跳动发布Seed3D3.0:新增多视图参考和部件级精修",
+          "title_en": null,
+          "title_original": "字节跳动发布Seed3D3.0:新增多视图参考和部件级精修",
+          "summary": "ByteDance's Seed team officially released the new-generation large 3D generation model Seed3D3.0 on December 14. Aimed at real production scenarios such as phys\nByteDance's Seed team officially released the new-generation large 3D generation model Seed3D3.0 on December 14. Aimed at real production scenarios such as phys\nByteDance's Seed team officially released the new-generation large 3D generation model Seed3D3.0 on December 14. Aimed at real production scenarios such as phys\nExplore AI Fronti",
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32908",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-15T06:34:51.567184Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "fa0ed559dec4156ab32fcfe4ee96d5c4e56583c3",
+          "title": "字节跳动发布Seed3D3.0:新增多视图参考和部件级精修",
+          "title_zh": "字节跳动发布Seed3D3.0:新增多视图参考和部件级精修",
+          "title_en": null,
+          "title_original": "字节跳动发布Seed3D3.0:新增多视图参考和部件级精修",
+          "summary": "ByteDance's Seed team officially released the new-generation large 3D generation model Seed3D3.0 on December 14. Aimed at real production scenarios such as phys\nByteDance's Seed team officially released the new-generation large 3D generation model Seed3D3.0 on December 14. Aimed at real production scenarios such as phys\nByteDance's Seed team officially released the new-generation large 3D generation model Seed3D3.0 on December 14. Aimed at real production scenarios such as phys\nExplore AI Fronti",
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32908",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-15T06:34:51.567184Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-15T06:34:51.567184Z",
+      "latest_at": "2026-12-15T06:34:51.567184Z",
+      "primary_item": {
+        "id": "fa0ed559dec4156ab32fcfe4ee96d5c4e56583c3",
+        "title": "字节跳动发布Seed3D3.0:新增多视图参考和部件级精修",
+        "title_zh": "字节跳动发布Seed3D3.0:新增多视图参考和部件级精修",
+        "title_en": null,
+        "title_original": "字节跳动发布Seed3D3.0:新增多视图参考和部件级精修",
+        "summary": "ByteDance's Seed team officially released the new-generation large 3D generation model Seed3D3.0 on December 14. Aimed at real production scenarios such as phys\nByteDance's Seed team officially released the new-generation large 3D generation model Seed3D3.0 on December 14. Aimed at real production scenarios such as phys\nByteDance's Seed team officially released the new-generation large 3D generation model Seed3D3.0 on December 14. Aimed at real production scenarios such as phys\nExplore AI Fronti",
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/32908",
+        "source": "AIbase",
+        "source_name": "AIbase",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": null
+        }
+      }
+    },
+    {
+      "story_id": "story_db6f135be185",
+      "title": "近50家头部AI创作工具上线WorkBuddy，一站式工作台全贯通",
+      "url": "https://www.aibase.com/news/32905",
+      "primary_url": "https://www.aibase.com/news/32905",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "6fb9453bfbe76048bedea844e1c70a639222a467",
+          "title": "近50家头部AI创作工具上线WorkBuddy，一站式工作台全贯通",
+          "title_zh": "近50家头部AI创作工具上线WorkBuddy，一站式工作台全贯通",
+          "title_en": null,
+          "title_original": "近50家头部AI创作工具上线WorkBuddy，一站式工作台全贯通",
+          "summary": "Tencent WorkBuddy recently announced that it has integrated nearly 50 leading AI creation tools into a unified workbench, covering nearly 20 content categories\nTencent WorkBuddy recently announced that it has integrated nearly 50 leading AI creation tools into a unified workbench, covering nearly 20 content categories\nTencent WorkBuddy recently announced that it has integrated nearly 50 leading AI creation tools into a unified workbench, covering nearly 20 content categories\nExplore AI Frontiers",
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32905",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-15T06:34:51.567184Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "6fb9453bfbe76048bedea844e1c70a639222a467",
+          "title": "近50家头部AI创作工具上线WorkBuddy，一站式工作台全贯通",
+          "title_zh": "近50家头部AI创作工具上线WorkBuddy，一站式工作台全贯通",
+          "title_en": null,
+          "title_original": "近50家头部AI创作工具上线WorkBuddy，一站式工作台全贯通",
+          "summary": "Tencent WorkBuddy recently announced that it has integrated nearly 50 leading AI creation tools into a unified workbench, covering nearly 20 content categories\nTencent WorkBuddy recently announced that it has integrated nearly 50 leading AI creation tools into a unified workbench, covering nearly 20 content categories\nTencent WorkBuddy recently announced that it has integrated nearly 50 leading AI creation tools into a unified workbench, covering nearly 20 content categories\nExplore AI Frontiers",
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32905",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-15T06:34:51.567184Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-15T06:34:51.567184Z",
+      "latest_at": "2026-12-15T06:34:51.567184Z",
+      "primary_item": {
+        "id": "6fb9453bfbe76048bedea844e1c70a639222a467",
+        "title": "近50家头部AI创作工具上线WorkBuddy，一站式工作台全贯通",
+        "title_zh": "近50家头部AI创作工具上线WorkBuddy，一站式工作台全贯通",
+        "title_en": null,
+        "title_original": "近50家头部AI创作工具上线WorkBuddy，一站式工作台全贯通",
+        "summary": "Tencent WorkBuddy recently announced that it has integrated nearly 50 leading AI creation tools into a unified workbench, covering nearly 20 content categories\nTencent WorkBuddy recently announced that it has integrated nearly 50 leading AI creation tools into a unified workbench, covering nearly 20 content categories\nTencent WorkBuddy recently announced that it has integrated nearly 50 leading AI creation tools into a unified workbench, covering nearly 20 content categories\nExplore AI Frontiers",
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/32905",
+        "source": "AIbase",
+        "source_name": "AIbase",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": null
+        }
+      }
+    },
+    {
+      "story_id": "story_794c7b062cde",
+      "title": "可灵上线 Kling 4.5 Preview：45 秒直出与 1.6 万词提示词赋能叙事",
+      "url": "https://www.aibase.com/news/32904",
+      "primary_url": "https://www.aibase.com/news/32904",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "0b9d82704bc30ca1d48289b6b404f7b9afd752bb",
+          "title": "可灵上线 Kling 4.5 Preview：45 秒直出与 1.6 万词提示词赋能叙事",
+          "title_zh": "可灵上线 Kling 4.5 Preview：45 秒直出与 1.6 万词提示词赋能叙事",
+          "title_en": null,
+          "title_original": "可灵上线 Kling 4.5 Preview：45 秒直出与 1.6 万词提示词赋能叙事",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32904",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-15T05:25:02.007138Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "0b9d82704bc30ca1d48289b6b404f7b9afd752bb",
+          "title": "可灵上线 Kling 4.5 Preview：45 秒直出与 1.6 万词提示词赋能叙事",
+          "title_zh": "可灵上线 Kling 4.5 Preview：45 秒直出与 1.6 万词提示词赋能叙事",
+          "title_en": null,
+          "title_original": "可灵上线 Kling 4.5 Preview：45 秒直出与 1.6 万词提示词赋能叙事",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32904",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-15T05:25:02.007138Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7646,
+      "importance": 0.7646,
+      "importance_score": 0.7646,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.9833,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-15T05:25:02.007138Z",
+      "latest_at": "2026-12-15T05:25:02.007138Z",
+      "primary_item": {
+        "id": "0b9d82704bc30ca1d48289b6b404f7b9afd752bb",
+        "title": "可灵上线 Kling 4.5 Preview：45 秒直出与 1.6 万词提示词赋能叙事",
+        "title_zh": "可灵上线 Kling 4.5 Preview：45 秒直出与 1.6 万词提示词赋能叙事",
+        "title_en": null,
+        "title_original": "可灵上线 Kling 4.5 Preview：45 秒直出与 1.6 万词提示词赋能叙事",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/32904",
+        "source": "AIbase",
+        "source_name": "AIbase",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": null
+        }
+      }
+    },
+    {
+      "story_id": "story_6d448c360169",
+      "title": "Jason AI 2.0 — AI 代理内部由九名专家组成的 GTM 团队 / Jason AI 2.0 — A GTM team of nine specialists inside your AI agent",
+      "url": "https://www.producthunt.com/products/reply-io",
+      "primary_url": "https://www.producthunt.com/products/reply-io",
+      "source": "Product Hunt",
+      "source_name": "Product Hunt",
+      "sources": [
+        {
+          "id": "f9262761b69d546ac35969af26a69796aac3735e",
+          "title": "Jason AI 2.0 — AI 代理内部由九名专家组成的 GTM 团队 / Jason AI 2.0 — A GTM team of nine specialists inside your AI agent",
+          "title_zh": "Jason AI 2.0 — AI 代理内部由九名专家组成的 GTM 团队",
+          "title_en": "Jason AI 2.0 — A GTM team of nine specialists inside your AI agent",
+          "title_original": "Jason AI 2.0 — A GTM team of nine specialists inside your AI agent",
+          "summary": "A GTM team of nine specialists inside your AI agent",
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/reply-io",
+          "source": "Product Hunt",
+          "source_name": "Product Hunt",
+          "site_id": "producthunt",
+          "published_at": "2026-12-03T09:41:19Z",
+          "updated_at": "2026-12-15T06:30:44Z",
+          "recency_basis": "updated_at",
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "8caa02a89f942ac3314beb9758d51b1660e53bd9",
+          "title": "Jason AI GTM Harness — AI 代理内部由九名专家组成的 GTM 团队 / Jason AI GTM Harness — A GTM team of nine specialists inside your AI agent",
+          "title_zh": "Jason AI GTM Harness — AI 代理内部由九名专家组成的 GTM 团队",
+          "title_en": "Jason AI GTM Harness — A GTM team of nine specialists inside your AI agent",
+          "title_original": "Jason AI GTM Harness — A GTM team of nine specialists inside your AI agent",
+          "summary": "A GTM team of nine specialists inside your AI agent",
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/reply-io",
+          "source": "Product Hunt",
+          "source_name": "Product Hunt",
+          "site_id": "producthunt",
+          "published_at": "2026-12-03T09:41:19Z",
+          "updated_at": "2026-12-14T21:24:11Z",
+          "recency_basis": "updated_at",
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "b230e7f004a36931bbe8ceda586295a71daa9362",
+          "title": "Jason AI GTM Harness",
+          "title_zh": null,
+          "title_en": "Jason AI GTM Harness",
+          "title_original": "Jason AI GTM Harness",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/reply-io",
+          "source": "producthunt",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-14T14:29:28.684000Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "Product Hunt",
+        "producthunt"
+      ],
+      "items": [
+        {
+          "id": "f9262761b69d546ac35969af26a69796aac3735e",
+          "title": "Jason AI 2.0 — AI 代理内部由九名专家组成的 GTM 团队 / Jason AI 2.0 — A GTM team of nine specialists inside your AI agent",
+          "title_zh": "Jason AI 2.0 — AI 代理内部由九名专家组成的 GTM 团队",
+          "title_en": "Jason AI 2.0 — A GTM team of nine specialists inside your AI agent",
+          "title_original": "Jason AI 2.0 — A GTM team of nine specialists inside your AI agent",
+          "summary": "A GTM team of nine specialists inside your AI agent",
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/reply-io",
+          "source": "Product Hunt",
+          "source_name": "Product Hunt",
+          "site_id": "producthunt",
+          "published_at": "2026-12-03T09:41:19Z",
+          "updated_at": "2026-12-15T06:30:44Z",
+          "recency_basis": "updated_at",
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "8caa02a89f942ac3314beb9758d51b1660e53bd9",
+          "title": "Jason AI GTM Harness — AI 代理内部由九名专家组成的 GTM 团队 / Jason AI GTM Harness — A GTM team of nine specialists inside your AI agent",
+          "title_zh": "Jason AI GTM Harness — AI 代理内部由九名专家组成的 GTM 团队",
+          "title_en": "Jason AI GTM Harness — A GTM team of nine specialists inside your AI agent",
+          "title_original": "Jason AI GTM Harness — A GTM team of nine specialists inside your AI agent",
+          "summary": "A GTM team of nine specialists inside your AI agent",
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/reply-io",
+          "source": "Product Hunt",
+          "source_name": "Product Hunt",
+          "site_id": "producthunt",
+          "published_at": "2026-12-03T09:41:19Z",
+          "updated_at": "2026-12-14T21:24:11Z",
+          "recency_basis": "updated_at",
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "b230e7f004a36931bbe8ceda586295a71daa9362",
+          "title": "Jason AI GTM Harness",
+          "title_zh": null,
+          "title_en": "Jason AI GTM Harness",
+          "title_original": "Jason AI GTM Harness",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/reply-io",
+          "source": "producthunt",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-14T14:29:28.684000Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.619,
+      "importance": 0.619,
+      "importance_score": 0.619,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.54,
+        "ai_relevance": 0.65,
+        "recency": 0.999,
+        "story_heat": 0.5
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-14T14:29:28.684000Z",
+      "latest_at": "2026-12-15T06:30:44Z",
+      "primary_item": {
+        "id": "f9262761b69d546ac35969af26a69796aac3735e",
+        "title": "Jason AI 2.0 — AI 代理内部由九名专家组成的 GTM 团队 / Jason AI 2.0 — A GTM team of nine specialists inside your AI agent",
+        "title_zh": "Jason AI 2.0 — AI 代理内部由九名专家组成的 GTM 团队",
+        "title_en": "Jason AI 2.0 — A GTM team of nine specialists inside your AI agent",
+        "title_original": "Jason AI 2.0 — A GTM team of nine specialists inside your AI agent",
+        "summary": "A GTM team of nine specialists inside your AI agent",
+        "recommend_reason_zh": null,
+        "url": "https://www.producthunt.com/products/reply-io",
+        "source": "Product Hunt",
+        "source_name": "Product Hunt",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": null
+        }
+      }
+    },
+    {
+      "story_id": "story_0c8c1b5bbebd",
+      "title": "英国 CMA 出台临时措施：要求 Meta 向第三方 AI 智能体开放 WhatsApp",
+      "url": "https://www.aibase.com/news/32903",
+      "primary_url": "https://www.aibase.com/news/32903",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "8eca3881ae244de47ec9a6e2697834b0be16e434",
+          "title": "英国 CMA 出台临时措施：要求 Meta 向第三方 AI 智能体开放 WhatsApp",
+          "title_zh": "英国 CMA 出台临时措施：要求 Meta 向第三方 AI 智能体开放 WhatsApp",
+          "title_en": null,
+          "title_original": "英国 CMA 出台临时措施：要求 Meta 向第三方 AI 智能体开放 WhatsApp",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32903",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-15T05:25:02.007138Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "8eca3881ae244de47ec9a6e2697834b0be16e434",
+          "title": "英国 CMA 出台临时措施：要求 Meta 向第三方 AI 智能体开放 WhatsApp",
+          "title_zh": "英国 CMA 出台临时措施：要求 Meta 向第三方 AI 智能体开放 WhatsApp",
+          "title_en": null,
+          "title_original": "英国 CMA 出台临时措施：要求 Meta 向第三方 AI 智能体开放 WhatsApp",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32903",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-15T05:25:02.007138Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7646,
+      "importance": 0.7646,
+      "importance_score": 0.7646,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.9833,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-15T05:25:02.007138Z",
+      "latest_at": "2026-12-15T05:25:02.007138Z",
+      "primary_item": {
+        "id": "8eca3881ae244de47ec9a6e2697834b0be16e434",
+        "title": "英国 CMA 出台临时措施：要求 Meta 向第三方 AI 智能体开放 WhatsApp",
+        "title_zh": "英国 CMA 出台临时措施：要求 Meta 向第三方 AI 智能体开放 WhatsApp",
+        "title_en": null,
+        "title_original": "英国 CMA 出台临时措施：要求 Meta 向第三方 AI 智能体开放 WhatsApp",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/32903",
+        "source": "AIbase",
+        "source_name": "AIbase",
         "en": {
           "title": null,
           "summary": null,
@@ -1011,15 +1570,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7625,
-      "importance": 0.7625,
-      "importance_score": 0.7625,
+      "score": 0.7596,
+      "importance": 0.7596,
+      "importance_score": 0.7596,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9719,
+        "recency": 0.9557,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1048,565 +1607,6 @@
       }
     },
     {
-      "story_id": "story_d9da39e2a31d",
-      "title": "谷歌发布新产品Gemini Agent对标Instinct与Muse，并升级Gemini Live",
-      "url": "https://www.aibase.com/news/32901",
-      "primary_url": "https://www.aibase.com/news/32901",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "8cf6d6f906eda57e42cdd3527032bf284a44ff35",
-          "title": "谷歌发布新产品Gemini Agent对标Instinct与Muse，并升级Gemini Live",
-          "title_zh": "谷歌发布新产品Gemini Agent对标Instinct与Muse，并升级Gemini Live",
-          "title_en": null,
-          "title_original": "谷歌发布新产品Gemini Agent对标Instinct与Muse，并升级Gemini Live",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32901",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-15T03:26:43.652865Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "8cf6d6f906eda57e42cdd3527032bf284a44ff35",
-          "title": "谷歌发布新产品Gemini Agent对标Instinct与Muse，并升级Gemini Live",
-          "title_zh": "谷歌发布新产品Gemini Agent对标Instinct与Muse，并升级Gemini Live",
-          "title_en": null,
-          "title_original": "谷歌发布新产品Gemini Agent对标Instinct与Muse，并升级Gemini Live",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32901",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-15T03:26:43.652865Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7625,
-      "importance": 0.7625,
-      "importance_score": 0.7625,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.9719,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-15T03:26:43.652865Z",
-      "latest_at": "2026-12-15T03:26:43.652865Z",
-      "primary_item": {
-        "id": "8cf6d6f906eda57e42cdd3527032bf284a44ff35",
-        "title": "谷歌发布新产品Gemini Agent对标Instinct与Muse，并升级Gemini Live",
-        "title_zh": "谷歌发布新产品Gemini Agent对标Instinct与Muse，并升级Gemini Live",
-        "title_en": null,
-        "title_original": "谷歌发布新产品Gemini Agent对标Instinct与Muse，并升级Gemini Live",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32901",
-        "source": "AIbase",
-        "source_name": "AIbase",
-        "en": {
-          "title": null,
-          "summary": null,
-          "reason": null
-        }
-      }
-    },
-    {
-      "story_id": "story_37a6e75a78dc",
-      "title": "DeepSeek 上线 V4.1-Flash-1214:并行工具调用压缩等待时间，网页端/APP/API 全量切换",
-      "url": "https://www.aibase.com/news/32897",
-      "primary_url": "https://www.aibase.com/news/32897",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "a5e9ef86c34d7156feed18575a4d160db31f6210",
-          "title": "DeepSeek 上线 V4.1-Flash-1214:并行工具调用压缩等待时间，网页端/APP/API 全量切换",
-          "title_zh": "DeepSeek 上线 V4.1-Flash-1214:并行工具调用压缩等待时间，网页端/APP/API 全量切换",
-          "title_en": null,
-          "title_original": "DeepSeek 上线 V4.1-Flash-1214:并行工具调用压缩等待时间，网页端/APP/API 全量切换",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32897",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-15T02:28:48.044227Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "a5e9ef86c34d7156feed18575a4d160db31f6210",
-          "title": "DeepSeek 上线 V4.1-Flash-1214:并行工具调用压缩等待时间，网页端/APP/API 全量切换",
-          "title_zh": "DeepSeek 上线 V4.1-Flash-1214:并行工具调用压缩等待时间，网页端/APP/API 全量切换",
-          "title_en": null,
-          "title_original": "DeepSeek 上线 V4.1-Flash-1214:并行工具调用压缩等待时间，网页端/APP/API 全量切换",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32897",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-15T02:28:48.044227Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7601,
-      "importance": 0.7601,
-      "importance_score": 0.7601,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.9585,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-15T02:28:48.044227Z",
-      "latest_at": "2026-12-15T02:28:48.044227Z",
-      "primary_item": {
-        "id": "a5e9ef86c34d7156feed18575a4d160db31f6210",
-        "title": "DeepSeek 上线 V4.1-Flash-1214:并行工具调用压缩等待时间，网页端/APP/API 全量切换",
-        "title_zh": "DeepSeek 上线 V4.1-Flash-1214:并行工具调用压缩等待时间，网页端/APP/API 全量切换",
-        "title_en": null,
-        "title_original": "DeepSeek 上线 V4.1-Flash-1214:并行工具调用压缩等待时间，网页端/APP/API 全量切换",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32897",
-        "source": "AIbase",
-        "source_name": "AIbase",
-        "en": {
-          "title": null,
-          "summary": null,
-          "reason": null
-        }
-      }
-    },
-    {
-      "story_id": "story_6d448c360169",
-      "title": "Jason AI 2.0 — AI 代理内部由九名专家组成的 GTM 团队 / Jason AI 2.0 — A GTM team of nine specialists inside your AI agent",
-      "url": "https://www.producthunt.com/products/reply-io",
-      "primary_url": "https://www.producthunt.com/products/reply-io",
-      "source": "Product Hunt",
-      "source_name": "Product Hunt",
-      "sources": [
-        {
-          "id": "f9262761b69d546ac35969af26a69796aac3735e",
-          "title": "Jason AI 2.0 — AI 代理内部由九名专家组成的 GTM 团队 / Jason AI 2.0 — A GTM team of nine specialists inside your AI agent",
-          "title_zh": "Jason AI 2.0 — AI 代理内部由九名专家组成的 GTM 团队",
-          "title_en": "Jason AI 2.0 — A GTM team of nine specialists inside your AI agent",
-          "title_original": "Jason AI 2.0 — A GTM team of nine specialists inside your AI agent",
-          "summary": "A GTM team of nine specialists inside your AI agent",
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/reply-io",
-          "source": "Product Hunt",
-          "source_name": "Product Hunt",
-          "site_id": "producthunt",
-          "published_at": "2026-12-03T09:41:19Z",
-          "updated_at": "2026-12-15T05:27:39Z",
-          "recency_basis": "updated_at",
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "8caa02a89f942ac3314beb9758d51b1660e53bd9",
-          "title": "Jason AI GTM Harness — AI 代理内部由九位专家组成的 GTM 团队 / Jason AI GTM Harness — A GTM team of nine specialists inside your AI agent",
-          "title_zh": "Jason AI GTM Harness — AI 代理内部由九位专家组成的 GTM 团队",
-          "title_en": "Jason AI GTM Harness — A GTM team of nine specialists inside your AI agent",
-          "title_original": "Jason AI GTM Harness — A GTM team of nine specialists inside your AI agent",
-          "summary": "A GTM team of nine specialists inside your AI agent",
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/reply-io",
-          "source": "Product Hunt",
-          "source_name": "Product Hunt",
-          "site_id": "producthunt",
-          "published_at": "2026-12-03T09:41:19Z",
-          "updated_at": "2026-12-14T21:24:11Z",
-          "recency_basis": "updated_at",
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "b230e7f004a36931bbe8ceda586295a71daa9362",
-          "title": "Jason AI GTM Harness",
-          "title_zh": null,
-          "title_en": "Jason AI GTM Harness",
-          "title_original": "Jason AI GTM Harness",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/reply-io",
-          "source": "producthunt",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-14T14:29:28.684000Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "Product Hunt",
-        "producthunt"
-      ],
-      "items": [
-        {
-          "id": "f9262761b69d546ac35969af26a69796aac3735e",
-          "title": "Jason AI 2.0 — AI 代理内部由九名专家组成的 GTM 团队 / Jason AI 2.0 — A GTM team of nine specialists inside your AI agent",
-          "title_zh": "Jason AI 2.0 — AI 代理内部由九名专家组成的 GTM 团队",
-          "title_en": "Jason AI 2.0 — A GTM team of nine specialists inside your AI agent",
-          "title_original": "Jason AI 2.0 — A GTM team of nine specialists inside your AI agent",
-          "summary": "A GTM team of nine specialists inside your AI agent",
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/reply-io",
-          "source": "Product Hunt",
-          "source_name": "Product Hunt",
-          "site_id": "producthunt",
-          "published_at": "2026-12-03T09:41:19Z",
-          "updated_at": "2026-12-15T05:27:39Z",
-          "recency_basis": "updated_at",
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "8caa02a89f942ac3314beb9758d51b1660e53bd9",
-          "title": "Jason AI GTM Harness — AI 代理内部由九位专家组成的 GTM 团队 / Jason AI GTM Harness — A GTM team of nine specialists inside your AI agent",
-          "title_zh": "Jason AI GTM Harness — AI 代理内部由九位专家组成的 GTM 团队",
-          "title_en": "Jason AI GTM Harness — A GTM team of nine specialists inside your AI agent",
-          "title_original": "Jason AI GTM Harness — A GTM team of nine specialists inside your AI agent",
-          "summary": "A GTM team of nine specialists inside your AI agent",
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/reply-io",
-          "source": "Product Hunt",
-          "source_name": "Product Hunt",
-          "site_id": "producthunt",
-          "published_at": "2026-12-03T09:41:19Z",
-          "updated_at": "2026-12-14T21:24:11Z",
-          "recency_basis": "updated_at",
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "b230e7f004a36931bbe8ceda586295a71daa9362",
-          "title": "Jason AI GTM Harness",
-          "title_zh": null,
-          "title_en": "Jason AI GTM Harness",
-          "title_original": "Jason AI GTM Harness",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/reply-io",
-          "source": "producthunt",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-14T14:29:28.684000Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.6192,
-      "importance": 0.6192,
-      "importance_score": 0.6192,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.54,
-        "ai_relevance": 0.65,
-        "recency": 1.0,
-        "story_heat": 0.5
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-14T14:29:28.684000Z",
-      "latest_at": "2026-12-15T05:27:39Z",
-      "primary_item": {
-        "id": "f9262761b69d546ac35969af26a69796aac3735e",
-        "title": "Jason AI 2.0 — AI 代理内部由九名专家组成的 GTM 团队 / Jason AI 2.0 — A GTM team of nine specialists inside your AI agent",
-        "title_zh": "Jason AI 2.0 — AI 代理内部由九名专家组成的 GTM 团队",
-        "title_en": "Jason AI 2.0 — A GTM team of nine specialists inside your AI agent",
-        "title_original": "Jason AI 2.0 — A GTM team of nine specialists inside your AI agent",
-        "summary": "A GTM team of nine specialists inside your AI agent",
-        "recommend_reason_zh": null,
-        "url": "https://www.producthunt.com/products/reply-io",
-        "source": "Product Hunt",
-        "source_name": "Product Hunt",
-        "en": {
-          "title": null,
-          "summary": null,
-          "reason": null
-        }
-      }
-    },
-    {
-      "story_id": "story_d17f642ae2d4",
-      "title": "Perplexity完成新一轮融资估值达350亿美元，英伟达参投",
-      "url": "https://www.aibase.com/news/32898",
-      "primary_url": "https://www.aibase.com/news/32898",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "6559e53cecc4630d32553067e548846dd441a710",
-          "title": "Perplexity完成新一轮融资估值达350亿美元，英伟达参投",
-          "title_zh": "Perplexity完成新一轮融资估值达350亿美元，英伟达参投",
-          "title_en": null,
-          "title_original": "Perplexity完成新一轮融资估值达350亿美元，英伟达参投",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32898",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-15T02:28:48.044227Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "6559e53cecc4630d32553067e548846dd441a710",
-          "title": "Perplexity完成新一轮融资估值达350亿美元，英伟达参投",
-          "title_zh": "Perplexity完成新一轮融资估值达350亿美元，英伟达参投",
-          "title_en": null,
-          "title_original": "Perplexity完成新一轮融资估值达350亿美元，英伟达参投",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32898",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-15T02:28:48.044227Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7601,
-      "importance": 0.7601,
-      "importance_score": 0.7601,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.9585,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-15T02:28:48.044227Z",
-      "latest_at": "2026-12-15T02:28:48.044227Z",
-      "primary_item": {
-        "id": "6559e53cecc4630d32553067e548846dd441a710",
-        "title": "Perplexity完成新一轮融资估值达350亿美元，英伟达参投",
-        "title_zh": "Perplexity完成新一轮融资估值达350亿美元，英伟达参投",
-        "title_en": null,
-        "title_original": "Perplexity完成新一轮融资估值达350亿美元，英伟达参投",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32898",
-        "source": "AIbase",
-        "source_name": "AIbase",
-        "en": {
-          "title": null,
-          "summary": null,
-          "reason": null
-        }
-      }
-    },
-    {
-      "story_id": "story_54c903539139",
-      "title": "可灵开放视频模型 Kling4.5Preview：45秒直出、新增18种语言",
-      "url": "https://www.aibase.com/news/32895",
-      "primary_url": "https://www.aibase.com/news/32895",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "9baa347a8f5fbf764708b06e94b7dd873e763ecb",
-          "title": "可灵开放视频模型 Kling4.5Preview：45秒直出、新增18种语言",
-          "title_zh": "可灵开放视频模型 Kling4.5Preview：45秒直出、新增18种语言",
-          "title_en": null,
-          "title_original": "可灵开放视频模型 Kling4.5Preview：45秒直出、新增18种语言",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32895",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-15T02:28:48.044227Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "9baa347a8f5fbf764708b06e94b7dd873e763ecb",
-          "title": "可灵开放视频模型 Kling4.5Preview：45秒直出、新增18种语言",
-          "title_zh": "可灵开放视频模型 Kling4.5Preview：45秒直出、新增18种语言",
-          "title_en": null,
-          "title_original": "可灵开放视频模型 Kling4.5Preview：45秒直出、新增18种语言",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32895",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-15T02:28:48.044227Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7601,
-      "importance": 0.7601,
-      "importance_score": 0.7601,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.9585,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-15T02:28:48.044227Z",
-      "latest_at": "2026-12-15T02:28:48.044227Z",
-      "primary_item": {
-        "id": "9baa347a8f5fbf764708b06e94b7dd873e763ecb",
-        "title": "可灵开放视频模型 Kling4.5Preview：45秒直出、新增18种语言",
-        "title_zh": "可灵开放视频模型 Kling4.5Preview：45秒直出、新增18种语言",
-        "title_en": null,
-        "title_original": "可灵开放视频模型 Kling4.5Preview：45秒直出、新增18种语言",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32895",
-        "source": "AIbase",
-        "source_name": "AIbase",
-        "en": {
-          "title": null,
-          "summary": null,
-          "reason": null
-        }
-      }
-    },
-    {
       "story_id": "story_b6fce6027f8d",
       "title": "等着看 AI 将注意力转向人文和社会科学领域的论文",
       "url": "https://twitter.com/paulg/status/2132515722815316160",
@@ -1620,7 +1620,7 @@
           "title_zh": "等着看 AI 将注意力转向人文和社会科学领域的论文",
           "title_en": null,
           "title_original": "等着看 AI 将注意力转向人文和社会科学领域的论文",
-          "summary": "Uncovering bogus science papers is just the beginning. Wait till AI turns its attention to papers in the humanities and social sciences. The only thing that has protected them so far is that no one reads them. That is about to change.\nUncovering bogus science papers is just the beginning. Wait till AI turns its attention to papers in the humanities and social sciences. The only thing that has protected them so far is that no one reads them. That is about to change.\nUncovering bogus science paper",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://twitter.com/paulg/status/2132515722815316160",
           "source": "twitter.com",
@@ -1691,7 +1691,7 @@
           "title_zh": "等着看 AI 将注意力转向人文和社会科学领域的论文",
           "title_en": null,
           "title_original": "等着看 AI 将注意力转向人文和社会科学领域的论文",
-          "summary": "Uncovering bogus science papers is just the beginning. Wait till AI turns its attention to papers in the humanities and social sciences. The only thing that has protected them so far is that no one reads them. That is about to change.\nUncovering bogus science papers is just the beginning. Wait till AI turns its attention to papers in the humanities and social sciences. The only thing that has protected them so far is that no one reads them. That is about to change.\nUncovering bogus science paper",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://twitter.com/paulg/status/2132515722815316160",
           "source": "twitter.com",
@@ -1751,15 +1751,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5668,
-      "importance": 0.5668,
-      "importance_score": 0.5668,
+      "score": 0.5638,
+      "importance": 0.5638,
+      "importance_score": 0.5638,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9776,
+        "recency": 0.9613,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1774,7 +1774,7 @@
         "title_zh": "等着看 AI 将注意力转向人文和社会科学领域的论文",
         "title_en": null,
         "title_original": "等着看 AI 将注意力转向人文和社会科学领域的论文",
-        "summary": "Uncovering bogus science papers is just the beginning. Wait till AI turns its attention to papers in the humanities and social sciences. The only thing that has protected them so far is that no one reads them. That is about to change.\nUncovering bogus science papers is just the beginning. Wait till AI turns its attention to papers in the humanities and social sciences. The only thing that has protected them so far is that no one reads them. That is about to change.\nUncovering bogus science paper",
+        "summary": null,
         "recommend_reason_zh": null,
         "url": "https://twitter.com/paulg/status/2132515722815316160",
         "source": "twitter.com",
@@ -1931,15 +1931,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5634,
-      "importance": 0.5634,
-      "importance_score": 0.5634,
+      "score": 0.5605,
+      "importance": 0.5605,
+      "importance_score": 0.5605,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9589,
+        "recency": 0.943,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -2068,15 +2068,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5529,
-      "importance": 0.5529,
-      "importance_score": 0.5529,
+      "score": 0.5506,
+      "importance": 0.5506,
+      "importance_score": 0.5506,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.54,
         "ai_relevance": 0.65,
-        "recency": 0.7708,
+        "recency": 0.7579,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -2104,26 +2104,26 @@
       }
     },
     {
-      "story_id": "story_ac276feade9c",
-      "title": "商汤发布 SenseNova 6.9 Flash：让 AI 从生成画面走向构建三维世界",
-      "url": "https://www.aibase.com/news/32900",
-      "primary_url": "https://www.aibase.com/news/32900",
+      "story_id": "story_d9da39e2a31d",
+      "title": "谷歌发布新产品Gemini Agent对标Instinct与Muse，并升级Gemini Live",
+      "url": "https://www.aibase.com/news/32901",
+      "primary_url": "https://www.aibase.com/news/32901",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "4524428860dd651068cc8ba4100aa12107463033",
-          "title": "商汤发布 SenseNova 6.9 Flash：让 AI 从生成画面走向构建三维世界",
-          "title_zh": "商汤发布 SenseNova 6.9 Flash：让 AI 从生成画面走向构建三维世界",
+          "id": "8cf6d6f906eda57e42cdd3527032bf284a44ff35",
+          "title": "谷歌发布新产品Gemini Agent对标Instinct与Muse，并升级Gemini Live",
+          "title_zh": "谷歌发布新产品Gemini Agent对标Instinct与Muse，并升级Gemini Live",
           "title_en": null,
-          "title_original": "商汤发布 SenseNova 6.9 Flash：让 AI 从生成画面走向构建三维世界",
+          "title_original": "谷歌发布新产品Gemini Agent对标Instinct与Muse，并升级Gemini Live",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32900",
+          "url": "https://www.aibase.com/news/32901",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-15T02:28:48.044227Z",
+          "published_at": "2026-12-15T03:26:43.652865Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
@@ -2139,18 +2139,18 @@
       ],
       "items": [
         {
-          "id": "4524428860dd651068cc8ba4100aa12107463033",
-          "title": "商汤发布 SenseNova 6.9 Flash：让 AI 从生成画面走向构建三维世界",
-          "title_zh": "商汤发布 SenseNova 6.9 Flash：让 AI 从生成画面走向构建三维世界",
+          "id": "8cf6d6f906eda57e42cdd3527032bf284a44ff35",
+          "title": "谷歌发布新产品Gemini Agent对标Instinct与Muse，并升级Gemini Live",
+          "title_zh": "谷歌发布新产品Gemini Agent对标Instinct与Muse，并升级Gemini Live",
           "title_en": null,
-          "title_original": "商汤发布 SenseNova 6.9 Flash：让 AI 从生成画面走向构建三维世界",
+          "title_original": "谷歌发布新产品Gemini Agent对标Instinct与Muse，并升级Gemini Live",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32900",
+          "url": "https://www.aibase.com/news/32901",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-15T02:28:48.044227Z",
+          "published_at": "2026-12-15T03:26:43.652865Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
@@ -2162,15 +2162,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7601,
-      "importance": 0.7601,
-      "importance_score": 0.7601,
+      "score": 0.7596,
+      "importance": 0.7596,
+      "importance_score": 0.7596,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9585,
+        "recency": 0.9557,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -2178,17 +2178,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-15T02:28:48.044227Z",
-      "latest_at": "2026-12-15T02:28:48.044227Z",
+      "earliest_at": "2026-12-15T03:26:43.652865Z",
+      "latest_at": "2026-12-15T03:26:43.652865Z",
       "primary_item": {
-        "id": "4524428860dd651068cc8ba4100aa12107463033",
-        "title": "商汤发布 SenseNova 6.9 Flash：让 AI 从生成画面走向构建三维世界",
-        "title_zh": "商汤发布 SenseNova 6.9 Flash：让 AI 从生成画面走向构建三维世界",
+        "id": "8cf6d6f906eda57e42cdd3527032bf284a44ff35",
+        "title": "谷歌发布新产品Gemini Agent对标Instinct与Muse，并升级Gemini Live",
+        "title_zh": "谷歌发布新产品Gemini Agent对标Instinct与Muse，并升级Gemini Live",
         "title_en": null,
-        "title_original": "商汤发布 SenseNova 6.9 Flash：让 AI 从生成画面走向构建三维世界",
+        "title_original": "谷歌发布新产品Gemini Agent对标Instinct与Muse，并升级Gemini Live",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32900",
+        "url": "https://www.aibase.com/news/32901",
         "source": "AIbase",
         "source_name": "AIbase",
         "en": {
@@ -2343,15 +2343,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5458,
-      "importance": 0.5458,
-      "importance_score": 0.5458,
+      "score": 0.5432,
+      "importance": 0.5432,
+      "importance_score": 0.5432,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8609,
+        "recency": 0.8466,
         "story_heat": 0.5
       },
       "category": "multi_source",
