@@ -459,6 +459,10 @@
     "at": "2026-11-29T10:20:53.604989Z",
     "text": ""
   },
+  "en1|summary|384a2545a87574c2a879c86b9dd88501877e4e9e": {
+    "at": "2026-12-15T05:25:02.007138Z",
+    "text": ""
+  },
   "en1|summary|38f1785984580cfbce5e53b5bc98e922af06f895": {
     "at": "2026-12-13T19:56:03.610828Z",
     "text": "Among this week's 10 selected trending papers, there are plenty more findings worth a look: why can the same model cost twice as much when you switch coding tools? Is collaboration among multiple AIs actually more efficient? Each entry includes experimental results, key conclusions, and the original paper—recommended for anyone putting AI to work."
@@ -771,6 +775,10 @@
     "at": "2026-11-28T21:44:24.970772Z",
     "text": "Einstein and Da Vinci had Super Intelligence. AI models were created by humans, and are therefore Artificial Intelligence. View the latest updates and join the conversation."
   },
+  "en1|summary|62555df00efc0a9643e70c100673d1444b622797": {
+    "at": "2026-12-15T05:25:02.007138Z",
+    "text": ""
+  },
   "en1|summary|62c6ed9dd858eb5d7ee90411f84c644285d2f458": {
     "at": "2026-11-30T16:55:29.685471Z",
     "text": "After doing a year's worth of work in one weekend, Shopify's founder declares: all hand-written code worldwide will have to be replaced within a year.\n\nAfter doing a year's worth of work in one weekend, Shopify's founder declares: all hand-written code worldwide will have to be replaced within a year.\n\nLength: 4,664 characters\nReading time: about 15 minutes\n\nA core code repository system that once required a dedicated engineering team to maintain for a full year was completely rewritten inside Shopify over a single weekend—the project was approved on Friday, and by Monday morning the new production code was running on servers.\n\nThat is the hands-on result Shopify founder and CEO Tobi Lütke delivered himself. In a long podcast conversation with David Senra, he followed it with a prediction: in the next 6 to 12 months, most human-written production code worldwide may have to be replaced.\n\nMany assume this is just another routine round of AI fearmongering from a tech executive. But Lütke is not a professional manager who only makes empty promises; he is a programmer who wrote Shopify's code from scratch and has never left the front lines in more than 20 years. His dense GitHub code activity over the past year shows that this is in fact Silicon Valley's most hardcore case of putting his beliefs into practice.\n\nI have been in this industry so long, and I have always prided myself on knowing as much as possible about everything in it.\n\nTobi Lütke is an early Ruby o"
@@ -863,6 +871,10 @@
     "at": "2026-12-09T07:41:07.937461Z",
     "text": ""
   },
+  "en1|summary|6b762ecf4d3435ccacd351a58cb88dfff8954256": {
+    "at": "2026-12-15T05:25:02.007138Z",
+    "text": ""
+  },
   "en1|summary|6f152153e9fe6317cecbe97ac45c7f353b060207": {
     "at": "2026-12-13T06:51:19.265159Z",
     "text": "Anyone who loves tinkering with coding agents has probably been tormented by the same problem. Their computer is loaded with a pile of tools: Claude Code, Codex, Antigravity CLI, OpenCode, DeepSeek Harness......... Each tool hides its config files in a different directory, JSON and TOML each do their own thing, and even the underlying API protocols don't interoperate—some only speak Anthropic Messages, others only OpenAI Responses. Even more annoying: the subscription plan or account you paid for is locked tightly to a single client. The moment you hit the 5-hour rate-limit window, work grinds to a halt halfway through, and you have to dig through config files yourself to change the Base URL and switch keys. A few days ago I came across an open-source gateway written in Go on GitHub called Magpie (repo yetone/magpie, website https://usemagpie.ai). The author is the same person who previously made avante.nvim"
@@ -870,6 +882,10 @@
   "en1|summary|6f5bef3308f805ecbbdf792a7f5d89c504f24a57": {
     "at": "2026-12-09T02:38:40.748138Z",
     "text": "To truly save money, there are a few technical details to watch\nTo truly save money, there are a few technical details to watch\nWord count: 2,507\nReading time: about 8 minutes\nThe Gemini 4 family now offers persistent implicit caching on encrypted SSDs, keeping prefix caches for up to 12 hours. Cache hits still qualify for the 95% input Token discount, significantly improving context reuse for Agents.\nCache hit rates are up more than 10%, and global cache misses have been halved; SSD caching carries no extra charge; cache optimization is now a P0 priority.\nIntended for LLM application architects, AI engineers, and Agent system developers.\nGoogle recently announced SSD-based persistent implicit caching for the Gemini 4 family of models. Cache prefixes that were previously evicted from memory can now be offloaded to encrypted SSDs and retained for up to 12 hours from creation, with no additional storage fees, and hits still receive the 95% discount on input Token pricing.\nThis means an Agent that pauses mid-task can still reuse previously processed context when it resumes, instead of recomputing everything from scratch.\nPatrick Loeber of the Gemini API team also shared several key developments:\nRecent optimizations have raised cache hit rates by more than 10% in many scenarios;\nSince November 29, the number of global cache misses has been"
+  },
+  "en1|summary|702e4b7de8fe4cfd944d524a913d5b9807e838f6": {
+    "at": "2026-12-15T05:25:02.007138Z",
+    "text": ""
   },
   "en1|summary|703b1b5c61c9762fd00c8cf36e086c471fc47b9c": {
     "at": "2026-12-06T23:24:22.893531Z",
@@ -1262,6 +1278,10 @@
   "en1|summary|a84a4d1dc3d8620aaef86acca2c06f72abc03de1": {
     "at": "2026-11-29T10:20:53.604989Z",
     "text": "Thanks to @xuanwo for the inspiration. X is crawling with AI Spam accounts that drop junk replies under everyone's tweets, and since their tokens never run out, we might as well round them all up into a hard-labor camp and put them to work.\n\nI've set up a hard-labor pool here along with a hard-labor skill. You can submit AI Spam accounts you spot to the pool (there's a review process, of course), then install the skill and you can easily auto-dispatch the best AI Spam accounts from any coding agent to review PRs and handle other read-only grunt work.\n\nhttps://t.co/n7XIhdM0HM"
+  },
+  "en1|summary|a85d7b50c8e51a22890b3cfbdc3d90f21e1f463a": {
+    "at": "2026-12-15T05:25:02.007138Z",
+    "text": ""
   },
   "en1|summary|a8eef474d52b1058315bc62c7f0eb9a6edf24853": {
     "at": "2026-11-27T01:01:18.146328Z",
@@ -1991,6 +2011,10 @@
     "at": "2026-11-27T05:03:06.675947Z",
     "text": "OpenAI races to fix GPT-6.2 billing bug—can a single \"reset card\" ease users' compute anxiety?"
   },
+  "en1|title|055946d143b10ffb725505c5b72bb1b4fb2e9198": {
+    "at": "2026-12-15T05:25:02.007138Z",
+    "text": ""
+  },
   "en1|title|057e74d543355b6cf3a0d33be695c7855000665c": {
     "at": "2026-12-10T15:25:38.334150Z",
     "text": "Anthropic Caught in Fresh Copyright Storm as Music Publishers Allege CEO Personally Approved Pirated Book Downloads"
@@ -2683,6 +2707,10 @@
     "at": "2026-12-08T11:54:01.288835Z",
     "text": "Up and Running in 30 Minutes Without Blowing Up in Production: A Hands-On Full-Stack AI Customer Service Build with Spring AI + DeepSeek"
   },
+  "en1|title|2281afe3cd91c68d0ebe3392cfa396a23ab090c1": {
+    "at": "2026-12-15T05:25:02.007138Z",
+    "text": ""
+  },
   "en1|title|22c7eec2ead0cdba9c8b47bec1e0d469cf5ec555": {
     "at": "2026-11-27T15:05:27.039160Z",
     "text": "Stop just using AI!"
@@ -3343,6 +3371,10 @@
     "at": "2026-12-14T07:34:31.014852Z",
     "text": ""
   },
+  "en1|title|483e0673579b7218009b9d8f1084c359b643a358": {
+    "at": "2026-12-15T05:25:02.007138Z",
+    "text": ""
+  },
   "en1|title|4857f5e7af89d7ac0d53f7abb52e0eaad1826728": {
     "at": "2026-11-24T11:01:57.556364Z",
     "text": "[Sponsored] Sidrune AI Relay: enterprise users top 100, registered users surpass 50K | Now recruiting resellers | Comment your ID for a $3 trial"
@@ -3503,6 +3535,10 @@
     "at": "2026-12-15T01:25:57.573035Z",
     "text": ""
   },
+  "en1|title|507cf339127fdf335cfd65d5d8cd5d4273cbc70b": {
+    "at": "2026-12-15T05:25:02.007138Z",
+    "text": ""
+  },
   "en1|title|50e70b508916acc9b472e303f3c14569fd43d868": {
     "at": "2026-12-04T10:40:04.942108Z",
     "text": "Google's Gemini Tasks agent is now free in 190 countries and territories worldwide"
@@ -3563,6 +3599,10 @@
     "at": "2026-12-04T02:01:55.439151Z",
     "text": "MiniMax releases M4 model: 2.74 trillion parameters, million-token context, adding another formidable player to China's LLM lineup"
   },
+  "en1|title|5504fe37b46c1482960fb4924a7d247a03036800": {
+    "at": "2026-12-15T05:25:02.007138Z",
+    "text": ""
+  },
   "en1|title|56088b430d1f5d857d79f794317510ec5b9c0c26": {
     "at": "2026-11-27T09:43:22.077978Z",
     "text": "How do you make an Agent remember, retrieve accurately, and edit correctly?"
@@ -3617,6 +3657,10 @@
   },
   "en1|title|57f6c98a213e475773c6bd39a7e66588818c0b47": {
     "at": "2026-12-15T03:26:43.652865Z",
+    "text": ""
+  },
+  "en1|title|58077018a4e0e4edb63ce5a9c378d30983ba139b": {
+    "at": "2026-12-15T05:25:02.007138Z",
     "text": ""
   },
   "en1|title|583922496b9dba571c5248df35508a4e8e21eb75": {
@@ -3783,6 +3827,10 @@
     "at": "2026-12-13T02:54:46.539488Z",
     "text": "Azure HorizonDB launches as a PostgreSQL database with built-in vector search and AI capabilities"
   },
+  "en1|title|60f2d8fde3d66e176b2f1cf85552b8efb863f4b6": {
+    "at": "2026-12-15T05:25:02.007138Z",
+    "text": ""
+  },
   "en1|title|6108487cbcb322d889d752bc887da4f932cc029e": {
     "at": "2026-11-28T10:24:13.550040Z",
     "text": "DeepSeek Harness gets a GTA 6 skin: when the Agent does any work, the wanted stars light up"
@@ -3798,6 +3846,10 @@
   "en1|title|614f62b1b6662ca53de868117ce28e2b4b130d3f": {
     "at": "2026-12-03T18:49:45.036664Z",
     "text": "Joint Statement on the Transition to Post-Quantum Cryptography"
+  },
+  "en1|title|615eb078d8a1726b24a74cacce67ddfaadf398d0": {
+    "at": "2026-12-15T05:25:02.007138Z",
+    "text": ""
   },
   "en1|title|6179198317fa1a5646e804672db82b80a49b9ba8": {
     "at": "2026-12-01T07:44:41.209575Z",
@@ -4426,6 +4478,10 @@
   "en1|title|7e743b068a232649256a2bb73dd8c8e9b416d877": {
     "at": "2026-12-01T07:44:41.209575Z",
     "text": "AI4S advances further: Sinochem business unit releases chemical new materials large model V1.0, debuting four types of research agents"
+  },
+  "en1|title|7e7b3989809153c02133cb384876bea52ef8b755": {
+    "at": "2026-12-15T05:25:02.007138Z",
+    "text": ""
   },
   "en1|title|7efe1f6daec33dcd85a0d1bf6b0780d24cc95986": {
     "at": "2026-12-04T02:01:55.439151Z",
@@ -5730,6 +5786,10 @@
   "en1|title|c010d145cda1e9e44ae59b3c47fecc7053a22d32": {
     "at": "2026-12-12T16:53:07.750094Z",
     "text": "How to make authentic pixel art games with AI"
+  },
+  "en1|title|c01f812bf56aba13eed0a5c5063e420a237616ee": {
+    "at": "2026-12-15T05:25:02.007138Z",
+    "text": ""
   },
   "en1|title|c07aaa8dcb7c2299d5e720af6eefdc369d114d30": {
     "at": "2026-12-11T08:32:39.011849Z",

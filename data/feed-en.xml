@@ -5,7 +5,7 @@
 <link>https://news.learnprompt.pro/en</link>
 <description>A curated 24-hour radar of AI news: official releases, new models and high-signal discussion.</description>
 <language>en</language>
-<lastBuildDate>Tue, 15 Dec 2026 03:26:43 +0000</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 05:25:02 +0000</lastBuildDate>
 <atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" type="application/rss+xml" href="https://news.learnprompt.pro/en/feed.xml"/>
 <item>
 <title>Meet Skydive</title>
@@ -48,6 +48,17 @@
 <pubDate>Mon, 14 Dec 2026 18:23:16 +0000</pubDate>
 </item>
 <item>
+<title>可灵上线 Kling 4.5 Preview：45 秒直出与 1.6 万词提示词赋能叙事</title>
+<link>https://www.aibase.com/news/32904</link>
+<guid isPermaLink="true">https://www.aibase.com/news/32904</guid>
+<description>Kling AI has announced early access to the video model Kling 4.5 Preview for members, and is opening API access to select enterprise customers and developers, w
+Kling AI has announced early access to the video model Kling 4.5 Preview for members, and is opening API access to select enterprise customers and developers, w
+Kling AI has announced early access to the video model Kling 4.5 Preview for members, and is opening API access to select enterprise customers and developers, w
+Explore AI Fronti (AIbase)</description>
+<category>Industry news</category>
+<pubDate>Tue, 15 Dec 2026 05:25:02 +0000</pubDate>
+</item>
+<item>
 <title>Is insurance the answer?</title>
 <link>https://openai.com/index/is-insurance-the-answer</link>
 <guid isPermaLink="true">https://openai.com/index/is-insurance-the-answer</guid>
@@ -56,26 +67,15 @@
 <pubDate>Mon, 14 Dec 2026 18:00:00 +0000</pubDate>
 </item>
 <item>
-<title>百灵 Ling-3.2-flash 位居 AA 开源模型第一梯队，「智效比」思路延续</title>
-<link>https://www.aibase.com/news/32902</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32902</guid>
-<description>On December 15, Zhou Jun, head of the Bailing large model, said that Ling-3.2-flash scored 33 in Artificial Analysis's open-source model evaluation, placing it
-On December 15, Zhou Jun, head of the Bailing large model, said that Ling-3.2-flash scored 33 in Artificial Analysis's open-source model evaluation, placing it
-On December 15, Zhou Jun, head of the Bailing large model, said that Ling-3.2-flash scored 33 in Artificial Analysis's open-source model evaluation, placing it
-Explore AI Frontiers (AIbase)</description>
-<category>Industry news</category>
-<pubDate>Tue, 15 Dec 2026 03:26:43 +0000</pubDate>
-</item>
-<item>
-<title>谷歌发布新产品Gemini Agent对标Instinct与Muse，并升级Gemini Live</title>
-<link>https://www.aibase.com/news/32901</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32901</guid>
-<description>On December 14, Google launched a new intelligent agent product, Gemini Agent, aiming to integrate historical message context and provide a unified conversation
-On December 14, Google launched a new intelligent agent product, Gemini Agent, aiming to integrate historical message context and provide a unified conversation
-On December 14, Google launched a new intelligent agent product, Gemini Agent, aiming to integrate historical message context and provide a unified conversation
+<title>英国 CMA 出台临时措施：要求 Meta 向第三方 AI 智能体开放 WhatsApp</title>
+<link>https://www.aibase.com/news/32903</link>
+<guid isPermaLink="true">https://www.aibase.com/news/32903</guid>
+<description>The UK Competition and Markets Authority (CMA) announced interim measures on the 14th local time, requiring Meta to open WhatsApp to third-party AI agents. Thes
+The UK Competition and Markets Authority (CMA) announced interim measures on the 14th local time, requiring Meta to open WhatsApp to third-party AI agents. Thes
+The UK Competition and Markets Authority (CMA) announced interim measures on the 14th local time, requiring Meta to open WhatsApp to third-party AI agents. Thes
 Explore AI Fronti (AIbase)</description>
 <category>Industry news</category>
-<pubDate>Tue, 15 Dec 2026 03:26:43 +0000</pubDate>
+<pubDate>Tue, 15 Dec 2026 05:25:02 +0000</pubDate>
 </item>
 <item>
 <title>Preserving human understanding in the age of superintelligence</title>
@@ -86,12 +86,36 @@ Explore AI Fronti (AIbase)</description>
 <pubDate>Mon, 14 Dec 2026 12:00:00 +0000</pubDate>
 </item>
 <item>
+<title>百灵 Ling-3.2-flash 位居 AA 开源模型第一梯队，「智效比」思路延续</title>
+<link>https://www.aibase.com/news/32902</link>
+<guid isPermaLink="true">https://www.aibase.com/news/32902</guid>
+<description>百灵 Ling-3.2-flash 位居 AA 开源模型第一梯队，「智效比」思路延续 (AIbase)</description>
+<category>Industry news</category>
+<pubDate>Tue, 15 Dec 2026 03:26:43 +0000</pubDate>
+</item>
+<item>
+<title>谷歌发布新产品Gemini Agent对标Instinct与Muse，并升级Gemini Live</title>
+<link>https://www.aibase.com/news/32901</link>
+<guid isPermaLink="true">https://www.aibase.com/news/32901</guid>
+<description>谷歌发布新产品Gemini Agent对标Instinct与Muse，并升级Gemini Live (AIbase)</description>
+<category>Industry news</category>
+<pubDate>Tue, 15 Dec 2026 03:26:43 +0000</pubDate>
+</item>
+<item>
 <title>DeepSeek 上线 V4.1-Flash-1214:并行工具调用压缩等待时间，网页端/APP/API 全量切换</title>
 <link>https://www.aibase.com/news/32897</link>
 <guid isPermaLink="true">https://www.aibase.com/news/32897</guid>
 <description>DeepSeek 上线 V4.1-Flash-1214:并行工具调用压缩等待时间，网页端/APP/API 全量切换 (AIbase)</description>
 <category>Industry news</category>
 <pubDate>Tue, 15 Dec 2026 02:28:48 +0000</pubDate>
+</item>
+<item>
+<title>Jason AI 2.0 — A GTM team of nine specialists inside your AI agent</title>
+<link>https://www.producthunt.com/products/reply-io</link>
+<guid isPermaLink="true">https://www.producthunt.com/products/reply-io</guid>
+<description>A GTM team of nine specialists inside your AI agent (Product Hunt)</description>
+<category>Multi-source buzz</category>
+<pubDate>Tue, 15 Dec 2026 05:27:39 +0000</pubDate>
 </item>
 <item>
 <title>Perplexity完成新一轮融资估值达350亿美元，英伟达参投</title>
@@ -110,37 +134,20 @@ Explore AI Fronti (AIbase)</description>
 <pubDate>Tue, 15 Dec 2026 02:28:48 +0000</pubDate>
 </item>
 <item>
-<title>商汤发布 SenseNova 6.9 Flash：让 AI 从生成画面走向构建三维世界</title>
-<link>https://www.aibase.com/news/32900</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32900</guid>
-<description>商汤发布 SenseNova 6.9 Flash：让 AI 从生成画面走向构建三维世界 (AIbase)</description>
-<category>Industry news</category>
-<pubDate>Tue, 15 Dec 2026 02:28:48 +0000</pubDate>
-</item>
-<item>
-<title>爱诗科技发布 PixVerse V7：支持 60 秒连续音视频与百毫秒级编排</title>
-<link>https://www.aibase.com/news/32899</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32899</guid>
-<description>爱诗科技发布 PixVerse V7：支持 60 秒连续音视频与百毫秒级编排 (AIbase)</description>
-<category>Industry news</category>
-<pubDate>Tue, 15 Dec 2026 02:28:48 +0000</pubDate>
-</item>
-<item>
-<title>Jason AI GTM Harness — A GTM team of nine specialists inside your AI agent</title>
-<link>https://www.producthunt.com/products/reply-io</link>
-<guid isPermaLink="true">https://www.producthunt.com/products/reply-io</guid>
-<description>A GTM team of nine specialists inside your AI agent (Product Hunt)</description>
-<category>Worth watching</category>
-<pubDate>Mon, 14 Dec 2026 21:24:11 +0000</pubDate>
+<title>等着看 AI 将注意力转向人文和社会科学领域的论文</title>
+<link>https://twitter.com/paulg/status/2132515722815316160</link>
+<guid isPermaLink="true">https://twitter.com/paulg/status/2132515722815316160</guid>
+<description>Uncovering bogus science papers is just the beginning. Wait till AI turns its attention to papers in the humanities and social sciences. The only thing that has protected them so far is that no one reads them. That is about to change.
+Uncovering bogus science papers is just the beginning. Wait till AI turns its attention to papers in the humanities and social sciences. The only thing that has protected them so far is that no one reads them. That is about to change.
+Uncovering bogus science paper (twitter.com)</description>
+<category>Multi-source buzz</category>
+<pubDate>Tue, 15 Dec 2026 03:50:48 +0000</pubDate>
 </item>
 <item>
 <title>GPT-6.3 Astra 在视频创作和 3D 建模方面表现强悍</title>
 <link>https://simonwillison.net/2026/Dec/13/astra-is-a-beast</link>
 <guid isPermaLink="true">https://simonwillison.net/2026/Dec/13/astra-is-a-beast</guid>
-<description>It’s only been generally available for about 48 hours, but it’s quickly becoming apparent that one of the most impressive capabilities of OpenAI’s new GPT-6.3 Astra is its talent for …
-13th December 2026
-It’s only been generally available for about 48 hours, but it’s quickly becoming apparent that one of the most impressive capabilities of OpenAI’s new GPT-6.3 Astra is its talent for 2D and 3D animation and modeling.
-I’ll share some of my own experiments and dig into how it achieved these result (simonwillison.net)</description>
+<description>GPT-6.3 Astra 在视频创作和 3D 建模方面表现强悍 (simonwillison.net)</description>
 <category>Multi-source buzz</category>
 <pubDate>Tue, 15 Dec 2026 02:30:49 +0000</pubDate>
 </item>
@@ -153,10 +160,10 @@ I’ll share some of my own experiments and dig into how it achieved these resul
 <pubDate>Mon, 14 Dec 2026 11:23:19 +0000</pubDate>
 </item>
 <item>
-<title>腾讯混元发布 Hy ASR 3.0：覆盖九大方言区，复杂场景识别再升级</title>
-<link>https://www.aibase.com/news/32896</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32896</guid>
-<description>腾讯混元发布 Hy ASR 3.0：覆盖九大方言区，复杂场景识别再升级 (AIbase)</description>
+<title>商汤发布 SenseNova 6.9 Flash：让 AI 从生成画面走向构建三维世界</title>
+<link>https://www.aibase.com/news/32900</link>
+<guid isPermaLink="true">https://www.aibase.com/news/32900</guid>
+<description>商汤发布 SenseNova 6.9 Flash：让 AI 从生成画面走向构建三维世界 (AIbase)</description>
 <category>Industry news</category>
 <pubDate>Tue, 15 Dec 2026 02:28:48 +0000</pubDate>
 </item>
@@ -167,14 +174,6 @@ I’ll share some of my own experiments and dig into how it achieved these resul
 <description>使用一小时后，DeepSeek v4.1 Flash 1214 (openrouter.ai)</description>
 <category>Multi-source buzz</category>
 <pubDate>Mon, 14 Dec 2026 19:02:48 +0000</pubDate>
-</item>
-<item>
-<title>Verification of the Alpöge–Anonymous–Claude Lean Proofs</title>
-<link>https://math.mit.edu/~drew/alpoge-anon-claude/index.html</link>
-<guid isPermaLink="true">https://math.mit.edu/~drew/alpoge-anon-claude/index.html</guid>
-<description>Verification of the Alpöge–Anonymous–Claude Lean Proofs (Hacker News)</description>
-<category>Worth watching</category>
-<pubDate>Tue, 15 Dec 2026 00:05:28 +0000</pubDate>
 </item>
 </channel>
 </rss>
