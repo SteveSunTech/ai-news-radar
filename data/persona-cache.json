@@ -7,66 +7,6 @@
       "title_hash": "380df4d7",
       "scored_at": "2026-11-26T09:52:12.818208Z"
     },
-    "story_c2e19fb7f5b4|pragmatic|0a5c5b24": {
-      "score": 74,
-      "review": "Isaac Lab 加 Newton 的完整避障流程示范，做机器人 Sim2Real 的可以照着搭一遍，省试错。",
-      "title_hash": "078a6f65",
-      "scored_at": "2026-11-24T21:22:01.330628Z"
-    },
-    "story_8c2aab0e28f2|pragmatic|0a5c5b24": {
-      "score": 22,
-      "review": "球队赞助软文，没有新模型、新接口，看完也没代码可写。",
-      "title_hash": "10ca257f",
-      "scored_at": "2026-11-24T21:22:02.165819Z"
-    },
-    "story_4cba4be76f8f|pragmatic|0a5c5b24": {
-      "score": 58,
-      "review": "通知行为变了，天天刷 GitHub 的会察觉，但不用改代码也不用配置，知道就行。",
-      "title_hash": "90f6a926",
-      "scored_at": "2026-11-24T21:22:03.472271Z"
-    },
-    "story_8c7ce3fbf64d|pragmatic|0a5c5b24": {
-      "score": 26,
-      "review": "天文应用案例，没有模型、API 或代码放出，看完对交付没帮助。",
-      "title_hash": "56df3e4d",
-      "scored_at": "2026-11-24T21:22:05.310505Z"
-    },
-    "story_b0f72f7fca51|pragmatic|0a5c5b24": {
-      "score": 22,
-      "review": "OpenAI 的客户案例软文，没有新模型或接口，看个热闹就行，别当技术参考。",
-      "title_hash": "8a133302",
-      "scored_at": "2026-11-24T21:22:07.224112Z"
-    },
-    "story_fe54bd764bcb|pragmatic|0a5c5b24": {
-      "score": 45,
-      "review": "厂商案例复盘，能借鉴点大规模铺智能体的分权和流水线思路，没新工具，不用急着读。",
-      "title_hash": "b297eb62",
-      "scored_at": "2026-11-24T21:22:08.892685Z"
-    },
-    "story_14cf209942e1|pragmatic|0a5c5b24": {
-      "score": 30,
-      "review": "收购案而已，产品没影；做推理优化的别指望短期省事。",
-      "title_hash": "8bdb4ccb",
-      "scored_at": "2026-11-24T21:22:09.765085Z"
-    },
-    "story_53458e856196|pragmatic|0a5c5b24": {
-      "score": 64,
-      "review": "想让 agent 读邮件又怕泄密的可以试试，但小团队产品，权限模型先审一遍再接入。",
-      "title_hash": "7feae872",
-      "scored_at": "2026-11-24T21:22:11.258316Z"
-    },
-    "story_d643fda3cb73|pragmatic|0a5c5b24": {
-      "score": 45,
-      "review": "面向 AI 生成 UI 的语言设想，概念有意思但只有规范页，没工具链，先收藏不投入。",
-      "title_hash": "dca7f58a",
-      "scored_at": "2026-11-24T21:22:13.196258Z"
-    },
-    "story_8983e0e8d4c6|pragmatic|0a5c5b24": {
-      "score": 58,
-      "review": "能在 PH 上直接试，但这类 Claude Code 一键发布多半是薄封装，先看它怎么处理回滚和密钥。",
-      "title_hash": "f24761e6",
-      "scored_at": "2026-11-24T21:22:15.584805Z"
-    },
     "story_94d1586a7d4f|pragmatic|0a5c5b24": {
       "score": 50,
       "review": "做蛋白设计的可以扒方法论文，没开放接口，多数人今天不用动手。",

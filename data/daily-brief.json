@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-15T17:23:56.609464Z",
+  "generated_at": "2026-12-15T21:24:55.820637Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
     {
-      "story_id": "story_23ddb39726d1",
-      "title": "Ash 通过 8 GB Jetson 驱动真正的机器人手臂，并通过模拟学习技能 / Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
-      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
-      "primary_url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+      "story_id": "story_e398d0f564be",
+      "title": "NVIDIA Kumo-Labs 表格语言预测模型为LLM带来表格情境学习 / NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+      "primary_url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
       "source": "Hugging Face Blog",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "704a9a5f533e56396393d083a295419d0db05004",
-          "title": "Ash 通过 8 GB Jetson 驱动真正的机器人手臂，并通过模拟学习技能 / Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
-          "title_zh": "Ash 通过 8 GB Jetson 驱动真正的机器人手臂，并通过模拟学习技能",
-          "title_en": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
-          "title_original": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
-          "summary": "A Blog post by Multiverse Computing on Hugging Face\nA Blog post by Multiverse Computing on Hugging Face\nIn our first post we said Ash is built for the edge. Here it is, driving a real arm from a Jetson Orin Nano Super (8 GB), on tasks it learned in simulation.\nWe fine-tuned Ash-Droid for the SO-101, a low-cost open-source robot arm. It picks up a pen and puts it in a mug. It hands a snack bar to a person. We did no teleoperation ourselves: the two tasks come from a custom MuJoCo simulation, a sc",
+          "id": "061f4d90723c64c257802ce200ddb2c3a013b1a2",
+          "title": "NVIDIA Kumo-Labs 表格语言预测模型为LLM带来表格情境学习 / NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+          "title_zh": "NVIDIA Kumo-Labs 表格语言预测模型为LLM带来表格情境学习",
+          "title_en": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+          "title_original": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+          "summary": "A Blog post by NVIDIA on Hugging Face\nA Blog post by NVIDIA on Hugging Face\nNVIDIA Kumo-Labs Tabular Language Prediction (TLP) is a multimodal large language model that uses NVIDIA Kumo Tabular, a tabular foundation model (TFM) encoder to make predictions on tabular data.\nIt accepts a table together with text describing its columns, contents, and prediction task. It combines these descriptions with knowledge learned during LLM pretraining to guide predictions. In our evaluations, providing relev",
           "recommend_reason_zh": null,
-          "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+          "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
           "source": "Hugging Face Blog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-15T15:47:52Z",
+          "published_at": "2026-12-15T18:00:53Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
@@ -39,18 +39,18 @@
       ],
       "items": [
         {
-          "id": "704a9a5f533e56396393d083a295419d0db05004",
-          "title": "Ash 通过 8 GB Jetson 驱动真正的机器人手臂，并通过模拟学习技能 / Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
-          "title_zh": "Ash 通过 8 GB Jetson 驱动真正的机器人手臂，并通过模拟学习技能",
-          "title_en": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
-          "title_original": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
-          "summary": "A Blog post by Multiverse Computing on Hugging Face\nA Blog post by Multiverse Computing on Hugging Face\nIn our first post we said Ash is built for the edge. Here it is, driving a real arm from a Jetson Orin Nano Super (8 GB), on tasks it learned in simulation.\nWe fine-tuned Ash-Droid for the SO-101, a low-cost open-source robot arm. It picks up a pen and puts it in a mug. It hands a snack bar to a person. We did no teleoperation ourselves: the two tasks come from a custom MuJoCo simulation, a sc",
+          "id": "061f4d90723c64c257802ce200ddb2c3a013b1a2",
+          "title": "NVIDIA Kumo-Labs 表格语言预测模型为LLM带来表格情境学习 / NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+          "title_zh": "NVIDIA Kumo-Labs 表格语言预测模型为LLM带来表格情境学习",
+          "title_en": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+          "title_original": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+          "summary": "A Blog post by NVIDIA on Hugging Face\nA Blog post by NVIDIA on Hugging Face\nNVIDIA Kumo-Labs Tabular Language Prediction (TLP) is a multimodal large language model that uses NVIDIA Kumo Tabular, a tabular foundation model (TFM) encoder to make predictions on tabular data.\nIt accepts a table together with text describing its columns, contents, and prediction task. It combines these descriptions with knowledge learned during LLM pretraining to guide predictions. In our evaluations, providing relev",
           "recommend_reason_zh": null,
-          "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+          "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
           "source": "Hugging Face Blog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-15T15:47:52Z",
+          "published_at": "2026-12-15T18:00:53Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
@@ -62,15 +62,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8619,
-      "importance": 0.8619,
-      "importance_score": 0.8619,
+      "score": 0.8614,
+      "importance": 0.8614,
+      "importance_score": 0.8614,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
-        "ai_relevance": 0.98,
-        "recency": 0.9771,
+        "ai_relevance": 1.0,
+        "recency": 0.9521,
         "story_heat": 0.0
       },
       "category": "official",
@@ -79,17 +79,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-15T15:47:52Z",
-      "latest_at": "2026-12-15T15:47:52Z",
+      "earliest_at": "2026-12-15T18:00:53Z",
+      "latest_at": "2026-12-15T18:00:53Z",
       "primary_item": {
-        "id": "704a9a5f533e56396393d083a295419d0db05004",
-        "title": "Ash 通过 8 GB Jetson 驱动真正的机器人手臂，并通过模拟学习技能 / Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
-        "title_zh": "Ash 通过 8 GB Jetson 驱动真正的机器人手臂，并通过模拟学习技能",
-        "title_en": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
-        "title_original": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
-        "summary": "A Blog post by Multiverse Computing on Hugging Face\nA Blog post by Multiverse Computing on Hugging Face\nIn our first post we said Ash is built for the edge. Here it is, driving a real arm from a Jetson Orin Nano Super (8 GB), on tasks it learned in simulation.\nWe fine-tuned Ash-Droid for the SO-101, a low-cost open-source robot arm. It picks up a pen and puts it in a mug. It hands a snack bar to a person. We did no teleoperation ourselves: the two tasks come from a custom MuJoCo simulation, a sc",
+        "id": "061f4d90723c64c257802ce200ddb2c3a013b1a2",
+        "title": "NVIDIA Kumo-Labs 表格语言预测模型为LLM带来表格情境学习 / NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+        "title_zh": "NVIDIA Kumo-Labs 表格语言预测模型为LLM带来表格情境学习",
+        "title_en": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+        "title_original": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+        "summary": "A Blog post by NVIDIA on Hugging Face\nA Blog post by NVIDIA on Hugging Face\nNVIDIA Kumo-Labs Tabular Language Prediction (TLP) is a multimodal large language model that uses NVIDIA Kumo Tabular, a tabular foundation model (TFM) encoder to make predictions on tabular data.\nIt accepts a table together with text describing its columns, contents, and prediction task. It combines these descriptions with knowledge learned during LLM pretraining to guide predictions. In our evaluations, providing relev",
         "recommend_reason_zh": null,
-        "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+        "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
         "source": "Hugging Face Blog",
         "source_name": "Official AI Updates",
         "en": {
@@ -100,26 +100,26 @@
       }
     },
     {
-      "story_id": "story_bce849a1bf4e",
-      "title": "GitHub Copilot 现在支持在云会话中使用计算机 / GitHub Copilot now supports computer use in cloud sessions",
-      "url": "https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option",
-      "primary_url": "https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option",
+      "story_id": "story_880fa6d66edb",
+      "title": "数据驻留在印度和巴西的 GitHub Enterprise Cloud 已正式推出 / GitHub Enterprise Cloud with data residency in India and Brazil is generally available",
+      "url": "https://blog.github.com/changelog/2026-12-15-github-enterprise-cloud-with-data-residency-in-brazil-is-generally-available",
+      "primary_url": "https://blog.github.com/changelog/2026-12-15-github-enterprise-cloud-with-data-residency-in-brazil-is-generally-available",
       "source": "GitHub Changelog",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "b59570fc0c0fe878317eb8fedbbb706b03b546f5",
-          "title": "GitHub Copilot 现在支持在云会话中使用计算机 / GitHub Copilot now supports computer use in cloud sessions",
-          "title_zh": "GitHub Copilot 现在支持在云会话中使用计算机",
-          "title_en": "GitHub Copilot now supports computer use in cloud sessions",
-          "title_original": "GitHub Copilot now supports computer use in cloud sessions",
-          "summary": "You can now ask GitHub Copilot to run, test, and debug applications in the cloud without setting them up on your machine.\nYou can now ask GitHub Copilot to run, test, and debug applications in the cloud without setting them up on your machine.\nDecember 15, 2026 • 1 minute read\nYou can now ask GitHub Copilot to run, test, and debug applications in the cloud without setting them up on your machine.\nWith computer use, Copilot can interact directly with desktop applications and use the preinstalled ",
+          "id": "96b3f3308ddc0072942f72ab56ca14d8b14fe280",
+          "title": "数据驻留在印度和巴西的 GitHub Enterprise Cloud 已正式推出 / GitHub Enterprise Cloud with data residency in India and Brazil is generally available",
+          "title_zh": "数据驻留在印度和巴西的 GitHub Enterprise Cloud 已正式推出",
+          "title_en": "GitHub Enterprise Cloud with data residency in India and Brazil is generally available",
+          "title_original": "GitHub Enterprise Cloud with data residency in India and Brazil is generally available",
+          "summary": "GitHub Enterprise Cloud with data residency in Brazil and India is now generally available, allowing GitHub Enterprise Cloud customers greater flexibility in choosing where their code and repository…\nGitHub Enterprise Cloud with data residency in Brazil and India is now generally available, allowing GitHub Enterprise Cloud customers greater flexibility in choosing where their code and repository…\nDecember 15, 2026 • 1 minute read\nGitHub Enterprise Cloud with data residency in Brazil and India is",
           "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option",
+          "url": "https://blog.github.com/changelog/2026-12-15-github-enterprise-cloud-with-data-residency-in-brazil-is-generally-available",
           "source": "GitHub Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-15T15:42:40Z",
+          "published_at": "2026-12-15T21:10:27Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
@@ -135,18 +135,18 @@
       ],
       "items": [
         {
-          "id": "b59570fc0c0fe878317eb8fedbbb706b03b546f5",
-          "title": "GitHub Copilot 现在支持在云会话中使用计算机 / GitHub Copilot now supports computer use in cloud sessions",
-          "title_zh": "GitHub Copilot 现在支持在云会话中使用计算机",
-          "title_en": "GitHub Copilot now supports computer use in cloud sessions",
-          "title_original": "GitHub Copilot now supports computer use in cloud sessions",
-          "summary": "You can now ask GitHub Copilot to run, test, and debug applications in the cloud without setting them up on your machine.\nYou can now ask GitHub Copilot to run, test, and debug applications in the cloud without setting them up on your machine.\nDecember 15, 2026 • 1 minute read\nYou can now ask GitHub Copilot to run, test, and debug applications in the cloud without setting them up on your machine.\nWith computer use, Copilot can interact directly with desktop applications and use the preinstalled ",
+          "id": "96b3f3308ddc0072942f72ab56ca14d8b14fe280",
+          "title": "数据驻留在印度和巴西的 GitHub Enterprise Cloud 已正式推出 / GitHub Enterprise Cloud with data residency in India and Brazil is generally available",
+          "title_zh": "数据驻留在印度和巴西的 GitHub Enterprise Cloud 已正式推出",
+          "title_en": "GitHub Enterprise Cloud with data residency in India and Brazil is generally available",
+          "title_original": "GitHub Enterprise Cloud with data residency in India and Brazil is generally available",
+          "summary": "GitHub Enterprise Cloud with data residency in Brazil and India is now generally available, allowing GitHub Enterprise Cloud customers greater flexibility in choosing where their code and repository…\nGitHub Enterprise Cloud with data residency in Brazil and India is now generally available, allowing GitHub Enterprise Cloud customers greater flexibility in choosing where their code and repository…\nDecember 15, 2026 • 1 minute read\nGitHub Enterprise Cloud with data residency in Brazil and India is",
           "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option",
+          "url": "https://blog.github.com/changelog/2026-12-15-github-enterprise-cloud-with-data-residency-in-brazil-is-generally-available",
           "source": "GitHub Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-15T15:42:40Z",
+          "published_at": "2026-12-15T21:10:27Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
@@ -158,15 +158,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8537,
-      "importance": 0.8537,
-      "importance_score": 0.8537,
+      "score": 0.8494,
+      "importance": 0.8494,
+      "importance_score": 0.8494,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
-        "ai_relevance": 0.94,
-        "recency": 0.9759,
+        "ai_relevance": 0.9,
+        "recency": 0.9965,
         "story_heat": 0.0
       },
       "category": "official",
@@ -175,17 +175,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-15T15:42:40Z",
-      "latest_at": "2026-12-15T15:42:40Z",
+      "earliest_at": "2026-12-15T21:10:27Z",
+      "latest_at": "2026-12-15T21:10:27Z",
       "primary_item": {
-        "id": "b59570fc0c0fe878317eb8fedbbb706b03b546f5",
-        "title": "GitHub Copilot 现在支持在云会话中使用计算机 / GitHub Copilot now supports computer use in cloud sessions",
-        "title_zh": "GitHub Copilot 现在支持在云会话中使用计算机",
-        "title_en": "GitHub Copilot now supports computer use in cloud sessions",
-        "title_original": "GitHub Copilot now supports computer use in cloud sessions",
-        "summary": "You can now ask GitHub Copilot to run, test, and debug applications in the cloud without setting them up on your machine.\nYou can now ask GitHub Copilot to run, test, and debug applications in the cloud without setting them up on your machine.\nDecember 15, 2026 • 1 minute read\nYou can now ask GitHub Copilot to run, test, and debug applications in the cloud without setting them up on your machine.\nWith computer use, Copilot can interact directly with desktop applications and use the preinstalled ",
+        "id": "96b3f3308ddc0072942f72ab56ca14d8b14fe280",
+        "title": "数据驻留在印度和巴西的 GitHub Enterprise Cloud 已正式推出 / GitHub Enterprise Cloud with data residency in India and Brazil is generally available",
+        "title_zh": "数据驻留在印度和巴西的 GitHub Enterprise Cloud 已正式推出",
+        "title_en": "GitHub Enterprise Cloud with data residency in India and Brazil is generally available",
+        "title_original": "GitHub Enterprise Cloud with data residency in India and Brazil is generally available",
+        "summary": "GitHub Enterprise Cloud with data residency in Brazil and India is now generally available, allowing GitHub Enterprise Cloud customers greater flexibility in choosing where their code and repository…\nGitHub Enterprise Cloud with data residency in Brazil and India is now generally available, allowing GitHub Enterprise Cloud customers greater flexibility in choosing where their code and repository…\nDecember 15, 2026 • 1 minute read\nGitHub Enterprise Cloud with data residency in Brazil and India is",
         "recommend_reason_zh": null,
-        "url": "https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option",
+        "url": "https://blog.github.com/changelog/2026-12-15-github-enterprise-cloud-with-data-residency-in-brazil-is-generally-available",
         "source": "GitHub Changelog",
         "source_name": "Official AI Updates",
         "en": {
@@ -196,68 +196,26 @@
       }
     },
     {
-      "story_id": "story_9e4504a3e5c8",
-      "title": "认识一下 Skydive / Meet Skydive",
-      "url": "https://openai.com/index/meet-skydive",
-      "primary_url": "https://openai.com/index/meet-skydive",
+      "story_id": "story_d19a1a1d8a1f",
+      "title": "The judgement bubble",
+      "url": "https://openai.com/index/the-judgement-bubble",
+      "primary_url": "https://openai.com/index/the-judgement-bubble",
       "source": "OpenAI News",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "58f1f36c82be3596d07b49bcff499a3c487f558e",
-          "title": "认识一下 Skydive / Meet Skydive",
-          "title_zh": "认识一下 Skydive",
-          "title_en": "Meet Skydive",
-          "title_original": "Meet Skydive",
-          "summary": null,
+          "id": "3a432d5a4b8b5a3153ce022b6ec855f52ca2f6ee",
+          "title": "The judgement bubble",
+          "title_zh": null,
+          "title_en": "The judgement bubble",
+          "title_original": "The judgement bubble",
+          "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.\nHemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.\nHemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.\nDecember 15, 2026\nWhat superintelligence cannot do for us.\nBy Hemanth Asirvatham",
           "recommend_reason_zh": null,
-          "url": "https://openai.com/index/meet-skydive",
+          "url": "https://openai.com/index/the-judgement-bubble",
           "source": "OpenAI News",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-14T18:00:00Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "493450454d85229dd92ef69684225755a5e5abdb",
-          "title": "认识一下 Skydive",
-          "title_zh": "认识一下 Skydive",
-          "title_en": null,
-          "title_original": "认识一下 Skydive",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://openai.com/index/meet-skydive",
-          "source": "openai.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-14T19:34:36.064000Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "f333aa7d39fb2194ce8249774a66707e9d3d5085",
-          "title": "认识一下 Skydive / Skydive",
-          "title_zh": "认识一下 Skydive",
-          "title_en": "Skydive",
-          "title_original": "Skydive",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://openai.com/index/meet-skydive",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-14T19:02:44Z",
+          "published_at": "2026-12-15T18:00:00Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
@@ -267,68 +225,24 @@
           }
         }
       ],
-      "source_count": 3,
+      "source_count": 1,
       "source_names": [
-        "Hacker News · 24h最热",
-        "OpenAI News",
-        "openai.com"
+        "OpenAI News"
       ],
       "items": [
         {
-          "id": "58f1f36c82be3596d07b49bcff499a3c487f558e",
-          "title": "认识一下 Skydive / Meet Skydive",
-          "title_zh": "认识一下 Skydive",
-          "title_en": "Meet Skydive",
-          "title_original": "Meet Skydive",
-          "summary": null,
+          "id": "3a432d5a4b8b5a3153ce022b6ec855f52ca2f6ee",
+          "title": "The judgement bubble",
+          "title_zh": null,
+          "title_en": "The judgement bubble",
+          "title_original": "The judgement bubble",
+          "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.\nHemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.\nHemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.\nDecember 15, 2026\nWhat superintelligence cannot do for us.\nBy Hemanth Asirvatham",
           "recommend_reason_zh": null,
-          "url": "https://openai.com/index/meet-skydive",
+          "url": "https://openai.com/index/the-judgement-bubble",
           "source": "OpenAI News",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-14T18:00:00Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "493450454d85229dd92ef69684225755a5e5abdb",
-          "title": "认识一下 Skydive",
-          "title_zh": "认识一下 Skydive",
-          "title_en": null,
-          "title_original": "认识一下 Skydive",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://openai.com/index/meet-skydive",
-          "source": "openai.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-14T19:34:36.064000Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "f333aa7d39fb2194ce8249774a66707e9d3d5085",
-          "title": "认识一下 Skydive / Skydive",
-          "title_zh": "认识一下 Skydive",
-          "title_en": "Skydive",
-          "title_original": "Skydive",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://openai.com/index/meet-skydive",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-14T19:02:44Z",
+          "published_at": "2026-12-15T18:00:00Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
@@ -338,37 +252,36 @@
           }
         }
       ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.8504,
-      "importance": 0.8504,
-      "importance_score": 0.8504,
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8433,
+      "importance": 0.8433,
+      "importance_score": 0.8433,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.7133,
-        "story_heat": 0.5
+        "recency": 0.9519,
+        "story_heat": 0.0
       },
       "category": "official",
       "reasons": [
         "official_source",
-        "multi_source",
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-14T18:00:00Z",
-      "latest_at": "2026-12-14T19:34:36.064000Z",
+      "earliest_at": "2026-12-15T18:00:00Z",
+      "latest_at": "2026-12-15T18:00:00Z",
       "primary_item": {
-        "id": "58f1f36c82be3596d07b49bcff499a3c487f558e",
-        "title": "认识一下 Skydive / Meet Skydive",
-        "title_zh": "认识一下 Skydive",
-        "title_en": "Meet Skydive",
-        "title_original": "Meet Skydive",
-        "summary": null,
+        "id": "3a432d5a4b8b5a3153ce022b6ec855f52ca2f6ee",
+        "title": "The judgement bubble",
+        "title_zh": null,
+        "title_en": "The judgement bubble",
+        "title_original": "The judgement bubble",
+        "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.\nHemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.\nHemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.\nDecember 15, 2026\nWhat superintelligence cannot do for us.\nBy Hemanth Asirvatham",
         "recommend_reason_zh": null,
-        "url": "https://openai.com/index/meet-skydive",
+        "url": "https://openai.com/index/the-judgement-bubble",
         "source": "OpenAI News",
         "source_name": "Official AI Updates",
         "en": {
@@ -379,8 +292,104 @@
       }
     },
     {
+      "story_id": "story_f90ca882875d",
+      "title": "Gemini 4 如何帮助科学家加速他们的研究 / How Gemini 4 is helping scientists accelerate their research",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science",
+      "primary_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science",
+      "source": "Google AI Blog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "1977920912d2b729f50086c6a3115a5926464016",
+          "title": "Gemini 4 如何帮助科学家加速他们的研究 / How Gemini 4 is helping scientists accelerate their research",
+          "title_zh": "Gemini 4 如何帮助科学家加速他们的研究",
+          "title_en": "How Gemini 4 is helping scientists accelerate their research",
+          "title_original": "How Gemini 4 is helping scientists accelerate their research",
+          "summary": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.\nGemini 4 in Google Antigravity speeds up scientific research across quantum physics, protein design, and simulation. Read the full report.\nSee how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.\nDec 15, 2026\nFrom a formally verified quantum proof and faster open-source simulators to co",
+          "recommend_reason_zh": null,
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science",
+          "source": "Google AI Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-15T17:30:00Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Google AI Blog"
+      ],
+      "items": [
+        {
+          "id": "1977920912d2b729f50086c6a3115a5926464016",
+          "title": "Gemini 4 如何帮助科学家加速他们的研究 / How Gemini 4 is helping scientists accelerate their research",
+          "title_zh": "Gemini 4 如何帮助科学家加速他们的研究",
+          "title_en": "How Gemini 4 is helping scientists accelerate their research",
+          "title_original": "How Gemini 4 is helping scientists accelerate their research",
+          "summary": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.\nGemini 4 in Google Antigravity speeds up scientific research across quantum physics, protein design, and simulation. Read the full report.\nSee how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.\nDec 15, 2026\nFrom a formally verified quantum proof and faster open-source simulators to co",
+          "recommend_reason_zh": null,
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science",
+          "source": "Google AI Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-15T17:30:00Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8421,
+      "importance": 0.8421,
+      "importance_score": 0.8421,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.91,
+        "recency": 0.945,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-15T17:30:00Z",
+      "latest_at": "2026-12-15T17:30:00Z",
+      "primary_item": {
+        "id": "1977920912d2b729f50086c6a3115a5926464016",
+        "title": "Gemini 4 如何帮助科学家加速他们的研究 / How Gemini 4 is helping scientists accelerate their research",
+        "title_zh": "Gemini 4 如何帮助科学家加速他们的研究",
+        "title_en": "How Gemini 4 is helping scientists accelerate their research",
+        "title_original": "How Gemini 4 is helping scientists accelerate their research",
+        "summary": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.\nGemini 4 in Google Antigravity speeds up scientific research across quantum physics, protein design, and simulation. Read the full report.\nSee how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.\nDec 15, 2026\nFrom a formally verified quantum proof and faster open-source simulators to co",
+        "recommend_reason_zh": null,
+        "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science",
+        "source": "Google AI Blog",
+        "source_name": "Official AI Updates",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": null
+        }
+      }
+    },
+    {
       "story_id": "story_1f68ca1d461c",
-      "title": "GitHub Copilot Fusion 如何节省编码代理任务的能源 / How GitHub Copilot Fusion can save energy on coding agent tasks",
+      "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
       "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks",
       "primary_url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks",
       "source": "GitHub AI & ML",
@@ -388,11 +397,11 @@
       "sources": [
         {
           "id": "50a6e7ae88cc14473daf8181983d3b879b1af7d1",
-          "title": "GitHub Copilot Fusion 如何节省编码代理任务的能源 / How GitHub Copilot Fusion can save energy on coding agent tasks",
-          "title_zh": "GitHub Copilot Fusion 如何节省编码代理任务的能源",
+          "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
+          "title_zh": null,
           "title_en": "How GitHub Copilot Fusion can save energy on coding agent tasks",
           "title_original": "How GitHub Copilot Fusion can save energy on coding agent tasks",
-          "summary": "In a new analysis with Microsoft's AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1.\nIn a new analysis with Microsoft's AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1.\nLearn about artificial intelligence and machine learning across the GitHub ecosystem and the wider industry.\nLearn how to build with generative AI.\nChange how you work with GitHub Copilot.\nE",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks",
           "source": "GitHub AI & ML",
@@ -415,11 +424,11 @@
       "items": [
         {
           "id": "50a6e7ae88cc14473daf8181983d3b879b1af7d1",
-          "title": "GitHub Copilot Fusion 如何节省编码代理任务的能源 / How GitHub Copilot Fusion can save energy on coding agent tasks",
-          "title_zh": "GitHub Copilot Fusion 如何节省编码代理任务的能源",
+          "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
+          "title_zh": null,
           "title_en": "How GitHub Copilot Fusion can save energy on coding agent tasks",
           "title_original": "How GitHub Copilot Fusion can save energy on coding agent tasks",
-          "summary": "In a new analysis with Microsoft's AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1.\nIn a new analysis with Microsoft's AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1.\nLearn about artificial intelligence and machine learning across the GitHub ecosystem and the wider industry.\nLearn how to build with generative AI.\nChange how you work with GitHub Copilot.\nE",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks",
           "source": "GitHub AI & ML",
@@ -437,15 +446,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8484,
-      "importance": 0.8484,
-      "importance_score": 0.8484,
+      "score": 0.8385,
+      "importance": 0.8385,
+      "importance_score": 0.8385,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.98,
+        "recency": 0.9248,
         "story_heat": 0.0
       },
       "category": "official",
@@ -458,11 +467,11 @@
       "latest_at": "2026-12-15T16:00:00Z",
       "primary_item": {
         "id": "50a6e7ae88cc14473daf8181983d3b879b1af7d1",
-        "title": "GitHub Copilot Fusion 如何节省编码代理任务的能源 / How GitHub Copilot Fusion can save energy on coding agent tasks",
-        "title_zh": "GitHub Copilot Fusion 如何节省编码代理任务的能源",
+        "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
+        "title_zh": null,
         "title_en": "How GitHub Copilot Fusion can save energy on coding agent tasks",
         "title_original": "How GitHub Copilot Fusion can save energy on coding agent tasks",
-        "summary": "In a new analysis with Microsoft's AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1.\nIn a new analysis with Microsoft's AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1.\nLearn about artificial intelligence and machine learning across the GitHub ecosystem and the wider industry.\nLearn how to build with generative AI.\nChange how you work with GitHub Copilot.\nE",
+        "summary": null,
         "recommend_reason_zh": null,
         "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks",
         "source": "GitHub AI & ML",
@@ -475,26 +484,26 @@
       }
     },
     {
-      "story_id": "story_8e73dd6db816",
-      "title": "根据新数据，科学家如何真正使用人工智能 / How scientists really use AI, according to new data",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026",
-      "primary_url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026",
-      "source": "Google AI Blog",
+      "story_id": "story_d42dc3d90b48",
+      "title": "Lyria 4：将音乐生成发展为联合制作 / Lyria 4: Evolving music generation into co-production",
+      "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production",
+      "primary_url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production",
+      "source": "Google DeepMind",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "dc401b67c72334a9076626d6dd5d7b4d9597612f",
-          "title": "根据新数据，科学家如何真正使用人工智能 / How scientists really use AI, according to new data",
-          "title_zh": "根据新数据，科学家如何真正使用人工智能",
-          "title_en": "How scientists really use AI, according to new data",
-          "title_original": "How scientists really use AI, according to new data",
-          "summary": "New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new questions.\nNew Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new questions.\nNew Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new questions.\nDec 15, 2026\nGoogle, Google DeepMind, and MIT FutureTech analyzed over 1 million scientific AI interactions, 185,000 Google Anti",
+          "id": "094966a65d3efb90beb3c75c83f1cbd3638ec412",
+          "title": "Lyria 4：将音乐生成发展为联合制作 / Lyria 4: Evolving music generation into co-production",
+          "title_zh": "Lyria 4：将音乐生成发展为联合制作",
+          "title_en": "Lyria 4: Evolving music generation into co-production",
+          "title_original": "Lyria 4: Evolving music generation into co-production",
+          "summary": "Lyria 4, our best music model yet, brings deep musical understanding, studio-grade sound, and targeted editing to music AI.\nGoogle introduces Lyria 4, a new music AI model offering stem editing and studio-grade audio for co-production. See what's new.\nLyria 4, our best music model yet, brings deep musical understanding, studio-grade sound, and targeted editing to music AI.\nDec 15, 2026\nDeep musical understanding, exceptional editing, and studio-grade sound — built to collaborate with musicians f",
           "recommend_reason_zh": null,
-          "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026",
-          "source": "Google AI Blog",
+          "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production",
+          "source": "Google DeepMind",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-15T15:00:00Z",
+          "published_at": "2026-12-15T18:01:30Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
@@ -506,310 +515,22 @@
       ],
       "source_count": 1,
       "source_names": [
-        "Google AI Blog"
+        "Google DeepMind"
       ],
       "items": [
         {
-          "id": "dc401b67c72334a9076626d6dd5d7b4d9597612f",
-          "title": "根据新数据，科学家如何真正使用人工智能 / How scientists really use AI, according to new data",
-          "title_zh": "根据新数据，科学家如何真正使用人工智能",
-          "title_en": "How scientists really use AI, according to new data",
-          "title_original": "How scientists really use AI, according to new data",
-          "summary": "New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new questions.\nNew Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new questions.\nNew Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new questions.\nDec 15, 2026\nGoogle, Google DeepMind, and MIT FutureTech analyzed over 1 million scientific AI interactions, 185,000 Google Anti",
+          "id": "094966a65d3efb90beb3c75c83f1cbd3638ec412",
+          "title": "Lyria 4：将音乐生成发展为联合制作 / Lyria 4: Evolving music generation into co-production",
+          "title_zh": "Lyria 4：将音乐生成发展为联合制作",
+          "title_en": "Lyria 4: Evolving music generation into co-production",
+          "title_original": "Lyria 4: Evolving music generation into co-production",
+          "summary": "Lyria 4, our best music model yet, brings deep musical understanding, studio-grade sound, and targeted editing to music AI.\nGoogle introduces Lyria 4, a new music AI model offering stem editing and studio-grade audio for co-production. See what's new.\nLyria 4, our best music model yet, brings deep musical understanding, studio-grade sound, and targeted editing to music AI.\nDec 15, 2026\nDeep musical understanding, exceptional editing, and studio-grade sound — built to collaborate with musicians f",
           "recommend_reason_zh": null,
-          "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026",
-          "source": "Google AI Blog",
+          "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production",
+          "source": "Google DeepMind",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-15T15:00:00Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8379,
-      "importance": 0.8379,
-      "importance_score": 0.8379,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.87,
-        "recency": 0.9659,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-15T15:00:00Z",
-      "latest_at": "2026-12-15T15:00:00Z",
-      "primary_item": {
-        "id": "dc401b67c72334a9076626d6dd5d7b4d9597612f",
-        "title": "根据新数据，科学家如何真正使用人工智能 / How scientists really use AI, according to new data",
-        "title_zh": "根据新数据，科学家如何真正使用人工智能",
-        "title_en": "How scientists really use AI, according to new data",
-        "title_original": "How scientists really use AI, according to new data",
-        "summary": "New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new questions.\nNew Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new questions.\nNew Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new questions.\nDec 15, 2026\nGoogle, Google DeepMind, and MIT FutureTech analyzed over 1 million scientific AI interactions, 185,000 Google Anti",
-        "recommend_reason_zh": null,
-        "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026",
-        "source": "Google AI Blog",
-        "source_name": "Official AI Updates",
-        "en": {
-          "title": null,
-          "summary": null,
-          "reason": null
-        }
-      }
-    },
-    {
-      "story_id": "story_79604fa089a7",
-      "title": "构建稳健且适应领域的表格基础模型 / Building Robust and Domain-Adapted Tabular Foundation Models",
-      "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
-      "primary_url": "https://huggingface.co/blog/ibm-research/rad-tfm",
-      "source": "Hugging Face Blog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "1380522b382009764d09a10ae08e5bed0223f929",
-          "title": "构建稳健且适应领域的表格基础模型 / Building Robust and Domain-Adapted Tabular Foundation Models",
-          "title_zh": "构建稳健且适应领域的表格基础模型",
-          "title_en": "Building Robust and Domain-Adapted Tabular Foundation Models",
-          "title_original": "Building Robust and Domain-Adapted Tabular Foundation Models",
-          "summary": "A Blog post by IBM Research on Hugging Face\nA Blog post by IBM Research on Hugging Face\nIdentifying and addressing systematic model weaknesses through adaptive synthetic data generation\nTabular foundation models are transforming predictive machine learning, offering the potential to replace hundreds of individually trained models with a single, general-purpose foundation model. Across domains such as healthcare, finance, and engineering, TFMs offer the promise of both stronger predictive perform",
-          "recommend_reason_zh": null,
-          "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
-          "source": "Hugging Face Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-15T15:13:08Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Hugging Face Blog"
-      ],
-      "items": [
-        {
-          "id": "1380522b382009764d09a10ae08e5bed0223f929",
-          "title": "构建稳健且适应领域的表格基础模型 / Building Robust and Domain-Adapted Tabular Foundation Models",
-          "title_zh": "构建稳健且适应领域的表格基础模型",
-          "title_en": "Building Robust and Domain-Adapted Tabular Foundation Models",
-          "title_original": "Building Robust and Domain-Adapted Tabular Foundation Models",
-          "summary": "A Blog post by IBM Research on Hugging Face\nA Blog post by IBM Research on Hugging Face\nIdentifying and addressing systematic model weaknesses through adaptive synthetic data generation\nTabular foundation models are transforming predictive machine learning, offering the potential to replace hundreds of individually trained models with a single, general-purpose foundation model. Across domains such as healthcare, finance, and engineering, TFMs offer the promise of both stronger predictive perform",
-          "recommend_reason_zh": null,
-          "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
-          "source": "Hugging Face Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-15T15:13:08Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8544,
-      "importance": 0.8544,
-      "importance_score": 0.8544,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.95,
-        "recency": 0.969,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-15T15:13:08Z",
-      "latest_at": "2026-12-15T15:13:08Z",
-      "primary_item": {
-        "id": "1380522b382009764d09a10ae08e5bed0223f929",
-        "title": "构建稳健且适应领域的表格基础模型 / Building Robust and Domain-Adapted Tabular Foundation Models",
-        "title_zh": "构建稳健且适应领域的表格基础模型",
-        "title_en": "Building Robust and Domain-Adapted Tabular Foundation Models",
-        "title_original": "Building Robust and Domain-Adapted Tabular Foundation Models",
-        "summary": "A Blog post by IBM Research on Hugging Face\nA Blog post by IBM Research on Hugging Face\nIdentifying and addressing systematic model weaknesses through adaptive synthetic data generation\nTabular foundation models are transforming predictive machine learning, offering the potential to replace hundreds of individually trained models with a single, general-purpose foundation model. Across domains such as healthcare, finance, and engineering, TFMs offer the promise of both stronger predictive perform",
-        "recommend_reason_zh": null,
-        "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
-        "source": "Hugging Face Blog",
-        "source_name": "Official AI Updates",
-        "en": {
-          "title": null,
-          "summary": null,
-          "reason": null
-        }
-      }
-    },
-    {
-      "story_id": "story_3d4cd21549ed",
-      "title": "在云中使用 Copilot 进行构建和测试的新方法 / New ways to build and test with Copilot in the cloud",
-      "url": "https://blog.github.com/changelog/2026-12-15-new-ways-to-build-and-test-with-copilot-in-the-cloud",
-      "primary_url": "https://blog.github.com/changelog/2026-12-15-new-ways-to-build-and-test-with-copilot-in-the-cloud",
-      "source": "GitHub Changelog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "4875c3b70cbe69c61fda3364275e3e59ec40bbb6",
-          "title": "在云中使用 Copilot 进行构建和测试的新方法 / New ways to build and test with Copilot in the cloud",
-          "title_zh": "在云中使用 Copilot 进行构建和测试的新方法",
-          "title_en": "New ways to build and test with Copilot in the cloud",
-          "title_original": "New ways to build and test with Copilot in the cloud",
-          "summary": "You can now work more directly with GitHub Copilot agent sessions running in cloud sandboxes. With filesystem access, a terminal, port forwarding, and Tailscale connectivity, you can inspect Copilot'…\nYou can now work more directly with GitHub Copilot agent sessions running in cloud sandboxes. With filesystem access, a terminal, port forwarding, and Tailscale connectivity, you can inspect Copilot'…\nDecember 15, 2026 • 3 minutes read\nYou can now work more directly with GitHub Copilot agent sessio",
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-15-new-ways-to-build-and-test-with-copilot-in-the-cloud",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-15T15:42:40Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "GitHub Changelog"
-      ],
-      "items": [
-        {
-          "id": "4875c3b70cbe69c61fda3364275e3e59ec40bbb6",
-          "title": "在云中使用 Copilot 进行构建和测试的新方法 / New ways to build and test with Copilot in the cloud",
-          "title_zh": "在云中使用 Copilot 进行构建和测试的新方法",
-          "title_en": "New ways to build and test with Copilot in the cloud",
-          "title_original": "New ways to build and test with Copilot in the cloud",
-          "summary": "You can now work more directly with GitHub Copilot agent sessions running in cloud sandboxes. With filesystem access, a terminal, port forwarding, and Tailscale connectivity, you can inspect Copilot'…\nYou can now work more directly with GitHub Copilot agent sessions running in cloud sandboxes. With filesystem access, a terminal, port forwarding, and Tailscale connectivity, you can inspect Copilot'…\nDecember 15, 2026 • 3 minutes read\nYou can now work more directly with GitHub Copilot agent sessio",
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-15-new-ways-to-build-and-test-with-copilot-in-the-cloud",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-15T15:42:40Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8537,
-      "importance": 0.8537,
-      "importance_score": 0.8537,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.94,
-        "recency": 0.9759,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-15T15:42:40Z",
-      "latest_at": "2026-12-15T15:42:40Z",
-      "primary_item": {
-        "id": "4875c3b70cbe69c61fda3364275e3e59ec40bbb6",
-        "title": "在云中使用 Copilot 进行构建和测试的新方法 / New ways to build and test with Copilot in the cloud",
-        "title_zh": "在云中使用 Copilot 进行构建和测试的新方法",
-        "title_en": "New ways to build and test with Copilot in the cloud",
-        "title_original": "New ways to build and test with Copilot in the cloud",
-        "summary": "You can now work more directly with GitHub Copilot agent sessions running in cloud sandboxes. With filesystem access, a terminal, port forwarding, and Tailscale connectivity, you can inspect Copilot'…\nYou can now work more directly with GitHub Copilot agent sessions running in cloud sandboxes. With filesystem access, a terminal, port forwarding, and Tailscale connectivity, you can inspect Copilot'…\nDecember 15, 2026 • 3 minutes read\nYou can now work more directly with GitHub Copilot agent sessio",
-        "recommend_reason_zh": null,
-        "url": "https://blog.github.com/changelog/2026-12-15-new-ways-to-build-and-test-with-copilot-in-the-cloud",
-        "source": "GitHub Changelog",
-        "source_name": "Official AI Updates",
-        "en": {
-          "title": null,
-          "summary": null,
-          "reason": null
-        }
-      }
-    },
-    {
-      "story_id": "story_f1946b2fa27e",
-      "title": "我们从 6000 万次 AI 交互中学到的 3 件事 / 3 things we learned from 60 million AI interactions",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026",
-      "primary_url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026",
-      "source": "Google AI Blog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "59d139694d33c4072ed4c01f58bbd38d49874320",
-          "title": "我们从 6000 万次 AI 交互中学到的 3 件事 / 3 things we learned from 60 million AI interactions",
-          "title_zh": "我们从 6000 万次 AI 交互中学到的 3 件事",
-          "title_en": "3 things we learned from 60 million AI interactions",
-          "title_original": "3 things we learned from 60 million AI interactions",
-          "summary": "AI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work. Here’s what else our latest ATLAS data shows.\nGoogle's new ATLAS report analyzes 60 million interactions to reveal how AI shapes jobs and daily life worldwide. Read the full report.\nAI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work. Here’s what else our latest ATLAS data shows.\nDec 15, 2026\nOur latest AI & Economy ATLAS report analyzes 60 million de-identified inte",
-          "recommend_reason_zh": null,
-          "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026",
-          "source": "Google AI Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-15T14:00:00Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Google AI Blog"
-      ],
-      "items": [
-        {
-          "id": "59d139694d33c4072ed4c01f58bbd38d49874320",
-          "title": "我们从 6000 万次 AI 交互中学到的 3 件事 / 3 things we learned from 60 million AI interactions",
-          "title_zh": "我们从 6000 万次 AI 交互中学到的 3 件事",
-          "title_en": "3 things we learned from 60 million AI interactions",
-          "title_original": "3 things we learned from 60 million AI interactions",
-          "summary": "AI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work. Here’s what else our latest ATLAS data shows.\nGoogle's new ATLAS report analyzes 60 million interactions to reveal how AI shapes jobs and daily life worldwide. Read the full report.\nAI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work. Here’s what else our latest ATLAS data shows.\nDec 15, 2026\nOur latest AI & Economy ATLAS report analyzes 60 million de-identified inte",
-          "recommend_reason_zh": null,
-          "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026",
-          "source": "Google AI Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-15T14:00:00Z",
+          "published_at": "2026-12-15T18:01:30Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
@@ -829,7 +550,7 @@
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.9521,
+        "recency": 0.9522,
         "story_heat": 0.0
       },
       "category": "official",
@@ -838,18 +559,18 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-15T14:00:00Z",
-      "latest_at": "2026-12-15T14:00:00Z",
+      "earliest_at": "2026-12-15T18:01:30Z",
+      "latest_at": "2026-12-15T18:01:30Z",
       "primary_item": {
-        "id": "59d139694d33c4072ed4c01f58bbd38d49874320",
-        "title": "我们从 6000 万次 AI 交互中学到的 3 件事 / 3 things we learned from 60 million AI interactions",
-        "title_zh": "我们从 6000 万次 AI 交互中学到的 3 件事",
-        "title_en": "3 things we learned from 60 million AI interactions",
-        "title_original": "3 things we learned from 60 million AI interactions",
-        "summary": "AI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work. Here’s what else our latest ATLAS data shows.\nGoogle's new ATLAS report analyzes 60 million interactions to reveal how AI shapes jobs and daily life worldwide. Read the full report.\nAI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work. Here’s what else our latest ATLAS data shows.\nDec 15, 2026\nOur latest AI & Economy ATLAS report analyzes 60 million de-identified inte",
+        "id": "094966a65d3efb90beb3c75c83f1cbd3638ec412",
+        "title": "Lyria 4：将音乐生成发展为联合制作 / Lyria 4: Evolving music generation into co-production",
+        "title_zh": "Lyria 4：将音乐生成发展为联合制作",
+        "title_en": "Lyria 4: Evolving music generation into co-production",
+        "title_original": "Lyria 4: Evolving music generation into co-production",
+        "summary": "Lyria 4, our best music model yet, brings deep musical understanding, studio-grade sound, and targeted editing to music AI.\nGoogle introduces Lyria 4, a new music AI model offering stem editing and studio-grade audio for co-production. See what's new.\nLyria 4, our best music model yet, brings deep musical understanding, studio-grade sound, and targeted editing to music AI.\nDec 15, 2026\nDeep musical understanding, exceptional editing, and studio-grade sound — built to collaborate with musicians f",
         "recommend_reason_zh": null,
-        "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026",
-        "source": "Google AI Blog",
+        "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production",
+        "source": "Google DeepMind",
         "source_name": "Official AI Updates",
         "en": {
           "title": null,
@@ -859,218 +580,26 @@
       }
     },
     {
-      "story_id": "story_8261582bc7a2",
-      "title": "AI use is accelerating. So is the gap between companies.",
-      "url": "https://openai.com/index/enterprise-ai-in-2027",
-      "primary_url": "https://openai.com/index/enterprise-ai-in-2027",
-      "source": "OpenAI News",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "0d261e66951cf6176bf2a9c7b22d5b89d2946ec4",
-          "title": "AI use is accelerating. So is the gap between companies.",
-          "title_zh": null,
-          "title_en": "AI use is accelerating. So is the gap between companies.",
-          "title_original": "AI use is accelerating. So is the gap between companies.",
-          "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.\nEnterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.\nEnterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises",
-          "recommend_reason_zh": null,
-          "url": "https://openai.com/index/enterprise-ai-in-2027",
-          "source": "OpenAI News",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-15T06:00:00Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "OpenAI News"
-      ],
-      "items": [
-        {
-          "id": "0d261e66951cf6176bf2a9c7b22d5b89d2946ec4",
-          "title": "AI use is accelerating. So is the gap between companies.",
-          "title_zh": null,
-          "title_en": "AI use is accelerating. So is the gap between companies.",
-          "title_original": "AI use is accelerating. So is the gap between companies.",
-          "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.\nEnterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.\nEnterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises",
-          "recommend_reason_zh": null,
-          "url": "https://openai.com/index/enterprise-ai-in-2027",
-          "source": "OpenAI News",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-15T06:00:00Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8247,
-      "importance": 0.8247,
-      "importance_score": 0.8247,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.91,
-        "recency": 0.8482,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-15T06:00:00Z",
-      "latest_at": "2026-12-15T06:00:00Z",
-      "primary_item": {
-        "id": "0d261e66951cf6176bf2a9c7b22d5b89d2946ec4",
-        "title": "AI use is accelerating. So is the gap between companies.",
-        "title_zh": null,
-        "title_en": "AI use is accelerating. So is the gap between companies.",
-        "title_original": "AI use is accelerating. So is the gap between companies.",
-        "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.\nEnterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.\nEnterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises",
-        "recommend_reason_zh": null,
-        "url": "https://openai.com/index/enterprise-ai-in-2027",
-        "source": "OpenAI News",
-        "source_name": "Official AI Updates",
-        "en": {
-          "title": null,
-          "summary": null,
-          "reason": null
-        }
-      }
-    },
-    {
-      "story_id": "story_d9c767e42a07",
-      "title": "Copilot 代码审查：Max、Adaptive、安全扫描全面可用，新增 30% 折扣 / Copilot code review: Max, Adaptive, security scans generally available, new 30% off discount",
-      "url": "https://blog.github.com/changelog/2026-12-15-copilot-code-review-max-adaptive-security-scans-and-holiday-discount",
-      "primary_url": "https://blog.github.com/changelog/2026-12-15-copilot-code-review-max-adaptive-security-scans-and-holiday-discount",
-      "source": "GitHub Changelog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "0bf5bf37a52dcc523df719f4b710893d2f5b2ea9",
-          "title": "Copilot 代码审查：Max、Adaptive、安全扫描全面可用，新增 30% 折扣 / Copilot code review: Max, Adaptive, security scans generally available, new 30% off discount",
-          "title_zh": "Copilot 代码审查：Max、Adaptive、安全扫描全面可用，新增 30% 折扣",
-          "title_en": "Copilot code review: Max, Adaptive, security scans generally available, new 30% off discount",
-          "title_original": "Copilot code review: Max, Adaptive, security scans generally available, new 30% off discount",
-          "summary": "In this changelog, five features in Copilot Code Review including Adaptive review effort, Max review effort, and Secret Protection AI Scan, are now generally available. A new 30% off discount for aut…\nIn this changelog, five features in Copilot Code Review including Adaptive review effort, Max review effort, and Secret Protection AI Scan, are now generally available. A new 30% off discount for aut…\nDecember 15, 2026 • 4 minutes read\nIn this changelog, five features in Copilot Code Review includi",
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-15-copilot-code-review-max-adaptive-security-scans-and-holiday-discount",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-15T15:42:40Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "GitHub Changelog"
-      ],
-      "items": [
-        {
-          "id": "0bf5bf37a52dcc523df719f4b710893d2f5b2ea9",
-          "title": "Copilot 代码审查：Max、Adaptive、安全扫描全面可用，新增 30% 折扣 / Copilot code review: Max, Adaptive, security scans generally available, new 30% off discount",
-          "title_zh": "Copilot 代码审查：Max、Adaptive、安全扫描全面可用，新增 30% 折扣",
-          "title_en": "Copilot code review: Max, Adaptive, security scans generally available, new 30% off discount",
-          "title_original": "Copilot code review: Max, Adaptive, security scans generally available, new 30% off discount",
-          "summary": "In this changelog, five features in Copilot Code Review including Adaptive review effort, Max review effort, and Secret Protection AI Scan, are now generally available. A new 30% off discount for aut…\nIn this changelog, five features in Copilot Code Review including Adaptive review effort, Max review effort, and Secret Protection AI Scan, are now generally available. A new 30% off discount for aut…\nDecember 15, 2026 • 4 minutes read\nIn this changelog, five features in Copilot Code Review includi",
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-15-copilot-code-review-max-adaptive-security-scans-and-holiday-discount",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-15T15:42:40Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8477,
-      "importance": 0.8477,
-      "importance_score": 0.8477,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.91,
-        "recency": 0.9759,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-15T15:42:40Z",
-      "latest_at": "2026-12-15T15:42:40Z",
-      "primary_item": {
-        "id": "0bf5bf37a52dcc523df719f4b710893d2f5b2ea9",
-        "title": "Copilot 代码审查：Max、Adaptive、安全扫描全面可用，新增 30% 折扣 / Copilot code review: Max, Adaptive, security scans generally available, new 30% off discount",
-        "title_zh": "Copilot 代码审查：Max、Adaptive、安全扫描全面可用，新增 30% 折扣",
-        "title_en": "Copilot code review: Max, Adaptive, security scans generally available, new 30% off discount",
-        "title_original": "Copilot code review: Max, Adaptive, security scans generally available, new 30% off discount",
-        "summary": "In this changelog, five features in Copilot Code Review including Adaptive review effort, Max review effort, and Secret Protection AI Scan, are now generally available. A new 30% off discount for aut…\nIn this changelog, five features in Copilot Code Review including Adaptive review effort, Max review effort, and Secret Protection AI Scan, are now generally available. A new 30% off discount for aut…\nDecember 15, 2026 • 4 minutes read\nIn this changelog, five features in Copilot Code Review includi",
-        "recommend_reason_zh": null,
-        "url": "https://blog.github.com/changelog/2026-12-15-copilot-code-review-max-adaptive-security-scans-and-holiday-discount",
-        "source": "GitHub Changelog",
-        "source_name": "Official AI Updates",
-        "en": {
-          "title": null,
-          "summary": null,
-          "reason": null
-        }
-      }
-    },
-    {
-      "story_id": "story_474825058a06",
-      "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
-      "url": "https://huggingface.co/blog/phonon-small",
-      "primary_url": "https://huggingface.co/blog/phonon-small",
+      "story_id": "story_23ddb39726d1",
+      "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+      "primary_url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
       "source": "Hugging Face Blog",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "563dc735ec746c7708e4a02b9fe9374fdd838a2b",
-          "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+          "id": "704a9a5f533e56396393d083a295419d0db05004",
+          "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
           "title_zh": null,
-          "title_en": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
-          "title_original": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
-          "summary": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.\nWe’re on a journey to advance and democratize artificial intelligence through open source and open science.\nOn October 20, we released Gradium Phonon, open-source text-to-speech that runs with no server and no network. Many of you told us 31M parameters is still too much for microcontrollers, wearables, toys, cars, browsers and older phones. Today we open-source three much smaller English ",
+          "title_en": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+          "title_original": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+          "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://huggingface.co/blog/phonon-small",
+          "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
           "source": "Hugging Face Blog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-15T00:00:00Z",
+          "published_at": "2026-12-15T15:47:52Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
@@ -1086,18 +615,18 @@
       ],
       "items": [
         {
-          "id": "563dc735ec746c7708e4a02b9fe9374fdd838a2b",
-          "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+          "id": "704a9a5f533e56396393d083a295419d0db05004",
+          "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
           "title_zh": null,
-          "title_en": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
-          "title_original": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
-          "summary": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.\nWe’re on a journey to advance and democratize artificial intelligence through open source and open science.\nOn October 20, we released Gradium Phonon, open-source text-to-speech that runs with no server and no network. Many of you told us 31M parameters is still too much for microcontrollers, wearables, toys, cars, browsers and older phones. Today we open-source three much smaller English ",
+          "title_en": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+          "title_original": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+          "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://huggingface.co/blog/phonon-small",
+          "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
           "source": "Hugging Face Blog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-15T00:00:00Z",
+          "published_at": "2026-12-15T15:47:52Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
@@ -1109,15 +638,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.82,
-      "importance": 0.82,
-      "importance_score": 0.82,
+      "score": 0.852,
+      "importance": 0.852,
+      "importance_score": 0.852,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
-        "ai_relevance": 0.95,
-        "recency": 0.7778,
+        "ai_relevance": 0.98,
+        "recency": 0.9221,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1126,17 +655,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-15T00:00:00Z",
-      "latest_at": "2026-12-15T00:00:00Z",
+      "earliest_at": "2026-12-15T15:47:52Z",
+      "latest_at": "2026-12-15T15:47:52Z",
       "primary_item": {
-        "id": "563dc735ec746c7708e4a02b9fe9374fdd838a2b",
-        "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+        "id": "704a9a5f533e56396393d083a295419d0db05004",
+        "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
         "title_zh": null,
-        "title_en": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
-        "title_original": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
-        "summary": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.\nWe’re on a journey to advance and democratize artificial intelligence through open source and open science.\nOn October 20, we released Gradium Phonon, open-source text-to-speech that runs with no server and no network. Many of you told us 31M parameters is still too much for microcontrollers, wearables, toys, cars, browsers and older phones. Today we open-source three much smaller English ",
+        "title_en": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+        "title_original": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+        "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://huggingface.co/blog/phonon-small",
+        "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
         "source": "Hugging Face Blog",
         "source_name": "Official AI Updates",
         "en": {
@@ -1147,22 +676,22 @@
       }
     },
     {
-      "story_id": "story_64ad80fc3e99",
-      "title": "Copilot 自动化：更轻松的共享和新工具 / Copilot Automations: easier sharing and new tools",
-      "url": "https://blog.github.com/changelog/2026-12-15-copilot-automations-easier-sharing-and-new-tools",
-      "primary_url": "https://blog.github.com/changelog/2026-12-15-copilot-automations-easier-sharing-and-new-tools",
+      "story_id": "story_bce849a1bf4e",
+      "title": "GitHub Copilot now supports computer use in cloud sessions",
+      "url": "https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option",
+      "primary_url": "https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option",
       "source": "GitHub Changelog",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "b1af5125674daec52618314a0fd92cfe6232b897",
-          "title": "Copilot 自动化：更轻松的共享和新工具 / Copilot Automations: easier sharing and new tools",
-          "title_zh": "Copilot 自动化：更轻松的共享和新工具",
-          "title_en": "Copilot Automations: easier sharing and new tools",
-          "title_original": "Copilot Automations: easier sharing and new tools",
-          "summary": "You can now copy automations between repositories and share them with others using a link. Automations can also work with issue and pull request artifacts and switch between branches.\nYou can now copy automations between repositories and share them with others using a link. Automations can also work with issue and pull request artifacts and switch between branches.\nDecember 15, 2026 • 2 minutes read\nYou can now copy automations between repositories and share them with others using a link. Automa",
+          "id": "b59570fc0c0fe878317eb8fedbbb706b03b546f5",
+          "title": "GitHub Copilot now supports computer use in cloud sessions",
+          "title_zh": null,
+          "title_en": "GitHub Copilot now supports computer use in cloud sessions",
+          "title_original": "GitHub Copilot now supports computer use in cloud sessions",
+          "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-15-copilot-automations-easier-sharing-and-new-tools",
+          "url": "https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option",
           "source": "GitHub Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
@@ -1182,14 +711,14 @@
       ],
       "items": [
         {
-          "id": "b1af5125674daec52618314a0fd92cfe6232b897",
-          "title": "Copilot 自动化：更轻松的共享和新工具 / Copilot Automations: easier sharing and new tools",
-          "title_zh": "Copilot 自动化：更轻松的共享和新工具",
-          "title_en": "Copilot Automations: easier sharing and new tools",
-          "title_original": "Copilot Automations: easier sharing and new tools",
-          "summary": "You can now copy automations between repositories and share them with others using a link. Automations can also work with issue and pull request artifacts and switch between branches.\nYou can now copy automations between repositories and share them with others using a link. Automations can also work with issue and pull request artifacts and switch between branches.\nDecember 15, 2026 • 2 minutes read\nYou can now copy automations between repositories and share them with others using a link. Automa",
+          "id": "b59570fc0c0fe878317eb8fedbbb706b03b546f5",
+          "title": "GitHub Copilot now supports computer use in cloud sessions",
+          "title_zh": null,
+          "title_en": "GitHub Copilot now supports computer use in cloud sessions",
+          "title_original": "GitHub Copilot now supports computer use in cloud sessions",
+          "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-15-copilot-automations-easier-sharing-and-new-tools",
+          "url": "https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option",
           "source": "GitHub Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
@@ -1205,15 +734,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8477,
-      "importance": 0.8477,
-      "importance_score": 0.8477,
+      "score": 0.8438,
+      "importance": 0.8438,
+      "importance_score": 0.8438,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
-        "ai_relevance": 0.91,
-        "recency": 0.9759,
+        "ai_relevance": 0.94,
+        "recency": 0.9209,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1225,14 +754,686 @@
       "earliest_at": "2026-12-15T15:42:40Z",
       "latest_at": "2026-12-15T15:42:40Z",
       "primary_item": {
-        "id": "b1af5125674daec52618314a0fd92cfe6232b897",
-        "title": "Copilot 自动化：更轻松的共享和新工具 / Copilot Automations: easier sharing and new tools",
-        "title_zh": "Copilot 自动化：更轻松的共享和新工具",
-        "title_en": "Copilot Automations: easier sharing and new tools",
-        "title_original": "Copilot Automations: easier sharing and new tools",
-        "summary": "You can now copy automations between repositories and share them with others using a link. Automations can also work with issue and pull request artifacts and switch between branches.\nYou can now copy automations between repositories and share them with others using a link. Automations can also work with issue and pull request artifacts and switch between branches.\nDecember 15, 2026 • 2 minutes read\nYou can now copy automations between repositories and share them with others using a link. Automa",
+        "id": "b59570fc0c0fe878317eb8fedbbb706b03b546f5",
+        "title": "GitHub Copilot now supports computer use in cloud sessions",
+        "title_zh": null,
+        "title_en": "GitHub Copilot now supports computer use in cloud sessions",
+        "title_original": "GitHub Copilot now supports computer use in cloud sessions",
+        "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://blog.github.com/changelog/2026-12-15-copilot-automations-easier-sharing-and-new-tools",
+        "url": "https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option",
+        "source": "GitHub Changelog",
+        "source_name": "Official AI Updates",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": null
+        }
+      }
+    },
+    {
+      "story_id": "story_abb7e8b221c8",
+      "title": "动态奇怪的机器编程 / Dynamic Weird Machine Programming",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "primary_url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "source": "OpenAI News",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "d2e6930b05334fe2b8c279e002747df53113cb55",
+          "title": "动态奇怪的机器编程 / Dynamic Weird Machine Programming",
+          "title_zh": "动态奇怪的机器编程",
+          "title_en": "Dynamic Weird Machine Programming",
+          "title_original": "Dynamic Weird Machine Programming",
+          "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.\nOpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.\nOpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than prev",
+          "recommend_reason_zh": null,
+          "url": "https://openai.com/index/dynamic-weird-machine-programming",
+          "source": "OpenAI News",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-15T18:00:00Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "OpenAI News"
+      ],
+      "items": [
+        {
+          "id": "d2e6930b05334fe2b8c279e002747df53113cb55",
+          "title": "动态奇怪的机器编程 / Dynamic Weird Machine Programming",
+          "title_zh": "动态奇怪的机器编程",
+          "title_en": "Dynamic Weird Machine Programming",
+          "title_original": "Dynamic Weird Machine Programming",
+          "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.\nOpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.\nOpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than prev",
+          "recommend_reason_zh": null,
+          "url": "https://openai.com/index/dynamic-weird-machine-programming",
+          "source": "OpenAI News",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-15T18:00:00Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8433,
+      "importance": 0.8433,
+      "importance_score": 0.8433,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.91,
+        "recency": 0.9519,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-15T18:00:00Z",
+      "latest_at": "2026-12-15T18:00:00Z",
+      "primary_item": {
+        "id": "d2e6930b05334fe2b8c279e002747df53113cb55",
+        "title": "动态奇怪的机器编程 / Dynamic Weird Machine Programming",
+        "title_zh": "动态奇怪的机器编程",
+        "title_en": "Dynamic Weird Machine Programming",
+        "title_original": "Dynamic Weird Machine Programming",
+        "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.\nOpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.\nOpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than prev",
+        "recommend_reason_zh": null,
+        "url": "https://openai.com/index/dynamic-weird-machine-programming",
+        "source": "OpenAI News",
+        "source_name": "Official AI Updates",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": null
+        }
+      }
+    },
+    {
+      "story_id": "story_1fa561aa4161",
+      "title": "Google Flow 中更有用的广告素材代理 / A more helpful creative agent in Google Flow",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview",
+      "primary_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview",
+      "source": "Google AI Blog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "1e62094594bb1ad18cd8098aaddac58add32fb76",
+          "title": "Google Flow 中更有用的广告素材代理 / A more helpful creative agent in Google Flow",
+          "title_zh": "Google Flow 中更有用的广告素材代理",
+          "title_en": "A more helpful creative agent in Google Flow",
+          "title_original": "A more helpful creative agent in Google Flow",
+          "summary": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.\nCreate 60-second multi-shot videos with the new Google Flow agent preview. Plan shots, generate visuals, and mix music. Get the details.\nGoogle Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.\nDec 15, 2026\nYour agent in Google Flow can now tackle longer, multi-step production work, helping you b",
+          "recommend_reason_zh": null,
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview",
+          "source": "Google AI Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-15T18:00:00Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Google AI Blog"
+      ],
+      "items": [
+        {
+          "id": "1e62094594bb1ad18cd8098aaddac58add32fb76",
+          "title": "Google Flow 中更有用的广告素材代理 / A more helpful creative agent in Google Flow",
+          "title_zh": "Google Flow 中更有用的广告素材代理",
+          "title_en": "A more helpful creative agent in Google Flow",
+          "title_original": "A more helpful creative agent in Google Flow",
+          "summary": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.\nCreate 60-second multi-shot videos with the new Google Flow agent preview. Plan shots, generate visuals, and mix music. Get the details.\nGoogle Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.\nDec 15, 2026\nYour agent in Google Flow can now tackle longer, multi-step production work, helping you b",
+          "recommend_reason_zh": null,
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview",
+          "source": "Google AI Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-15T18:00:00Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8353,
+      "importance": 0.8353,
+      "importance_score": 0.8353,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.87,
+        "recency": 0.9519,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-15T18:00:00Z",
+      "latest_at": "2026-12-15T18:00:00Z",
+      "primary_item": {
+        "id": "1e62094594bb1ad18cd8098aaddac58add32fb76",
+        "title": "Google Flow 中更有用的广告素材代理 / A more helpful creative agent in Google Flow",
+        "title_zh": "Google Flow 中更有用的广告素材代理",
+        "title_en": "A more helpful creative agent in Google Flow",
+        "title_original": "A more helpful creative agent in Google Flow",
+        "summary": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.\nCreate 60-second multi-shot videos with the new Google Flow agent preview. Plan shots, generate visuals, and mix music. Get the details.\nGoogle Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.\nDec 15, 2026\nYour agent in Google Flow can now tackle longer, multi-step production work, helping you b",
+        "recommend_reason_zh": null,
+        "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview",
+        "source": "Google AI Blog",
+        "source_name": "Official AI Updates",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": null
+        }
+      }
+    },
+    {
+      "story_id": "story_79604fa089a7",
+      "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+      "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+      "primary_url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+      "source": "Hugging Face Blog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "1380522b382009764d09a10ae08e5bed0223f929",
+          "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+          "title_zh": null,
+          "title_en": "Building Robust and Domain-Adapted Tabular Foundation Models",
+          "title_original": "Building Robust and Domain-Adapted Tabular Foundation Models",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+          "source": "Hugging Face Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-15T15:13:08Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Hugging Face Blog"
+      ],
+      "items": [
+        {
+          "id": "1380522b382009764d09a10ae08e5bed0223f929",
+          "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+          "title_zh": null,
+          "title_en": "Building Robust and Domain-Adapted Tabular Foundation Models",
+          "title_original": "Building Robust and Domain-Adapted Tabular Foundation Models",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+          "source": "Hugging Face Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-15T15:13:08Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8446,
+      "importance": 0.8446,
+      "importance_score": 0.8446,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.95,
+        "recency": 0.9144,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-15T15:13:08Z",
+      "latest_at": "2026-12-15T15:13:08Z",
+      "primary_item": {
+        "id": "1380522b382009764d09a10ae08e5bed0223f929",
+        "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+        "title_zh": null,
+        "title_en": "Building Robust and Domain-Adapted Tabular Foundation Models",
+        "title_original": "Building Robust and Domain-Adapted Tabular Foundation Models",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+        "source": "Hugging Face Blog",
+        "source_name": "Official AI Updates",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": null
+        }
+      }
+    },
+    {
+      "story_id": "story_3d4cd21549ed",
+      "title": "New ways to build and test with Copilot in the cloud",
+      "url": "https://blog.github.com/changelog/2026-12-15-new-ways-to-build-and-test-with-copilot-in-the-cloud",
+      "primary_url": "https://blog.github.com/changelog/2026-12-15-new-ways-to-build-and-test-with-copilot-in-the-cloud",
+      "source": "GitHub Changelog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "4875c3b70cbe69c61fda3364275e3e59ec40bbb6",
+          "title": "New ways to build and test with Copilot in the cloud",
+          "title_zh": null,
+          "title_en": "New ways to build and test with Copilot in the cloud",
+          "title_original": "New ways to build and test with Copilot in the cloud",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.github.com/changelog/2026-12-15-new-ways-to-build-and-test-with-copilot-in-the-cloud",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-15T15:42:40Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "GitHub Changelog"
+      ],
+      "items": [
+        {
+          "id": "4875c3b70cbe69c61fda3364275e3e59ec40bbb6",
+          "title": "New ways to build and test with Copilot in the cloud",
+          "title_zh": null,
+          "title_en": "New ways to build and test with Copilot in the cloud",
+          "title_original": "New ways to build and test with Copilot in the cloud",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.github.com/changelog/2026-12-15-new-ways-to-build-and-test-with-copilot-in-the-cloud",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-15T15:42:40Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8438,
+      "importance": 0.8438,
+      "importance_score": 0.8438,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.94,
+        "recency": 0.9209,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-15T15:42:40Z",
+      "latest_at": "2026-12-15T15:42:40Z",
+      "primary_item": {
+        "id": "4875c3b70cbe69c61fda3364275e3e59ec40bbb6",
+        "title": "New ways to build and test with Copilot in the cloud",
+        "title_zh": null,
+        "title_en": "New ways to build and test with Copilot in the cloud",
+        "title_original": "New ways to build and test with Copilot in the cloud",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://blog.github.com/changelog/2026-12-15-new-ways-to-build-and-test-with-copilot-in-the-cloud",
+        "source": "GitHub Changelog",
+        "source_name": "Official AI Updates",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": null
+        }
+      }
+    },
+    {
+      "story_id": "story_8e73dd6db816",
+      "title": "How scientists really use AI, according to new data",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026",
+      "primary_url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026",
+      "source": "Google AI Blog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "dc401b67c72334a9076626d6dd5d7b4d9597612f",
+          "title": "How scientists really use AI, according to new data",
+          "title_zh": null,
+          "title_en": "How scientists really use AI, according to new data",
+          "title_original": "How scientists really use AI, according to new data",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026",
+          "source": "Google AI Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-15T15:00:00Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Google AI Blog"
+      ],
+      "items": [
+        {
+          "id": "dc401b67c72334a9076626d6dd5d7b4d9597612f",
+          "title": "How scientists really use AI, according to new data",
+          "title_zh": null,
+          "title_en": "How scientists really use AI, according to new data",
+          "title_original": "How scientists really use AI, according to new data",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026",
+          "source": "Google AI Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-15T15:00:00Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8281,
+      "importance": 0.8281,
+      "importance_score": 0.8281,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.87,
+        "recency": 0.9115,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-15T15:00:00Z",
+      "latest_at": "2026-12-15T15:00:00Z",
+      "primary_item": {
+        "id": "dc401b67c72334a9076626d6dd5d7b4d9597612f",
+        "title": "How scientists really use AI, according to new data",
+        "title_zh": null,
+        "title_en": "How scientists really use AI, according to new data",
+        "title_original": "How scientists really use AI, according to new data",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026",
+        "source": "Google AI Blog",
+        "source_name": "Official AI Updates",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": null
+        }
+      }
+    },
+    {
+      "story_id": "story_275269d34b45",
+      "title": "How Meesho lets AI clear low-risk pull requests",
+      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+      "primary_url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+      "source": "OpenAI News",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "b989bd51734c50cb08ce252b1f8cbca19e70335b",
+          "title": "How Meesho lets AI clear low-risk pull requests",
+          "title_zh": null,
+          "title_en": "How Meesho lets AI clear low-risk pull requests",
+          "title_original": "How Meesho lets AI clear low-risk pull requests",
+          "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.\nBuilt with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.\nBuilt with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.\nDecember 15, 2026\nBuilt with GPT‑6.1 Sol and the Codex SDK, Meesho’s code rev",
+          "recommend_reason_zh": null,
+          "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+          "source": "OpenAI News",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-15T08:00:00Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "OpenAI News"
+      ],
+      "items": [
+        {
+          "id": "b989bd51734c50cb08ce252b1f8cbca19e70335b",
+          "title": "How Meesho lets AI clear low-risk pull requests",
+          "title_zh": null,
+          "title_en": "How Meesho lets AI clear low-risk pull requests",
+          "title_original": "How Meesho lets AI clear low-risk pull requests",
+          "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.\nBuilt with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.\nBuilt with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.\nDecember 15, 2026\nBuilt with GPT‑6.1 Sol and the Codex SDK, Meesho’s code rev",
+          "recommend_reason_zh": null,
+          "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+          "source": "OpenAI News",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-15T08:00:00Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8203,
+      "importance": 0.8203,
+      "importance_score": 0.8203,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.91,
+        "recency": 0.8239,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-15T08:00:00Z",
+      "latest_at": "2026-12-15T08:00:00Z",
+      "primary_item": {
+        "id": "b989bd51734c50cb08ce252b1f8cbca19e70335b",
+        "title": "How Meesho lets AI clear low-risk pull requests",
+        "title_zh": null,
+        "title_en": "How Meesho lets AI clear low-risk pull requests",
+        "title_original": "How Meesho lets AI clear low-risk pull requests",
+        "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.\nBuilt with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.\nBuilt with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.\nDecember 15, 2026\nBuilt with GPT‑6.1 Sol and the Codex SDK, Meesho’s code rev",
+        "recommend_reason_zh": null,
+        "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+        "source": "OpenAI News",
+        "source_name": "Official AI Updates",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": null
+        }
+      }
+    },
+    {
+      "story_id": "story_60dfc26463f1",
+      "title": "GitHub Enterprise Server 3.23 现已全面发布 / GitHub Enterprise Server 3.23 is now generally available",
+      "url": "https://blog.github.com/changelog/2026-12-15-github-enterprise-server-3-23-ga",
+      "primary_url": "https://blog.github.com/changelog/2026-12-15-github-enterprise-server-3-23-ga",
+      "source": "GitHub Changelog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "662c479a85ed4cc8a4a157ad864caee57e6ddb31",
+          "title": "GitHub Enterprise Server 3.23 现已全面发布 / GitHub Enterprise Server 3.23 is now generally available",
+          "title_zh": "GitHub Enterprise Server 3.23 现已全面发布",
+          "title_en": "GitHub Enterprise Server 3.23 is now generally available",
+          "title_original": "GitHub Enterprise Server 3.23 is now generally available",
+          "summary": "GitHub Enterprise Server (GHES) 3.23 is now available and introduces new capabilities across the platform. Here are a few highlights in the 3.23 release:\nGitHub Enterprise Server (GHES) 3.23 is now available and introduces new capabilities across the platform. Here are a few highlights in the 3.23 release:\nDecember 15, 2026 • 2 minutes read\nGitHub Enterprise Server (GHES) 3.23 is now available and introduces new capabilities across the platform. Here are a few highlights in the 3.23 release:\nWhe",
+          "recommend_reason_zh": null,
+          "url": "https://blog.github.com/changelog/2026-12-15-github-enterprise-server-3-23-ga",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-15T20:55:08Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "GitHub Changelog"
+      ],
+      "items": [
+        {
+          "id": "662c479a85ed4cc8a4a157ad864caee57e6ddb31",
+          "title": "GitHub Enterprise Server 3.23 现已全面发布 / GitHub Enterprise Server 3.23 is now generally available",
+          "title_zh": "GitHub Enterprise Server 3.23 现已全面发布",
+          "title_en": "GitHub Enterprise Server 3.23 is now generally available",
+          "title_original": "GitHub Enterprise Server 3.23 is now generally available",
+          "summary": "GitHub Enterprise Server (GHES) 3.23 is now available and introduces new capabilities across the platform. Here are a few highlights in the 3.23 release:\nGitHub Enterprise Server (GHES) 3.23 is now available and introduces new capabilities across the platform. Here are a few highlights in the 3.23 release:\nDecember 15, 2026 • 2 minutes read\nGitHub Enterprise Server (GHES) 3.23 is now available and introduces new capabilities across the platform. Here are a few highlights in the 3.23 release:\nWhe",
+          "recommend_reason_zh": null,
+          "url": "https://blog.github.com/changelog/2026-12-15-github-enterprise-server-3-23-ga",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-15T20:55:08Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8427,
+      "importance": 0.8427,
+      "importance_score": 0.8427,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.87,
+        "recency": 0.9929,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-15T20:55:08Z",
+      "latest_at": "2026-12-15T20:55:08Z",
+      "primary_item": {
+        "id": "662c479a85ed4cc8a4a157ad864caee57e6ddb31",
+        "title": "GitHub Enterprise Server 3.23 现已全面发布 / GitHub Enterprise Server 3.23 is now generally available",
+        "title_zh": "GitHub Enterprise Server 3.23 现已全面发布",
+        "title_en": "GitHub Enterprise Server 3.23 is now generally available",
+        "title_original": "GitHub Enterprise Server 3.23 is now generally available",
+        "summary": "GitHub Enterprise Server (GHES) 3.23 is now available and introduces new capabilities across the platform. Here are a few highlights in the 3.23 release:\nGitHub Enterprise Server (GHES) 3.23 is now available and introduces new capabilities across the platform. Here are a few highlights in the 3.23 release:\nDecember 15, 2026 • 2 minutes read\nGitHub Enterprise Server (GHES) 3.23 is now available and introduces new capabilities across the platform. Here are a few highlights in the 3.23 release:\nWhe",
+        "recommend_reason_zh": null,
+        "url": "https://blog.github.com/changelog/2026-12-15-github-enterprise-server-3-23-ga",
         "source": "GitHub Changelog",
         "source_name": "Official AI Updates",
         "en": {
@@ -1301,21 +1502,20 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7526,
-      "importance": 0.7526,
-      "importance_score": 0.7526,
+      "score": 0.7433,
+      "importance": 0.7433,
+      "importance_score": 0.7433,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9167,
+        "recency": 0.865,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-15T11:22:31.283630Z",
       "latest_at": "2026-12-15T11:22:31.283630Z",
@@ -1338,26 +1538,122 @@
       }
     },
     {
-      "story_id": "story_06b1d5da04a1",
-      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-      "url": "https://openai.com/index/norad-tracks-santa-2026",
-      "primary_url": "https://openai.com/index/norad-tracks-santa-2026",
+      "story_id": "story_f1946b2fa27e",
+      "title": "3 things we learned from 60 million AI interactions",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026",
+      "primary_url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026",
+      "source": "Google AI Blog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "59d139694d33c4072ed4c01f58bbd38d49874320",
+          "title": "3 things we learned from 60 million AI interactions",
+          "title_zh": null,
+          "title_en": "3 things we learned from 60 million AI interactions",
+          "title_original": "3 things we learned from 60 million AI interactions",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026",
+          "source": "Google AI Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-15T14:00:00Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Google AI Blog"
+      ],
+      "items": [
+        {
+          "id": "59d139694d33c4072ed4c01f58bbd38d49874320",
+          "title": "3 things we learned from 60 million AI interactions",
+          "title_zh": null,
+          "title_en": "3 things we learned from 60 million AI interactions",
+          "title_original": "3 things we learned from 60 million AI interactions",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026",
+          "source": "Google AI Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-15T14:00:00Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8257,
+      "importance": 0.8257,
+      "importance_score": 0.8257,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.87,
+        "recency": 0.8985,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-15T14:00:00Z",
+      "latest_at": "2026-12-15T14:00:00Z",
+      "primary_item": {
+        "id": "59d139694d33c4072ed4c01f58bbd38d49874320",
+        "title": "3 things we learned from 60 million AI interactions",
+        "title_zh": null,
+        "title_en": "3 things we learned from 60 million AI interactions",
+        "title_original": "3 things we learned from 60 million AI interactions",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026",
+        "source": "Google AI Blog",
+        "source_name": "Official AI Updates",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": null
+        }
+      }
+    },
+    {
+      "story_id": "story_8261582bc7a2",
+      "title": "AI use is accelerating. So is the gap between companies.",
+      "url": "https://openai.com/index/enterprise-ai-in-2027",
+      "primary_url": "https://openai.com/index/enterprise-ai-in-2027",
       "source": "OpenAI News",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "f407afe10ead310a354f7c1e5f9c619097f5a952",
-          "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+          "id": "0d261e66951cf6176bf2a9c7b22d5b89d2946ec4",
+          "title": "AI use is accelerating. So is the gap between companies.",
           "title_zh": null,
-          "title_en": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-          "title_original": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+          "title_en": "AI use is accelerating. So is the gap between companies.",
+          "title_original": "AI use is accelerating. So is the gap between companies.",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://openai.com/index/norad-tracks-santa-2026",
+          "url": "https://openai.com/index/enterprise-ai-in-2027",
           "source": "OpenAI News",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-14T20:00:00Z",
+          "published_at": "2026-12-15T06:00:00Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
@@ -1373,18 +1669,18 @@
       ],
       "items": [
         {
-          "id": "f407afe10ead310a354f7c1e5f9c619097f5a952",
-          "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+          "id": "0d261e66951cf6176bf2a9c7b22d5b89d2946ec4",
+          "title": "AI use is accelerating. So is the gap between companies.",
           "title_zh": null,
-          "title_en": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-          "title_original": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+          "title_en": "AI use is accelerating. So is the gap between companies.",
+          "title_original": "AI use is accelerating. So is the gap between companies.",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://openai.com/index/norad-tracks-santa-2026",
+          "url": "https://openai.com/index/enterprise-ai-in-2027",
           "source": "OpenAI News",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-14T20:00:00Z",
+          "published_at": "2026-12-15T06:00:00Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
@@ -1396,15 +1692,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8042,
-      "importance": 0.8042,
-      "importance_score": 0.8042,
+      "score": 0.8161,
+      "importance": 0.8161,
+      "importance_score": 0.8161,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.7342,
+        "recency": 0.8004,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1413,17 +1709,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-14T20:00:00Z",
-      "latest_at": "2026-12-14T20:00:00Z",
+      "earliest_at": "2026-12-15T06:00:00Z",
+      "latest_at": "2026-12-15T06:00:00Z",
       "primary_item": {
-        "id": "f407afe10ead310a354f7c1e5f9c619097f5a952",
-        "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+        "id": "0d261e66951cf6176bf2a9c7b22d5b89d2946ec4",
+        "title": "AI use is accelerating. So is the gap between companies.",
         "title_zh": null,
-        "title_en": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-        "title_original": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+        "title_en": "AI use is accelerating. So is the gap between companies.",
+        "title_original": "AI use is accelerating. So is the gap between companies.",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://openai.com/index/norad-tracks-santa-2026",
+        "url": "https://openai.com/index/enterprise-ai-in-2027",
         "source": "OpenAI News",
         "source_name": "Official AI Updates",
         "en": {
@@ -1434,122 +1730,26 @@
       }
     },
     {
-      "story_id": "story_94d350600ea0",
-      "title": "云中的代理合并增加了审查修复并更轻松地推出 / Agent Merge in the cloud adds review fixes and easier rollout",
-      "url": "https://blog.github.com/changelog/2026-12-15-agent-merge-in-the-cloud-adds-review-fixes-and-easier-rollout-at-scale",
-      "primary_url": "https://blog.github.com/changelog/2026-12-15-agent-merge-in-the-cloud-adds-review-fixes-and-easier-rollout-at-scale",
-      "source": "GitHub Changelog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "7e9d962735364fecdada945f260c98757819a7f0",
-          "title": "云中的代理合并增加了审查修复并更轻松地推出 / Agent Merge in the cloud adds review fixes and easier rollout",
-          "title_zh": "云中的代理合并增加了审查修复并更轻松地推出",
-          "title_en": "Agent Merge in the cloud adds review fixes and easier rollout",
-          "title_original": "Agent Merge in the cloud adds review fixes and easier rollout",
-          "summary": "With Agent Merge, Copilot watches your pull request and automatically fixes blockers that stand in the way of merging, so pull requests merge more quickly. Agent Merge is available in the cloud, and…\nWith Agent Merge, Copilot watches your pull request and automatically fixes blockers that stand in the way of merging, so pull requests merge more quickly. Agent Merge is available in the cloud, and…\nDecember 15, 2026 • 2 minutes read\nWith Agent Merge, Copilot watches your pull request and automatic",
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-15-agent-merge-in-the-cloud-adds-review-fixes-and-easier-rollout-at-scale",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-15T15:42:40Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "GitHub Changelog"
-      ],
-      "items": [
-        {
-          "id": "7e9d962735364fecdada945f260c98757819a7f0",
-          "title": "云中的代理合并增加了审查修复并更轻松地推出 / Agent Merge in the cloud adds review fixes and easier rollout",
-          "title_zh": "云中的代理合并增加了审查修复并更轻松地推出",
-          "title_en": "Agent Merge in the cloud adds review fixes and easier rollout",
-          "title_original": "Agent Merge in the cloud adds review fixes and easier rollout",
-          "summary": "With Agent Merge, Copilot watches your pull request and automatically fixes blockers that stand in the way of merging, so pull requests merge more quickly. Agent Merge is available in the cloud, and…\nWith Agent Merge, Copilot watches your pull request and automatically fixes blockers that stand in the way of merging, so pull requests merge more quickly. Agent Merge is available in the cloud, and…\nDecember 15, 2026 • 2 minutes read\nWith Agent Merge, Copilot watches your pull request and automatic",
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-15-agent-merge-in-the-cloud-adds-review-fixes-and-easier-rollout-at-scale",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-15T15:42:40Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8457,
-      "importance": 0.8457,
-      "importance_score": 0.8457,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.9,
-        "recency": 0.9759,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-15T15:42:40Z",
-      "latest_at": "2026-12-15T15:42:40Z",
-      "primary_item": {
-        "id": "7e9d962735364fecdada945f260c98757819a7f0",
-        "title": "云中的代理合并增加了审查修复并更轻松地推出 / Agent Merge in the cloud adds review fixes and easier rollout",
-        "title_zh": "云中的代理合并增加了审查修复并更轻松地推出",
-        "title_en": "Agent Merge in the cloud adds review fixes and easier rollout",
-        "title_original": "Agent Merge in the cloud adds review fixes and easier rollout",
-        "summary": "With Agent Merge, Copilot watches your pull request and automatically fixes blockers that stand in the way of merging, so pull requests merge more quickly. Agent Merge is available in the cloud, and…\nWith Agent Merge, Copilot watches your pull request and automatically fixes blockers that stand in the way of merging, so pull requests merge more quickly. Agent Merge is available in the cloud, and…\nDecember 15, 2026 • 2 minutes read\nWith Agent Merge, Copilot watches your pull request and automatic",
-        "recommend_reason_zh": null,
-        "url": "https://blog.github.com/changelog/2026-12-15-agent-merge-in-the-cloud-adds-review-fixes-and-easier-rollout-at-scale",
-        "source": "GitHub Changelog",
-        "source_name": "Official AI Updates",
-        "en": {
-          "title": null,
-          "summary": null,
-          "reason": null
-        }
-      }
-    },
-    {
-      "story_id": "story_a5e64c57050c",
-      "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
-      "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
-      "primary_url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+      "story_id": "story_12de53f36a79",
+      "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+      "url": "https://huggingface.co/blog/diffusersjs",
+      "primary_url": "https://huggingface.co/blog/diffusersjs",
       "source": "Hugging Face Blog",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "2467243610e58a8d150ab7753d0fd97e17ff78ba",
-          "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+          "id": "b29c82bf0ee59959076f7629b9026fb6db9cc57c",
+          "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
           "title_zh": null,
-          "title_en": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
-          "title_original": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
-          "summary": null,
+          "title_en": "Introducing Diffusers.js: local image, video and music generation in your browser",
+          "title_original": "Introducing Diffusers.js: local image, video and music generation in your browser",
+          "summary": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.\nWe’re on a journey to advance and democratize artificial intelligence through open source and open science.\nToday we're releasing Diffusers.js , a JavaScript library that runs state-of-the-art diffusion models locally, in your browser. You can generate, edit, and upscale images, make short videos and even compose songs, all on your own GPU powered by custom WebGPU kernels. There's no serve",
           "recommend_reason_zh": null,
-          "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+          "url": "https://huggingface.co/blog/diffusersjs",
           "source": "Hugging Face Blog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-14T21:49:44Z",
+          "published_at": "2026-12-15T00:00:00Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
@@ -1565,18 +1765,18 @@
       ],
       "items": [
         {
-          "id": "2467243610e58a8d150ab7753d0fd97e17ff78ba",
-          "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+          "id": "b29c82bf0ee59959076f7629b9026fb6db9cc57c",
+          "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
           "title_zh": null,
-          "title_en": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
-          "title_original": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
-          "summary": null,
+          "title_en": "Introducing Diffusers.js: local image, video and music generation in your browser",
+          "title_original": "Introducing Diffusers.js: local image, video and music generation in your browser",
+          "summary": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.\nWe’re on a journey to advance and democratize artificial intelligence through open source and open science.\nToday we're releasing Diffusers.js , a JavaScript library that runs state-of-the-art diffusion models locally, in your browser. You can generate, edit, and upscale images, make short videos and even compose songs, all on your own GPU powered by custom WebGPU kernels. There's no serve",
           "recommend_reason_zh": null,
-          "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+          "url": "https://huggingface.co/blog/diffusersjs",
           "source": "Hugging Face Blog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-14T21:49:44Z",
+          "published_at": "2026-12-15T00:00:00Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
@@ -1588,15 +1788,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8157,
-      "importance": 0.8157,
-      "importance_score": 0.8157,
+      "score": 0.8121,
+      "importance": 0.8121,
+      "importance_score": 0.8121,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.95,
-        "recency": 0.7538,
+        "recency": 0.734,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1605,17 +1805,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-14T21:49:44Z",
-      "latest_at": "2026-12-14T21:49:44Z",
+      "earliest_at": "2026-12-15T00:00:00Z",
+      "latest_at": "2026-12-15T00:00:00Z",
       "primary_item": {
-        "id": "2467243610e58a8d150ab7753d0fd97e17ff78ba",
-        "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+        "id": "b29c82bf0ee59959076f7629b9026fb6db9cc57c",
+        "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
         "title_zh": null,
-        "title_en": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
-        "title_original": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
-        "summary": null,
+        "title_en": "Introducing Diffusers.js: local image, video and music generation in your browser",
+        "title_original": "Introducing Diffusers.js: local image, video and music generation in your browser",
+        "summary": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.\nWe’re on a journey to advance and democratize artificial intelligence through open source and open science.\nToday we're releasing Diffusers.js , a JavaScript library that runs state-of-the-art diffusion models locally, in your browser. You can generate, edit, and upscale images, make short videos and even compose songs, all on your own GPU powered by custom WebGPU kernels. There's no serve",
         "recommend_reason_zh": null,
-        "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+        "url": "https://huggingface.co/blog/diffusersjs",
         "source": "Hugging Face Blog",
         "source_name": "Official AI Updates",
         "en": {
@@ -1626,212 +1826,22 @@
       }
     },
     {
-      "story_id": "story_227bb4ab7cb2",
-      "title": "美团发布AI浏览器Tabbit2.0“页问”，引入本地任务模式与零代码应用生成",
-      "url": "https://www.aibase.com/news/32909",
-      "primary_url": "https://www.aibase.com/news/32909",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "b960a5b0efc8e30e7bf90d7fe8c60d54811e0064",
-          "title": "美团发布AI浏览器Tabbit2.0“页问”，引入本地任务模式与零代码应用生成",
-          "title_zh": "美团发布AI浏览器Tabbit2.0“页问”，引入本地任务模式与零代码应用生成",
-          "title_en": null,
-          "title_original": "美团发布AI浏览器Tabbit2.0“页问”，引入本地任务模式与零代码应用生成",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32909",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-15T08:28:38.100908Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "b960a5b0efc8e30e7bf90d7fe8c60d54811e0064",
-          "title": "美团发布AI浏览器Tabbit2.0“页问”，引入本地任务模式与零代码应用生成",
-          "title_zh": "美团发布AI浏览器Tabbit2.0“页问”，引入本地任务模式与零代码应用生成",
-          "title_en": null,
-          "title_original": "美团发布AI浏览器Tabbit2.0“页问”，引入本地任务模式与零代码应用生成",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32909",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-15T08:28:38.100908Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7458,
-      "importance": 0.7458,
-      "importance_score": 0.7458,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.8791,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-15T08:28:38.100908Z",
-      "latest_at": "2026-12-15T08:28:38.100908Z",
-      "primary_item": {
-        "id": "b960a5b0efc8e30e7bf90d7fe8c60d54811e0064",
-        "title": "美团发布AI浏览器Tabbit2.0“页问”，引入本地任务模式与零代码应用生成",
-        "title_zh": "美团发布AI浏览器Tabbit2.0“页问”，引入本地任务模式与零代码应用生成",
-        "title_en": null,
-        "title_original": "美团发布AI浏览器Tabbit2.0“页问”，引入本地任务模式与零代码应用生成",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32909",
-        "source": "AIbase",
-        "source_name": "AIbase",
-        "en": {
-          "title": null,
-          "summary": null,
-          "reason": null
-        }
-      }
-    },
-    {
-      "story_id": "story_e3e01166ddd9",
-      "title": "Is insurance the answer?",
-      "url": "https://openai.com/index/is-insurance-the-answer",
-      "primary_url": "https://openai.com/index/is-insurance-the-answer",
-      "source": "OpenAI News",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "9a843ffa0990df1f97ed87603604c5a016f0f88d",
-          "title": "Is insurance the answer?",
-          "title_zh": null,
-          "title_en": "Is insurance the answer?",
-          "title_original": "Is insurance the answer?",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://openai.com/index/is-insurance-the-answer",
-          "source": "OpenAI News",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-14T18:00:00Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "OpenAI News"
-      ],
-      "items": [
-        {
-          "id": "9a843ffa0990df1f97ed87603604c5a016f0f88d",
-          "title": "Is insurance the answer?",
-          "title_zh": null,
-          "title_en": "Is insurance the answer?",
-          "title_original": "Is insurance the answer?",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://openai.com/index/is-insurance-the-answer",
-          "source": "OpenAI News",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-14T18:00:00Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8004,
-      "importance": 0.8004,
-      "importance_score": 0.8004,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.91,
-        "recency": 0.7133,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-14T18:00:00Z",
-      "latest_at": "2026-12-14T18:00:00Z",
-      "primary_item": {
-        "id": "9a843ffa0990df1f97ed87603604c5a016f0f88d",
-        "title": "Is insurance the answer?",
-        "title_zh": null,
-        "title_en": "Is insurance the answer?",
-        "title_original": "Is insurance the answer?",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://openai.com/index/is-insurance-the-answer",
-        "source": "OpenAI News",
-        "source_name": "Official AI Updates",
-        "en": {
-          "title": null,
-          "summary": null,
-          "reason": null
-        }
-      }
-    },
-    {
-      "story_id": "story_ff2f83aca26f",
-      "title": "GitHub Noodles 处于技术预览阶段 / GitHub Noodles is in technical preview",
-      "url": "https://blog.github.com/changelog/2026-12-15-github-noodles-in-technical-preview",
-      "primary_url": "https://blog.github.com/changelog/2026-12-15-github-noodles-in-technical-preview",
+      "story_id": "story_64ad80fc3e99",
+      "title": "Copilot Automations: easier sharing and new tools",
+      "url": "https://blog.github.com/changelog/2026-12-15-copilot-automations-easier-sharing-and-new-tools",
+      "primary_url": "https://blog.github.com/changelog/2026-12-15-copilot-automations-easier-sharing-and-new-tools",
       "source": "GitHub Changelog",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "de9ca8a8ebf9d9ade97d49717ba328adb7d2053e",
-          "title": "GitHub Noodles 处于技术预览阶段 / GitHub Noodles is in technical preview",
-          "title_zh": "GitHub Noodles 处于技术预览阶段",
-          "title_en": "GitHub Noodles is in technical preview",
-          "title_original": "GitHub Noodles is in technical preview",
-          "summary": "GitHub became the system of record for code through commits, pull requests, reviews, and checks. Those primitives gave teams a shared way to trust software together.\nGitHub became the system of record for code through commits, pull requests, reviews, and checks. Those primitives gave teams a shared way to trust software together.\nDecember 15, 2026 • 2 minutes read\nGitHub became the system of record for code through commits, pull requests, reviews, and checks. Those primitives gave teams a shared",
+          "id": "b1af5125674daec52618314a0fd92cfe6232b897",
+          "title": "Copilot Automations: easier sharing and new tools",
+          "title_zh": null,
+          "title_en": "Copilot Automations: easier sharing and new tools",
+          "title_original": "Copilot Automations: easier sharing and new tools",
+          "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-15-github-noodles-in-technical-preview",
+          "url": "https://blog.github.com/changelog/2026-12-15-copilot-automations-easier-sharing-and-new-tools",
           "source": "GitHub Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
@@ -1851,14 +1861,14 @@
       ],
       "items": [
         {
-          "id": "de9ca8a8ebf9d9ade97d49717ba328adb7d2053e",
-          "title": "GitHub Noodles 处于技术预览阶段 / GitHub Noodles is in technical preview",
-          "title_zh": "GitHub Noodles 处于技术预览阶段",
-          "title_en": "GitHub Noodles is in technical preview",
-          "title_original": "GitHub Noodles is in technical preview",
-          "summary": "GitHub became the system of record for code through commits, pull requests, reviews, and checks. Those primitives gave teams a shared way to trust software together.\nGitHub became the system of record for code through commits, pull requests, reviews, and checks. Those primitives gave teams a shared way to trust software together.\nDecember 15, 2026 • 2 minutes read\nGitHub became the system of record for code through commits, pull requests, reviews, and checks. Those primitives gave teams a shared",
+          "id": "b1af5125674daec52618314a0fd92cfe6232b897",
+          "title": "Copilot Automations: easier sharing and new tools",
+          "title_zh": null,
+          "title_en": "Copilot Automations: easier sharing and new tools",
+          "title_original": "Copilot Automations: easier sharing and new tools",
+          "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-15-github-noodles-in-technical-preview",
+          "url": "https://blog.github.com/changelog/2026-12-15-copilot-automations-easier-sharing-and-new-tools",
           "source": "GitHub Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
@@ -1874,15 +1884,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8397,
-      "importance": 0.8397,
-      "importance_score": 0.8397,
+      "score": 0.8378,
+      "importance": 0.8378,
+      "importance_score": 0.8378,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
-        "ai_relevance": 0.87,
-        "recency": 0.9759,
+        "ai_relevance": 0.91,
+        "recency": 0.9209,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1894,110 +1904,16 @@
       "earliest_at": "2026-12-15T15:42:40Z",
       "latest_at": "2026-12-15T15:42:40Z",
       "primary_item": {
-        "id": "de9ca8a8ebf9d9ade97d49717ba328adb7d2053e",
-        "title": "GitHub Noodles 处于技术预览阶段 / GitHub Noodles is in technical preview",
-        "title_zh": "GitHub Noodles 处于技术预览阶段",
-        "title_en": "GitHub Noodles is in technical preview",
-        "title_original": "GitHub Noodles is in technical preview",
-        "summary": "GitHub became the system of record for code through commits, pull requests, reviews, and checks. Those primitives gave teams a shared way to trust software together.\nGitHub became the system of record for code through commits, pull requests, reviews, and checks. Those primitives gave teams a shared way to trust software together.\nDecember 15, 2026 • 2 minutes read\nGitHub became the system of record for code through commits, pull requests, reviews, and checks. Those primitives gave teams a shared",
-        "recommend_reason_zh": null,
-        "url": "https://blog.github.com/changelog/2026-12-15-github-noodles-in-technical-preview",
-        "source": "GitHub Changelog",
-        "source_name": "Official AI Updates",
-        "en": {
-          "title": null,
-          "summary": null,
-          "reason": null
-        }
-      }
-    },
-    {
-      "story_id": "story_bd53d76c2c62",
-      "title": "腾讯混元上线Hy3D3.6flash:20秒生成几何 调用成本节省60%",
-      "url": "https://www.aibase.com/news/32910",
-      "primary_url": "https://www.aibase.com/news/32910",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "f264a69fdfaa209774f8864eb1e06858400422d6",
-          "title": "腾讯混元上线Hy3D3.6flash:20秒生成几何 调用成本节省60%",
-          "title_zh": "腾讯混元上线Hy3D3.6flash:20秒生成几何 调用成本节省60%",
-          "title_en": null,
-          "title_original": "腾讯混元上线Hy3D3.6flash:20秒生成几何 调用成本节省60%",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32910",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-15T08:28:38.100908Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "f264a69fdfaa209774f8864eb1e06858400422d6",
-          "title": "腾讯混元上线Hy3D3.6flash:20秒生成几何 调用成本节省60%",
-          "title_zh": "腾讯混元上线Hy3D3.6flash:20秒生成几何 调用成本节省60%",
-          "title_en": null,
-          "title_original": "腾讯混元上线Hy3D3.6flash:20秒生成几何 调用成本节省60%",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32910",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-15T08:28:38.100908Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7458,
-      "importance": 0.7458,
-      "importance_score": 0.7458,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.8791,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-15T08:28:38.100908Z",
-      "latest_at": "2026-12-15T08:28:38.100908Z",
-      "primary_item": {
-        "id": "f264a69fdfaa209774f8864eb1e06858400422d6",
-        "title": "腾讯混元上线Hy3D3.6flash:20秒生成几何 调用成本节省60%",
-        "title_zh": "腾讯混元上线Hy3D3.6flash:20秒生成几何 调用成本节省60%",
-        "title_en": null,
-        "title_original": "腾讯混元上线Hy3D3.6flash:20秒生成几何 调用成本节省60%",
+        "id": "b1af5125674daec52618314a0fd92cfe6232b897",
+        "title": "Copilot Automations: easier sharing and new tools",
+        "title_zh": null,
+        "title_en": "Copilot Automations: easier sharing and new tools",
+        "title_original": "Copilot Automations: easier sharing and new tools",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32910",
-        "source": "AIbase",
-        "source_name": "AIbase",
+        "url": "https://blog.github.com/changelog/2026-12-15-copilot-automations-easier-sharing-and-new-tools",
+        "source": "GitHub Changelog",
+        "source_name": "Official AI Updates",
         "en": {
           "title": null,
           "summary": null,
