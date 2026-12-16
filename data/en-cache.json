@@ -187,6 +187,10 @@
     "at": "2026-12-13T06:51:19.265159Z",
     "text": ""
   },
+  "en1|summary|19a79167a0e2100331b4a1fe7d42070fdf5f4fcb": {
+    "at": "2026-12-16T03:19:15.762337Z",
+    "text": ""
+  },
   "en1|summary|19bb9aa22800b65ac7e33f9303ffa9400eb98dbe": {
     "at": "2026-12-13T02:54:46.539488Z",
     "text": "Software ate the world, and now it's starving\nSoftware ate the world, and now it's starving\nSoftware ate the world, and now it's starving\nAs I type these words, I feel a twinge of awkwardness: after all, for the past two decades, I've poured all my energy into building, acquiring, and holding internet and software businesses.\nI love software. My entire career has been spent buying what I jokingly call the internet's \"dry cleaners\" and \"car washes\": those quietly profitable, unremarkable software companies with extremely high customer stickiness and recurring revenue, and then waiting for them to compound.\nFor twenty years, SaaS has been absolutely the greatest business model on Earth: high margins, customer lock-in, predictable cash flow. The entire private equity empire, whether Vista, Thoma Bravo, or Constellation Software, has treated software subscriptions as an invincible toll booth against inflation, accumulating tens of billions of dollars in staggering wealth.\nBut now? I think the era of software as a broad category is basically over.\nWe're like a group of portrait painters, and the camera has just been invented.\nFifteen years ago, Marc Andreessen wrote that famous prediction: software is eating the world.\nAnd soon, OpenAI, Anthropic, and Google are about to devour software entirely.\nInvestor Brad Gerstner"
@@ -405,6 +409,10 @@
   },
   "en1|summary|317ba2326d79e3d73483b854b561823e30ca46c2": {
     "at": "2026-12-04T11:32:32.576990Z",
+    "text": ""
+  },
+  "en1|summary|321369ae06a0dfc573dc12d387fd6e0c5f1370b6": {
+    "at": "2026-12-16T03:19:15.762337Z",
     "text": ""
   },
   "en1|summary|3277d7b0d6bc852bf39fd96854dec2af08b912a6": {
@@ -1142,6 +1150,10 @@
   "en1|summary|971ca05333e08ecea99ac4aa39d389f584add56f": {
     "at": "2026-11-28T21:44:24.970772Z",
     "text": "The most maddening part of robotics R&D was never writing algorithms — it was that swapping in a new chassis meant tearing out and rewriting the entire low-level driver and communication interface stack, like opening a mystery box every time.\n\nThe just-released open-source OpenHarmony RoboOH2.0 breaks straight through that hardware isolation layer: whether you're hooking up a quadruped robot dog or a bipedal humanoid body, upper-layer multi-model inference plus the ROS2 and LeRobot toolchains all reuse a single foundation.\n\nWith hardware interfaces fully standardized, algorithm engineers no longer have to spend their days as low-level integration grunt workers, and the barrier to assembling embodied intelligence is set to drop sharply."
+  },
+  "en1|summary|9758aec8dec500305969eeed2fa29af66b2d33a8": {
+    "at": "2026-12-16T03:19:15.762337Z",
+    "text": ""
   },
   "en1|summary|97a4127b5a49db158e976cf18937f58018f265c1": {
     "at": "2026-12-13T06:51:19.265159Z",
@@ -2547,6 +2559,10 @@
     "at": "2026-12-03T16:34:32.678944Z",
     "text": "re:Invent 2026 World Developer Voices EP 02 | From AI assistants to Agents on the job: how far have developers worldwide actually gotten?"
   },
+  "en1|title|1db7a4a0d5cb47c028ede2fd9f35daf673a152ba": {
+    "at": "2026-12-16T03:19:15.762337Z",
+    "text": ""
+  },
   "en1|title|1dc9fcddcdbac45c721442760225f9a5a57958f9": {
     "at": "2026-12-01T11:51:30.788794Z",
     "text": "After an AI product launches, where do its first users come from?"
@@ -2706,6 +2722,10 @@
   "en1|title|248bce5bcf976e9213e9fde005dc751a0318c252": {
     "at": "2026-11-27T09:43:22.077978Z",
     "text": "Deriving the Black-Scholes Model"
+  },
+  "en1|title|24c365fa0a6c99a1d1216d2fa781c64600743bf3": {
+    "at": "2026-12-16T03:19:15.762337Z",
+    "text": ""
   },
   "en1|title|24cc06151fabe42dcca0c5f9299e31badb3d3d7c": {
     "at": "2026-12-02T14:26:57.101870Z",
@@ -3494,6 +3514,10 @@
   "en1|title|513ac2f21b80bd861bba495311d83d6aa712f2a7": {
     "at": "2026-11-25T20:28:22.656838Z",
     "text": "[Share] I open-sourced a Personal Agent that can make phone calls and get things done while you chat — it runs standalone on a phone. Brickbats welcome."
+  },
+  "en1|title|5150ab140969ec19d0d4f6b0d78d025e8d1f5cea": {
+    "at": "2026-12-16T03:19:15.762337Z",
+    "text": ""
   },
   "en1|title|51bcacc7fc1818d2e9297eb847da55f7526140af": {
     "at": "2026-12-08T08:12:01.540028Z",
@@ -4698,6 +4722,10 @@
   "en1|title|8ec471f888995360b595b5fe0ace700302fbbb43": {
     "at": "2026-12-11T08:32:39.011849Z",
     "text": "Business teams are all building their own Agents—so what should the tech team do? A Quick co-creation experiment"
+  },
+  "en1|title|8ed15252569ba1a514d722034ea2094451f1e50e": {
+    "at": "2026-12-16T03:19:15.762337Z",
+    "text": ""
   },
   "en1|title|8f3c909ef7b4e6acf75783c1955e6c9b97db1a8c": {
     "at": "2026-12-02T12:27:04.934937Z",
