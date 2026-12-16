@@ -1579,6 +1579,10 @@
     "at": "2026-12-13T06:51:19.265159Z",
     "text": "Two commands I used to type back to back every time, so I merged them into one: first ask one question at a time until there's no ambiguity, then a four-step interrogation that changes only the smallest single line. Includes the full instruction text, routing table, three fixes for cross-talk, and a verification script — paste into Trae and it works.\n\nI have a fixed habit when I work: first have the AI clarify the requirement, then let it act — and touch only what needs touching. These were originally two commands, and I'd almost always type them twice in a row. So I merged them into one: hit a single slash, and it asks what needs asking first, then changes just that one line.\n\nThe previous post, AI33, covered how to block a single patch — if one sentence can explain it, don't write three layers of validation; first work out whether the program is missing a fact or a judgment. This post goes one level further: writing \"who to ask first, when to stop\" into a single fixed command. The five forms of over-engineering and the \"rule or code\" test from AI33 won't be repeated here.\n\nFirst, the source: the requirement-clarification section borrows from Matt Pocock's grill-me approach — have the AI interview you instead, asking until both sides agree on what's meant (grill-me). I adapted it to one question at a time for how I use Trae, then merged it with the original \"don't change things you shouldn't\" instruction into one. What follows runs in this order: what each of the two halves handles → how to split them → why they can be merged → where they cross wires → putting it into Trae → having the AI write it for you → when not to use it → how to verify it. Full instructions at the end."
   },
+  "en1|summary|cc9dad674c887afe4d04c6aca9f5ebf465b5b477": {
+    "at": "2026-12-16T14:18:56.914377Z",
+    "text": ""
+  },
   "en1|summary|ccf40b34b69b0448f1ccf249d32666f3e6074472": {
     "at": "2026-12-12T07:04:16.971074Z",
     "text": "View the latest updates and join the conversation."
@@ -5279,6 +5283,10 @@
     "at": "2026-12-07T04:16:38.785146Z",
     "text": "AI \"vibe coding\" sector faces a shakeout as $100 million-valued Anything shuts down its app-building and Agent platform"
   },
+  "en1|title|a8cdd2307529fe057c296c6ea91bf29115ce293e": {
+    "at": "2026-12-16T14:18:56.914377Z",
+    "text": ""
+  },
   "en1|title|a90258fc7f9d41beb7e433d550c6bb368e277fda": {
     "at": "2026-11-26T00:59:46.181016Z",
     "text": "Jensen Huang's bailout won't be the last in the AI boom"
@@ -5838,6 +5846,10 @@
   "en1|title|c3723f6df272d34d0ffd51dc829b84fef594ae1e": {
     "at": "2026-12-04T10:40:04.942108Z",
     "text": "2027 Pharma ERP Architecture Selection Notes: From GMP Compliance Traceability to Dynamic MCP Integration"
+  },
+  "en1|title|c3aedca863f7c39b34f60b2a07d6630f63c158fc": {
+    "at": "2026-12-16T14:18:56.914377Z",
+    "text": ""
   },
   "en1|title|c3b1911fe3775ee49011dc26c3644ab47f5caba0": {
     "at": "2026-11-28T21:44:24.970772Z",
