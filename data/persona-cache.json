@@ -7,89 +7,11 @@
       "title_hash": "380df4d7",
       "scored_at": "2026-11-26T09:52:12.818208Z"
     },
-    "story_99a52eea4ba9|pragmatic|0a5c5b24": {
-      "score": 48,
-      "review": "世界模型加了实时交互和声音，但没开源没接口，先收藏等能跑再说。",
-      "title_hash": "e186fdc8",
-      "scored_at": "2026-11-25T05:39:53.597342Z"
-    },
-    "story_4e89d6d5b258|pragmatic|0a5c5b24": {
-      "score": 74,
-      "review": "Claude 生成的工具能直接装桌面，做内部小工具的可以先试，少搭一层壳。",
-      "title_hash": "e51c4f08",
-      "scored_at": "2026-11-25T05:39:54.820308Z"
-    },
-    "story_9df77cb67696|pragmatic|0a5c5b24": {
-      "score": 47,
-      "review": "通用模型跑蛋白设计，一成结合率还不算能用，先等湿实验复现再说。",
-      "title_hash": "e957d914",
-      "scored_at": "2026-11-25T05:39:56.090472Z"
-    },
-    "story_17244dfb862a|pragmatic|0a5c5b24": {
-      "score": 18,
-      "review": "刑事案件与写代码无关，看完也没法改一行代码，跳过。",
-      "title_hash": "c98b0929",
-      "scored_at": "2026-11-25T05:39:57.354467Z"
-    },
-    "story_9ba4fd44baed|pragmatic|0a5c5b24": {
-      "score": 32,
-      "review": "天文爱好者玩 AI 找行星，没有工具也没有代码，看完就忘。",
-      "title_hash": "548dd770",
-      "scored_at": "2026-11-25T05:39:58.487681Z"
-    },
-    "story_10e95f041dea|pragmatic|0a5c5b24": {
-      "score": 68,
-      "review": "后台常驻的 AI 模型确实吃内存，按文中方法关掉就能省几百兆，笔记本和 CI 机器顺手处理一下。",
-      "title_hash": "e0ca490a",
-      "scored_at": "2026-11-25T05:40:00.064331Z"
-    },
-    "story_298a38e82d99|pragmatic|0a5c5b24": {
-      "score": 66,
-      "review": "能直接体验AI外呼的产品形态,但只开放给C端用户,没API没SDK,想集成还得等。",
-      "title_hash": "63eeada1",
-      "scored_at": "2026-11-25T05:40:02.404358Z"
-    },
-    "story_9c34fb92b14d|pragmatic|0a5c5b24": {
-      "score": 48,
-      "review": "手写草图生成的研究博客，思路可借鉴但没现成库，收藏即可不必动手。",
-      "title_hash": "338b89cd",
-      "scored_at": "2026-11-25T05:40:04.049675Z"
-    },
-    "story_7627726a0b47|pragmatic|0a5c5b24": {
-      "score": 48,
-      "review": "只对给 LibreOffice 提交补丁的人有约束，普通开发者看看规矩就行，不用改代码。",
-      "title_hash": "cddcffc9",
-      "scored_at": "2026-11-25T05:40:05.763857Z"
-    },
     "story_ced22c48c703|pragmatic|0a5c5b24": {
       "score": 22,
       "review": "版权过滤误伤儿歌，吐槽贴没实操价值，等模型行为有正式说明再说。",
       "title_hash": "538a8979",
       "scored_at": "2026-11-25T10:05:50.496202Z"
-    },
-    "story_4e89d6d5b258|cynic|f4237a62": {
-      "score": 58,
-      "review": "「安装为应用」听着像发平台，落地多半还是套壳网页；功能不假，但离生态还差着几条街。",
-      "title_hash": "e51c4f08",
-      "scored_at": "2026-11-25T05:40:10.619016Z"
-    },
-    "story_4e89d6d5b258|paper-police|966065bf": {
-      "score": 38,
-      "review": "单一聚合媒体转述产品功能，无官方文档链接也无实测，装上再验。",
-      "title_hash": "e51c4f08",
-      "scored_at": "2026-11-25T05:40:12.779596Z"
-    },
-    "story_10e95f041dea|cynic|f4237a62": {
-      "score": 42,
-      "review": "后台常驻是Chrome十多年的老毛病，套个AI马甲就叫“刺客”，那一招多半只是关设置开关。",
-      "title_hash": "e0ca490a",
-      "scored_at": "2026-11-25T05:40:16.930875Z"
-    },
-    "story_10e95f041dea|paper-police|966065bf": {
-      "score": 30,
-      "review": "仅一家网媒标题党，无代码、无第三方复测，几百兆从哪测来的？",
-      "title_hash": "e0ca490a",
-      "scored_at": "2026-11-25T05:40:19.889914Z"
     },
     "story_225c4389abca|pragmatic|0a5c5b24": {
       "score": 26,

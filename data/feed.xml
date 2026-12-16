@@ -5,7 +5,7 @@
 <link>https://news.learnprompt.pro</link>
 <description>24 小时 AI 更新雷达的策展精选：官方发布、模型上新、高信号讨论。</description>
 <language>zh-cn</language>
-<lastBuildDate>Wed, 16 Dec 2026 03:19:15 +0000</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 06:25:10 +0000</lastBuildDate>
 <atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" type="application/rss+xml" href="https://news.learnprompt.pro/data/feed.xml"/>
 <item>
 <title>NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs</title>
@@ -16,14 +16,10 @@
 <pubDate>Tue, 15 Dec 2026 18:00:53 +0000</pubDate>
 </item>
 <item>
-<title>秘密扫描为 Datadog 和西门子添加了探测器 / Secret scanning adds detectors for Datadog and Siemens</title>
+<title>秘密扫描为 Datadog 和西门子添加探测器 / Secret scanning adds detectors for Datadog and Siemens</title>
 <link>https://blog.github.com/changelog/2026-12-15-new-secret-scanning-alerts-for-datadog-and-siemens-ga</link>
 <guid isPermaLink="true">https://blog.github.com/changelog/2026-12-15-new-secret-scanning-alerts-for-datadog-and-siemens-ga</guid>
-<description>Secret scanning now alerts you when it detects Datadog v2 application keys or Siemens code tokens in your repositories.
-Secret scanning now alerts you when it detects Datadog v2 application keys or Siemens code tokens in your repositories.
-December 15, 2026 • 1 minute read
-Secret scanning now alerts you when it detects Datadog v2 application keys or Siemens code tokens in your repositories.
-Partner alerts notify the secret issuer when a secret is found in a public repository through the secret s（GitHub Changelog）</description>
+<description>GitHub Changelog</description>
 <category>官方更新</category>
 <pubDate>Wed, 16 Dec 2026 02:20:04 +0000</pubDate>
 </item>
@@ -63,10 +59,7 @@ Partner alerts notify the secret issuer when a secret is found in a public repos
 <title>按需秘密扫描扩展到 VS Code Chat / On-demand secret scanning expands to VS Code Chat</title>
 <link>https://blog.github.com/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat</link>
 <guid isPermaLink="true">https://blog.github.com/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat</guid>
-<description>On-demand secret scanning now extends to VS Code Chat’s Copilot harness sessions, alongside existing support in Copilot CLI, the Copilot app, and supported Copilot SDK integrations. It remains opt-in…
-On-demand secret scanning now extends to VS Code Chat’s Copilot harness sessions, alongside existing support in Copilot CLI, the Copilot app, and supported Copilot SDK integrations. It remains opt-in…
-December 15, 2026 • 2 minutes read
-On-demand secret scanning now extends to VS Code Chat’s Copilot（GitHub Changelog）</description>
+<description>GitHub Changelog</description>
 <category>官方更新</category>
 <pubDate>Wed, 16 Dec 2026 02:12:13 +0000</pubDate>
 </item>
@@ -111,23 +104,23 @@ On-demand secret scanning now extends to VS Code Chat’s Copilot（GitHub Chang
 <pubDate>Tue, 15 Dec 2026 21:59:30 +0000</pubDate>
 </item>
 <item>
+<title>iOS 27.4 测试版亮相：Safari 支持传图搜图，音乐与商店或迎 AI 对话</title>
+<link>https://www.aibase.com/news/32928</link>
+<guid isPermaLink="true">https://www.aibase.com/news/32928</guid>
+<description>After releasing iOS 27.3, Apple quickly pushed the first beta of iOS 27.4 to developers. Although beta updates launched in December are usually smaller in size
+After releasing iOS 27.3, Apple quickly pushed the first beta of iOS 27.4 to developers. Although beta updates launched in December are usually smaller in size
+After releasing iOS 27.3, Apple quickly pushed the first beta of iOS 27.4 to developers. Although beta updates launched in December are usually smaller in size
+Explore AI Frontiers（AIbase）</description>
+<category>行业动态</category>
+<pubDate>Wed, 16 Dec 2026 06:25:10 +0000</pubDate>
+</item>
+<item>
 <title>Building Robust and Domain-Adapted Tabular Foundation Models</title>
 <link>https://huggingface.co/blog/ibm-research/rad-tfm</link>
 <guid isPermaLink="true">https://huggingface.co/blog/ibm-research/rad-tfm</guid>
 <description>Hugging Face Blog</description>
 <category>官方更新</category>
 <pubDate>Tue, 15 Dec 2026 15:13:08 +0000</pubDate>
-</item>
-<item>
-<title>梁汝波:Seedance视频生成仅占字节推理tokens的1.4%，单芯片成本30美元</title>
-<link>https://www.aibase.com/news/32926</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32926</guid>
-<description>On the morning of December 16, at the 2026 Volcano Engine FORCE Conference, Liang Rubo, co-founder and CEO of ByteDance, shared the company's latest progress in
-On the morning of December 16, at the 2026 Volcano Engine FORCE Conference, Liang Rubo, co-founder and CEO of ByteDance, shared the company's latest progress in
-On the morning of December 16, at the 2026 Volcano Engine FORCE Conference, Liang Rubo, co-founder and CEO of ByteDance, shared the company's latest progress in
-Explore AI Fronti（AIbase）</description>
-<category>行业动态</category>
-<pubDate>Wed, 16 Dec 2026 03:19:15 +0000</pubDate>
 </item>
 <item>
 <title>How scientists really use AI, according to new data</title>
@@ -154,15 +147,15 @@ Explore AI Fronti（AIbase）</description>
 <pubDate>Tue, 15 Dec 2026 21:31:11 +0000</pubDate>
 </item>
 <item>
-<title>谷歌发布新一代专业决策模型 Gemini Decision2：跳过逐字生成直接给概率</title>
-<link>https://www.aibase.com/news/32925</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32925</guid>
-<description>On December 15 local time, Google officially released its new-generation professional decision model, Gemini Decision2, improving judgment accuracy and response
-On December 15 local time, Google officially released its new-generation professional decision model, Gemini Decision2, improving judgment accuracy and response
-On December 15 local time, Google officially released its new-generation professional decision model, Gemini Decision2, improving judgment accuracy and response
+<title>只要传统搜索不要 AI 回答，芝加哥与波士顿学区出手屏蔽</title>
+<link>https://www.aibase.com/news/32932</link>
+<guid isPermaLink="true">https://www.aibase.com/news/32932</guid>
+<description>Two major public school districts in Chicago and Boston have recently announced that they will block AI-generated answers for students while keeping traditional
+Two major public school districts in Chicago and Boston have recently announced that they will block AI-generated answers for students while keeping traditional
+Two major public school districts in Chicago and Boston have recently announced that they will block AI-generated answers for students while keeping traditional
 Explore AI Fronti（AIbase）</description>
 <category>行业动态</category>
-<pubDate>Wed, 16 Dec 2026 03:19:15 +0000</pubDate>
+<pubDate>Wed, 16 Dec 2026 06:25:10 +0000</pubDate>
 </item>
 <item>
 <title>3 things we learned from 60 million AI interactions</title>
@@ -173,12 +166,15 @@ Explore AI Fronti（AIbase）</description>
 <pubDate>Tue, 15 Dec 2026 14:00:00 +0000</pubDate>
 </item>
 <item>
-<title>数据驻留在印度和巴西的 GitHub Enterprise Cloud 已正式推出 / GitHub Enterprise Cloud with data residency in India and Brazil is generally available</title>
-<link>https://blog.github.com/changelog/2026-12-15-github-enterprise-cloud-with-data-residency-in-brazil-is-generally-available</link>
-<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-15-github-enterprise-cloud-with-data-residency-in-brazil-is-generally-available</guid>
-<description>GitHub Changelog</description>
-<category>官方更新</category>
-<pubDate>Tue, 15 Dec 2026 21:10:27 +0000</pubDate>
+<title>字节跳动Seed发布Seed3D3.0:4K几何、8K纹理，新增多视图参考与部件级精修</title>
+<link>https://www.aibase.com/news/32931</link>
+<guid isPermaLink="true">https://www.aibase.com/news/32931</guid>
+<description>The ByteDance Seed team released its new-generation 3D generation large model Seed3D3.0 on December 14, targeting physical simulation and industrial design scen
+The ByteDance Seed team released its new-generation 3D generation large model Seed3D3.0 on December 14, targeting physical simulation and industrial design scen
+The ByteDance Seed team released its new-generation 3D generation large model Seed3D3.0 on December 14, targeting physical simulation and industrial design scen
+Explore AI Fronti（AIbase）</description>
+<category>行业动态</category>
+<pubDate>Wed, 16 Dec 2026 06:25:10 +0000</pubDate>
 </item>
 </channel>
 </rss>
