@@ -5,10 +5,10 @@
 <link>https://news.learnprompt.pro</link>
 <description>24 小时 AI 更新雷达的策展精选：官方发布、模型上新、高信号讨论。</description>
 <language>zh-cn</language>
-<lastBuildDate>Tue, 15 Dec 2026 23:21:34 +0000</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 01:18:50 +0000</lastBuildDate>
 <atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" type="application/rss+xml" href="https://news.learnprompt.pro/data/feed.xml"/>
 <item>
-<title>NVIDIA Kumo-Labs 表格语言预测模型为LLM带来表格情境学习 / NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs</title>
+<title>NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs</title>
 <link>https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model</link>
 <guid isPermaLink="true">https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model</guid>
 <description>Hugging Face Blog</description>
@@ -19,17 +19,14 @@
 <title>GitHub Copilot 模型已于 2026 年 12 月 14 日弃用 / GitHub Copilot models deprecated on December 14, 2026</title>
 <link>https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026</link>
 <guid isPermaLink="true">https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026</guid>
-<description>As of December 14, 2026, we have deprecated the following models across most GitHub Copilot experiences, including Copilot Chat, inline edits, ask and agent modes, and code completions. Claude Haiku…
-As of December 14, 2026, we have deprecated the following models across most GitHub Copilot experiences, including Copilot Chat, inline edits, ask and agent modes, and code completions. Claude Haiku…
-December 15, 2026 • 1 minute read
-As of December 14, 2026, we have deprecated the following models a（GitHub Changelog）</description>
+<description>GitHub Changelog</description>
 <category>官方更新</category>
 <pubDate>Tue, 15 Dec 2026 21:59:30 +0000</pubDate>
 </item>
 <item>
-<title>The judgement bubble</title>
-<link>https://openai.com/index/the-judgement-bubble</link>
-<guid isPermaLink="true">https://openai.com/index/the-judgement-bubble</guid>
+<title>Dynamic Weird Machine Programming</title>
+<link>https://openai.com/index/dynamic-weird-machine-programming</link>
+<guid isPermaLink="true">https://openai.com/index/dynamic-weird-machine-programming</guid>
 <description>OpenAI News</description>
 <category>官方更新</category>
 <pubDate>Tue, 15 Dec 2026 18:00:00 +0000</pubDate>
@@ -51,7 +48,7 @@ As of December 14, 2026, we have deprecated the following models a（GitHub Chan
 <pubDate>Tue, 15 Dec 2026 16:00:00 +0000</pubDate>
 </item>
 <item>
-<title>Lyria 4：将音乐生成发展为联合制作 / Lyria 4: Evolving music generation into co-production</title>
+<title>Lyria 4: Evolving music generation into co-production</title>
 <link>https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production</link>
 <guid isPermaLink="true">https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production</guid>
 <description>Google DeepMind</description>
@@ -70,40 +67,20 @@ As of December 14, 2026, we have deprecated the following models a（GitHub Chan
 <title>Kimi K3.1 Pro 现已在 GitHub Copilot 中提供 / Kimi K3.1 Pro is now available in GitHub Copilot</title>
 <link>https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot</link>
 <guid isPermaLink="true">https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot</guid>
-<description>Kimi K3.1 Pro, Moonshot AI's open-weight model for multi-step coding tasks, is now generally available in GitHub Copilot.
-Kimi K3.1 Pro, Moonshot AI's open-weight model for multi-step coding tasks, is now generally available in GitHub Copilot.
-December 15, 2026 • 1 minute read
-Kimi K3.1 Pro , Moonshot AI's open-weight model for multi-step coding tasks, is now generally available in GitHub Copilot.
-GitHub hosts Kimi K3.1 Pro on Fireworks AI.
-Copilot meters usage in GitHub AI Credits at Moonshot A（GitHub Changelog）</description>
+<description>GitHub Changelog</description>
 <category>官方更新</category>
 <pubDate>Tue, 15 Dec 2026 21:31:11 +0000</pubDate>
 </item>
 <item>
-<title>Codex CLI 0.178.0</title>
-<link>https://developers.openai.com/codex/changelog</link>
-<guid isPermaLink="true">https://developers.openai.com/codex/changelog</guid>
-<description>Latest updates to ChatGPT and Codex
-Latest updates to ChatGPT and Codex
-Latest updates to ChatGPT and Codex
-Latest updates to ChatGPT and Codex
-Full Changelog: rust-v0.177.0...rust-v0.178.0
-Full release on Github
-You can now ask a question, create a file, and take action on the web in the same ChatGPT conversation. Start on Instant and let ChatGPT switch to higher reasoning for complex tasks, or select the model name in the message box to choose a level yourself.
-The update is rolling out on the（OpenAI Codex Changelog）</description>
-<category>官方更新</category>
-<pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-<item>
-<title>动态奇怪的机器编程 / Dynamic Weird Machine Programming</title>
-<link>https://openai.com/index/dynamic-weird-machine-programming</link>
-<guid isPermaLink="true">https://openai.com/index/dynamic-weird-machine-programming</guid>
+<title>The judgement bubble</title>
+<link>https://openai.com/index/the-judgement-bubble</link>
+<guid isPermaLink="true">https://openai.com/index/the-judgement-bubble</guid>
 <description>OpenAI News</description>
 <category>官方更新</category>
 <pubDate>Tue, 15 Dec 2026 18:00:00 +0000</pubDate>
 </item>
 <item>
-<title>Google Flow 中更有用的广告素材代理 / A more helpful creative agent in Google Flow</title>
+<title>A more helpful creative agent in Google Flow</title>
 <link>https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview</link>
 <guid isPermaLink="true">https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview</guid>
 <description>Google AI Blog</description>
@@ -114,11 +91,7 @@ The update is rolling out on the（OpenAI Codex Changelog）</description>
 <title>Gemini Decision 2: A frontier decision model</title>
 <link>https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model</link>
 <guid isPermaLink="true">https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model</guid>
-<description>Gemini Decision 2: a faster, frontier Decisions API upgrade with big gains in long-context, multimodal, and routing tasks.
-Google releases Gemini Decision 2, delivering faster multimodal routing, lower latency, and 256K context support. See what's new.
-Gemini Decision 2: a faster, frontier Decisions API upgrade with big gains in long-context, multimodal, and routing tasks.
-Dec 15, 2026
-Gemini Decision 2 is frontier on the Artificial Analysis Decision Index, up 13 points, with native text, image,（Google DeepMind）</description>
+<description>Google DeepMind</description>
 <category>官方更新</category>
 <pubDate>Tue, 15 Dec 2026 09:55:26 +0000</pubDate>
 </item>
@@ -137,6 +110,17 @@ Gemini Decision 2 is frontier on the Artificial Analysis Decision Index, up 13 p
 <description>Hugging Face Blog</description>
 <category>官方更新</category>
 <pubDate>Tue, 15 Dec 2026 15:13:08 +0000</pubDate>
+</item>
+<item>
+<title>200KB 模型搞定实时画质修复！微软推本地超分技术，数亿老电脑将迎清晰度升级</title>
+<link>https://www.aibase.com/news/32914</link>
+<guid isPermaLink="true">https://www.aibase.com/news/32914</guid>
+<description>Recently, Microsoft revealed a new batch of small AI models in an official technical blog. These models can upscale low-resolution real-time video streams direc
+Recently, Microsoft revealed a new batch of small AI models in an official technical blog. These models can upscale low-resolution real-time video streams direc
+Recently, Microsoft revealed a new batch of small AI models in an official technical blog. These models can upscale low-resolution real-time video streams direc
+Explore AI Fronti（AIbase）</description>
+<category>行业动态</category>
+<pubDate>Wed, 16 Dec 2026 01:18:50 +0000</pubDate>
 </item>
 <item>
 <title>How scientists really use AI, according to new data</title>
@@ -163,12 +147,15 @@ Gemini Decision 2 is frontier on the Artificial Analysis Decision Index, up 13 p
 <pubDate>Tue, 15 Dec 2026 15:42:40 +0000</pubDate>
 </item>
 <item>
-<title>阿里发布实时视频生成世界模型HappyOyster 1.5：指令响应快至 1 秒</title>
-<link>https://www.aibase.com/news/32912</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32912</guid>
-<description>AIbase</description>
+<title>AI 邮箱能自己发信问位子了？ChatGPT dotmail 迎来主动外联升级</title>
+<link>https://www.aibase.com/news/32916</link>
+<guid isPermaLink="true">https://www.aibase.com/news/32916</guid>
+<description>OpenAI engineers recently announced an upgrade to dotmail, allowing the ChatGPT dot agent to proactively send emails to others based on user needs. Previously,
+OpenAI engineers recently announced an upgrade to dotmail, allowing the ChatGPT dot agent to proactively send emails to others based on user needs. Previously,
+OpenAI engineers recently announced an upgrade to dotmail, allowing the ChatGPT dot agent to proactively send emails to others based on user needs. Previously,
+Explore AI Frontiers（AIbase）</description>
 <category>行业动态</category>
-<pubDate>Tue, 15 Dec 2026 11:22:31 +0000</pubDate>
+<pubDate>Wed, 16 Dec 2026 01:18:50 +0000</pubDate>
 </item>
 <item>
 <title>3 things we learned from 60 million AI interactions</title>
