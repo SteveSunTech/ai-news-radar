@@ -7,66 +7,6 @@
       "title_hash": "380df4d7",
       "scored_at": "2026-11-26T09:52:12.818208Z"
     },
-    "story_9ef31414a556|pragmatic|0a5c5b24": {
-      "score": 42,
-      "review": "科学家划红线属于讨论稿，不发布工具也不改接口，做Agent时当检查清单扫一眼就行。",
-      "title_hash": "5ced4b80",
-      "scored_at": "2026-11-25T20:51:59.381992Z"
-    },
-    "story_99c27e1d7e6a|pragmatic|0a5c5b24": {
-      "score": 40,
-      "review": "方法论软文，没新工具没接口，扫一眼标题就够。",
-      "title_hash": "f70fa004",
-      "scored_at": "2026-11-25T20:52:00.982717Z"
-    },
-    "story_34d415b543f1|pragmatic|0a5c5b24": {
-      "score": 60,
-      "review": "做多语种语音 Agent 可抄它的拼装思路，其余人扫一眼即可。",
-      "title_hash": "cc34f9c9",
-      "scored_at": "2026-11-25T20:52:03.170174Z"
-    },
-    "story_829bcd36b389|pragmatic|0a5c5b24": {
-      "score": 48,
-      "review": "企业用户总算能开聊天记录不喂数据，合规评估时能填上这一栏，但今天写代码用不上。",
-      "title_hash": "66379f43",
-      "scored_at": "2026-11-25T20:52:04.477364Z"
-    },
-    "story_66c207de1851|pragmatic|0a5c5b24": {
-      "score": 72,
-      "review": "单卡推理调优的实操路线，优化手法可迁移到自己部署的模型，值得抄。",
-      "title_hash": "342ba0f2",
-      "scored_at": "2026-11-25T20:52:05.911134Z"
-    },
-    "story_9aa3d4029e99|pragmatic|0a5c5b24": {
-      "score": 32,
-      "review": "隐私风波与写代码无关，但提醒你别把用户聊天记录当资产。",
-      "title_hash": "36a75ec8",
-      "scored_at": "2026-11-25T20:52:06.901971Z"
-    },
-    "story_fe3f94e40478|pragmatic|0a5c5b24": {
-      "score": 68,
-      "review": "做 Agent 需要出图就能直接接入，省了对接设计 API；不做创意类的可以先跳过。",
-      "title_hash": "ba68ee8c",
-      "scored_at": "2026-11-25T20:52:08.854357Z"
-    },
-    "story_e6251c7ec21e|pragmatic|0a5c5b24": {
-      "score": 46,
-      "review": "做SEO的可以接MCP试一下，普通开发者用不上；友情链接交换本身也不是刚需。",
-      "title_hash": "5b6f7fad",
-      "scored_at": "2026-11-25T20:52:10.804892Z"
-    },
-    "story_66c207de1851|cynic|f4237a62": {
-      "score": 74,
-      "review": "单卡爬山调优有实测就算干货，别把几个token/s的收益吹成推理革命。",
-      "title_hash": "342ba0f2",
-      "scored_at": "2026-11-25T20:52:13.500421Z"
-    },
-    "story_66c207de1851|paper-police|966065bf": {
-      "score": 50,
-      "review": "单卡爬山优化有细节但无开源脚本与可复现基准，等代码放出再认可。",
-      "title_hash": "342ba0f2",
-      "scored_at": "2026-11-25T20:52:15.600056Z"
-    },
     "story_5d02dfd2e5bb|pragmatic|0a5c5b24": {
       "score": 72,
       "review": "组织统一买单，个人不用掏钱但账单会集中到管理员头上，先盯紧用量和预算。",
