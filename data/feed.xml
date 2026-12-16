@@ -5,7 +5,7 @@
 <link>https://news.learnprompt.pro</link>
 <description>24 小时 AI 更新雷达的策展精选：官方发布、模型上新、高信号讨论。</description>
 <language>zh-cn</language>
-<lastBuildDate>Wed, 16 Dec 2026 09:20:02 +0000</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 11:18:31 +0000</lastBuildDate>
 <atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" type="application/rss+xml" href="https://news.learnprompt.pro/data/feed.xml"/>
 <item>
 <title>NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs</title>
@@ -16,20 +16,22 @@
 <pubDate>Tue, 15 Dec 2026 18:00:53 +0000</pubDate>
 </item>
 <item>
-<title>秘密扫描为 Datadog 和西门子添加了探测器 / Secret scanning adds detectors for Datadog and Siemens</title>
+<title>How Deutsche Telekom turns conversation into connection</title>
+<link>https://openai.com/business/customer-stories/deutsche-telekom-iaw</link>
+<guid isPermaLink="true">https://openai.com/business/customer-stories/deutsche-telekom-iaw</guid>
+<description>Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.
+Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.
+Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.（OpenAI News）</description>
+<category>官方更新</category>
+<pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+<item>
+<title>秘密扫描为 Datadog 和西门子添加探测器 / Secret scanning adds detectors for Datadog and Siemens</title>
 <link>https://blog.github.com/changelog/2026-12-15-new-secret-scanning-alerts-for-datadog-and-siemens-ga</link>
 <guid isPermaLink="true">https://blog.github.com/changelog/2026-12-15-new-secret-scanning-alerts-for-datadog-and-siemens-ga</guid>
 <description>GitHub Changelog</description>
 <category>官方更新</category>
 <pubDate>Wed, 16 Dec 2026 02:20:04 +0000</pubDate>
-</item>
-<item>
-<title>Dynamic Weird Machine Programming</title>
-<link>https://openai.com/index/dynamic-weird-machine-programming</link>
-<guid isPermaLink="true">https://openai.com/index/dynamic-weird-machine-programming</guid>
-<description>OpenAI News</description>
-<category>官方更新</category>
-<pubDate>Tue, 15 Dec 2026 18:00:00 +0000</pubDate>
 </item>
 <item>
 <title>How Gemini 4 is helping scientists accelerate their research</title>
@@ -56,14 +58,6 @@
 <pubDate>Tue, 15 Dec 2026 18:01:30 +0000</pubDate>
 </item>
 <item>
-<title>按需秘密扫描扩展到 VS Code Chat / On-demand secret scanning expands to VS Code Chat</title>
-<link>https://blog.github.com/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat</link>
-<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat</guid>
-<description>GitHub Changelog</description>
-<category>官方更新</category>
-<pubDate>Wed, 16 Dec 2026 02:12:13 +0000</pubDate>
-</item>
-<item>
 <title>Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation</title>
 <link>https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm</link>
 <guid isPermaLink="true">https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm</guid>
@@ -72,9 +66,17 @@
 <pubDate>Tue, 15 Dec 2026 15:47:52 +0000</pubDate>
 </item>
 <item>
-<title>The judgement bubble</title>
-<link>https://openai.com/index/the-judgement-bubble</link>
-<guid isPermaLink="true">https://openai.com/index/the-judgement-bubble</guid>
+<title>按需秘密扫描扩展到 VS Code Chat / On-demand secret scanning expands to VS Code Chat</title>
+<link>https://blog.github.com/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat</link>
+<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat</guid>
+<description>GitHub Changelog</description>
+<category>官方更新</category>
+<pubDate>Wed, 16 Dec 2026 02:12:13 +0000</pubDate>
+</item>
+<item>
+<title>Dynamic Weird Machine Programming</title>
+<link>https://openai.com/index/dynamic-weird-machine-programming</link>
+<guid isPermaLink="true">https://openai.com/index/dynamic-weird-machine-programming</guid>
 <description>OpenAI News</description>
 <category>官方更新</category>
 <pubDate>Tue, 15 Dec 2026 18:00:00 +0000</pubDate>
@@ -88,26 +90,18 @@
 <pubDate>Tue, 15 Dec 2026 18:00:00 +0000</pubDate>
 </item>
 <item>
-<title>Gemini Decision 2: A frontier decision model</title>
-<link>https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model</link>
-<guid isPermaLink="true">https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model</guid>
-<description>Google DeepMind</description>
-<category>官方更新</category>
-<pubDate>Tue, 15 Dec 2026 09:55:26 +0000</pubDate>
-</item>
-<item>
-<title>明文密钥躺本地，AI 智能体跑出 40 美元账单</title>
-<link>https://www.aibase.com/news/32940</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32940</guid>
-<description>Blogger Andrei Sviridov recently shared his own security lesson: a lapse in local environment protection caused his OpenAI key to be suspected of exposure, and
-Blogger Andrei Sviridov recently shared his own security lesson: a lapse in local environment protection caused his OpenAI key to be suspected of exposure, and
-Blogger Andrei Sviridov recently shared his own security lesson: a lapse in local environment protection caused his OpenAI key to be suspected of exposure, and
+<title>索尼公开两项 AI 光追专利，画质与帧率有望双兼顾</title>
+<link>https://www.aibase.com/news/32941</link>
+<guid isPermaLink="true">https://www.aibase.com/news/32941</guid>
+<description>The United States Patent and Trademark Office recently published two AI graphics rendering patents submitted by Sony Interactive Entertainment. Both were filed
+The United States Patent and Trademark Office recently published two AI graphics rendering patents submitted by Sony Interactive Entertainment. Both were filed
+The United States Patent and Trademark Office recently published two AI graphics rendering patents submitted by Sony Interactive Entertainment. Both were filed
 Explore AI Frontiers（AIbase）</description>
 <category>行业动态</category>
-<pubDate>Wed, 16 Dec 2026 09:20:02 +0000</pubDate>
+<pubDate>Wed, 16 Dec 2026 11:18:31 +0000</pubDate>
 </item>
 <item>
-<title>GitHub Copilot 模型已于 2026 年 12 月 14 日弃用 / GitHub Copilot models deprecated on December 14, 2026</title>
+<title>GitHub Copilot models deprecated on December 14, 2026</title>
 <link>https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026</link>
 <guid isPermaLink="true">https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026</guid>
 <description>GitHub Changelog</description>
@@ -123,6 +117,14 @@ Explore AI Frontiers（AIbase）</description>
 <pubDate>Tue, 15 Dec 2026 15:13:08 +0000</pubDate>
 </item>
 <item>
+<title>The judgement bubble</title>
+<link>https://openai.com/index/the-judgement-bubble</link>
+<guid isPermaLink="true">https://openai.com/index/the-judgement-bubble</guid>
+<description>OpenAI News</description>
+<category>官方更新</category>
+<pubDate>Tue, 15 Dec 2026 18:00:00 +0000</pubDate>
+</item>
+<item>
 <title>How scientists really use AI, according to new data</title>
 <link>https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026</link>
 <guid isPermaLink="true">https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026</guid>
@@ -131,12 +133,12 @@ Explore AI Frontiers（AIbase）</description>
 <pubDate>Tue, 15 Dec 2026 15:00:00 +0000</pubDate>
 </item>
 <item>
-<title>国内首个!WorkBuddy 企业版上线 AICC（机密计算）模型，为高敏数据办公提供安全保障</title>
-<link>https://www.aibase.com/news/32939</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32939</guid>
+<title>明文密钥躺本地，AI 智能体跑出 40 美元账单</title>
+<link>https://www.aibase.com/news/32940</link>
+<guid isPermaLink="true">https://www.aibase.com/news/32940</guid>
 <description>AIbase</description>
 <category>行业动态</category>
-<pubDate>Wed, 16 Dec 2026 08:24:00 +0000</pubDate>
+<pubDate>Wed, 16 Dec 2026 09:20:02 +0000</pubDate>
 </item>
 <item>
 <title>Kimi K3.1 Pro is now available in GitHub Copilot</title>
@@ -155,9 +157,9 @@ Explore AI Frontiers（AIbase）</description>
 <pubDate>Tue, 15 Dec 2026 14:00:00 +0000</pubDate>
 </item>
 <item>
-<title>微信一露面就退出！OpenAI 电脑操作新功能遇阻</title>
-<link>https://www.aibase.com/news/32937</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32937</guid>
+<title>国内首个!WorkBuddy 企业版上线 AICC（机密计算）模型，为高敏数据办公提供安全保障</title>
+<link>https://www.aibase.com/news/32939</link>
+<guid isPermaLink="true">https://www.aibase.com/news/32939</guid>
 <description>AIbase</description>
 <category>行业动态</category>
 <pubDate>Wed, 16 Dec 2026 08:24:00 +0000</pubDate>

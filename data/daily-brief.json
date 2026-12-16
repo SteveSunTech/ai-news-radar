@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T09:20:02.799782Z",
+  "generated_at": "2026-12-16T11:18:31.532372Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
@@ -62,15 +62,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8343,
-      "importance": 0.8343,
-      "importance_score": 0.8343,
+      "score": 0.8302,
+      "importance": 0.8302,
+      "importance_score": 0.8302,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 1.0,
-        "recency": 0.8015,
+        "recency": 0.779,
         "story_heat": 0.0
       },
       "category": "official",
@@ -100,8 +100,104 @@
       }
     },
     {
+      "story_id": "story_2023182472d3",
+      "title": "How Deutsche Telekom turns conversation into connection",
+      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "primary_url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "source": "OpenAI News",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "f85136034a1f6cb36ad15cd555f41556926dccfa",
+          "title": "How Deutsche Telekom turns conversation into connection",
+          "title_zh": null,
+          "title_en": "How Deutsche Telekom turns conversation into connection",
+          "title_original": "How Deutsche Telekom turns conversation into connection",
+          "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.\nDiscover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.\nDiscover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+          "recommend_reason_zh": null,
+          "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+          "source": "OpenAI News",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-16T00:00:00Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "OpenAI News"
+      ],
+      "items": [
+        {
+          "id": "f85136034a1f6cb36ad15cd555f41556926dccfa",
+          "title": "How Deutsche Telekom turns conversation into connection",
+          "title_zh": null,
+          "title_en": "How Deutsche Telekom turns conversation into connection",
+          "title_original": "How Deutsche Telekom turns conversation into connection",
+          "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.\nDiscover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.\nDiscover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+          "recommend_reason_zh": null,
+          "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+          "source": "OpenAI News",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-16T00:00:00Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8249,
+      "importance": 0.8249,
+      "importance_score": 0.8249,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.91,
+        "recency": 0.8493,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-16T00:00:00Z",
+      "latest_at": "2026-12-16T00:00:00Z",
+      "primary_item": {
+        "id": "f85136034a1f6cb36ad15cd555f41556926dccfa",
+        "title": "How Deutsche Telekom turns conversation into connection",
+        "title_zh": null,
+        "title_en": "How Deutsche Telekom turns conversation into connection",
+        "title_original": "How Deutsche Telekom turns conversation into connection",
+        "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.\nDiscover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.\nDiscover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+        "recommend_reason_zh": null,
+        "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+        "source": "OpenAI News",
+        "source_name": "Official AI Updates",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": null
+        }
+      }
+    },
+    {
       "story_id": "story_379079acd816",
-      "title": "秘密扫描为 Datadog 和西门子添加了探测器 / Secret scanning adds detectors for Datadog and Siemens",
+      "title": "秘密扫描为 Datadog 和西门子添加探测器 / Secret scanning adds detectors for Datadog and Siemens",
       "url": "https://blog.github.com/changelog/2026-12-15-new-secret-scanning-alerts-for-datadog-and-siemens-ga",
       "primary_url": "https://blog.github.com/changelog/2026-12-15-new-secret-scanning-alerts-for-datadog-and-siemens-ga",
       "source": "GitHub Changelog",
@@ -109,8 +205,8 @@
       "sources": [
         {
           "id": "29ae261bebc840fbde8aa3d7ffbd58681c98ffea",
-          "title": "秘密扫描为 Datadog 和西门子添加了探测器 / Secret scanning adds detectors for Datadog and Siemens",
-          "title_zh": "秘密扫描为 Datadog 和西门子添加了探测器",
+          "title": "秘密扫描为 Datadog 和西门子添加探测器 / Secret scanning adds detectors for Datadog and Siemens",
+          "title_zh": "秘密扫描为 Datadog 和西门子添加探测器",
           "title_en": "Secret scanning adds detectors for Datadog and Siemens",
           "title_original": "Secret scanning adds detectors for Datadog and Siemens",
           "summary": null,
@@ -136,8 +232,8 @@
       "items": [
         {
           "id": "29ae261bebc840fbde8aa3d7ffbd58681c98ffea",
-          "title": "秘密扫描为 Datadog 和西门子添加了探测器 / Secret scanning adds detectors for Datadog and Siemens",
-          "title_zh": "秘密扫描为 Datadog 和西门子添加了探测器",
+          "title": "秘密扫描为 Datadog 和西门子添加探测器 / Secret scanning adds detectors for Datadog and Siemens",
+          "title_zh": "秘密扫描为 Datadog 和西门子添加探测器",
           "title_en": "Secret scanning adds detectors for Datadog and Siemens",
           "title_original": "Secret scanning adds detectors for Datadog and Siemens",
           "summary": null,
@@ -158,15 +254,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8267,
-      "importance": 0.8267,
-      "importance_score": 0.8267,
+      "score": 0.8221,
+      "importance": 0.8221,
+      "importance_score": 0.8221,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.9039,
+        "recency": 0.8785,
         "story_heat": 0.0
       },
       "category": "official",
@@ -179,110 +275,14 @@
       "latest_at": "2026-12-16T02:20:04Z",
       "primary_item": {
         "id": "29ae261bebc840fbde8aa3d7ffbd58681c98ffea",
-        "title": "秘密扫描为 Datadog 和西门子添加了探测器 / Secret scanning adds detectors for Datadog and Siemens",
-        "title_zh": "秘密扫描为 Datadog 和西门子添加了探测器",
+        "title": "秘密扫描为 Datadog 和西门子添加探测器 / Secret scanning adds detectors for Datadog and Siemens",
+        "title_zh": "秘密扫描为 Datadog 和西门子添加探测器",
         "title_en": "Secret scanning adds detectors for Datadog and Siemens",
         "title_original": "Secret scanning adds detectors for Datadog and Siemens",
         "summary": null,
         "recommend_reason_zh": null,
         "url": "https://blog.github.com/changelog/2026-12-15-new-secret-scanning-alerts-for-datadog-and-siemens-ga",
         "source": "GitHub Changelog",
-        "source_name": "Official AI Updates",
-        "en": {
-          "title": null,
-          "summary": null,
-          "reason": null
-        }
-      }
-    },
-    {
-      "story_id": "story_abb7e8b221c8",
-      "title": "Dynamic Weird Machine Programming",
-      "url": "https://openai.com/index/dynamic-weird-machine-programming",
-      "primary_url": "https://openai.com/index/dynamic-weird-machine-programming",
-      "source": "OpenAI News",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "d2e6930b05334fe2b8c279e002747df53113cb55",
-          "title": "Dynamic Weird Machine Programming",
-          "title_zh": null,
-          "title_en": "Dynamic Weird Machine Programming",
-          "title_original": "Dynamic Weird Machine Programming",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://openai.com/index/dynamic-weird-machine-programming",
-          "source": "OpenAI News",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-15T18:00:00Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "OpenAI News"
-      ],
-      "items": [
-        {
-          "id": "d2e6930b05334fe2b8c279e002747df53113cb55",
-          "title": "Dynamic Weird Machine Programming",
-          "title_zh": null,
-          "title_en": "Dynamic Weird Machine Programming",
-          "title_original": "Dynamic Weird Machine Programming",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://openai.com/index/dynamic-weird-machine-programming",
-          "source": "OpenAI News",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-15T18:00:00Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8162,
-      "importance": 0.8162,
-      "importance_score": 0.8162,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.91,
-        "recency": 0.8014,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-15T18:00:00Z",
-      "latest_at": "2026-12-15T18:00:00Z",
-      "primary_item": {
-        "id": "d2e6930b05334fe2b8c279e002747df53113cb55",
-        "title": "Dynamic Weird Machine Programming",
-        "title_zh": null,
-        "title_en": "Dynamic Weird Machine Programming",
-        "title_original": "Dynamic Weird Machine Programming",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://openai.com/index/dynamic-weird-machine-programming",
-        "source": "OpenAI News",
         "source_name": "Official AI Updates",
         "en": {
           "title": null,
@@ -350,15 +350,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8152,
-      "importance": 0.8152,
-      "importance_score": 0.8152,
+      "score": 0.8112,
+      "importance": 0.8112,
+      "importance_score": 0.8112,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.7956,
+        "recency": 0.7732,
         "story_heat": 0.0
       },
       "category": "official",
@@ -446,15 +446,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8121,
-      "importance": 0.8121,
-      "importance_score": 0.8121,
+      "score": 0.8082,
+      "importance": 0.8082,
+      "importance_score": 0.8082,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.7786,
+        "recency": 0.7567,
         "story_heat": 0.0
       },
       "category": "official",
@@ -542,15 +542,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8083,
-      "importance": 0.8083,
-      "importance_score": 0.8083,
+      "score": 0.8042,
+      "importance": 0.8042,
+      "importance_score": 0.8042,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.8017,
+        "recency": 0.7791,
         "story_heat": 0.0
       },
       "category": "official",
@@ -571,102 +571,6 @@
         "recommend_reason_zh": null,
         "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production",
         "source": "Google DeepMind",
-        "source_name": "Official AI Updates",
-        "en": {
-          "title": null,
-          "summary": null,
-          "reason": null
-        }
-      }
-    },
-    {
-      "story_id": "story_c52541a6b065",
-      "title": "按需秘密扫描扩展到 VS Code Chat / On-demand secret scanning expands to VS Code Chat",
-      "url": "https://blog.github.com/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat",
-      "primary_url": "https://blog.github.com/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat",
-      "source": "GitHub Changelog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "ce1b10601e63c10f9b7e90a57c859a1305c3372b",
-          "title": "按需秘密扫描扩展到 VS Code Chat / On-demand secret scanning expands to VS Code Chat",
-          "title_zh": "按需秘密扫描扩展到 VS Code Chat",
-          "title_en": "On-demand secret scanning expands to VS Code Chat",
-          "title_original": "On-demand secret scanning expands to VS Code Chat",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-16T02:12:13Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "GitHub Changelog"
-      ],
-      "items": [
-        {
-          "id": "ce1b10601e63c10f9b7e90a57c859a1305c3372b",
-          "title": "按需秘密扫描扩展到 VS Code Chat / On-demand secret scanning expands to VS Code Chat",
-          "title_zh": "按需秘密扫描扩展到 VS Code Chat",
-          "title_en": "On-demand secret scanning expands to VS Code Chat",
-          "title_original": "On-demand secret scanning expands to VS Code Chat",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-16T02:12:13Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8264,
-      "importance": 0.8264,
-      "importance_score": 0.8264,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.87,
-        "recency": 0.9022,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-16T02:12:13Z",
-      "latest_at": "2026-12-16T02:12:13Z",
-      "primary_item": {
-        "id": "ce1b10601e63c10f9b7e90a57c859a1305c3372b",
-        "title": "按需秘密扫描扩展到 VS Code Chat / On-demand secret scanning expands to VS Code Chat",
-        "title_zh": "按需秘密扫描扩展到 VS Code Chat",
-        "title_en": "On-demand secret scanning expands to VS Code Chat",
-        "title_original": "On-demand secret scanning expands to VS Code Chat",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://blog.github.com/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat",
-        "source": "GitHub Changelog",
         "source_name": "Official AI Updates",
         "en": {
           "title": null,
@@ -734,15 +638,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8257,
-      "importance": 0.8257,
-      "importance_score": 0.8257,
+      "score": 0.8218,
+      "importance": 0.8218,
+      "importance_score": 0.8218,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.98,
-        "recency": 0.7763,
+        "recency": 0.7545,
         "story_heat": 0.0
       },
       "category": "official",
@@ -772,22 +676,118 @@
       }
     },
     {
-      "story_id": "story_d19a1a1d8a1f",
-      "title": "The judgement bubble",
-      "url": "https://openai.com/index/the-judgement-bubble",
-      "primary_url": "https://openai.com/index/the-judgement-bubble",
+      "story_id": "story_c52541a6b065",
+      "title": "按需秘密扫描扩展到 VS Code Chat / On-demand secret scanning expands to VS Code Chat",
+      "url": "https://blog.github.com/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat",
+      "primary_url": "https://blog.github.com/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat",
+      "source": "GitHub Changelog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "ce1b10601e63c10f9b7e90a57c859a1305c3372b",
+          "title": "按需秘密扫描扩展到 VS Code Chat / On-demand secret scanning expands to VS Code Chat",
+          "title_zh": "按需秘密扫描扩展到 VS Code Chat",
+          "title_en": "On-demand secret scanning expands to VS Code Chat",
+          "title_original": "On-demand secret scanning expands to VS Code Chat",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.github.com/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-16T02:12:13Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "GitHub Changelog"
+      ],
+      "items": [
+        {
+          "id": "ce1b10601e63c10f9b7e90a57c859a1305c3372b",
+          "title": "按需秘密扫描扩展到 VS Code Chat / On-demand secret scanning expands to VS Code Chat",
+          "title_zh": "按需秘密扫描扩展到 VS Code Chat",
+          "title_en": "On-demand secret scanning expands to VS Code Chat",
+          "title_original": "On-demand secret scanning expands to VS Code Chat",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.github.com/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-16T02:12:13Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8218,
+      "importance": 0.8218,
+      "importance_score": 0.8218,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.87,
+        "recency": 0.8768,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-16T02:12:13Z",
+      "latest_at": "2026-12-16T02:12:13Z",
+      "primary_item": {
+        "id": "ce1b10601e63c10f9b7e90a57c859a1305c3372b",
+        "title": "按需秘密扫描扩展到 VS Code Chat / On-demand secret scanning expands to VS Code Chat",
+        "title_zh": "按需秘密扫描扩展到 VS Code Chat",
+        "title_en": "On-demand secret scanning expands to VS Code Chat",
+        "title_original": "On-demand secret scanning expands to VS Code Chat",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://blog.github.com/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat",
+        "source": "GitHub Changelog",
+        "source_name": "Official AI Updates",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": null
+        }
+      }
+    },
+    {
+      "story_id": "story_abb7e8b221c8",
+      "title": "Dynamic Weird Machine Programming",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "primary_url": "https://openai.com/index/dynamic-weird-machine-programming",
       "source": "OpenAI News",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "3a432d5a4b8b5a3153ce022b6ec855f52ca2f6ee",
-          "title": "The judgement bubble",
+          "id": "d2e6930b05334fe2b8c279e002747df53113cb55",
+          "title": "Dynamic Weird Machine Programming",
           "title_zh": null,
-          "title_en": "The judgement bubble",
-          "title_original": "The judgement bubble",
+          "title_en": "Dynamic Weird Machine Programming",
+          "title_original": "Dynamic Weird Machine Programming",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://openai.com/index/the-judgement-bubble",
+          "url": "https://openai.com/index/dynamic-weird-machine-programming",
           "source": "OpenAI News",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
@@ -807,14 +807,14 @@
       ],
       "items": [
         {
-          "id": "3a432d5a4b8b5a3153ce022b6ec855f52ca2f6ee",
-          "title": "The judgement bubble",
+          "id": "d2e6930b05334fe2b8c279e002747df53113cb55",
+          "title": "Dynamic Weird Machine Programming",
           "title_zh": null,
-          "title_en": "The judgement bubble",
-          "title_original": "The judgement bubble",
+          "title_en": "Dynamic Weird Machine Programming",
+          "title_original": "Dynamic Weird Machine Programming",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://openai.com/index/the-judgement-bubble",
+          "url": "https://openai.com/index/dynamic-weird-machine-programming",
           "source": "OpenAI News",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
@@ -830,15 +830,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8162,
-      "importance": 0.8162,
-      "importance_score": 0.8162,
+      "score": 0.8122,
+      "importance": 0.8122,
+      "importance_score": 0.8122,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.8014,
+        "recency": 0.7788,
         "story_heat": 0.0
       },
       "category": "official",
@@ -850,14 +850,14 @@
       "earliest_at": "2026-12-15T18:00:00Z",
       "latest_at": "2026-12-15T18:00:00Z",
       "primary_item": {
-        "id": "3a432d5a4b8b5a3153ce022b6ec855f52ca2f6ee",
-        "title": "The judgement bubble",
+        "id": "d2e6930b05334fe2b8c279e002747df53113cb55",
+        "title": "Dynamic Weird Machine Programming",
         "title_zh": null,
-        "title_en": "The judgement bubble",
-        "title_original": "The judgement bubble",
+        "title_en": "Dynamic Weird Machine Programming",
+        "title_original": "Dynamic Weird Machine Programming",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://openai.com/index/the-judgement-bubble",
+        "url": "https://openai.com/index/dynamic-weird-machine-programming",
         "source": "OpenAI News",
         "source_name": "Official AI Updates",
         "en": {
@@ -926,15 +926,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8082,
-      "importance": 0.8082,
-      "importance_score": 0.8082,
+      "score": 0.8042,
+      "importance": 0.8042,
+      "importance_score": 0.8042,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.8014,
+        "recency": 0.7788,
         "story_heat": 0.0
       },
       "category": "official",
@@ -964,122 +964,26 @@
       }
     },
     {
-      "story_id": "story_364d63b2112b",
-      "title": "Gemini Decision 2: A frontier decision model",
-      "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model",
-      "primary_url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model",
-      "source": "Google DeepMind",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "ce8ce3019c822fc7ec442a316bfbbb6b1d8b9e89",
-          "title": "Gemini Decision 2: A frontier decision model",
-          "title_zh": null,
-          "title_en": "Gemini Decision 2: A frontier decision model",
-          "title_original": "Gemini Decision 2: A frontier decision model",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model",
-          "source": "Google DeepMind",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-15T09:55:26Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Google DeepMind"
-      ],
-      "items": [
-        {
-          "id": "ce8ce3019c822fc7ec442a316bfbbb6b1d8b9e89",
-          "title": "Gemini Decision 2: A frontier decision model",
-          "title_zh": null,
-          "title_en": "Gemini Decision 2: A frontier decision model",
-          "title_original": "Gemini Decision 2: A frontier decision model",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model",
-          "source": "Google DeepMind",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-15T09:55:26Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8004,
-      "importance": 0.8004,
-      "importance_score": 0.8004,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.91,
-        "recency": 0.7132,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-15T09:55:26Z",
-      "latest_at": "2026-12-15T09:55:26Z",
-      "primary_item": {
-        "id": "ce8ce3019c822fc7ec442a316bfbbb6b1d8b9e89",
-        "title": "Gemini Decision 2: A frontier decision model",
-        "title_zh": null,
-        "title_en": "Gemini Decision 2: A frontier decision model",
-        "title_original": "Gemini Decision 2: A frontier decision model",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model",
-        "source": "Google DeepMind",
-        "source_name": "Official AI Updates",
-        "en": {
-          "title": null,
-          "summary": null,
-          "reason": null
-        }
-      }
-    },
-    {
-      "story_id": "story_507da2996357",
-      "title": "明文密钥躺本地，AI 智能体跑出 40 美元账单",
-      "url": "https://www.aibase.com/news/32940",
-      "primary_url": "https://www.aibase.com/news/32940",
+      "story_id": "story_5bfa9d9533e6",
+      "title": "索尼公开两项 AI 光追专利，画质与帧率有望双兼顾",
+      "url": "https://www.aibase.com/news/32941",
+      "primary_url": "https://www.aibase.com/news/32941",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "12ec8613b4b7c80f7671a482c0175232afb723b3",
-          "title": "明文密钥躺本地，AI 智能体跑出 40 美元账单",
-          "title_zh": "明文密钥躺本地，AI 智能体跑出 40 美元账单",
+          "id": "c452eb30ad534fb9ce970491563131c8412ed37e",
+          "title": "索尼公开两项 AI 光追专利，画质与帧率有望双兼顾",
+          "title_zh": "索尼公开两项 AI 光追专利，画质与帧率有望双兼顾",
           "title_en": null,
-          "title_original": "明文密钥躺本地，AI 智能体跑出 40 美元账单",
-          "summary": "Blogger Andrei Sviridov recently shared his own security lesson: a lapse in local environment protection caused his OpenAI key to be suspected of exposure, and\nBlogger Andrei Sviridov recently shared his own security lesson: a lapse in local environment protection caused his OpenAI key to be suspected of exposure, and\nBlogger Andrei Sviridov recently shared his own security lesson: a lapse in local environment protection caused his OpenAI key to be suspected of exposure, and\nExplore AI Frontiers",
+          "title_original": "索尼公开两项 AI 光追专利，画质与帧率有望双兼顾",
+          "summary": "The United States Patent and Trademark Office recently published two AI graphics rendering patents submitted by Sony Interactive Entertainment. Both were filed\nThe United States Patent and Trademark Office recently published two AI graphics rendering patents submitted by Sony Interactive Entertainment. Both were filed\nThe United States Patent and Trademark Office recently published two AI graphics rendering patents submitted by Sony Interactive Entertainment. Both were filed\nExplore AI Frontiers",
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32940",
+          "url": "https://www.aibase.com/news/32941",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-16T09:20:02.799782Z",
+          "published_at": "2026-12-16T11:18:31.532372Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
@@ -1095,18 +999,18 @@
       ],
       "items": [
         {
-          "id": "12ec8613b4b7c80f7671a482c0175232afb723b3",
-          "title": "明文密钥躺本地，AI 智能体跑出 40 美元账单",
-          "title_zh": "明文密钥躺本地，AI 智能体跑出 40 美元账单",
+          "id": "c452eb30ad534fb9ce970491563131c8412ed37e",
+          "title": "索尼公开两项 AI 光追专利，画质与帧率有望双兼顾",
+          "title_zh": "索尼公开两项 AI 光追专利，画质与帧率有望双兼顾",
           "title_en": null,
-          "title_original": "明文密钥躺本地，AI 智能体跑出 40 美元账单",
-          "summary": "Blogger Andrei Sviridov recently shared his own security lesson: a lapse in local environment protection caused his OpenAI key to be suspected of exposure, and\nBlogger Andrei Sviridov recently shared his own security lesson: a lapse in local environment protection caused his OpenAI key to be suspected of exposure, and\nBlogger Andrei Sviridov recently shared his own security lesson: a lapse in local environment protection caused his OpenAI key to be suspected of exposure, and\nExplore AI Frontiers",
+          "title_original": "索尼公开两项 AI 光追专利，画质与帧率有望双兼顾",
+          "summary": "The United States Patent and Trademark Office recently published two AI graphics rendering patents submitted by Sony Interactive Entertainment. Both were filed\nThe United States Patent and Trademark Office recently published two AI graphics rendering patents submitted by Sony Interactive Entertainment. Both were filed\nThe United States Patent and Trademark Office recently published two AI graphics rendering patents submitted by Sony Interactive Entertainment. Both were filed\nExplore AI Frontiers",
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32940",
+          "url": "https://www.aibase.com/news/32941",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-16T09:20:02.799782Z",
+          "published_at": "2026-12-16T11:18:31.532372Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
@@ -1134,17 +1038,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-16T09:20:02.799782Z",
-      "latest_at": "2026-12-16T09:20:02.799782Z",
+      "earliest_at": "2026-12-16T11:18:31.532372Z",
+      "latest_at": "2026-12-16T11:18:31.532372Z",
       "primary_item": {
-        "id": "12ec8613b4b7c80f7671a482c0175232afb723b3",
-        "title": "明文密钥躺本地，AI 智能体跑出 40 美元账单",
-        "title_zh": "明文密钥躺本地，AI 智能体跑出 40 美元账单",
+        "id": "c452eb30ad534fb9ce970491563131c8412ed37e",
+        "title": "索尼公开两项 AI 光追专利，画质与帧率有望双兼顾",
+        "title_zh": "索尼公开两项 AI 光追专利，画质与帧率有望双兼顾",
         "title_en": null,
-        "title_original": "明文密钥躺本地，AI 智能体跑出 40 美元账单",
-        "summary": "Blogger Andrei Sviridov recently shared his own security lesson: a lapse in local environment protection caused his OpenAI key to be suspected of exposure, and\nBlogger Andrei Sviridov recently shared his own security lesson: a lapse in local environment protection caused his OpenAI key to be suspected of exposure, and\nBlogger Andrei Sviridov recently shared his own security lesson: a lapse in local environment protection caused his OpenAI key to be suspected of exposure, and\nExplore AI Frontiers",
+        "title_original": "索尼公开两项 AI 光追专利，画质与帧率有望双兼顾",
+        "summary": "The United States Patent and Trademark Office recently published two AI graphics rendering patents submitted by Sony Interactive Entertainment. Both were filed\nThe United States Patent and Trademark Office recently published two AI graphics rendering patents submitted by Sony Interactive Entertainment. Both were filed\nThe United States Patent and Trademark Office recently published two AI graphics rendering patents submitted by Sony Interactive Entertainment. Both were filed\nExplore AI Frontiers",
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32940",
+        "url": "https://www.aibase.com/news/32941",
         "source": "AIbase",
         "source_name": "AIbase",
         "en": {
@@ -1156,7 +1060,7 @@
     },
     {
       "story_id": "story_05328842237c",
-      "title": "GitHub Copilot 模型已于 2026 年 12 月 14 日弃用 / GitHub Copilot models deprecated on December 14, 2026",
+      "title": "GitHub Copilot models deprecated on December 14, 2026",
       "url": "https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026",
       "primary_url": "https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026",
       "source": "GitHub Changelog",
@@ -1164,8 +1068,8 @@
       "sources": [
         {
           "id": "06e1ea64ef40c61c889f4cbe50559312607ca0e6",
-          "title": "GitHub Copilot 模型已于 2026 年 12 月 14 日弃用 / GitHub Copilot models deprecated on December 14, 2026",
-          "title_zh": "GitHub Copilot 模型已于 2026 年 12 月 14 日弃用",
+          "title": "GitHub Copilot models deprecated on December 14, 2026",
+          "title_zh": null,
           "title_en": "GitHub Copilot models deprecated on December 14, 2026",
           "title_original": "GitHub Copilot models deprecated on December 14, 2026",
           "summary": null,
@@ -1191,8 +1095,8 @@
       "items": [
         {
           "id": "06e1ea64ef40c61c889f4cbe50559312607ca0e6",
-          "title": "GitHub Copilot 模型已于 2026 年 12 月 14 日弃用 / GitHub Copilot models deprecated on December 14, 2026",
-          "title_zh": "GitHub Copilot 模型已于 2026 年 12 月 14 日弃用",
+          "title": "GitHub Copilot models deprecated on December 14, 2026",
+          "title_zh": null,
           "title_en": "GitHub Copilot models deprecated on December 14, 2026",
           "title_original": "GitHub Copilot models deprecated on December 14, 2026",
           "summary": null,
@@ -1213,15 +1117,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8248,
-      "importance": 0.8248,
-      "importance_score": 0.8248,
+      "score": 0.8205,
+      "importance": 0.8205,
+      "importance_score": 0.8205,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.8489,
+        "recency": 0.8251,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1234,8 +1138,8 @@
       "latest_at": "2026-12-15T21:59:30Z",
       "primary_item": {
         "id": "06e1ea64ef40c61c889f4cbe50559312607ca0e6",
-        "title": "GitHub Copilot 模型已于 2026 年 12 月 14 日弃用 / GitHub Copilot models deprecated on December 14, 2026",
-        "title_zh": "GitHub Copilot 模型已于 2026 年 12 月 14 日弃用",
+        "title": "GitHub Copilot models deprecated on December 14, 2026",
+        "title_zh": null,
         "title_en": "GitHub Copilot models deprecated on December 14, 2026",
         "title_original": "GitHub Copilot models deprecated on December 14, 2026",
         "summary": null,
@@ -1309,15 +1213,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8186,
-      "importance": 0.8186,
-      "importance_score": 0.8186,
+      "score": 0.8147,
+      "importance": 0.8147,
+      "importance_score": 0.8147,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.95,
-        "recency": 0.7698,
+        "recency": 0.7482,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1338,6 +1242,102 @@
         "recommend_reason_zh": null,
         "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
         "source": "Hugging Face Blog",
+        "source_name": "Official AI Updates",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": null
+        }
+      }
+    },
+    {
+      "story_id": "story_d19a1a1d8a1f",
+      "title": "The judgement bubble",
+      "url": "https://openai.com/index/the-judgement-bubble",
+      "primary_url": "https://openai.com/index/the-judgement-bubble",
+      "source": "OpenAI News",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "3a432d5a4b8b5a3153ce022b6ec855f52ca2f6ee",
+          "title": "The judgement bubble",
+          "title_zh": null,
+          "title_en": "The judgement bubble",
+          "title_original": "The judgement bubble",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://openai.com/index/the-judgement-bubble",
+          "source": "OpenAI News",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-15T18:00:00Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "OpenAI News"
+      ],
+      "items": [
+        {
+          "id": "3a432d5a4b8b5a3153ce022b6ec855f52ca2f6ee",
+          "title": "The judgement bubble",
+          "title_zh": null,
+          "title_en": "The judgement bubble",
+          "title_original": "The judgement bubble",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://openai.com/index/the-judgement-bubble",
+          "source": "OpenAI News",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-15T18:00:00Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8122,
+      "importance": 0.8122,
+      "importance_score": 0.8122,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.91,
+        "recency": 0.7788,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-15T18:00:00Z",
+      "latest_at": "2026-12-15T18:00:00Z",
+      "primary_item": {
+        "id": "3a432d5a4b8b5a3153ce022b6ec855f52ca2f6ee",
+        "title": "The judgement bubble",
+        "title_zh": null,
+        "title_en": "The judgement bubble",
+        "title_original": "The judgement bubble",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://openai.com/index/the-judgement-bubble",
+        "source": "OpenAI News",
         "source_name": "Official AI Updates",
         "en": {
           "title": null,
@@ -1405,15 +1405,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8021,
-      "importance": 0.8021,
-      "importance_score": 0.8021,
+      "score": 0.7982,
+      "importance": 0.7982,
+      "importance_score": 0.7982,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.7674,
+        "recency": 0.7458,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1443,26 +1443,26 @@
       }
     },
     {
-      "story_id": "story_1b7ed53d47e2",
-      "title": "国内首个!WorkBuddy 企业版上线 AICC（机密计算）模型，为高敏数据办公提供安全保障",
-      "url": "https://www.aibase.com/news/32939",
-      "primary_url": "https://www.aibase.com/news/32939",
+      "story_id": "story_507da2996357",
+      "title": "明文密钥躺本地，AI 智能体跑出 40 美元账单",
+      "url": "https://www.aibase.com/news/32940",
+      "primary_url": "https://www.aibase.com/news/32940",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "246ff917fc27ff5c1dc0d60ce1e70a2fe4c60ca9",
-          "title": "国内首个!WorkBuddy 企业版上线 AICC（机密计算）模型，为高敏数据办公提供安全保障",
-          "title_zh": "国内首个!WorkBuddy 企业版上线 AICC（机密计算）模型，为高敏数据办公提供安全保障",
+          "id": "12ec8613b4b7c80f7671a482c0175232afb723b3",
+          "title": "明文密钥躺本地，AI 智能体跑出 40 美元账单",
+          "title_zh": "明文密钥躺本地，AI 智能体跑出 40 美元账单",
           "title_en": null,
-          "title_original": "国内首个!WorkBuddy 企业版上线 AICC（机密计算）模型，为高敏数据办公提供安全保障",
+          "title_original": "明文密钥躺本地，AI 智能体跑出 40 美元账单",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32939",
+          "url": "https://www.aibase.com/news/32940",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-16T08:24:00.147838Z",
+          "published_at": "2026-12-16T09:20:02.799782Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
@@ -1478,18 +1478,18 @@
       ],
       "items": [
         {
-          "id": "246ff917fc27ff5c1dc0d60ce1e70a2fe4c60ca9",
-          "title": "国内首个!WorkBuddy 企业版上线 AICC（机密计算）模型，为高敏数据办公提供安全保障",
-          "title_zh": "国内首个!WorkBuddy 企业版上线 AICC（机密计算）模型，为高敏数据办公提供安全保障",
+          "id": "12ec8613b4b7c80f7671a482c0175232afb723b3",
+          "title": "明文密钥躺本地，AI 智能体跑出 40 美元账单",
+          "title_zh": "明文密钥躺本地，AI 智能体跑出 40 美元账单",
           "title_en": null,
-          "title_original": "国内首个!WorkBuddy 企业版上线 AICC（机密计算）模型，为高敏数据办公提供安全保障",
+          "title_original": "明文密钥躺本地，AI 智能体跑出 40 美元账单",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32939",
+          "url": "https://www.aibase.com/news/32940",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-16T08:24:00.147838Z",
+          "published_at": "2026-12-16T09:20:02.799782Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
@@ -1501,15 +1501,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7652,
-      "importance": 0.7652,
-      "importance_score": 0.7652,
+      "score": 0.7625,
+      "importance": 0.7625,
+      "importance_score": 0.7625,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9866,
+        "recency": 0.9719,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1517,17 +1517,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-16T08:24:00.147838Z",
-      "latest_at": "2026-12-16T08:24:00.147838Z",
+      "earliest_at": "2026-12-16T09:20:02.799782Z",
+      "latest_at": "2026-12-16T09:20:02.799782Z",
       "primary_item": {
-        "id": "246ff917fc27ff5c1dc0d60ce1e70a2fe4c60ca9",
-        "title": "国内首个!WorkBuddy 企业版上线 AICC（机密计算）模型，为高敏数据办公提供安全保障",
-        "title_zh": "国内首个!WorkBuddy 企业版上线 AICC（机密计算）模型，为高敏数据办公提供安全保障",
+        "id": "12ec8613b4b7c80f7671a482c0175232afb723b3",
+        "title": "明文密钥躺本地，AI 智能体跑出 40 美元账单",
+        "title_zh": "明文密钥躺本地，AI 智能体跑出 40 美元账单",
         "title_en": null,
-        "title_original": "国内首个!WorkBuddy 企业版上线 AICC（机密计算）模型，为高敏数据办公提供安全保障",
+        "title_original": "明文密钥躺本地，AI 智能体跑出 40 美元账单",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32939",
+        "url": "https://www.aibase.com/news/32940",
         "source": "AIbase",
         "source_name": "AIbase",
         "en": {
@@ -1596,15 +1596,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8238,
-      "importance": 0.8238,
-      "importance_score": 0.8238,
+      "score": 0.8195,
+      "importance": 0.8195,
+      "importance_score": 0.8195,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.8432,
+        "recency": 0.8195,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1692,15 +1692,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8002,
-      "importance": 0.8002,
-      "importance_score": 0.8002,
+      "score": 0.7963,
+      "importance": 0.7963,
+      "importance_score": 0.7963,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.7564,
+        "recency": 0.7351,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1730,22 +1730,22 @@
       }
     },
     {
-      "story_id": "story_0de538551292",
-      "title": "微信一露面就退出！OpenAI 电脑操作新功能遇阻",
-      "url": "https://www.aibase.com/news/32937",
-      "primary_url": "https://www.aibase.com/news/32937",
+      "story_id": "story_1b7ed53d47e2",
+      "title": "国内首个!WorkBuddy 企业版上线 AICC（机密计算）模型，为高敏数据办公提供安全保障",
+      "url": "https://www.aibase.com/news/32939",
+      "primary_url": "https://www.aibase.com/news/32939",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "686f5b7dd927bd1a6c83acf726e7e83142f52084",
-          "title": "微信一露面就退出！OpenAI 电脑操作新功能遇阻",
-          "title_zh": "微信一露面就退出！OpenAI 电脑操作新功能遇阻",
+          "id": "246ff917fc27ff5c1dc0d60ce1e70a2fe4c60ca9",
+          "title": "国内首个!WorkBuddy 企业版上线 AICC（机密计算）模型，为高敏数据办公提供安全保障",
+          "title_zh": "国内首个!WorkBuddy 企业版上线 AICC（机密计算）模型，为高敏数据办公提供安全保障",
           "title_en": null,
-          "title_original": "微信一露面就退出！OpenAI 电脑操作新功能遇阻",
+          "title_original": "国内首个!WorkBuddy 企业版上线 AICC（机密计算）模型，为高敏数据办公提供安全保障",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32937",
+          "url": "https://www.aibase.com/news/32939",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
@@ -1765,14 +1765,14 @@
       ],
       "items": [
         {
-          "id": "686f5b7dd927bd1a6c83acf726e7e83142f52084",
-          "title": "微信一露面就退出！OpenAI 电脑操作新功能遇阻",
-          "title_zh": "微信一露面就退出！OpenAI 电脑操作新功能遇阻",
+          "id": "246ff917fc27ff5c1dc0d60ce1e70a2fe4c60ca9",
+          "title": "国内首个!WorkBuddy 企业版上线 AICC（机密计算）模型，为高敏数据办公提供安全保障",
+          "title_zh": "国内首个!WorkBuddy 企业版上线 AICC（机密计算）模型，为高敏数据办公提供安全保障",
           "title_en": null,
-          "title_original": "微信一露面就退出！OpenAI 电脑操作新功能遇阻",
+          "title_original": "国内首个!WorkBuddy 企业版上线 AICC（机密计算）模型，为高敏数据办公提供安全保障",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32937",
+          "url": "https://www.aibase.com/news/32939",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
@@ -1788,15 +1788,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7652,
-      "importance": 0.7652,
-      "importance_score": 0.7652,
+      "score": 0.7602,
+      "importance": 0.7602,
+      "importance_score": 0.7602,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9866,
+        "recency": 0.9589,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1807,14 +1807,14 @@
       "earliest_at": "2026-12-16T08:24:00.147838Z",
       "latest_at": "2026-12-16T08:24:00.147838Z",
       "primary_item": {
-        "id": "686f5b7dd927bd1a6c83acf726e7e83142f52084",
-        "title": "微信一露面就退出！OpenAI 电脑操作新功能遇阻",
-        "title_zh": "微信一露面就退出！OpenAI 电脑操作新功能遇阻",
+        "id": "246ff917fc27ff5c1dc0d60ce1e70a2fe4c60ca9",
+        "title": "国内首个!WorkBuddy 企业版上线 AICC（机密计算）模型，为高敏数据办公提供安全保障",
+        "title_zh": "国内首个!WorkBuddy 企业版上线 AICC（机密计算）模型，为高敏数据办公提供安全保障",
         "title_en": null,
-        "title_original": "微信一露面就退出！OpenAI 电脑操作新功能遇阻",
+        "title_original": "国内首个!WorkBuddy 企业版上线 AICC（机密计算）模型，为高敏数据办公提供安全保障",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32937",
+        "url": "https://www.aibase.com/news/32939",
         "source": "AIbase",
         "source_name": "AIbase",
         "en": {
@@ -1883,15 +1883,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.821,
-      "importance": 0.821,
-      "importance_score": 0.821,
+      "score": 0.8168,
+      "importance": 0.8168,
+      "importance_score": 0.8168,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.9,
-        "recency": 0.839,
+        "recency": 0.8154,
         "story_heat": 0.0
       },
       "category": "official",
