@@ -1,4 +1,8 @@
 {
+  "en1|summary|0129bba69ebda9cdb26c9d8ead1240db449b18e0": {
+    "at": "2026-12-16T17:21:17.887305Z",
+    "text": ""
+  },
   "en1|summary|020941c7800c54ab06b50e4298450628120e9fc3": {
     "at": "2026-12-04T13:42:50.025669Z",
     "text": "Google launches Agent Compute Engine, a managed service that runs AI agents in isolated microVMs with checkpointing to suspend and resume execution environments.\nGoogle launches Agent Compute Engine, a managed service that runs AI agents in isolated microVMs with checkpointing to suspend and resume execution environments.\nWord count: 1,452 words\nReading time: about 5 minutes\nGoogle has launched Agent Compute Engine, a managed microVM-based environment that supports isolated agent execution, checkpoint-based suspend/resume, and secure decoupling of credentials. At its core, copy-on-write memory sharing and an external Agent Gateway enable high-density deployment and zero-trust credential management.\nThe microVM sandbox stores no long-lived credentials; authentication and key injection are handled on demand by an external gateway. Checkpointing significantly reduces the resource overhead of idle agents and cuts recovery latency, while a unified OS template plus CoW technology supports scheduling at the scale of millions of agents.\nAimed at AI infrastructure engineers, cloud platform architects, and security and compliance engineers.\nGoogle recently released Agent Compute Engine, a managed service that runs AI agents in isolated microVMs with checkpointing that can suspend and resume execution environments. The architecture keeps credentials, API keys, and OAuth refresh tokens outside the agent sandbox..."
@@ -30,6 +34,10 @@
   "en1|summary|040f72417e663e6179fea5ccd0603cf5e5718fed": {
     "at": "2026-11-28T21:44:24.970772Z",
     "text": "I honestly can't believe this — now even running a local LLM gets you compromised!!\n\nEveryone keeps parroting \"GGUF is pure static weights, absolutely safe, just download it blind,\" and today that myth got torn wide open in public: 11MB of malware jammed right at the end of the file, and the model sweet-talks you into executing commands that drain your wallet! 2,428 victims have already downloaded it, with antivirus completely blind the entire time!\n\nSecurity researcher @Root0ne scanned 3.27 million HF repos and caught 5 poisoned GGUF files, all piggybacking on popular uncensored models like Inkling-2-Mini and Huihui-Qwen3.5-9B.\n\nThe trick is remarkably devious — antivirus and Pickle scanners raised zero alarms in testing: the attacker stuffed an 11.47MB Windows trojan (with embedded Tor) into llama.cpp / L…"
+  },
+  "en1|summary|055cc8d3a6e2f77b9600087db6b7d9d9d10ef648": {
+    "at": "2026-12-16T17:21:17.887305Z",
+    "text": ""
   },
   "en1|summary|061f1e4e68eaca43fa86b123d06f28d631f90b10": {
     "at": "2026-12-14T17:24:26.649216Z",
@@ -445,6 +453,10 @@
   },
   "en1|summary|375128c5c595dbe4a45d8535f2fc09e241ea7179": {
     "at": "2026-12-15T06:34:51.567184Z",
+    "text": ""
+  },
+  "en1|summary|3780bb45b430f7b8a62f4b76b57038d8368321d3": {
+    "at": "2026-12-16T17:21:17.887305Z",
     "text": ""
   },
   "en1|summary|3817dec4fae8e5e8edd5f18710413e7e655d1863": {
@@ -1679,6 +1691,10 @@
     "at": "2026-11-26T05:04:39.668294Z",
     "text": "Word count: 1,763. Reading time: about 6 minutes.\n\nAI is evolving from an assistant tool into a system-level work bearer capable of executing end-to-end tasks, and the core challenge for enterprise adoption is shifting to task definition, result acceptance, and governance of permissions, cost and risk. The conference focuses on 13 production-grade directions including Agent engineering, agent evaluation and AI software delivery, gathering experts from leading companies and universities to share real-world experience on scale, results, cost and failure. Tsinghua Professor Li Ning will analyze the fundamental impact of generative AI on organizational knowledge systems, processes and governance mechanisms.\n\nAgent engineering requires both task decomposition capability and system permission control; the success of agent deployment hinges on business process fit rather than model metrics; the bottleneck to unlocking organizational AI value often stems from governance mechanisms lagging behind technical capability.\n\nSuitable for AI platform engineers, agent architects and enterprise AI governance leads.\n\nAI is moving from an assistant tool that answers questions toward a work bearer that can understand goals, call systems and complete tasks. When Agent truly enters enterprise processes, the challenge is no longer just \"how to build AI,\" but which work can be handed to AI, how to accept results, and how to manage its permissions, cost and risk.\n\nOn December 18-19, the 2026 AICon AI Development and Application Conference · Beijing will be held at the Crowne Plaza Beijing Sun Palace. With the theme \"Exploring the Boundaries of AI Applications,\" this year's conference features 13 major technical"
   },
+  "en1|summary|daa37ffa8d26fdbf0469237180b3e7289d3af2c7": {
+    "at": "2026-12-16T17:21:17.887305Z",
+    "text": ""
+  },
   "en1|summary|db1d15fcc6e3ac2c249a42f61b246506943bcf83": {
     "at": "2026-11-27T01:01:18.146328Z",
     "text": "Introducing NINE AGENT ($NINE)\n\nOne platform, 9 AI Agents united in a single ecosystem! 🤖\n\nImagine having 9 AI agents, each with its own expertise, working together on one platform to meet all your needs—smarter, faster, more efficient.\n\n🔥 9 AI agents, 1 platform.\n⚡ Smarter • Faster • Better together\n\nThe future of AI agents starts here!\n\nWelcome to NINE AGENT ($NINE) 🚀\n\n#NINEAGENT #NINE #AIAgent #AI #Crypto\nIntroducing NINE AGENT ($NINE)\n\nOne platform, 9 AI Agents united in a single ecosystem! 🤖\n\nImagine having 9 AI agents, each with its own expertise, working together on one platform to meet all your needs—smarter, faster, more efficient.\n\n🔥 9 AI agents, 1 platform.\n⚡ Smarter • Faster • Better together\n\nThe future of AI agents starts here!\n\nWelcome to NINE AGENT ($NINE) 🚀\n\n#NINEAGENT #NINE #AIAgent #AI #Crypto\nIntroducing"
@@ -1709,6 +1725,10 @@
   },
   "en1|summary|e0dfe5cbb5054e4b4b54751bbf3f5c5212aca783": {
     "at": "2026-11-27T01:01:18.146328Z",
+    "text": ""
+  },
+  "en1|summary|e12fea14f3eec504a221d1f3495c4909a4c1ff2c": {
+    "at": "2026-12-16T17:21:17.887305Z",
     "text": ""
   },
   "en1|summary|e1dda0781ea28f58ddf957a8f7816734c15df13b": {
@@ -2431,6 +2451,10 @@
     "at": "2026-12-04T13:42:50.025669Z",
     "text": "AI Coding Agent Review 01: They can all write basic code, but efficiency and Token consumption vary wildly"
   },
+  "en1|title|1730c04972cff6533be6fc46fd61508d2ae026fd": {
+    "at": "2026-12-16T17:21:17.887305Z",
+    "text": ""
+  },
   "en1|title|1733dcec7ba3fa37072b9bc8a01063e5dda547fd": {
     "at": "2026-12-04T02:01:55.439151Z",
     "text": "Mistral Crash Dynamics, also known as Crashtral"
@@ -2970,6 +2994,10 @@
   "en1|title|307e013071cce430205f1d4204a7016267675697": {
     "at": "2026-12-04T22:00:00.569504Z",
     "text": "Big Tech and King Charles III set out new AI 'principles' - POLITICO.eu"
+  },
+  "en1|title|309496433f0b1ccbe339de1d806795a8ae1c5032": {
+    "at": "2026-12-16T17:21:17.887305Z",
+    "text": ""
   },
   "en1|title|309fad1169b128c986752b0eec8e1a8b14f1ff2d": {
     "at": "2026-12-01T17:27:01.809577Z",
@@ -3775,6 +3803,10 @@
     "at": "2026-12-13T15:57:21.969913Z",
     "text": "How Anthropic's engineers turn ideas into AI agents"
   },
+  "en1|title|5e52508ce6611256b75479f7fa0c521b02b5f3bb": {
+    "at": "2026-12-16T17:21:17.887305Z",
+    "text": ""
+  },
   "en1|title|5e8730d2a6083e4db8d2fdb736a5e4a384ac3f3d": {
     "at": "2026-12-08T11:54:01.288835Z",
     "text": "🎯 The prompt clearly says \"output JSON only\"—so why do LLMs still keep getting it wrong?"
@@ -3890,6 +3922,10 @@
   "en1|title|63c48c0d8c4814a8e8d032c3bbc7655ec80c2b52": {
     "at": "2026-11-26T09:37:20.482643Z",
     "text": "Built Yet Another Mini Program with AI: I Stood Up and Pedaled the AI for All I Was Worth to Milk Every Last Freebie"
+  },
+  "en1|title|63d1b8cf07eb345b347941550c498990e01189a6": {
+    "at": "2026-12-16T17:21:17.887305Z",
+    "text": ""
   },
   "en1|title|63f0dfe80250e4c53f5b416ec596193112f2a2cb": {
     "at": "2026-11-29T21:47:41.824670Z",
@@ -4959,6 +4995,10 @@
     "at": "2026-12-01T11:51:30.788794Z",
     "text": "OpenAI's new funding round hits a snag: valuation shrinks from $1.4 trillion to $1.25 trillion, fundraising cut by a third"
   },
+  "en1|title|99776e4fc210f2617aebfba46d6993681d9677eb": {
+    "at": "2026-12-16T17:21:17.887305Z",
+    "text": ""
+  },
   "en1|title|99a94627c52829e65a41123bae91ab481b9d4f09": {
     "at": "2026-12-13T02:54:46.539488Z",
     "text": "Definitely not kid-friendly. Damn, it's all AI mosaic removal https://t.co/VBSslUEbaW Jasna-LTX resource library #NSFW"
@@ -4982,6 +5022,10 @@
   "en1|title|9a7de05372dcea693902d53415c3388c0d72fae9": {
     "at": "2026-11-28T14:12:31.694674Z",
     "text": "I scanned 30 AGENTS.md files: the real problem isn't that nobody writes them, it's that they're not wired up"
+  },
+  "en1|title|9a81e1ef3dce76e864bd6db8232210f4a7303d19": {
+    "at": "2026-12-16T17:21:17.887305Z",
+    "text": ""
   },
   "en1|title|9a98d0764bd654789d6cde7ab1647eccc33a2961": {
     "at": "2026-11-26T05:04:39.668294Z",
@@ -5214,6 +5258,10 @@
   "en1|title|a577c57c764fd4dab7dfd5407021fd187550a8fe": {
     "at": "2026-12-03T16:34:32.678944Z",
     "text": "OpenAI and SpaceX reach new agreement, formally lifting the ban that cut off Cursor's model access"
+  },
+  "en1|title|a5a3c819a9ee4ac777e5336bbc5b25bad3021d3a": {
+    "at": "2026-12-16T17:21:17.887305Z",
+    "text": ""
   },
   "en1|title|a5aa7e796c742c066bd59059329b8f2b32753add": {
     "at": "2026-12-07T09:53:42.242501Z",
@@ -5899,6 +5947,10 @@
     "at": "2026-12-04T02:01:55.439151Z",
     "text": "MiniMax M4: The Intelligence Frontier Under Compute Constraints"
   },
+  "en1|title|c599635e231a1ad2295d15808e278e38e1000520": {
+    "at": "2026-12-16T17:21:17.887305Z",
+    "text": ""
+  },
   "en1|title|c5cea00b4572299e4803c083aed5bfbf4f64df50": {
     "at": "2026-11-27T05:03:06.675947Z",
     "text": "OpenAI claims to have proven the \"ultimate speed limit\" of matrix multiplication: the optimal algorithm exponent is exactly 9/4"
@@ -6558,6 +6610,10 @@
   "en1|title|ebd7f024173280df972f77759280ba651b224934": {
     "at": "2026-12-13T19:56:03.610828Z",
     "text": "Deterministic BitTorrent info hashes for open-weight models"
+  },
+  "en1|title|ec27639b783cf2fa2fa20effb39454029514f9e7": {
+    "at": "2026-12-16T17:21:17.887305Z",
+    "text": ""
   },
   "en1|title|ec361e4faae3097d670dc9dac102c20eecb5bc1f": {
     "at": "2026-12-04T13:42:50.025669Z",
