@@ -487,6 +487,10 @@
     "at": "2026-11-28T00:32:35.331282Z",
     "text": ""
   },
+  "en1|summary|3a5f4e54fc72e7e653c98e3322aef7ba12363031": {
+    "at": "2026-12-17T03:19:00.052459Z",
+    "text": ""
+  },
   "en1|summary|3b4a87d13a23fa1961bd2968619cf25eae30442d": {
     "at": "2026-11-28T04:44:25.768707Z",
     "text": "Survival Guide for the Great Bench Era\nSurvival Guide for the Great Bench Era\nSurvival Guide for the Great Bench Era\nSee the latest updates and join the conversation\nRecently, many friends have asked me how to build a benchmark from 0 to 1—especially how to find inspiration and direction and take the first step. My answer is that writing one high-quality question is more valuable than building a whole bench right away. And whether you're in a traditional STEM field or another area of AI, the best raw material for benchmark questions is actually hidden in your own traces of using agents like Claude code/Codex. For anyone looking to get into benchmarks, I'll explain in the simplest, most direct terms how to turn your agent usage traces into a terminal-bench-level benchmark question.\nThe goal of building benchmarks is to define problems that are valuable and that models still can't do well. If model performance still has a gap versus what human experts expect, there's room to build a bench; the larger the gap and the more economically valuable the problem, the more worth building the bench.\nYou've probably recalled many situations where this “gap” appears—for example, when you ask AI to help with a research task and it makes a huge mess in your workspace, then you keep correcting the AI, and within a single session..."
@@ -1465,6 +1469,10 @@
   },
   "en1|summary|c4d362c8222cf45170e642e87fb5d017078b619f": {
     "at": "2026-12-08T22:24:21.315752Z",
+    "text": ""
+  },
+  "en1|summary|c51bc1204e2c7668fa8182720560f281283c882b": {
+    "at": "2026-12-17T03:19:00.052459Z",
     "text": ""
   },
   "en1|summary|c6901f126fdab78662f600e082fd7cdb1b6c01b9": {
@@ -3375,6 +3383,10 @@
     "at": "2026-12-15T02:28:48.044227Z",
     "text": ""
   },
+  "en1|title|4af6d348d71999b7ff60426fdc8843e6d4e9753a": {
+    "at": "2026-12-17T03:19:00.052459Z",
+    "text": ""
+  },
   "en1|title|4aff3804b6292a35b6a79fbab380f8fed4c5d9d2": {
     "at": "2026-12-04T22:00:00.569504Z",
     "text": "How Agent context works: why remembering is harder than reasoning"
@@ -3502,6 +3514,10 @@
   "en1|title|51bcacc7fc1818d2e9297eb847da55f7526140af": {
     "at": "2026-12-08T08:12:01.540028Z",
     "text": "South Korea moves to stop AI cheating in exams, metal detectors for all civil service candidates"
+  },
+  "en1|title|52447deacb87496db61719c37763d3c17a022001": {
+    "at": "2026-12-17T03:19:00.052459Z",
+    "text": ""
   },
   "en1|title|524cc49630b32f8ff4f7db4ef237d5dbd2b3bec2": {
     "at": "2026-12-12T07:04:16.971074Z",
@@ -5443,6 +5459,10 @@
     "at": "2026-12-15T07:25:48.158945Z",
     "text": ""
   },
+  "en1|title|b2c9ee0f43c8d775f94e1f7b05af469d95692da2": {
+    "at": "2026-12-17T03:19:00.052459Z",
+    "text": ""
+  },
   "en1|title|b2e782ffaafb4faf36bf315c511cd9c790ce0f16": {
     "at": "2026-11-26T15:17:06.026914Z",
     "text": "Sign up in a few clicks, cancel the long way around: German consumer agency sues OpenAI"
@@ -6567,6 +6587,10 @@
     "at": "2026-12-16T23:18:30.303655Z",
     "text": ""
   },
+  "en1|title|f078262942f29ccf40bd14924cc4ae791f678a1f": {
+    "at": "2026-12-17T03:19:00.052459Z",
+    "text": ""
+  },
   "en1|title|f09a81a037524964888f959bfc900bcc0cb2a0bc": {
     "at": "2026-12-12T16:53:07.750094Z",
     "text": "Launching an AI tool site from scratch: submitting to hundreds of free backlink directories — how to save time without hitting pitfalls?"
@@ -6786,6 +6810,10 @@
   "en1|title|fda12aca5d7e2da4b7539f39e0983b5c21c82e41": {
     "at": "2026-12-01T07:44:41.209575Z",
     "text": "ChatGPT 6.2 Astra cracks a 200-year-old sketchbook mystery in 20 minutes: the author was hiding in an overlooked footnote"
+  },
+  "en1|title|fdedff681baac5f700edf09390fcf7f7f0a715d9": {
+    "at": "2026-12-17T03:19:00.052459Z",
+    "text": ""
   },
   "en1|title|fe7d54af99513b5f5115a0d00c2c69885fb7c923": {
     "at": "2026-11-27T09:43:22.077978Z",
