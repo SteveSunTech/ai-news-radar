@@ -983,6 +983,10 @@
     "at": "2026-12-11T16:28:43.145900Z",
     "text": "How a spec-driven pipeline lets an Agent run autonomously from requirements to acceptance-ready delivery — and keep evolving across iterations.\n\nWord count: 2,725\nReading time: about 9 minutes\n\nAgent engineering has entered a phase of validation in real production environments, where system scale, human intervention rate, and operating cost must all be balanced. SDDAutopilot proposes an Agent engineering paradigm aimed at acceptance-ready software delivery.\n\nIntended for AI architects, Agent engineers, MLOps engineers, and technical decision-makers.\n\nAI is moving from an assistant that answers questions toward a worker that can understand goals, call systems, and complete tasks. As Agents truly enter enterprise workflows, the challenge is no longer just \"how do we build the AI,\" but which work can be handed to AI, how to accept the results, and how to manage its permissions, costs, and risks.\n\nOn December 18–19, the 2026 AICon AI Development and Application Conference · Beijing will be held at the New Yunnan Crowne Plaza Hotel in Beijing. Under the theme \"Exploring the Boundaries of AI Applications,\" the conference features 13 major technical tracks and nearly 60 talks across the full agenda, covering LLM post-training, inference optimization, Agent engineering, knowledge engineering, Agent evaluation and security, and self-evolution"
   },
+  "en1|summary|7823480745028ef3673fabe51bb468939e78a396": {
+    "at": "2026-12-17T06:25:46.204603Z",
+    "text": ""
+  },
   "en1|summary|7a73d42055bc10aafc7dbcbdf99eaaa193c79fff": {
     "at": "2026-12-04T23:56:10.001369Z",
     "text": "Two Hacker News posts say a team of Qwen3.8-27B models matches or beats Claude Fable 5. Here are the four reasons a second agent helps, and how to test yours. Check out the latest updates and join the conversation."
@@ -2216,7 +2220,7 @@
     "text": "In a recent interview, Deng Yu said he suspects he may truly be the last Fields Medalist of the purely human era."
   },
   "en1|title|0f80cf1445355ef1389ee4937313488e75116e8d": {
-    "at": "2026-12-16T06:25:10.543523Z",
+    "at": "2026-12-17T06:25:46.204603Z",
     "text": ""
   },
   "en1|title|10318f22eca1a59f5b78e9cc0b2db3df8ecafece": {
@@ -3111,6 +3115,10 @@
     "at": "2026-12-14T07:34:31.014852Z",
     "text": ""
   },
+  "en1|title|3bd1bddd7382474f6820b5f69204694af0df8161": {
+    "at": "2026-12-17T06:25:46.204603Z",
+    "text": ""
+  },
   "en1|title|3bd31c4c6215a9b2243839560281b3e63316adab": {
     "at": "2026-12-08T22:24:21.315752Z",
     "text": "Jeveration: Frozen Vision-Language Model – 512px Images as a Single Decision"
@@ -3515,6 +3523,10 @@
     "at": "2026-11-29T10:20:53.604989Z",
     "text": "Good at Reciting Answers, Bad at Fixing Bugs: Lessons from Fine-Tuning a 0.6B Model on Java"
   },
+  "en1|title|532e5b857ba1c3553f9b3cbdbd1260fbcc8457d7": {
+    "at": "2026-12-17T06:25:46.204603Z",
+    "text": ""
+  },
   "en1|title|53503e3025ce51dc359a6744980fb7c3c43f28f6": {
     "at": "2026-11-29T10:20:53.604989Z",
     "text": "Thanks to @xuanwo for the inspiration. Given the sheer number of AI spam accounts flooding replies on X, and since their tokens seem unlimited, why not round them all up into a forced-labor camp and put them to hard labor."
@@ -3634,6 +3646,10 @@
   "en1|title|595b40fd21ba8e87a5eaec965ef71895cfdc3e1a": {
     "at": "2026-12-09T12:52:40.569779Z",
     "text": "From Point-Level Efficiency to Organizational Effectiveness: Scaling Agents in Enterprise Service Operations | AICon Beijing"
+  },
+  "en1|title|59ad74bcba5339c11349a70c5695822f4a0322f6": {
+    "at": "2026-12-17T06:25:46.204603Z",
+    "text": ""
   },
   "en1|title|59b90971b46a218f05407d2d3b2cb96fbefe7fdd": {
     "at": "2026-12-02T12:27:04.934937Z",
@@ -4490,6 +4506,10 @@
   "en1|title|837d611235ef7f527fa00c3fc0a16621e1c0d1f4": {
     "at": "2026-12-07T04:16:38.785146Z",
     "text": "AI data center boom faces welder and electrician shortage as SpaceX president says skilled trades often outearn new graduate engineers"
+  },
+  "en1|title|83891ab3ccb94f0043eff9afc489d752a60397e0": {
+    "at": "2026-12-17T06:25:46.204603Z",
+    "text": ""
   },
   "en1|title|83aee9aa2405f4fdb1939ceda04fdd344b5e003c": {
     "at": "2026-12-04T02:01:55.439151Z",
@@ -5472,7 +5492,7 @@
     "text": "LLM Post-Training: Designing Areno's Unified Training and Inference Architecture | AICon Beijing"
   },
   "en1|title|b75af83f0ef523c1dcc2e8756c1736bf4adeace1": {
-    "at": "2026-12-16T06:25:10.543523Z",
+    "at": "2026-12-17T06:25:46.204603Z",
     "text": ""
   },
   "en1|title|b775d9674d1187c151f67ae8146f961f75539b62": {
@@ -6272,7 +6292,7 @@
     "text": "Looks like Seedance is about to get steamrolled — MAGI-2-preview now runs on 96GB of VRAM. The community's NVFP4 quant version:\n· Compresses only the expert weights, shrinking the transformer from 228GB to 71.8GB\n· 96GB VRAM plus 64GB RAM, with the entire model loaded into VRAM and no offload support\n· 4-bit only saves VRAM and load time (60.5s → 9.5s); per-step speed is essentially unchanged\n· In ComfyUI, install the author's node pack and use the built-in Load…"
   },
   "en1|title|decc84d25c5974ef9ebe000641ff432df0fb806f": {
-    "at": "2026-12-16T06:25:10.543523Z",
+    "at": "2026-12-17T06:25:46.204603Z",
     "text": ""
   },
   "en1|title|dee6998088641319a4c5ee0a8105ec6f7e06a744": {
