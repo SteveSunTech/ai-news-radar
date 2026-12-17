@@ -5,7 +5,7 @@
 <link>https://news.learnprompt.pro</link>
 <description>24 小时 AI 更新雷达的策展精选：官方发布、模型上新、高信号讨论。</description>
 <language>zh-cn</language>
-<lastBuildDate>Thu, 17 Dec 2026 01:18:51 +0000</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 02:21:58 +0000</lastBuildDate>
 <atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" type="application/rss+xml" href="https://news.learnprompt.pro/data/feed.xml"/>
 <item>
 <title>Advancing frontier cyber defense with Gemini Titanium</title>
@@ -16,12 +16,15 @@
 <pubDate>Wed, 16 Dec 2026 16:47:48 +0000</pubDate>
 </item>
 <item>
-<title>MCP Apps in the GitHub Copilot app</title>
-<link>https://blog.github.com/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview</link>
-<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview</guid>
-<description>GitHub Changelog</description>
+<title>GitHub Copilot 现已在 Xcode 中全面可用 / GitHub Copilot is now generally available in Xcode</title>
+<link>https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga</link>
+<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga</guid>
+<description>With Xcode 27.3, you can use GitHub Copilot directly in Xcode's built-in coding assistant without installing a beta version of Xcode. This integration brings Copilot's agentic coding capabilities int…
+With Xcode 27.3, you can use GitHub Copilot directly in Xcode's built-in coding assistant without installing a beta version of Xcode. This integration brings Copilot's agentic coding capabilities int…
+December 16, 2026 • 1 minute read
+With Xcode 27.3, you can use GitHub Copilot directly in Xcode's （GitHub Changelog）</description>
 <category>官方更新</category>
-<pubDate>Wed, 16 Dec 2026 16:50:08 +0000</pubDate>
+<pubDate>Thu, 17 Dec 2026 01:09:56 +0000</pubDate>
 </item>
 <item>
 <title>How to use evals to make GitHub Copilot more effective</title>
@@ -48,12 +51,31 @@
 <pubDate>Wed, 16 Dec 2026 12:20:44 +0000</pubDate>
 </item>
 <item>
+<title>MCP Apps in the GitHub Copilot app</title>
+<link>https://blog.github.com/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview</link>
+<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview</guid>
+<description>GitHub Changelog</description>
+<category>官方更新</category>
+<pubDate>Wed, 16 Dec 2026 16:50:08 +0000</pubDate>
+</item>
+<item>
 <title>GitHub CLI：新登录的令牌默认过期 / GitHub CLI: Expiring tokens by default for new sign-ins</title>
 <link>https://blog.github.com/changelog/2026-12-16-github-cli-expiring-tokens-by-default-for-new-logins-ga</link>
 <guid isPermaLink="true">https://blog.github.com/changelog/2026-12-16-github-cli-expiring-tokens-by-default-for-new-logins-ga</guid>
 <description>GitHub Changelog</description>
 <category>官方更新</category>
 <pubDate>Wed, 16 Dec 2026 21:58:26 +0000</pubDate>
+</item>
+<item>
+<title>Meta给员工用AI设限:五大岗位类别将实行Token预算制度</title>
+<link>https://www.aibase.com/news/32950</link>
+<guid isPermaLink="true">https://www.aibase.com/news/32950</guid>
+<description>Meta plans to implement monthly AI token usage quotas for full-time employees starting in January 2027, in order to control the company's internal AI usage cost
+Meta plans to implement monthly AI token usage quotas for full-time employees starting in January 2027, in order to control the company's internal AI usage cost
+Meta plans to implement monthly AI token usage quotas for full-time employees starting in January 2027, in order to control the company's internal AI usage cost
+Explore AI Fronti（AIbase）</description>
+<category>行业动态</category>
+<pubDate>Thu, 17 Dec 2026 02:21:58 +0000</pubDate>
 </item>
 <item>
 <title>企业团队现在支持多达 15,000 名成员 / Enterprise teams now support up to 15,000 members</title>
@@ -64,15 +86,26 @@
 <pubDate>Wed, 16 Dec 2026 21:24:56 +0000</pubDate>
 </item>
 <item>
-<title>Adobe推出全局开关允许用户关闭生成式 AI，首批覆盖 Photoshop 与 Lightroom</title>
-<link>https://www.aibase.com/news/32946</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32946</guid>
-<description>Adobe today announced a new setting in Creative Cloud apps that lets users turn off all generative AI features. The first phase covers web and desktop Photoshop
-Adobe today announced a new setting in Creative Cloud apps that lets users turn off all generative AI features. The first phase covers web and desktop Photoshop
-Adobe today announced a new setting in Creative Cloud apps that lets users turn off all generative AI features. The first phase covers web and desktop Photoshop
+<title>OpenAI 电脑操控 AI Skydive 遇开源平替：开发者 30 分钟逆向做出 Freefall</title>
+<link>https://www.aibase.com/news/32947</link>
+<guid isPermaLink="true">https://www.aibase.com/news/32947</guid>
+<description>Less than 48 hours after OpenAI released Skydive, a computer-control agent, developer @WalidBou07 used it to reverse-engineer the tool itself and built Freefall
+Less than 48 hours after OpenAI released Skydive, a computer-control agent, developer @WalidBou07 used it to reverse-engineer the tool itself and built Freefall
+Less than 48 hours after OpenAI released Skydive, a computer-control agent, developer @WalidBou07 used it to reverse-engineer the tool itself and built Freefall
 Explore AI Fronti（AIbase）</description>
 <category>行业动态</category>
-<pubDate>Thu, 17 Dec 2026 01:18:51 +0000</pubDate>
+<pubDate>Thu, 17 Dec 2026 02:21:58 +0000</pubDate>
+</item>
+<item>
+<title>OpenAI 称头部网站对 ChatGPT 智能体屏蔽率降超一半，正推"信任信号"助其通行</title>
+<link>https://www.aibase.com/news/32948</link>
+<guid isPermaLink="true">https://www.aibase.com/news/32948</guid>
+<description>A bot-blocking system that has been running for a decade is now holding back newly emerging AI agents. According to Bloomberg, Glen Coates, OpenAI&amp;#39;s head of
+A bot-blocking system that has been running for a decade is now holding back newly emerging AI agents. According to Bloomberg, Glen Coates, OpenAI&amp;#39;s head of
+A bot-blocking system that has been running for a decade is now holding back newly emerging AI agents. According to Bloomberg, Glen Coates, OpenAI&amp;#39;s head of
+Explore AI Fronti（AIbase）</description>
+<category>行业动态</category>
+<pubDate>Thu, 17 Dec 2026 02:21:58 +0000</pubDate>
 </item>
 <item>
 <title>通过 REST API 将代码扫描警报分配给代理自动修复 / Assign code scanning alerts to agentic autofix via REST API</title>
@@ -83,26 +116,15 @@ Explore AI Fronti（AIbase）</description>
 <pubDate>Wed, 16 Dec 2026 19:42:21 +0000</pubDate>
 </item>
 <item>
-<title>Anthropic 洽谈筹资约 170 亿美元采购英伟达芯片，供应商投资客户的"循环融资"引担忧</title>
-<link>https://www.aibase.com/news/32945</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32945</guid>
-<description>A &amp;quot;you invest in me, I buy from you&amp;quot; deal is moving forward. Reuters reported, citing people familiar with the matter, that on Wednesday Anthropic was
-A &amp;quot;you invest in me, I buy from you&amp;quot; deal is moving forward. Reuters reported, citing people familiar with the matter, that on Wednesday Anthropic was
-A &amp;quot;you invest in me, I buy from you&amp;quot; deal is moving forward. Reuters reported, citing people familiar with the matter, that on Wednesday Anthropic was
+<title>Optimus被曝2027年为Cybercab提供清洁服务，马斯克回应“100分”</title>
+<link>https://www.aibase.com/news/32949</link>
+<guid isPermaLink="true">https://www.aibase.com/news/32949</guid>
+<description>Tesla investor and financial self-media creator Dave Lee revealed on social platform X that the Optimus humanoid robot will provide cleaning services for Cyberc
+Tesla investor and financial self-media creator Dave Lee revealed on social platform X that the Optimus humanoid robot will provide cleaning services for Cyberc
+Tesla investor and financial self-media creator Dave Lee revealed on social platform X that the Optimus humanoid robot will provide cleaning services for Cyberc
 Explore AI Fronti（AIbase）</description>
 <category>行业动态</category>
-<pubDate>Thu, 17 Dec 2026 01:18:51 +0000</pubDate>
-</item>
-<item>
-<title>ElevenLabs发布ElevenCreative MCP，将音频与图像生成能力接入ChatGPT</title>
-<link>https://www.aibase.com/news/32942</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32942</guid>
-<description>On December 17, AI audio company ElevenLabs officially launched the ElevenCreative MCP connector, integrating its audio and image generation tools into ChatGPT,
-On December 17, AI audio company ElevenLabs officially launched the ElevenCreative MCP connector, integrating its audio and image generation tools into ChatGPT,
-On December 17, AI audio company ElevenLabs officially launched the ElevenCreative MCP connector, integrating its audio and image generation tools into ChatGPT,
-Explore AI Fronti（AIbase）</description>
-<category>行业动态</category>
-<pubDate>Thu, 17 Dec 2026 01:18:51 +0000</pubDate>
+<pubDate>Thu, 17 Dec 2026 02:21:58 +0000</pubDate>
 </item>
 <item>
 <title>New IP ranges for GitHub Enterprise Importer</title>
@@ -113,15 +135,15 @@ Explore AI Fronti（AIbase）</description>
 <pubDate>Wed, 16 Dec 2026 16:11:41 +0000</pubDate>
 </item>
 <item>
-<title>Meta面向美国智能眼镜推出Muse测试版，支持自定义唤醒词与跨设备连续对话</title>
-<link>https://www.aibase.com/news/32944</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32944</guid>
-<description>Meta has now launched its AI assistant Muse in beta for smart glasses users in the US, fulfilling a launch promise made at its annual Connect conference in Sept
-Meta has now launched its AI assistant Muse in beta for smart glasses users in the US, fulfilling a launch promise made at its annual Connect conference in Sept
-Meta has now launched its AI assistant Muse in beta for smart glasses users in the US, fulfilling a launch promise made at its annual Connect conference in Sept
+<title>消息称 OpenAI 讨论最早明年 2 月底递交 IPO 文件：冲刺春季上市，估值或超万亿美元</title>
+<link>https://www.aibase.com/news/32951</link>
+<guid isPermaLink="true">https://www.aibase.com/news/32951</guid>
+<description>OpenAI’s IPO timeline is moving up again. The Information reported on Wednesday that executives have discussed filing IPO paperwork as early as late February, p
+OpenAI’s IPO timeline is moving up again. The Information reported on Wednesday that executives have discussed filing IPO paperwork as early as late February, p
+OpenAI’s IPO timeline is moving up again. The Information reported on Wednesday that executives have discussed filing IPO paperwork as early as late February, p
 Explore AI Fronti（AIbase）</description>
 <category>行业动态</category>
-<pubDate>Thu, 17 Dec 2026 01:18:51 +0000</pubDate>
+<pubDate>Thu, 17 Dec 2026 02:21:58 +0000</pubDate>
 </item>
 <item>
 <title>Download GitHub Enterprise Server licenses with the REST API</title>
@@ -132,31 +154,20 @@ Explore AI Fronti（AIbase）</description>
 <pubDate>Wed, 16 Dec 2026 14:49:35 +0000</pubDate>
 </item>
 <item>
-<title>前研究员宣誓证词指控OpenAI与Anthropic为抢占先机弱化安全标准</title>
-<link>https://www.aibase.com/news/32943</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32943</guid>
-<description>As four state attorneys general file a lawsuit over frontier AI development and demand a pause on development pending independent verification, former researche
-As four state attorneys general file a lawsuit over frontier AI development and demand a pause on development pending independent verification, former researche
-As four state attorneys general file a lawsuit over frontier AI development and demand a pause on development pending independent verification, former researche
-Explore AI Fronti（AIbase）</description>
-<category>行业动态</category>
-<pubDate>Thu, 17 Dec 2026 01:18:51 +0000</pubDate>
-</item>
-<item>
-<title>Weekly scheduled AI scans for repositories</title>
-<link>https://blog.github.com/changelog/2026-12-16-code-scanning-automatic-triggers-for-full-repo-ai-scans-public-preview</link>
-<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-16-code-scanning-automatic-triggers-for-full-repo-ai-scans-public-preview</guid>
-<description>GitHub Changelog</description>
-<category>官方更新</category>
-<pubDate>Wed, 16 Dec 2026 11:50:25 +0000</pubDate>
-</item>
-<item>
 <title>Adobe will let Photoshop and Lightroom users turn off generative AI</title>
 <link>https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai</link>
 <guid isPermaLink="true">https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai</guid>
 <description>TechCrunch AI</description>
 <category>值得关注</category>
 <pubDate>Wed, 16 Dec 2026 18:09:02 +0000</pubDate>
+</item>
+<item>
+<title>Adobe推出全局开关允许用户关闭生成式 AI，首批覆盖 Photoshop 与 Lightroom</title>
+<link>https://www.aibase.com/news/32946</link>
+<guid isPermaLink="true">https://www.aibase.com/news/32946</guid>
+<description>AIbase</description>
+<category>行业动态</category>
+<pubDate>Thu, 17 Dec 2026 01:18:51 +0000</pubDate>
 </item>
 <item>
 <title>ChatGPT’s Skydive is a wild vision of the AI computer future</title>
@@ -167,22 +178,12 @@ Explore AI Fronti（AIbase）</description>
 <pubDate>Wed, 16 Dec 2026 13:00:00 +0000</pubDate>
 </item>
 <item>
-<title>动态奇异机器编程</title>
-<link>https://openai.com/index/dynamic-weird-machine-programming</link>
-<guid isPermaLink="true">https://openai.com/index/dynamic-weird-machine-programming</guid>
-<description>OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.
-OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.
-OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than prev（openai.com）</description>
-<category>多源热议</category>
-<pubDate>Thu, 17 Dec 2026 01:03:53 +0000</pubDate>
-</item>
-<item>
-<title>适用于 Linux 的 Blip AI — 适用于每个 Linux 应用程序的语音转文本 / Blip AI for Linux — Speech-to-text that works in every Linux app</title>
-<link>https://www.producthunt.com/products/blip-ai-for-linux</link>
-<guid isPermaLink="true">https://www.producthunt.com/products/blip-ai-for-linux</guid>
-<description>Speech-to-text that works in every Linux app（Product Hunt）</description>
-<category>值得关注</category>
-<pubDate>Thu, 17 Dec 2026 00:54:53 +0000</pubDate>
+<title>Weekly scheduled AI scans for repositories</title>
+<link>https://blog.github.com/changelog/2026-12-16-code-scanning-automatic-triggers-for-full-repo-ai-scans-public-preview</link>
+<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-16-code-scanning-automatic-triggers-for-full-repo-ai-scans-public-preview</guid>
+<description>GitHub Changelog</description>
+<category>官方更新</category>
+<pubDate>Wed, 16 Dec 2026 11:50:25 +0000</pubDate>
 </item>
 </channel>
 </rss>

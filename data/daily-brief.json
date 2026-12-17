@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T01:18:51.563397Z",
+  "generated_at": "2026-12-17T02:21:58.485038Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
@@ -105,15 +105,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.8543,
-      "importance": 0.8543,
-      "importance_score": 0.8543,
+      "score": 0.852,
+      "importance": 0.852,
+      "importance_score": 0.852,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.8741,
+        "recency": 0.861,
         "story_heat": 0.25
       },
       "category": "official",
@@ -144,26 +144,26 @@
       }
     },
     {
-      "story_id": "story_53c23b79778e",
-      "title": "MCP Apps in the GitHub Copilot app",
-      "url": "https://blog.github.com/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview",
-      "primary_url": "https://blog.github.com/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview",
+      "story_id": "story_63214b8ee2bd",
+      "title": "GitHub Copilot 现已在 Xcode 中全面可用 / GitHub Copilot is now generally available in Xcode",
+      "url": "https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga",
+      "primary_url": "https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga",
       "source": "GitHub Changelog",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "dedb062d23d96adeb40ef1b97ea833c62efdab70",
-          "title": "MCP Apps in the GitHub Copilot app",
-          "title_zh": null,
-          "title_en": "MCP Apps in the GitHub Copilot app",
-          "title_original": "MCP Apps in the GitHub Copilot app",
-          "summary": null,
+          "id": "daf7c15ceeb94a33f5b742d24a47c12905b06a62",
+          "title": "GitHub Copilot 现已在 Xcode 中全面可用 / GitHub Copilot is now generally available in Xcode",
+          "title_zh": "GitHub Copilot 现已在 Xcode 中全面可用",
+          "title_en": "GitHub Copilot is now generally available in Xcode",
+          "title_original": "GitHub Copilot is now generally available in Xcode",
+          "summary": "With Xcode 27.3, you can use GitHub Copilot directly in Xcode's built-in coding assistant without installing a beta version of Xcode. This integration brings Copilot's agentic coding capabilities int…\nWith Xcode 27.3, you can use GitHub Copilot directly in Xcode's built-in coding assistant without installing a beta version of Xcode. This integration brings Copilot's agentic coding capabilities int…\nDecember 16, 2026 • 1 minute read\nWith Xcode 27.3, you can use GitHub Copilot directly in Xcode's ",
           "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview",
+          "url": "https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga",
           "source": "GitHub Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-16T16:50:08Z",
+          "published_at": "2026-12-17T01:09:56Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
@@ -179,18 +179,18 @@
       ],
       "items": [
         {
-          "id": "dedb062d23d96adeb40ef1b97ea833c62efdab70",
-          "title": "MCP Apps in the GitHub Copilot app",
-          "title_zh": null,
-          "title_en": "MCP Apps in the GitHub Copilot app",
-          "title_original": "MCP Apps in the GitHub Copilot app",
-          "summary": null,
+          "id": "daf7c15ceeb94a33f5b742d24a47c12905b06a62",
+          "title": "GitHub Copilot 现已在 Xcode 中全面可用 / GitHub Copilot is now generally available in Xcode",
+          "title_zh": "GitHub Copilot 现已在 Xcode 中全面可用",
+          "title_en": "GitHub Copilot is now generally available in Xcode",
+          "title_original": "GitHub Copilot is now generally available in Xcode",
+          "summary": "With Xcode 27.3, you can use GitHub Copilot directly in Xcode's built-in coding assistant without installing a beta version of Xcode. This integration brings Copilot's agentic coding capabilities int…\nWith Xcode 27.3, you can use GitHub Copilot directly in Xcode's built-in coding assistant without installing a beta version of Xcode. This integration brings Copilot's agentic coding capabilities int…\nDecember 16, 2026 • 1 minute read\nWith Xcode 27.3, you can use GitHub Copilot directly in Xcode's ",
           "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview",
+          "url": "https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga",
           "source": "GitHub Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-16T16:50:08Z",
+          "published_at": "2026-12-17T01:09:56Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
@@ -202,15 +202,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8393,
-      "importance": 0.8393,
-      "importance_score": 0.8393,
+      "score": 0.8489,
+      "importance": 0.8489,
+      "importance_score": 0.8489,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
-        "ai_relevance": 0.95,
-        "recency": 0.8848,
+        "ai_relevance": 0.91,
+        "recency": 0.9828,
         "story_heat": 0.0
       },
       "category": "official",
@@ -219,17 +219,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-16T16:50:08Z",
-      "latest_at": "2026-12-16T16:50:08Z",
+      "earliest_at": "2026-12-17T01:09:56Z",
+      "latest_at": "2026-12-17T01:09:56Z",
       "primary_item": {
-        "id": "dedb062d23d96adeb40ef1b97ea833c62efdab70",
-        "title": "MCP Apps in the GitHub Copilot app",
-        "title_zh": null,
-        "title_en": "MCP Apps in the GitHub Copilot app",
-        "title_original": "MCP Apps in the GitHub Copilot app",
-        "summary": null,
+        "id": "daf7c15ceeb94a33f5b742d24a47c12905b06a62",
+        "title": "GitHub Copilot 现已在 Xcode 中全面可用 / GitHub Copilot is now generally available in Xcode",
+        "title_zh": "GitHub Copilot 现已在 Xcode 中全面可用",
+        "title_en": "GitHub Copilot is now generally available in Xcode",
+        "title_original": "GitHub Copilot is now generally available in Xcode",
+        "summary": "With Xcode 27.3, you can use GitHub Copilot directly in Xcode's built-in coding assistant without installing a beta version of Xcode. This integration brings Copilot's agentic coding capabilities int…\nWith Xcode 27.3, you can use GitHub Copilot directly in Xcode's built-in coding assistant without installing a beta version of Xcode. This integration brings Copilot's agentic coding capabilities int…\nDecember 16, 2026 • 1 minute read\nWith Xcode 27.3, you can use GitHub Copilot directly in Xcode's ",
         "recommend_reason_zh": null,
-        "url": "https://blog.github.com/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview",
+        "url": "https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga",
         "source": "GitHub Changelog",
         "source_name": "Official AI Updates",
         "en": {
@@ -298,15 +298,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8389,
-      "importance": 0.8389,
-      "importance_score": 0.8389,
+      "score": 0.8364,
+      "importance": 0.8364,
+      "importance_score": 0.8364,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.94,
-        "recency": 0.8937,
+        "recency": 0.8802,
         "story_heat": 0.0
       },
       "category": "official",
@@ -394,15 +394,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8388,
-      "importance": 0.8388,
-      "importance_score": 0.8388,
+      "score": 0.8363,
+      "importance": 0.8363,
+      "importance_score": 0.8363,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.9269,
+        "recency": 0.913,
         "story_heat": 0.0
       },
       "category": "official",
@@ -490,15 +490,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8293,
-      "importance": 0.8293,
-      "importance_score": 0.8293,
+      "score": 0.827,
+      "importance": 0.827,
+      "importance_score": 0.827,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.95,
-        "recency": 0.8292,
+        "recency": 0.8167,
         "story_heat": 0.0
       },
       "category": "official",
@@ -519,6 +519,102 @@
         "recommend_reason_zh": null,
         "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
         "source": "Hugging Face Blog",
+        "source_name": "Official AI Updates",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": null
+        }
+      }
+    },
+    {
+      "story_id": "story_53c23b79778e",
+      "title": "MCP Apps in the GitHub Copilot app",
+      "url": "https://blog.github.com/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview",
+      "primary_url": "https://blog.github.com/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview",
+      "source": "GitHub Changelog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "dedb062d23d96adeb40ef1b97ea833c62efdab70",
+          "title": "MCP Apps in the GitHub Copilot app",
+          "title_zh": null,
+          "title_en": "MCP Apps in the GitHub Copilot app",
+          "title_original": "MCP Apps in the GitHub Copilot app",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.github.com/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-16T16:50:08Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "GitHub Changelog"
+      ],
+      "items": [
+        {
+          "id": "dedb062d23d96adeb40ef1b97ea833c62efdab70",
+          "title": "MCP Apps in the GitHub Copilot app",
+          "title_zh": null,
+          "title_en": "MCP Apps in the GitHub Copilot app",
+          "title_original": "MCP Apps in the GitHub Copilot app",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.github.com/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-16T16:50:08Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8369,
+      "importance": 0.8369,
+      "importance_score": 0.8369,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.95,
+        "recency": 0.8714,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-16T16:50:08Z",
+      "latest_at": "2026-12-16T16:50:08Z",
+      "primary_item": {
+        "id": "dedb062d23d96adeb40ef1b97ea833c62efdab70",
+        "title": "MCP Apps in the GitHub Copilot app",
+        "title_zh": null,
+        "title_en": "MCP Apps in the GitHub Copilot app",
+        "title_original": "MCP Apps in the GitHub Copilot app",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://blog.github.com/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview",
+        "source": "GitHub Changelog",
         "source_name": "Official AI Updates",
         "en": {
           "title": null,
@@ -586,15 +682,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8355,
-      "importance": 0.8355,
-      "importance_score": 0.8355,
+      "score": 0.8329,
+      "importance": 0.8329,
+      "importance_score": 0.8329,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.9529,
+        "recency": 0.9385,
         "story_heat": 0.0
       },
       "category": "official",
@@ -616,6 +712,101 @@
         "url": "https://blog.github.com/changelog/2026-12-16-github-cli-expiring-tokens-by-default-for-new-logins-ga",
         "source": "GitHub Changelog",
         "source_name": "Official AI Updates",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": null
+        }
+      }
+    },
+    {
+      "story_id": "story_32a458990934",
+      "title": "Meta给员工用AI设限:五大岗位类别将实行Token预算制度",
+      "url": "https://www.aibase.com/news/32950",
+      "primary_url": "https://www.aibase.com/news/32950",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "6c2d957ad24060ae8ba540cedeab42859a3fba03",
+          "title": "Meta给员工用AI设限:五大岗位类别将实行Token预算制度",
+          "title_zh": "Meta给员工用AI设限:五大岗位类别将实行Token预算制度",
+          "title_en": null,
+          "title_original": "Meta给员工用AI设限:五大岗位类别将实行Token预算制度",
+          "summary": "Meta plans to implement monthly AI token usage quotas for full-time employees starting in January 2027, in order to control the company's internal AI usage cost\nMeta plans to implement monthly AI token usage quotas for full-time employees starting in January 2027, in order to control the company's internal AI usage cost\nMeta plans to implement monthly AI token usage quotas for full-time employees starting in January 2027, in order to control the company's internal AI usage cost\nExplore AI Fronti",
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32950",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-17T02:21:58.485038Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "6c2d957ad24060ae8ba540cedeab42859a3fba03",
+          "title": "Meta给员工用AI设限:五大岗位类别将实行Token预算制度",
+          "title_zh": "Meta给员工用AI设限:五大岗位类别将实行Token预算制度",
+          "title_en": null,
+          "title_original": "Meta给员工用AI设限:五大岗位类别将实行Token预算制度",
+          "summary": "Meta plans to implement monthly AI token usage quotas for full-time employees starting in January 2027, in order to control the company's internal AI usage cost\nMeta plans to implement monthly AI token usage quotas for full-time employees starting in January 2027, in order to control the company's internal AI usage cost\nMeta plans to implement monthly AI token usage quotas for full-time employees starting in January 2027, in order to control the company's internal AI usage cost\nExplore AI Fronti",
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32950",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-17T02:21:58.485038Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-17T02:21:58.485038Z",
+      "latest_at": "2026-12-17T02:21:58.485038Z",
+      "primary_item": {
+        "id": "6c2d957ad24060ae8ba540cedeab42859a3fba03",
+        "title": "Meta给员工用AI设限:五大岗位类别将实行Token预算制度",
+        "title_zh": "Meta给员工用AI设限:五大岗位类别将实行Token预算制度",
+        "title_en": null,
+        "title_original": "Meta给员工用AI设限:五大岗位类别将实行Token预算制度",
+        "summary": "Meta plans to implement monthly AI token usage quotas for full-time employees starting in January 2027, in order to control the company's internal AI usage cost\nMeta plans to implement monthly AI token usage quotas for full-time employees starting in January 2027, in order to control the company's internal AI usage cost\nMeta plans to implement monthly AI token usage quotas for full-time employees starting in January 2027, in order to control the company's internal AI usage cost\nExplore AI Fronti",
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/32950",
+        "source": "AIbase",
+        "source_name": "AIbase",
         "en": {
           "title": null,
           "summary": null,
@@ -682,15 +873,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8341,
-      "importance": 0.8341,
-      "importance_score": 0.8341,
+      "score": 0.8316,
+      "importance": 0.8316,
+      "importance_score": 0.8316,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.9453,
+        "recency": 0.931,
         "story_heat": 0.0
       },
       "category": "official",
@@ -720,26 +911,26 @@
       }
     },
     {
-      "story_id": "story_68e829cd01dd",
-      "title": "Adobe推出全局开关允许用户关闭生成式 AI，首批覆盖 Photoshop 与 Lightroom",
-      "url": "https://www.aibase.com/news/32946",
-      "primary_url": "https://www.aibase.com/news/32946",
+      "story_id": "story_4922dbf010dc",
+      "title": "OpenAI 电脑操控 AI Skydive 遇开源平替：开发者 30 分钟逆向做出 Freefall",
+      "url": "https://www.aibase.com/news/32947",
+      "primary_url": "https://www.aibase.com/news/32947",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "68eee274cb3d84f6b361d81b0e559b8dfe22c74e",
-          "title": "Adobe推出全局开关允许用户关闭生成式 AI，首批覆盖 Photoshop 与 Lightroom",
-          "title_zh": "Adobe推出全局开关允许用户关闭生成式 AI，首批覆盖 Photoshop 与 Lightroom",
+          "id": "f9b520cddaae04efa30f1d597baede4840706a3a",
+          "title": "OpenAI 电脑操控 AI Skydive 遇开源平替：开发者 30 分钟逆向做出 Freefall",
+          "title_zh": "OpenAI 电脑操控 AI Skydive 遇开源平替：开发者 30 分钟逆向做出 Freefall",
           "title_en": null,
-          "title_original": "Adobe推出全局开关允许用户关闭生成式 AI，首批覆盖 Photoshop 与 Lightroom",
-          "summary": "Adobe today announced a new setting in Creative Cloud apps that lets users turn off all generative AI features. The first phase covers web and desktop Photoshop\nAdobe today announced a new setting in Creative Cloud apps that lets users turn off all generative AI features. The first phase covers web and desktop Photoshop\nAdobe today announced a new setting in Creative Cloud apps that lets users turn off all generative AI features. The first phase covers web and desktop Photoshop\nExplore AI Fronti",
+          "title_original": "OpenAI 电脑操控 AI Skydive 遇开源平替：开发者 30 分钟逆向做出 Freefall",
+          "summary": "Less than 48 hours after OpenAI released Skydive, a computer-control agent, developer @WalidBou07 used it to reverse-engineer the tool itself and built Freefall\nLess than 48 hours after OpenAI released Skydive, a computer-control agent, developer @WalidBou07 used it to reverse-engineer the tool itself and built Freefall\nLess than 48 hours after OpenAI released Skydive, a computer-control agent, developer @WalidBou07 used it to reverse-engineer the tool itself and built Freefall\nExplore AI Fronti",
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32946",
+          "url": "https://www.aibase.com/news/32947",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-17T01:18:51.563397Z",
+          "published_at": "2026-12-17T02:21:58.485038Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
@@ -755,18 +946,18 @@
       ],
       "items": [
         {
-          "id": "68eee274cb3d84f6b361d81b0e559b8dfe22c74e",
-          "title": "Adobe推出全局开关允许用户关闭生成式 AI，首批覆盖 Photoshop 与 Lightroom",
-          "title_zh": "Adobe推出全局开关允许用户关闭生成式 AI，首批覆盖 Photoshop 与 Lightroom",
+          "id": "f9b520cddaae04efa30f1d597baede4840706a3a",
+          "title": "OpenAI 电脑操控 AI Skydive 遇开源平替：开发者 30 分钟逆向做出 Freefall",
+          "title_zh": "OpenAI 电脑操控 AI Skydive 遇开源平替：开发者 30 分钟逆向做出 Freefall",
           "title_en": null,
-          "title_original": "Adobe推出全局开关允许用户关闭生成式 AI，首批覆盖 Photoshop 与 Lightroom",
-          "summary": "Adobe today announced a new setting in Creative Cloud apps that lets users turn off all generative AI features. The first phase covers web and desktop Photoshop\nAdobe today announced a new setting in Creative Cloud apps that lets users turn off all generative AI features. The first phase covers web and desktop Photoshop\nAdobe today announced a new setting in Creative Cloud apps that lets users turn off all generative AI features. The first phase covers web and desktop Photoshop\nExplore AI Fronti",
+          "title_original": "OpenAI 电脑操控 AI Skydive 遇开源平替：开发者 30 分钟逆向做出 Freefall",
+          "summary": "Less than 48 hours after OpenAI released Skydive, a computer-control agent, developer @WalidBou07 used it to reverse-engineer the tool itself and built Freefall\nLess than 48 hours after OpenAI released Skydive, a computer-control agent, developer @WalidBou07 used it to reverse-engineer the tool itself and built Freefall\nLess than 48 hours after OpenAI released Skydive, a computer-control agent, developer @WalidBou07 used it to reverse-engineer the tool itself and built Freefall\nExplore AI Fronti",
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32946",
+          "url": "https://www.aibase.com/news/32947",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-17T01:18:51.563397Z",
+          "published_at": "2026-12-17T02:21:58.485038Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
@@ -794,17 +985,112 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-17T01:18:51.563397Z",
-      "latest_at": "2026-12-17T01:18:51.563397Z",
+      "earliest_at": "2026-12-17T02:21:58.485038Z",
+      "latest_at": "2026-12-17T02:21:58.485038Z",
       "primary_item": {
-        "id": "68eee274cb3d84f6b361d81b0e559b8dfe22c74e",
-        "title": "Adobe推出全局开关允许用户关闭生成式 AI，首批覆盖 Photoshop 与 Lightroom",
-        "title_zh": "Adobe推出全局开关允许用户关闭生成式 AI，首批覆盖 Photoshop 与 Lightroom",
+        "id": "f9b520cddaae04efa30f1d597baede4840706a3a",
+        "title": "OpenAI 电脑操控 AI Skydive 遇开源平替：开发者 30 分钟逆向做出 Freefall",
+        "title_zh": "OpenAI 电脑操控 AI Skydive 遇开源平替：开发者 30 分钟逆向做出 Freefall",
         "title_en": null,
-        "title_original": "Adobe推出全局开关允许用户关闭生成式 AI，首批覆盖 Photoshop 与 Lightroom",
-        "summary": "Adobe today announced a new setting in Creative Cloud apps that lets users turn off all generative AI features. The first phase covers web and desktop Photoshop\nAdobe today announced a new setting in Creative Cloud apps that lets users turn off all generative AI features. The first phase covers web and desktop Photoshop\nAdobe today announced a new setting in Creative Cloud apps that lets users turn off all generative AI features. The first phase covers web and desktop Photoshop\nExplore AI Fronti",
+        "title_original": "OpenAI 电脑操控 AI Skydive 遇开源平替：开发者 30 分钟逆向做出 Freefall",
+        "summary": "Less than 48 hours after OpenAI released Skydive, a computer-control agent, developer @WalidBou07 used it to reverse-engineer the tool itself and built Freefall\nLess than 48 hours after OpenAI released Skydive, a computer-control agent, developer @WalidBou07 used it to reverse-engineer the tool itself and built Freefall\nLess than 48 hours after OpenAI released Skydive, a computer-control agent, developer @WalidBou07 used it to reverse-engineer the tool itself and built Freefall\nExplore AI Fronti",
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32946",
+        "url": "https://www.aibase.com/news/32947",
+        "source": "AIbase",
+        "source_name": "AIbase",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": null
+        }
+      }
+    },
+    {
+      "story_id": "story_3d3636c612e2",
+      "title": "OpenAI 称头部网站对 ChatGPT 智能体屏蔽率降超一半，正推\"信任信号\"助其通行",
+      "url": "https://www.aibase.com/news/32948",
+      "primary_url": "https://www.aibase.com/news/32948",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "bb56f16c346151c393806afecc1a9ac164d96297",
+          "title": "OpenAI 称头部网站对 ChatGPT 智能体屏蔽率降超一半，正推\"信任信号\"助其通行",
+          "title_zh": "OpenAI 称头部网站对 ChatGPT 智能体屏蔽率降超一半，正推\"信任信号\"助其通行",
+          "title_en": null,
+          "title_original": "OpenAI 称头部网站对 ChatGPT 智能体屏蔽率降超一半，正推\"信任信号\"助其通行",
+          "summary": "A bot-blocking system that has been running for a decade is now holding back newly emerging AI agents. According to Bloomberg, Glen Coates, OpenAI&#39;s head of\nA bot-blocking system that has been running for a decade is now holding back newly emerging AI agents. According to Bloomberg, Glen Coates, OpenAI&#39;s head of\nA bot-blocking system that has been running for a decade is now holding back newly emerging AI agents. According to Bloomberg, Glen Coates, OpenAI&#39;s head of\nExplore AI Fronti",
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32948",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-17T02:21:58.485038Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "bb56f16c346151c393806afecc1a9ac164d96297",
+          "title": "OpenAI 称头部网站对 ChatGPT 智能体屏蔽率降超一半，正推\"信任信号\"助其通行",
+          "title_zh": "OpenAI 称头部网站对 ChatGPT 智能体屏蔽率降超一半，正推\"信任信号\"助其通行",
+          "title_en": null,
+          "title_original": "OpenAI 称头部网站对 ChatGPT 智能体屏蔽率降超一半，正推\"信任信号\"助其通行",
+          "summary": "A bot-blocking system that has been running for a decade is now holding back newly emerging AI agents. According to Bloomberg, Glen Coates, OpenAI&#39;s head of\nA bot-blocking system that has been running for a decade is now holding back newly emerging AI agents. According to Bloomberg, Glen Coates, OpenAI&#39;s head of\nA bot-blocking system that has been running for a decade is now holding back newly emerging AI agents. According to Bloomberg, Glen Coates, OpenAI&#39;s head of\nExplore AI Fronti",
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32948",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-17T02:21:58.485038Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-17T02:21:58.485038Z",
+      "latest_at": "2026-12-17T02:21:58.485038Z",
+      "primary_item": {
+        "id": "bb56f16c346151c393806afecc1a9ac164d96297",
+        "title": "OpenAI 称头部网站对 ChatGPT 智能体屏蔽率降超一半，正推\"信任信号\"助其通行",
+        "title_zh": "OpenAI 称头部网站对 ChatGPT 智能体屏蔽率降超一半，正推\"信任信号\"助其通行",
+        "title_en": null,
+        "title_original": "OpenAI 称头部网站对 ChatGPT 智能体屏蔽率降超一半，正推\"信任信号\"助其通行",
+        "summary": "A bot-blocking system that has been running for a decade is now holding back newly emerging AI agents. According to Bloomberg, Glen Coates, OpenAI&#39;s head of\nA bot-blocking system that has been running for a decade is now holding back newly emerging AI agents. According to Bloomberg, Glen Coates, OpenAI&#39;s head of\nA bot-blocking system that has been running for a decade is now holding back newly emerging AI agents. According to Bloomberg, Glen Coates, OpenAI&#39;s head of\nExplore AI Fronti",
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/32948",
         "source": "AIbase",
         "source_name": "AIbase",
         "en": {
@@ -873,15 +1159,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.83,
-      "importance": 0.83,
-      "importance_score": 0.83,
+      "score": 0.8275,
+      "importance": 0.8275,
+      "importance_score": 0.8275,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.9222,
+        "recency": 0.9083,
         "story_heat": 0.0
       },
       "category": "official",
@@ -911,26 +1197,26 @@
       }
     },
     {
-      "story_id": "story_db1c922e5e03",
-      "title": "Anthropic 洽谈筹资约 170 亿美元采购英伟达芯片，供应商投资客户的\"循环融资\"引担忧",
-      "url": "https://www.aibase.com/news/32945",
-      "primary_url": "https://www.aibase.com/news/32945",
+      "story_id": "story_53d1c106e605",
+      "title": "Optimus被曝2027年为Cybercab提供清洁服务，马斯克回应“100分”",
+      "url": "https://www.aibase.com/news/32949",
+      "primary_url": "https://www.aibase.com/news/32949",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "b3199f863987d847a5ecc05d25ca2241b53292ea",
-          "title": "Anthropic 洽谈筹资约 170 亿美元采购英伟达芯片，供应商投资客户的\"循环融资\"引担忧",
-          "title_zh": "Anthropic 洽谈筹资约 170 亿美元采购英伟达芯片，供应商投资客户的\"循环融资\"引担忧",
+          "id": "d99afe5fda8cf033d985801f4fc2c58e68d68606",
+          "title": "Optimus被曝2027年为Cybercab提供清洁服务，马斯克回应“100分”",
+          "title_zh": "Optimus被曝2027年为Cybercab提供清洁服务，马斯克回应“100分”",
           "title_en": null,
-          "title_original": "Anthropic 洽谈筹资约 170 亿美元采购英伟达芯片，供应商投资客户的\"循环融资\"引担忧",
-          "summary": "A &quot;you invest in me, I buy from you&quot; deal is moving forward. Reuters reported, citing people familiar with the matter, that on Wednesday Anthropic was\nA &quot;you invest in me, I buy from you&quot; deal is moving forward. Reuters reported, citing people familiar with the matter, that on Wednesday Anthropic was\nA &quot;you invest in me, I buy from you&quot; deal is moving forward. Reuters reported, citing people familiar with the matter, that on Wednesday Anthropic was\nExplore AI Fronti",
+          "title_original": "Optimus被曝2027年为Cybercab提供清洁服务，马斯克回应“100分”",
+          "summary": "Tesla investor and financial self-media creator Dave Lee revealed on social platform X that the Optimus humanoid robot will provide cleaning services for Cyberc\nTesla investor and financial self-media creator Dave Lee revealed on social platform X that the Optimus humanoid robot will provide cleaning services for Cyberc\nTesla investor and financial self-media creator Dave Lee revealed on social platform X that the Optimus humanoid robot will provide cleaning services for Cyberc\nExplore AI Fronti",
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32945",
+          "url": "https://www.aibase.com/news/32949",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-17T01:18:51.563397Z",
+          "published_at": "2026-12-17T02:21:58.485038Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
@@ -946,18 +1232,18 @@
       ],
       "items": [
         {
-          "id": "b3199f863987d847a5ecc05d25ca2241b53292ea",
-          "title": "Anthropic 洽谈筹资约 170 亿美元采购英伟达芯片，供应商投资客户的\"循环融资\"引担忧",
-          "title_zh": "Anthropic 洽谈筹资约 170 亿美元采购英伟达芯片，供应商投资客户的\"循环融资\"引担忧",
+          "id": "d99afe5fda8cf033d985801f4fc2c58e68d68606",
+          "title": "Optimus被曝2027年为Cybercab提供清洁服务，马斯克回应“100分”",
+          "title_zh": "Optimus被曝2027年为Cybercab提供清洁服务，马斯克回应“100分”",
           "title_en": null,
-          "title_original": "Anthropic 洽谈筹资约 170 亿美元采购英伟达芯片，供应商投资客户的\"循环融资\"引担忧",
-          "summary": "A &quot;you invest in me, I buy from you&quot; deal is moving forward. Reuters reported, citing people familiar with the matter, that on Wednesday Anthropic was\nA &quot;you invest in me, I buy from you&quot; deal is moving forward. Reuters reported, citing people familiar with the matter, that on Wednesday Anthropic was\nA &quot;you invest in me, I buy from you&quot; deal is moving forward. Reuters reported, citing people familiar with the matter, that on Wednesday Anthropic was\nExplore AI Fronti",
+          "title_original": "Optimus被曝2027年为Cybercab提供清洁服务，马斯克回应“100分”",
+          "summary": "Tesla investor and financial self-media creator Dave Lee revealed on social platform X that the Optimus humanoid robot will provide cleaning services for Cyberc\nTesla investor and financial self-media creator Dave Lee revealed on social platform X that the Optimus humanoid robot will provide cleaning services for Cyberc\nTesla investor and financial self-media creator Dave Lee revealed on social platform X that the Optimus humanoid robot will provide cleaning services for Cyberc\nExplore AI Fronti",
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32945",
+          "url": "https://www.aibase.com/news/32949",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-17T01:18:51.563397Z",
+          "published_at": "2026-12-17T02:21:58.485038Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
@@ -985,112 +1271,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-17T01:18:51.563397Z",
-      "latest_at": "2026-12-17T01:18:51.563397Z",
+      "earliest_at": "2026-12-17T02:21:58.485038Z",
+      "latest_at": "2026-12-17T02:21:58.485038Z",
       "primary_item": {
-        "id": "b3199f863987d847a5ecc05d25ca2241b53292ea",
-        "title": "Anthropic 洽谈筹资约 170 亿美元采购英伟达芯片，供应商投资客户的\"循环融资\"引担忧",
-        "title_zh": "Anthropic 洽谈筹资约 170 亿美元采购英伟达芯片，供应商投资客户的\"循环融资\"引担忧",
+        "id": "d99afe5fda8cf033d985801f4fc2c58e68d68606",
+        "title": "Optimus被曝2027年为Cybercab提供清洁服务，马斯克回应“100分”",
+        "title_zh": "Optimus被曝2027年为Cybercab提供清洁服务，马斯克回应“100分”",
         "title_en": null,
-        "title_original": "Anthropic 洽谈筹资约 170 亿美元采购英伟达芯片，供应商投资客户的\"循环融资\"引担忧",
-        "summary": "A &quot;you invest in me, I buy from you&quot; deal is moving forward. Reuters reported, citing people familiar with the matter, that on Wednesday Anthropic was\nA &quot;you invest in me, I buy from you&quot; deal is moving forward. Reuters reported, citing people familiar with the matter, that on Wednesday Anthropic was\nA &quot;you invest in me, I buy from you&quot; deal is moving forward. Reuters reported, citing people familiar with the matter, that on Wednesday Anthropic was\nExplore AI Fronti",
+        "title_original": "Optimus被曝2027年为Cybercab提供清洁服务，马斯克回应“100分”",
+        "summary": "Tesla investor and financial self-media creator Dave Lee revealed on social platform X that the Optimus humanoid robot will provide cleaning services for Cyberc\nTesla investor and financial self-media creator Dave Lee revealed on social platform X that the Optimus humanoid robot will provide cleaning services for Cyberc\nTesla investor and financial self-media creator Dave Lee revealed on social platform X that the Optimus humanoid robot will provide cleaning services for Cyberc\nExplore AI Fronti",
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32945",
-        "source": "AIbase",
-        "source_name": "AIbase",
-        "en": {
-          "title": null,
-          "summary": null,
-          "reason": null
-        }
-      }
-    },
-    {
-      "story_id": "story_cab286bea584",
-      "title": "ElevenLabs发布ElevenCreative MCP，将音频与图像生成能力接入ChatGPT",
-      "url": "https://www.aibase.com/news/32942",
-      "primary_url": "https://www.aibase.com/news/32942",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "52d8b188fc426bf81fb7668a74798d24d5123b28",
-          "title": "ElevenLabs发布ElevenCreative MCP，将音频与图像生成能力接入ChatGPT",
-          "title_zh": "ElevenLabs发布ElevenCreative MCP，将音频与图像生成能力接入ChatGPT",
-          "title_en": null,
-          "title_original": "ElevenLabs发布ElevenCreative MCP，将音频与图像生成能力接入ChatGPT",
-          "summary": "On December 17, AI audio company ElevenLabs officially launched the ElevenCreative MCP connector, integrating its audio and image generation tools into ChatGPT,\nOn December 17, AI audio company ElevenLabs officially launched the ElevenCreative MCP connector, integrating its audio and image generation tools into ChatGPT,\nOn December 17, AI audio company ElevenLabs officially launched the ElevenCreative MCP connector, integrating its audio and image generation tools into ChatGPT,\nExplore AI Fronti",
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32942",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-17T01:18:51.563397Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "52d8b188fc426bf81fb7668a74798d24d5123b28",
-          "title": "ElevenLabs发布ElevenCreative MCP，将音频与图像生成能力接入ChatGPT",
-          "title_zh": "ElevenLabs发布ElevenCreative MCP，将音频与图像生成能力接入ChatGPT",
-          "title_en": null,
-          "title_original": "ElevenLabs发布ElevenCreative MCP，将音频与图像生成能力接入ChatGPT",
-          "summary": "On December 17, AI audio company ElevenLabs officially launched the ElevenCreative MCP connector, integrating its audio and image generation tools into ChatGPT,\nOn December 17, AI audio company ElevenLabs officially launched the ElevenCreative MCP connector, integrating its audio and image generation tools into ChatGPT,\nOn December 17, AI audio company ElevenLabs officially launched the ElevenCreative MCP connector, integrating its audio and image generation tools into ChatGPT,\nExplore AI Fronti",
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32942",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-17T01:18:51.563397Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-17T01:18:51.563397Z",
-      "latest_at": "2026-12-17T01:18:51.563397Z",
-      "primary_item": {
-        "id": "52d8b188fc426bf81fb7668a74798d24d5123b28",
-        "title": "ElevenLabs发布ElevenCreative MCP，将音频与图像生成能力接入ChatGPT",
-        "title_zh": "ElevenLabs发布ElevenCreative MCP，将音频与图像生成能力接入ChatGPT",
-        "title_en": null,
-        "title_original": "ElevenLabs发布ElevenCreative MCP，将音频与图像生成能力接入ChatGPT",
-        "summary": "On December 17, AI audio company ElevenLabs officially launched the ElevenCreative MCP connector, integrating its audio and image generation tools into ChatGPT,\nOn December 17, AI audio company ElevenLabs officially launched the ElevenCreative MCP connector, integrating its audio and image generation tools into ChatGPT,\nOn December 17, AI audio company ElevenLabs officially launched the ElevenCreative MCP connector, integrating its audio and image generation tools into ChatGPT,\nExplore AI Fronti",
-        "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32942",
+        "url": "https://www.aibase.com/news/32949",
         "source": "AIbase",
         "source_name": "AIbase",
         "en": {
@@ -1159,15 +1350,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8218,
-      "importance": 0.8218,
-      "importance_score": 0.8218,
+      "score": 0.8194,
+      "importance": 0.8194,
+      "importance_score": 0.8194,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.8766,
+        "recency": 0.8634,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1197,26 +1388,26 @@
       }
     },
     {
-      "story_id": "story_b65802c34ee2",
-      "title": "Meta面向美国智能眼镜推出Muse测试版，支持自定义唤醒词与跨设备连续对话",
-      "url": "https://www.aibase.com/news/32944",
-      "primary_url": "https://www.aibase.com/news/32944",
+      "story_id": "story_b6a45c8e1994",
+      "title": "消息称 OpenAI 讨论最早明年 2 月底递交 IPO 文件：冲刺春季上市，估值或超万亿美元",
+      "url": "https://www.aibase.com/news/32951",
+      "primary_url": "https://www.aibase.com/news/32951",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "4ffdfdd57aa8a62871e4ba48ab4be87c6f4441c0",
-          "title": "Meta面向美国智能眼镜推出Muse测试版，支持自定义唤醒词与跨设备连续对话",
-          "title_zh": "Meta面向美国智能眼镜推出Muse测试版，支持自定义唤醒词与跨设备连续对话",
+          "id": "11a8dd197656e645f1ac0e5b6635295e7cccc5cd",
+          "title": "消息称 OpenAI 讨论最早明年 2 月底递交 IPO 文件：冲刺春季上市，估值或超万亿美元",
+          "title_zh": "消息称 OpenAI 讨论最早明年 2 月底递交 IPO 文件：冲刺春季上市，估值或超万亿美元",
           "title_en": null,
-          "title_original": "Meta面向美国智能眼镜推出Muse测试版，支持自定义唤醒词与跨设备连续对话",
-          "summary": "Meta has now launched its AI assistant Muse in beta for smart glasses users in the US, fulfilling a launch promise made at its annual Connect conference in Sept\nMeta has now launched its AI assistant Muse in beta for smart glasses users in the US, fulfilling a launch promise made at its annual Connect conference in Sept\nMeta has now launched its AI assistant Muse in beta for smart glasses users in the US, fulfilling a launch promise made at its annual Connect conference in Sept\nExplore AI Fronti",
+          "title_original": "消息称 OpenAI 讨论最早明年 2 月底递交 IPO 文件：冲刺春季上市，估值或超万亿美元",
+          "summary": "OpenAI’s IPO timeline is moving up again. The Information reported on Wednesday that executives have discussed filing IPO paperwork as early as late February, p\nOpenAI’s IPO timeline is moving up again. The Information reported on Wednesday that executives have discussed filing IPO paperwork as early as late February, p\nOpenAI’s IPO timeline is moving up again. The Information reported on Wednesday that executives have discussed filing IPO paperwork as early as late February, p\nExplore AI Fronti",
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32944",
+          "url": "https://www.aibase.com/news/32951",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-17T01:18:51.563397Z",
+          "published_at": "2026-12-17T02:21:58.485038Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
@@ -1232,18 +1423,18 @@
       ],
       "items": [
         {
-          "id": "4ffdfdd57aa8a62871e4ba48ab4be87c6f4441c0",
-          "title": "Meta面向美国智能眼镜推出Muse测试版，支持自定义唤醒词与跨设备连续对话",
-          "title_zh": "Meta面向美国智能眼镜推出Muse测试版，支持自定义唤醒词与跨设备连续对话",
+          "id": "11a8dd197656e645f1ac0e5b6635295e7cccc5cd",
+          "title": "消息称 OpenAI 讨论最早明年 2 月底递交 IPO 文件：冲刺春季上市，估值或超万亿美元",
+          "title_zh": "消息称 OpenAI 讨论最早明年 2 月底递交 IPO 文件：冲刺春季上市，估值或超万亿美元",
           "title_en": null,
-          "title_original": "Meta面向美国智能眼镜推出Muse测试版，支持自定义唤醒词与跨设备连续对话",
-          "summary": "Meta has now launched its AI assistant Muse in beta for smart glasses users in the US, fulfilling a launch promise made at its annual Connect conference in Sept\nMeta has now launched its AI assistant Muse in beta for smart glasses users in the US, fulfilling a launch promise made at its annual Connect conference in Sept\nMeta has now launched its AI assistant Muse in beta for smart glasses users in the US, fulfilling a launch promise made at its annual Connect conference in Sept\nExplore AI Fronti",
+          "title_original": "消息称 OpenAI 讨论最早明年 2 月底递交 IPO 文件：冲刺春季上市，估值或超万亿美元",
+          "summary": "OpenAI’s IPO timeline is moving up again. The Information reported on Wednesday that executives have discussed filing IPO paperwork as early as late February, p\nOpenAI’s IPO timeline is moving up again. The Information reported on Wednesday that executives have discussed filing IPO paperwork as early as late February, p\nOpenAI’s IPO timeline is moving up again. The Information reported on Wednesday that executives have discussed filing IPO paperwork as early as late February, p\nExplore AI Fronti",
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32944",
+          "url": "https://www.aibase.com/news/32951",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-17T01:18:51.563397Z",
+          "published_at": "2026-12-17T02:21:58.485038Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
@@ -1271,17 +1462,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-17T01:18:51.563397Z",
-      "latest_at": "2026-12-17T01:18:51.563397Z",
+      "earliest_at": "2026-12-17T02:21:58.485038Z",
+      "latest_at": "2026-12-17T02:21:58.485038Z",
       "primary_item": {
-        "id": "4ffdfdd57aa8a62871e4ba48ab4be87c6f4441c0",
-        "title": "Meta面向美国智能眼镜推出Muse测试版，支持自定义唤醒词与跨设备连续对话",
-        "title_zh": "Meta面向美国智能眼镜推出Muse测试版，支持自定义唤醒词与跨设备连续对话",
+        "id": "11a8dd197656e645f1ac0e5b6635295e7cccc5cd",
+        "title": "消息称 OpenAI 讨论最早明年 2 月底递交 IPO 文件：冲刺春季上市，估值或超万亿美元",
+        "title_zh": "消息称 OpenAI 讨论最早明年 2 月底递交 IPO 文件：冲刺春季上市，估值或超万亿美元",
         "title_en": null,
-        "title_original": "Meta面向美国智能眼镜推出Muse测试版，支持自定义唤醒词与跨设备连续对话",
-        "summary": "Meta has now launched its AI assistant Muse in beta for smart glasses users in the US, fulfilling a launch promise made at its annual Connect conference in Sept\nMeta has now launched its AI assistant Muse in beta for smart glasses users in the US, fulfilling a launch promise made at its annual Connect conference in Sept\nMeta has now launched its AI assistant Muse in beta for smart glasses users in the US, fulfilling a launch promise made at its annual Connect conference in Sept\nExplore AI Fronti",
+        "title_original": "消息称 OpenAI 讨论最早明年 2 月底递交 IPO 文件：冲刺春季上市，估值或超万亿美元",
+        "summary": "OpenAI’s IPO timeline is moving up again. The Information reported on Wednesday that executives have discussed filing IPO paperwork as early as late February, p\nOpenAI’s IPO timeline is moving up again. The Information reported on Wednesday that executives have discussed filing IPO paperwork as early as late February, p\nOpenAI’s IPO timeline is moving up again. The Information reported on Wednesday that executives have discussed filing IPO paperwork as early as late February, p\nExplore AI Fronti",
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32944",
+        "url": "https://www.aibase.com/news/32951",
         "source": "AIbase",
         "source_name": "AIbase",
         "en": {
@@ -1350,15 +1541,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8187,
-      "importance": 0.8187,
-      "importance_score": 0.8187,
+      "score": 0.8164,
+      "importance": 0.8164,
+      "importance_score": 0.8164,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.8595,
+        "recency": 0.8465,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1378,197 +1569,6 @@
         "summary": null,
         "recommend_reason_zh": null,
         "url": "https://blog.github.com/changelog/2026-12-16-ghes-metered-license-apis-ga",
-        "source": "GitHub Changelog",
-        "source_name": "Official AI Updates",
-        "en": {
-          "title": null,
-          "summary": null,
-          "reason": null
-        }
-      }
-    },
-    {
-      "story_id": "story_3d82a31e8eae",
-      "title": "前研究员宣誓证词指控OpenAI与Anthropic为抢占先机弱化安全标准",
-      "url": "https://www.aibase.com/news/32943",
-      "primary_url": "https://www.aibase.com/news/32943",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "ea6f14b50bac3d8f3ec8fc24b276a1b18baf8359",
-          "title": "前研究员宣誓证词指控OpenAI与Anthropic为抢占先机弱化安全标准",
-          "title_zh": "前研究员宣誓证词指控OpenAI与Anthropic为抢占先机弱化安全标准",
-          "title_en": null,
-          "title_original": "前研究员宣誓证词指控OpenAI与Anthropic为抢占先机弱化安全标准",
-          "summary": "As four state attorneys general file a lawsuit over frontier AI development and demand a pause on development pending independent verification, former researche\nAs four state attorneys general file a lawsuit over frontier AI development and demand a pause on development pending independent verification, former researche\nAs four state attorneys general file a lawsuit over frontier AI development and demand a pause on development pending independent verification, former researche\nExplore AI Fronti",
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32943",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-17T01:18:51.563397Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "ea6f14b50bac3d8f3ec8fc24b276a1b18baf8359",
-          "title": "前研究员宣誓证词指控OpenAI与Anthropic为抢占先机弱化安全标准",
-          "title_zh": "前研究员宣誓证词指控OpenAI与Anthropic为抢占先机弱化安全标准",
-          "title_en": null,
-          "title_original": "前研究员宣誓证词指控OpenAI与Anthropic为抢占先机弱化安全标准",
-          "summary": "As four state attorneys general file a lawsuit over frontier AI development and demand a pause on development pending independent verification, former researche\nAs four state attorneys general file a lawsuit over frontier AI development and demand a pause on development pending independent verification, former researche\nAs four state attorneys general file a lawsuit over frontier AI development and demand a pause on development pending independent verification, former researche\nExplore AI Fronti",
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32943",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-17T01:18:51.563397Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-17T01:18:51.563397Z",
-      "latest_at": "2026-12-17T01:18:51.563397Z",
-      "primary_item": {
-        "id": "ea6f14b50bac3d8f3ec8fc24b276a1b18baf8359",
-        "title": "前研究员宣誓证词指控OpenAI与Anthropic为抢占先机弱化安全标准",
-        "title_zh": "前研究员宣誓证词指控OpenAI与Anthropic为抢占先机弱化安全标准",
-        "title_en": null,
-        "title_original": "前研究员宣誓证词指控OpenAI与Anthropic为抢占先机弱化安全标准",
-        "summary": "As four state attorneys general file a lawsuit over frontier AI development and demand a pause on development pending independent verification, former researche\nAs four state attorneys general file a lawsuit over frontier AI development and demand a pause on development pending independent verification, former researche\nAs four state attorneys general file a lawsuit over frontier AI development and demand a pause on development pending independent verification, former researche\nExplore AI Fronti",
-        "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32943",
-        "source": "AIbase",
-        "source_name": "AIbase",
-        "en": {
-          "title": null,
-          "summary": null,
-          "reason": null
-        }
-      }
-    },
-    {
-      "story_id": "story_882e616c91e4",
-      "title": "Weekly scheduled AI scans for repositories",
-      "url": "https://blog.github.com/changelog/2026-12-16-code-scanning-automatic-triggers-for-full-repo-ai-scans-public-preview",
-      "primary_url": "https://blog.github.com/changelog/2026-12-16-code-scanning-automatic-triggers-for-full-repo-ai-scans-public-preview",
-      "source": "GitHub Changelog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "bc69926c5b4c1e851206df1bc00eab1d1e3d11cd",
-          "title": "Weekly scheduled AI scans for repositories",
-          "title_zh": null,
-          "title_en": "Weekly scheduled AI scans for repositories",
-          "title_original": "Weekly scheduled AI scans for repositories",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-16-code-scanning-automatic-triggers-for-full-repo-ai-scans-public-preview",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-16T11:50:25Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "GitHub Changelog"
-      ],
-      "items": [
-        {
-          "id": "bc69926c5b4c1e851206df1bc00eab1d1e3d11cd",
-          "title": "Weekly scheduled AI scans for repositories",
-          "title_zh": null,
-          "title_en": "Weekly scheduled AI scans for repositories",
-          "title_original": "Weekly scheduled AI scans for repositories",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-16-code-scanning-automatic-triggers-for-full-repo-ai-scans-public-preview",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-16T11:50:25Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8122,
-      "importance": 0.8122,
-      "importance_score": 0.8122,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.87,
-        "recency": 0.8232,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-16T11:50:25Z",
-      "latest_at": "2026-12-16T11:50:25Z",
-      "primary_item": {
-        "id": "bc69926c5b4c1e851206df1bc00eab1d1e3d11cd",
-        "title": "Weekly scheduled AI scans for repositories",
-        "title_zh": null,
-        "title_en": "Weekly scheduled AI scans for repositories",
-        "title_original": "Weekly scheduled AI scans for repositories",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://blog.github.com/changelog/2026-12-16-code-scanning-automatic-triggers-for-full-repo-ai-scans-public-preview",
         "source": "GitHub Changelog",
         "source_name": "Official AI Updates",
         "en": {
@@ -1613,7 +1613,7 @@
           "title_zh": null,
           "title_en": "Adobe lets Photoshop and Lightroom users switch off all generative AI",
           "title_original": "Adobe lets Photoshop and Lightroom users switch off all generative AI",
-          "summary": null,
+          "summary": "Adobe’s generative AI switch needs Photoshop 28.1 or Lightroom 10.1. Illustrator and InDesign get it in January, Premiere and After Effects in spring.\nAdobe’s generative AI switch needs Photoshop 28.1 or Lightroom 10.1. Illustrator and InDesign get it in January, Premiere and After Effects in spring.\nAdobe’s generative AI switch needs Photoshop 28.1 or Lightroom 10.1. Illustrator and InDesign get it in January, Premiere and After Effects in spring.\nTools such as Generative Fill and Generative Re",
           "recommend_reason_zh": null,
           "url": "https://thenextweb.com/news/adobe-photoshop-lightroom-turn-off-generative-ai-setting",
           "source": "The Next Web",
@@ -1662,7 +1662,7 @@
           "title_zh": null,
           "title_en": "Adobe lets Photoshop and Lightroom users switch off all generative AI",
           "title_original": "Adobe lets Photoshop and Lightroom users switch off all generative AI",
-          "summary": null,
+          "summary": "Adobe’s generative AI switch needs Photoshop 28.1 or Lightroom 10.1. Illustrator and InDesign get it in January, Premiere and After Effects in spring.\nAdobe’s generative AI switch needs Photoshop 28.1 or Lightroom 10.1. Illustrator and InDesign get it in January, Premiere and After Effects in spring.\nAdobe’s generative AI switch needs Photoshop 28.1 or Lightroom 10.1. Illustrator and InDesign get it in January, Premiere and After Effects in spring.\nTools such as Generative Fill and Generative Re",
           "recommend_reason_zh": null,
           "url": "https://thenextweb.com/news/adobe-photoshop-lightroom-turn-off-generative-ai-setting",
           "source": "The Next Web",
@@ -1680,15 +1680,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.6216,
-      "importance": 0.6216,
-      "importance_score": 0.6216,
+      "score": 0.6193,
+      "importance": 0.6193,
+      "importance_score": 0.6193,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.5472,
         "source_tier": 0.58,
         "ai_relevance": 0.76,
-        "recency": 0.8493,
+        "recency": 0.8365,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1708,6 +1708,101 @@
         "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai",
         "source": "TechCrunch AI",
         "source_name": "Curated Media",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": null
+        }
+      }
+    },
+    {
+      "story_id": "story_68e829cd01dd",
+      "title": "Adobe推出全局开关允许用户关闭生成式 AI，首批覆盖 Photoshop 与 Lightroom",
+      "url": "https://www.aibase.com/news/32946",
+      "primary_url": "https://www.aibase.com/news/32946",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "68eee274cb3d84f6b361d81b0e559b8dfe22c74e",
+          "title": "Adobe推出全局开关允许用户关闭生成式 AI，首批覆盖 Photoshop 与 Lightroom",
+          "title_zh": "Adobe推出全局开关允许用户关闭生成式 AI，首批覆盖 Photoshop 与 Lightroom",
+          "title_en": null,
+          "title_original": "Adobe推出全局开关允许用户关闭生成式 AI，首批覆盖 Photoshop 与 Lightroom",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32946",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-17T01:18:51.563397Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "68eee274cb3d84f6b361d81b0e559b8dfe22c74e",
+          "title": "Adobe推出全局开关允许用户关闭生成式 AI，首批覆盖 Photoshop 与 Lightroom",
+          "title_zh": "Adobe推出全局开关允许用户关闭生成式 AI，首批覆盖 Photoshop 与 Lightroom",
+          "title_en": null,
+          "title_original": "Adobe推出全局开关允许用户关闭生成式 AI，首批覆盖 Photoshop 与 Lightroom",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32946",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-17T01:18:51.563397Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7649,
+      "importance": 0.7649,
+      "importance_score": 0.7649,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.9849,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-17T01:18:51.563397Z",
+      "latest_at": "2026-12-17T01:18:51.563397Z",
+      "primary_item": {
+        "id": "68eee274cb3d84f6b361d81b0e559b8dfe22c74e",
+        "title": "Adobe推出全局开关允许用户关闭生成式 AI，首批覆盖 Photoshop 与 Lightroom",
+        "title_zh": "Adobe推出全局开关允许用户关闭生成式 AI，首批覆盖 Photoshop 与 Lightroom",
+        "title_en": null,
+        "title_original": "Adobe推出全局开关允许用户关闭生成式 AI，首批覆盖 Photoshop 与 Lightroom",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/32946",
+        "source": "AIbase",
+        "source_name": "AIbase",
         "en": {
           "title": null,
           "summary": null,
@@ -1816,15 +1911,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.607,
-      "importance": 0.607,
-      "importance_score": 0.607,
+      "score": 0.6047,
+      "importance": 0.6047,
+      "importance_score": 0.6047,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.5256,
         "source_tier": 0.58,
         "ai_relevance": 0.73,
-        "recency": 0.8371,
+        "recency": 0.8245,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1852,89 +1947,26 @@
       }
     },
     {
-      "story_id": "story_abb7e8b221c8",
-      "title": "动态奇异机器编程",
-      "url": "https://openai.com/index/dynamic-weird-machine-programming",
-      "primary_url": "https://openai.com/index/dynamic-weird-machine-programming",
-      "source": "openai.com",
-      "source_name": "Buzzing",
+      "story_id": "story_882e616c91e4",
+      "title": "Weekly scheduled AI scans for repositories",
+      "url": "https://blog.github.com/changelog/2026-12-16-code-scanning-automatic-triggers-for-full-repo-ai-scans-public-preview",
+      "primary_url": "https://blog.github.com/changelog/2026-12-16-code-scanning-automatic-triggers-for-full-repo-ai-scans-public-preview",
+      "source": "GitHub Changelog",
+      "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "92143e5be287084d8939702c8f84dcb29ce519fa",
-          "title": "动态奇异机器编程",
-          "title_zh": "动态奇异机器编程",
-          "title_en": null,
-          "title_original": "动态奇异机器编程",
-          "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.\nOpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.\nOpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than prev",
-          "recommend_reason_zh": null,
-          "url": "https://openai.com/index/dynamic-weird-machine-programming",
-          "source": "openai.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-17T01:03:53.065000Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "9091e79e3c1c7b861b2fbfef0622c997e6d36159",
-          "title": "动态奇异机器编程 / Dynamic Weird Machine Programming",
-          "title_zh": "动态奇异机器编程",
-          "title_en": "Dynamic Weird Machine Programming",
-          "title_original": "Dynamic Weird Machine Programming",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://openai.com/index/dynamic-weird-machine-programming",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-16T13:05:07Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "25f489195e77fae2772bdd1b5a75aaabb1290adc",
-          "title": "动态奇异机器编程 / OpenAI: Dynamic Weird Machine Programming",
-          "title_zh": "动态奇异机器编程",
-          "title_en": "OpenAI: Dynamic Weird Machine Programming",
-          "title_original": "OpenAI: Dynamic Weird Machine Programming",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://openai.com/index/dynamic-weird-machine-programming",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-16T13:05:07Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "88dd2c6e347882be48d6e36cda6550cca2ac7792",
-          "title": "OpenAI: Dynamic Weird Machine Programming",
+          "id": "bc69926c5b4c1e851206df1bc00eab1d1e3d11cd",
+          "title": "Weekly scheduled AI scans for repositories",
           "title_zh": null,
-          "title_en": "OpenAI: Dynamic Weird Machine Programming",
-          "title_original": "OpenAI: Dynamic Weird Machine Programming",
+          "title_en": "Weekly scheduled AI scans for repositories",
+          "title_original": "Weekly scheduled AI scans for repositories",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50919046",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-16T13:05:07Z",
+          "url": "https://blog.github.com/changelog/2026-12-16-code-scanning-automatic-triggers-for-full-repo-ai-scans-public-preview",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-16T11:50:25Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
@@ -1944,90 +1976,24 @@
           }
         }
       ],
-      "source_count": 4,
+      "source_count": 1,
       "source_names": [
-        "Hacker News",
-        "Hacker News · 24h最热",
-        "hackernews",
-        "openai.com"
+        "GitHub Changelog"
       ],
       "items": [
         {
-          "id": "92143e5be287084d8939702c8f84dcb29ce519fa",
-          "title": "动态奇异机器编程",
-          "title_zh": "动态奇异机器编程",
-          "title_en": null,
-          "title_original": "动态奇异机器编程",
-          "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.\nOpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.\nOpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than prev",
-          "recommend_reason_zh": null,
-          "url": "https://openai.com/index/dynamic-weird-machine-programming",
-          "source": "openai.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-17T01:03:53.065000Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "9091e79e3c1c7b861b2fbfef0622c997e6d36159",
-          "title": "动态奇异机器编程 / Dynamic Weird Machine Programming",
-          "title_zh": "动态奇异机器编程",
-          "title_en": "Dynamic Weird Machine Programming",
-          "title_original": "Dynamic Weird Machine Programming",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://openai.com/index/dynamic-weird-machine-programming",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-16T13:05:07Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "25f489195e77fae2772bdd1b5a75aaabb1290adc",
-          "title": "动态奇异机器编程 / OpenAI: Dynamic Weird Machine Programming",
-          "title_zh": "动态奇异机器编程",
-          "title_en": "OpenAI: Dynamic Weird Machine Programming",
-          "title_original": "OpenAI: Dynamic Weird Machine Programming",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://openai.com/index/dynamic-weird-machine-programming",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-16T13:05:07Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "88dd2c6e347882be48d6e36cda6550cca2ac7792",
-          "title": "OpenAI: Dynamic Weird Machine Programming",
+          "id": "bc69926c5b4c1e851206df1bc00eab1d1e3d11cd",
+          "title": "Weekly scheduled AI scans for repositories",
           "title_zh": null,
-          "title_en": "OpenAI: Dynamic Weird Machine Programming",
-          "title_original": "OpenAI: Dynamic Weird Machine Programming",
+          "title_en": "Weekly scheduled AI scans for repositories",
+          "title_original": "Weekly scheduled AI scans for repositories",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50919046",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-16T13:05:07Z",
+          "url": "https://blog.github.com/changelog/2026-12-16-code-scanning-automatic-triggers-for-full-repo-ai-scans-public-preview",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-16T11:50:25Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
@@ -2037,173 +2003,38 @@
           }
         }
       ],
-      "item_count": 4,
-      "duplicate_count": 4,
-      "score": 0.5952,
-      "importance": 0.5952,
-      "importance_score": 0.5952,
-      "importance_label": "多源热议",
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8099,
+      "importance": 0.8099,
+      "importance_score": 0.8099,
+      "importance_label": "官方更新",
       "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.9964,
-        "story_heat": 0.75
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.87,
+        "recency": 0.8108,
+        "story_heat": 0.0
       },
-      "category": "multi_source",
+      "category": "official",
       "reasons": [
-        "multi_source"
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
       ],
-      "earliest_at": "2026-12-16T13:05:07Z",
-      "latest_at": "2026-12-17T01:03:53.065000Z",
+      "earliest_at": "2026-12-16T11:50:25Z",
+      "latest_at": "2026-12-16T11:50:25Z",
       "primary_item": {
-        "id": "92143e5be287084d8939702c8f84dcb29ce519fa",
-        "title": "动态奇异机器编程",
-        "title_zh": "动态奇异机器编程",
-        "title_en": null,
-        "title_original": "动态奇异机器编程",
-        "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.\nOpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.\nOpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than prev",
+        "id": "bc69926c5b4c1e851206df1bc00eab1d1e3d11cd",
+        "title": "Weekly scheduled AI scans for repositories",
+        "title_zh": null,
+        "title_en": "Weekly scheduled AI scans for repositories",
+        "title_original": "Weekly scheduled AI scans for repositories",
+        "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://openai.com/index/dynamic-weird-machine-programming",
-        "source": "openai.com",
-        "source_name": "Buzzing",
-        "en": {
-          "title": null,
-          "summary": null,
-          "reason": null
-        }
-      }
-    },
-    {
-      "story_id": "story_ec38d4bca539",
-      "title": "适用于 Linux 的 Blip AI — 适用于每个 Linux 应用程序的语音转文本 / Blip AI for Linux — Speech-to-text that works in every Linux app",
-      "url": "https://www.producthunt.com/products/blip-ai-for-linux",
-      "primary_url": "https://www.producthunt.com/products/blip-ai-for-linux",
-      "source": "Product Hunt",
-      "source_name": "Product Hunt",
-      "sources": [
-        {
-          "id": "65bb6eca4ce65d6b0b1ad4533bca5fafe142460e",
-          "title": "适用于 Linux 的 Blip AI — 适用于每个 Linux 应用程序的语音转文本 / Blip AI for Linux — Speech-to-text that works in every Linux app",
-          "title_zh": "适用于 Linux 的 Blip AI — 适用于每个 Linux 应用程序的语音转文本",
-          "title_en": "Blip AI for Linux — Speech-to-text that works in every Linux app",
-          "title_original": "Blip AI for Linux — Speech-to-text that works in every Linux app",
-          "summary": "Speech-to-text that works in every Linux app",
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/blip-ai-for-linux",
-          "source": "Product Hunt",
-          "source_name": "Product Hunt",
-          "site_id": "producthunt",
-          "published_at": "2026-12-10T21:19:35Z",
-          "updated_at": "2026-12-17T00:54:53Z",
-          "recency_basis": "updated_at",
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "bdff635bd4358f5aaff7f9e0a1a5f04c80bad064",
-          "title": "Blip AI for Linux",
-          "title_zh": null,
-          "title_en": "Blip AI for Linux",
-          "title_original": "Blip AI for Linux",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/blip-ai-for-linux",
-          "source": "producthunt",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-16T14:04:41.628000Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Product Hunt",
-        "producthunt"
-      ],
-      "items": [
-        {
-          "id": "65bb6eca4ce65d6b0b1ad4533bca5fafe142460e",
-          "title": "适用于 Linux 的 Blip AI — 适用于每个 Linux 应用程序的语音转文本 / Blip AI for Linux — Speech-to-text that works in every Linux app",
-          "title_zh": "适用于 Linux 的 Blip AI — 适用于每个 Linux 应用程序的语音转文本",
-          "title_en": "Blip AI for Linux — Speech-to-text that works in every Linux app",
-          "title_original": "Blip AI for Linux — Speech-to-text that works in every Linux app",
-          "summary": "Speech-to-text that works in every Linux app",
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/blip-ai-for-linux",
-          "source": "Product Hunt",
-          "source_name": "Product Hunt",
-          "site_id": "producthunt",
-          "published_at": "2026-12-10T21:19:35Z",
-          "updated_at": "2026-12-17T00:54:53Z",
-          "recency_basis": "updated_at",
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "bdff635bd4358f5aaff7f9e0a1a5f04c80bad064",
-          "title": "Blip AI for Linux",
-          "title_zh": null,
-          "title_en": "Blip AI for Linux",
-          "title_original": "Blip AI for Linux",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/blip-ai-for-linux",
-          "source": "producthunt",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-16T14:04:41.628000Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5932,
-      "importance": 0.5932,
-      "importance_score": 0.5932,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.54,
-        "ai_relevance": 0.65,
-        "recency": 0.9942,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-16T14:04:41.628000Z",
-      "latest_at": "2026-12-17T00:54:53Z",
-      "primary_item": {
-        "id": "65bb6eca4ce65d6b0b1ad4533bca5fafe142460e",
-        "title": "适用于 Linux 的 Blip AI — 适用于每个 Linux 应用程序的语音转文本 / Blip AI for Linux — Speech-to-text that works in every Linux app",
-        "title_zh": "适用于 Linux 的 Blip AI — 适用于每个 Linux 应用程序的语音转文本",
-        "title_en": "Blip AI for Linux — Speech-to-text that works in every Linux app",
-        "title_original": "Blip AI for Linux — Speech-to-text that works in every Linux app",
-        "summary": "Speech-to-text that works in every Linux app",
-        "recommend_reason_zh": null,
-        "url": "https://www.producthunt.com/products/blip-ai-for-linux",
-        "source": "Product Hunt",
-        "source_name": "Product Hunt",
+        "url": "https://blog.github.com/changelog/2026-12-16-code-scanning-automatic-triggers-for-full-repo-ai-scans-public-preview",
+        "source": "GitHub Changelog",
+        "source_name": "Official AI Updates",
         "en": {
           "title": null,
           "summary": null,

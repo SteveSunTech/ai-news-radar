@@ -111,6 +111,10 @@
     "at": "2026-12-06T23:24:22.893531Z",
     "text": "Since November 18, Gemini 4 Neon has been able to spin up an entire squad on its own inside Google Antigravity: Neon handles planning, lower-cost Hydrogen workers do the legwork, and an independent verifier checks the goods before the finished product reaches you. See how it performs!"
   },
+  "en1|summary|0da521a6beb61e125b9c58ddbfad538701de358c": {
+    "at": "2026-12-17T02:21:58.485038Z",
+    "text": ""
+  },
   "en1|summary|0db1d7cc9d7a88574320b0497b765b5ca8ea0dd5": {
     "at": "2026-11-27T01:01:18.146328Z",
     "text": "One of the most frustrating things about using Agents is that even for a fixed workflow you run every day, it still has to call the LLM to redo its thinking and planning from scratch each time—burning through Tokens and often improvising its way off track.\n\nA small framework called Hotpath was just open-sourced on GitHub, and its approach is refreshingly down-to-earth: instead of chasing elaborate multi-agent orchestration, it targets one thing—wasting money on repeated planning.\n\nThe idea is easy to grasp: the first time an Agent figures out how to complete a task, Hotpath saves the successful path as a readable, versioned JSON workflow (workflows/*.json). The next time a similar task comes in, it first does semantic matching and parameter normalization; on a hit, it executes directly from the saved playbook and skips LLM planning entirely. Only when the environment changes or execution errors cause drift does it fall back to the LLM..."
@@ -1035,6 +1039,10 @@
     "at": "2026-12-16T06:25:10.543523Z",
     "text": ""
   },
+  "en1|summary|843f0187d8db2f9fa3988b7720c6e5931f52beab": {
+    "at": "2026-12-17T02:21:58.485038Z",
+    "text": ""
+  },
   "en1|summary|8805c03b410555cbbed9f5496f8e12f2ce550bc8": {
     "at": "2026-12-11T08:32:39.011849Z",
     "text": "When you let AI run code on its own, how do you keep it from changing the wrong directory or deleting files on your computer? Using a metaphor of a big house, a butler, and a glass isolation room, this piece explains how a sandbox limits what a program can see, where it can make changes, and whether it can connect to the internet."
@@ -1282,6 +1290,10 @@
   "en1|summary|ace789cd5972f6a00abca7ed97c4d2aab20853ed": {
     "at": "2026-12-09T07:41:07.937461Z",
     "text": "DigitalOcean MicroVM is now generally available. It is a fast, isolated, on-demand virtual machine for secure compute scenarios such as AI agents and code platforms.\n\nDigitalOcean has fully launched MicroVM, built on Firecracker for lightweight hardware virtualization. It supports millisecond-level startup and shutdown, session-level isolation, and billing suspension, and is optimized for bursty workloads such as AI agents.\n\nIt provides on-demand isolated execution environments and does not bill while paused; it natively supports untrusted code sandboxes and agent session isolation; it uses Firecracker under the hood to ensure kernel-level isolation and multi-tenant security.\n\nIt is intended for AI infrastructure engineers, platform engineers, and CI/CD platform architects.\n\nDigitalOcean MicroVM is now generally available. It provides fast, isolated, on-demand virtual machines for AI agents, code development platforms, and other workloads that require secure compute environments; these environments support pause and resume, with no idle compute charges while paused.\n\nOmair Gillani, VP of Product at DigitalOcean, explains."
+  },
+  "en1|summary|aceadb8d1eeb8abb627401721f3c308fa583ae24": {
+    "at": "2026-12-17T02:21:58.485038Z",
+    "text": ""
   },
   "en1|summary|ada8865fa498af0cb4f952b1b24f0005a98c9f80": {
     "at": "2026-11-28T21:44:24.970772Z",
@@ -1975,6 +1987,10 @@
     "at": "2026-12-02T22:47:21.981181Z",
     "text": "Codex and Gemini Keep Spamming Resets, Plus Lao Jin's Random Musings on Experience"
   },
+  "en1|title|0596f9418717d2f660123e305d32992ab4f6e810": {
+    "at": "2026-12-17T02:21:58.485038Z",
+    "text": ""
+  },
   "en1|title|05aa23104db50de633378e22036b7b3f8bef5228": {
     "at": "2026-12-13T06:51:19.265159Z",
     "text": "Spring AI Agent deep dive: when Agents become type-safe graphs"
@@ -2315,6 +2331,10 @@
     "at": "2026-12-16T06:25:10.543523Z",
     "text": ""
   },
+  "en1|title|13bd7de8539f2e1ff1b3328e9ea375e7cabccd46": {
+    "at": "2026-12-17T02:21:58.485038Z",
+    "text": ""
+  },
   "en1|title|13cb86449cb7f28e2ed5905c308161cee250d511": {
     "at": "2026-12-11T12:01:53.842037Z",
     "text": ""
@@ -2495,6 +2515,10 @@
     "at": "2026-11-27T09:43:22.077978Z",
     "text": "I Wrote 12 AI Skills. Three Months Later, 8 of Them Are Collecting Paychecks for Doing Nothing"
   },
+  "en1|title|1b42ce401cd6711fac606ab86083b2b9a0f84c36": {
+    "at": "2026-12-17T02:21:58.485038Z",
+    "text": ""
+  },
   "en1|title|1b97e0258745a014004761b4255fb4dd533ad95c": {
     "at": "2026-11-28T04:44:25.768707Z",
     "text": "Former OpenAI co-founder Andrej Karpathy proposed the \"LLM Wiki\" concept on GitHub in April, arguing that unstructured documents should be compiled into a reasoning-ready knowledge network to address the inefficiency of repeated retrieval and reasoning in large models."
@@ -2510,6 +2534,10 @@
   "en1|title|1c88b030b5474a446396cda37078786cdf4282b2": {
     "at": "2026-12-01T07:44:41.209575Z",
     "text": "Risk Attribution and Defense for Agent Systems | AICon Beijing"
+  },
+  "en1|title|1cd0dc7d17c767d09ed7ecb9bacadad0fdbf0220": {
+    "at": "2026-12-17T02:21:58.485038Z",
+    "text": ""
   },
   "en1|title|1ce828fde55cbab326393682f9b7b579877666aa": {
     "at": "2026-12-04T02:01:55.439151Z",
@@ -2802,6 +2830,10 @@
   "en1|title|29f2ed1ec369ad1e9cf86dad0fc6c778610699b3": {
     "at": "2026-12-03T16:34:32.678944Z",
     "text": "Apple Online Store plans to add an AI shopping agent, focusing on personalized recommendations and privacy protection"
+  },
+  "en1|title|2a14ca6e58a490f9b45c24f61a8d7a4652d201fe": {
+    "at": "2026-12-17T02:21:58.485038Z",
+    "text": ""
   },
   "en1|title|2a2dae5ad763342a114ce304c33dc226489448ec": {
     "at": "2026-12-03T18:49:45.036664Z",
@@ -3225,6 +3257,10 @@
   },
   "en1|title|450107383ec4a4feb1349e1af9c457022d0f7d57": {
     "at": "2026-12-15T06:34:51.567184Z",
+    "text": ""
+  },
+  "en1|title|456856b5125cb55f0116cbb712a9a3e775d4b9f9": {
+    "at": "2026-12-17T02:21:58.485038Z",
     "text": ""
   },
   "en1|title|45d37ce4a76ee47f135b86c3bc40329912a8d7a4": {
@@ -3947,6 +3983,10 @@
     "at": "2026-11-28T21:44:24.970772Z",
     "text": "The most important question in the post-AI era"
   },
+  "en1|title|6911de0c4dc078804b93075859a80b9ffdb8686e": {
+    "at": "2026-12-17T02:21:58.485038Z",
+    "text": ""
+  },
   "en1|title|695282f3f6b6d4c1ef0ff004c279ec40d4539194": {
     "at": "2026-12-07T04:16:38.785146Z",
     "text": "Confluent rewrote the Kafka core client with AI, spent three months hitting dead ends and had to start over midway: every unit test passed, but performance fell apart"
@@ -4463,6 +4503,10 @@
     "at": "2026-12-14T07:34:31.014852Z",
     "text": ""
   },
+  "en1|title|8308da0bfc1f54df206dca7b4d57dc532d3a97a8": {
+    "at": "2026-12-17T02:21:58.485038Z",
+    "text": ""
+  },
   "en1|title|8357857e00f407ebec317db5dfff8a64092f4def": {
     "at": "2026-11-26T09:37:20.482643Z",
     "text": "SpaceX cuts compute rental prices by 20–30%: renewal of big customer Anthropic's 50,000-GPU contract hangs in the balance"
@@ -4746,6 +4790,10 @@
   "en1|title|93cb75f14bbe06ea286d872e5203c74dca2befa7": {
     "at": "2026-12-05T14:22:02.470780Z",
     "text": "UK spy chief warns AI poses catastrophic risks as cyber disruption looms - AP News"
+  },
+  "en1|title|93ffab0c77b09f991c41598e8b04a81f3e2e1aab": {
+    "at": "2026-12-17T02:21:58.485038Z",
+    "text": ""
   },
   "en1|title|944e6bb894643d99a5d2ae2064c6107a7603c5d4": {
     "at": "2026-12-01T07:44:41.209575Z",
