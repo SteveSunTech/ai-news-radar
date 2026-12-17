@@ -127,6 +127,10 @@
     "at": "2026-11-29T21:47:41.824670Z",
     "text": "With a dazzling array of AI tools available today, writing a paper by various methods is no longer difficult. But one part remains a headache: the mechanism diagrams. This is especially true for review articles, where icons, flowcharts, and other visual language must condense long passages into a single information-dense figure that is high-resolution, visually appealing, and logically clear.\n\nImage credits: the cover image is from Unsplash, by Ashley West Edwards; the overview graphic was hand-drawn by me in Keynote; the remaining images are actual screenshots and photos taken during the software workflow.\n\nBeyond their thesis, graduate students at most institutions are also expected to publish short papers (or perhaps receive their advisor's special attention). We have written essays since childhood and read many papers in grad school, so we are familiar with writing; but figure-making—which software to use, where to find assets, how to lay out the figure, what to export—is another matter."
   },
+  "en1|summary|0f1079214703c163dd86188b1240ee70b31e0018": {
+    "at": "2026-12-17T07:19:23.607025Z",
+    "text": ""
+  },
   "en1|summary|0f61dcb51fe671e2f66ce92f34e04d2deff0f673": {
     "at": "2026-11-29T03:44:48.354559Z",
     "text": "Azure Logic Apps Standard launches local CLI preview\n\n1,882 words · about 6 min read\n\nThe Azure Logic Apps Standard CLI extension is now in public preview, supporting the full local development loop: creating projects, authoring and validating workflows, and starting a local runtime (including the Azurite emulator) — no VS Code required.\n\nIt adds 19 command groups with 64 commands, alongside the 13 existing management commands; supports offline validation of workflow.json; and runtime start automatically spins up Azurite when development storage is enabled.\n\nAimed at Azure integration developers, CI/CD engineers, and cloud-native DevOps engineers.\n\nMicrosoft has released a public preview of a local command-line interface for Azure Logic Apps Standard, delivered as the logicapp extension for Azure CLI. Previously the tool could only manage apps that were already deployed; it now adds project creation, workflow authoring, a local runtime, connector and connection management, run history inspection, and test scaffolding, so developers can work without VS Code."
@@ -417,6 +421,10 @@
   },
   "en1|summary|321369ae06a0dfc573dc12d387fd6e0c5f1370b6": {
     "at": "2026-12-16T03:19:15.762337Z",
+    "text": ""
+  },
+  "en1|summary|32465e5a5e8fb64baae82468af8ac4e597d9ac5a": {
+    "at": "2026-12-17T07:19:23.607025Z",
     "text": ""
   },
   "en1|summary|32d365208730f0a91e3ffcfc162924d800eedff0": {
@@ -1455,6 +1463,10 @@
     "at": "2026-11-26T15:17:06.026914Z",
     "text": "You’re the one collecting the Infinity Stones.\nYou’re the one collecting the Infinity Stones.\nWord count: 4,597\nReading time: about 15 minutes\nAnthropic’s stock plunged 31% within days of its IPO, falling below its offer price; several core Claude Code developers have left in succession and joined OpenAI.\nKey points: Market confidence in Anthropic weakened rapidly after its IPO; key Claude Code team members moved collectively to OpenAI; Cat Wu, Thariq Shihipar, and Anthony Morris form a critical talent-migration chain.\nSuitable for AI infrastructure engineers, LLM product leads, and technical recruiting leads.\nThe frenzy around Anthropic’s record-breaking IPO is starting to fade fast.\nOn November 24 local time, Anthropic’s stock fell 12.6% to close at $76.60, dropping below its $83 IPO price. Just a few trading days after its November 19 listing, the stock was already down about 31% from its first-day opening price of $111.50.\nThe company has also seen notable personnel changes. Previously departed Claude Code developer Thariq Shihipar and Claude Code desktop creator Anthony Morris,"
   },
+  "en1|summary|c069746fa34418698b6f84fdc42a436cea6b0956": {
+    "at": "2026-12-17T07:19:23.607025Z",
+    "text": ""
+  },
   "en1|summary|c0f017cd6683f31eb6748407caed26990d48f3da": {
     "at": "2026-12-05T04:22:04.592326Z",
     "text": "Big tech has already turned AI vulnerability fixing into external products, and each company is approaching it from a different angle.\n\nWord count: 4,758. Reading time: about 16 minutes.\n\nA piece of pure safe Rust code exploited a flaw in the compiler's borrow-checking logic to bypass checks and access freed memory — a vulnerability that went undetected for seven years. Anthropic used Claude to surface hundreds of deep security flaws across the Rust compiler, the Linux eBPF verifier, macOS and Caliptra. AI is becoming a new paradigm for system-level security auditing, challenging the traditional engineering assumption that \"the language itself is the safety guarantee.\"\n\nIntended for systems programming engineers, security researchers, and compiler developers.\n\nA piece of Rust code using no unsafe keyword somehow slipped past the compiler's checks and accessed freed memory at runtime.\n\nBy Rust's design, this should never happen. It compiled because the compiler's own borrow-checking logic had a flaw.\n\nSurprisingly, the bug had lain dormant for seven years and was only reported to the Rust community after Claude helped researchers find it.\n\nIn research published on December 2, Anthropic found not only dozens of type-safety issues in the Rust compiler but also, in Linux's"
@@ -1522,6 +1534,10 @@
   "en1|summary|caa491ab6a119e6e03fc4c74d09cd9fda994072e": {
     "at": "2026-11-30T16:55:29.685471Z",
     "text": "Inference Is Too Expensive and the Fully Automated AI Factory Doesn't Work: Steve Yegge's Million-Dollar Compute Postmortem\n\nInference Is Too Expensive and the Fully Automated AI Factory Doesn't Work: Steve Yegge's Million-Dollar Compute Postmortem\n\nWord count: 24,844\nReading time: about 82 minutes\n\nSteve Yegge has moved from loudly predicting that \"the IDE is dead\" and \"50% of engineers will be laid off\" to confronting the engineering bottlenecks of multi-Agent collaboration firsthand, and ultimately building his own concurrent system, Gas Town, to explore a scalable AI programming paradigm.\n\nKey points: ① Multi-Agent concurrency runs into two hard problems: context amnesia and code conflicts; ② Anthropic declined to natively support his Git-based memory graph, Beads; ③ Gas Town is an AI software factory built for heavy concurrency, not a lightweight toolchain.\n\nIntended for AI infrastructure engineers, programming language/IDE architects, and leads of large-model engineering.\n\nTranslation: Lin Qibei\nPlanning: Tina\n\nFrom late last year into early this year, Steve Yegge—a veteran architect with four decades of programming experience who has worked at Google and Amazon, formerly head of engineering at Sourcegraph, and author of the bestselling Vibe Coding—briefly plunged the entire tech world into acute \"job-loss panic.\" At the time, this top Silicon Valley veteran was not only going around proclaiming that \"2026..."
+  },
+  "en1|summary|cb495c5459e35d2ee7e0b5e366c06eae1438e6ff": {
+    "at": "2026-12-17T07:19:23.607025Z",
+    "text": ""
   },
   "en1|summary|cb73105d9638e371c922e897bdb76512f7e1f879": {
     "at": "2026-11-29T14:15:18.914252Z",
@@ -3062,6 +3078,10 @@
   "en1|title|36aa5377b214ae7c21a4361a9311b94a9a6d8b9b": {
     "at": "2026-12-10T15:25:38.334150Z",
     "text": "AI wrote 2,000 lines of bugs for a 30-field linked form — it only ran once I cut it down to 300"
+  },
+  "en1|title|36da4a8eb261ab711cca08dc156b40ef2d021161": {
+    "at": "2026-12-17T07:19:23.607025Z",
+    "text": ""
   },
   "en1|title|37a82bb63a932cee6c47260140ffd3162a1c208d": {
     "at": "2026-12-03T16:34:32.678944Z",
@@ -5099,6 +5119,10 @@
     "at": "2026-12-14T11:23:19.775720Z",
     "text": ""
   },
+  "en1|title|a30d22d0c6bf1bd31a322c6e3b5ccc9c4ed9682d": {
+    "at": "2026-12-17T07:19:23.607025Z",
+    "text": ""
+  },
   "en1|title|a30ee4941c516615ef86364f2ee6a26819c4535a": {
     "at": "2026-12-04T02:01:55.439151Z",
     "text": "Why does typing the six letters claude into a terminal let you talk to the model directly?"
@@ -6111,6 +6135,10 @@
     "at": "2026-12-15T02:28:48.044227Z",
     "text": ""
   },
+  "en1|title|d52043059041e9084d8742d1c5fc72097c4e9d46": {
+    "at": "2026-12-17T07:19:23.607025Z",
+    "text": ""
+  },
   "en1|title|d5241f3683a1efb633367fcb2ddd54a764fd5a64": {
     "at": "2026-12-09T12:52:40.569779Z",
     "text": "I'm curious about what motivates anti-AI sentiment."
@@ -6242,6 +6270,10 @@
   "en1|title|db0eb6328fb8f883a15223b4a1554f07c10e85b6": {
     "at": "2026-12-10T01:29:53.694975Z",
     "text": "If AI Were Gone Tomorrow, What Would We Have Left? A Note to Engineers Who Lean Heavily on AI"
+  },
+  "en1|title|db2331deea11c0a7a2c93e153033945ac8f9163d": {
+    "at": "2026-12-17T07:19:23.607025Z",
+    "text": ""
   },
   "en1|title|db876c51c8209f051ad948b751a93ae172df0080": {
     "at": "2026-12-05T04:22:04.592326Z",
@@ -6598,6 +6630,10 @@
   "en1|title|f4ebead5f4d0c6e5d1af055947609ec6084907ee": {
     "at": "2026-12-07T04:16:38.785146Z",
     "text": "Context Engineering in Practice: Taking LLM Agents from \"It Works\" to \"Reliable"
+  },
+  "en1|title|f5214a5a9d5f0ef6eacf240442242641805517a1": {
+    "at": "2026-12-17T07:19:23.607025Z",
+    "text": ""
   },
   "en1|title|f54938bf472e74487dfd288ca7cdc28189bc8836": {
     "at": "2026-12-13T15:57:21.969913Z",
