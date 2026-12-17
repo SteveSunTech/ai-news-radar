@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T03:22:40.372304Z",
+  "generated_at": "2026-12-17T05:22:26.993125Z",
   "date": "2026-12-17",
   "total_items": 4,
   "items": [
@@ -15,21 +15,21 @@
       "published_at": null,
       "updated_at": null,
       "recency_basis": null,
-      "observed_at": "2026-12-17T03:19:00.052459Z"
+      "observed_at": "2026-12-17T05:18:47.871691Z"
     },
     {
-      "id": "project_349d13dfc4eb",
-      "project_name": "AIDesigner Desktop",
-      "url": "https://www.producthunt.com/products/aidesigner",
-      "summary": "A design canvas your AI agents can work on",
+      "id": "project_f7b2b991c89c",
+      "project_name": "Solid Labs",
+      "url": "https://www.producthunt.com/products/solid-labs",
+      "summary": "AI creative engine for video ads from real footage",
       "site_id": "producthunt",
       "site_name": "Product Hunt",
-      "recommend_reason_zh": "体验它主打的「A design canvas your AI agents can work on」，看看是否解决你当前的问题。",
-      "recommend_reason_en": "Try what it promises (\"A design canvas your AI agents can work on\") and see whether it solves a problem you have right now.",
-      "published_at": "2026-12-10T02:28:01Z",
-      "updated_at": "2026-12-17T02:34:29Z",
+      "recommend_reason_zh": "体验它主打的「AI creative engine for video ads from real footage」，看看是否解决你当前的问题。",
+      "recommend_reason_en": "Try what it promises (\"AI creative engine for video ads from real footage\") and see whether it solves a problem you have right now.",
+      "published_at": "2026-12-07T17:01:44Z",
+      "updated_at": "2026-12-17T03:56:06Z",
       "recency_basis": "updated_at",
-      "observed_at": "2026-12-17T03:22:30.018248Z"
+      "observed_at": "2026-12-17T05:22:17.495737Z"
     },
     {
       "id": "project_8898dc1fb352",
@@ -43,21 +43,21 @@
       "published_at": null,
       "updated_at": null,
       "recency_basis": null,
-      "observed_at": "2026-12-17T03:19:00.052459Z"
+      "observed_at": "2026-12-17T05:18:47.871691Z"
     },
     {
-      "id": "project_dbead8cb167b",
-      "project_name": "Cap Table by Lovie",
-      "url": "https://www.producthunt.com/products/captable-by-lovie",
-      "summary": "Your cap table, MCP first. Built from the SAFEs you signed.",
+      "id": "project_349d13dfc4eb",
+      "project_name": "AIDesigner Desktop",
+      "url": "https://www.producthunt.com/products/aidesigner",
+      "summary": "A design canvas your AI agents can work on",
       "site_id": "producthunt",
       "site_name": "Product Hunt",
-      "recommend_reason_zh": "体验它主打的「Your cap table, MCP first. Built from the SAFEs you signed」，看看是否解决你当前的问题。",
-      "recommend_reason_en": "Try what it promises (\"Your cap table, MCP first. Built from the SAFEs you signed\") and see whether it solves a problem you have right now.",
-      "published_at": "2026-12-12T20:06:03Z",
-      "updated_at": "2026-12-17T03:05:48Z",
+      "recommend_reason_zh": "体验它主打的「A design canvas your AI agents can work on」，看看是否解决你当前的问题。",
+      "recommend_reason_en": "Try what it promises (\"A design canvas your AI agents can work on\") and see whether it solves a problem you have right now.",
+      "published_at": "2026-12-10T02:28:01Z",
+      "updated_at": "2026-12-17T02:34:29Z",
       "recency_basis": "updated_at",
-      "observed_at": "2026-12-17T03:22:30.018248Z"
+      "observed_at": "2026-12-17T05:22:17.495737Z"
     }
   ],
   "sources": [
@@ -66,15 +66,15 @@
       "site_name": "GitHub Trending",
       "ok": true,
       "item_count": 12,
-      "duration_ms": 115,
+      "duration_ms": 96,
       "error": null
     },
     {
       "site_id": "producthunt",
       "site_name": "Product Hunt",
       "ok": true,
-      "item_count": 50,
-      "duration_ms": 124,
+      "item_count": 47,
+      "duration_ms": 84,
       "error": null
     }
   ]
