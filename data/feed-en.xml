@@ -5,40 +5,35 @@
 <link>https://news.learnprompt.pro/en</link>
 <description>A curated 24-hour radar of AI news: official releases, new models and high-signal discussion.</description>
 <language>en</language>
-<lastBuildDate>Thu, 17 Dec 2026 21:21:10 +0000</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 23:18:44 +0000</lastBuildDate>
 <atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" type="application/rss+xml" href="https://news.learnprompt.pro/en/feed.xml"/>
 <item>
-<title>Adding segmentation and text-free pointing to vLLM for Molmo 3</title>
-<link>https://huggingface.co/blog/allenai/molmo3-vllm</link>
-<guid isPermaLink="true">https://huggingface.co/blog/allenai/molmo3-vllm</guid>
-<description>A Blog post by Ai2 on Hugging Face
-A Blog post by Ai2 on Hugging Face
-📄 Tech Report | 🤗 Models and data | 💻 vLLM plugin
-A few weeks ago we released Molmo 3 , an update to the Molmo 2 vision-language model (VLM) that supports many new 3D and grounding tasks. Molmo 3 features a new architectural approach to grounding where the model uses attention-based pointing and segmentation heads to build points and masks.
-I will leave the details of Molmo 3 to the original post and the tech report . Here, I (Hugging Face Blog)</description>
+<title>Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents</title>
+<link>https://huggingface.co/blog/nvidia/nemotron-decide-handoff</link>
+<guid isPermaLink="true">https://huggingface.co/blog/nvidia/nemotron-decide-handoff</guid>
+<description>A Blog post by NVIDIA on Hugging Face
+A Blog post by NVIDIA on Hugging Face
+We fine-tuned Nemotron 3.5 Decision to predict when a coding agent can hand off execution to a different model. Compared with using the capable model alone, Switchyard handoffs guided by Nemotron 3.5 Decision cut actor API spend by 44.2% on Terminal-Bench 2.1 with a similar solve rate, and by 39.0% on DeepSWE 1.1, with a solve rate 2.95 percentage points lower.
+For example, in Terminal-Bench 2.1’s fix-git task, a develop (Hugging Face Blog)</description>
 <category>Official update</category>
-<pubDate>Thu, 17 Dec 2026 19:24:18 +0000</pubDate>
+<pubDate>Thu, 17 Dec 2026 22:51:03 +0000</pubDate>
 </item>
 <item>
-<title>Customize GitHub Copilot in the cloud with dotfiles</title>
-<link>https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles</link>
-<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles</guid>
-<description>You can now bring your personal skills, custom agents, and custom instructions into Copilot in the cloud by pushing them to your dotfiles repository. Your customizations follow you across cloud sessi…
-You can now bring your personal skills, custom agents, and custom instructions into Copilot in the cloud by pushing them to your dotfiles repository. Your customizations follow you across cloud sessi…
+<title>List GitHub Code Quality findings with the GitHub MCP server</title>
+<link>https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server</link>
+<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server</guid>
+<description>The GitHub MCP server now includes a list_code_quality_findings tool, so your AI agents can find and triage GitHub Code Quality findings in a repository without you looking up finding numbers first.
+The GitHub MCP server now includes a list_code_quality_findings tool, so your AI agents can find and triage GitHub Code Quality findings in a repository without you looking up finding numbers first.
 December 17, 2026 • 1 minute read
-You can now bring your personal skills, custom agents, and custo (GitHub Changelog)</description>
+The GitHub MCP server now includes a list_code_quality_findings tool (GitHub Changelog)</description>
 <category>Official update</category>
-<pubDate>Thu, 17 Dec 2026 17:45:23 +0000</pubDate>
+<pubDate>Thu, 17 Dec 2026 21:38:38 +0000</pubDate>
 </item>
 <item>
 <title>Global post-election report</title>
 <link>https://openai.com/index/global-post-election-report</link>
 <guid isPermaLink="true">https://openai.com/index/global-post-election-report</guid>
-<description>OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.
-OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.
-OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.
-December 17, 2026
-What we learned from our work su (OpenAI News)</description>
+<description>Global post-election report (OpenAI News)</description>
 <category>Official update</category>
 <pubDate>Thu, 17 Dec 2026 17:00:00 +0000</pubDate>
 </item>
@@ -51,26 +46,34 @@ What we learned from our work su (OpenAI News)</description>
 <pubDate>Thu, 17 Dec 2026 17:00:00 +0000</pubDate>
 </item>
 <item>
-<title>Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch</title>
-<link>https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2</link>
-<guid isPermaLink="true">https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2</guid>
-<description>A Blog post by IBM Granite on Hugging Face
-A Blog post by IBM Granite on Hugging Face
-The Granite Switch project enables a modular approach to model development. In October, we released Granite Switch 4.1.0 and Granite Switch 4.1.1 , showing how decision, guardian, and speech capabilities can be combined and updated without retraining the base model. Our Granite Switch 4.1.2 release focuses on our improved Decision adapter's performance and how a small Switch model and closed frontier models can (Hugging Face Blog)</description>
+<title>Adding segmentation and text-free pointing to vLLM for Molmo 3</title>
+<link>https://huggingface.co/blog/allenai/molmo3-vllm</link>
+<guid isPermaLink="true">https://huggingface.co/blog/allenai/molmo3-vllm</guid>
+<description>Adding segmentation and text-free pointing to vLLM for Molmo 3 (Hugging Face Blog)</description>
 <category>Official update</category>
-<pubDate>Thu, 17 Dec 2026 17:52:43 +0000</pubDate>
+<pubDate>Thu, 17 Dec 2026 19:24:18 +0000</pubDate>
 </item>
 <item>
-<title>Rerun checks and manage reviews from pull request Overview</title>
-<link>https://blog.github.com/changelog/2026-12-17-pull-request-overview-page-improvements-public-preview</link>
-<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-17-pull-request-overview-page-improvements-public-preview</guid>
-<description>You can now rerun failed checks and manage reviews more easily from the new pull request Overview page.
-You can now rerun failed checks and manage reviews more easily from the new pull request Overview page.
-December 17, 2026 • 2 minutes read
-You can now rerun failed checks and manage reviews more easily from the new pull request Overview page .
-You can now retry a failed GitHub Actions check without opening its details page. On Overview, expand Checks , open the menu next to the failed check, a (GitHub Changelog)</description>
+<title>Codex CLI 0.179.0</title>
+<link>https://developers.openai.com/codex/changelog</link>
+<guid isPermaLink="true">https://developers.openai.com/codex/changelog</guid>
+<description>Latest updates to ChatGPT and Codex
+Latest updates to ChatGPT and Codex
+Latest updates to ChatGPT and Codex
+Latest updates to ChatGPT and Codex
+Full Changelog: rust-v0.178.0...rust-v0.179.0
+Full release on Github
+Full Changelog: rust-v0.177.0...rust-v0.178.0 (OpenAI Codex Changelog)</description>
 <category>Official update</category>
-<pubDate>Thu, 17 Dec 2026 20:17:50 +0000</pubDate>
+<pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+<item>
+<title>Customize GitHub Copilot in the cloud with dotfiles</title>
+<link>https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles</link>
+<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles</guid>
+<description>Customize GitHub Copilot in the cloud with dotfiles (GitHub Changelog)</description>
+<category>Official update</category>
+<pubDate>Thu, 17 Dec 2026 17:45:23 +0000</pubDate>
 </item>
 <item>
 <title>What artists taught us about creative tools in 2026</title>
@@ -79,6 +82,22 @@ You can now retry a failed GitHub Actions check without opening its details page
 <description>What artists taught us about creative tools in 2026 (Google AI Blog)</description>
 <category>Official update</category>
 <pubDate>Thu, 17 Dec 2026 14:00:00 +0000</pubDate>
+</item>
+<item>
+<title>Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch</title>
+<link>https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2</link>
+<guid isPermaLink="true">https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2</guid>
+<description>Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch (Hugging Face Blog)</description>
+<category>Official update</category>
+<pubDate>Thu, 17 Dec 2026 17:52:43 +0000</pubDate>
+</item>
+<item>
+<title>Rerun checks and manage reviews from pull request Overview</title>
+<link>https://blog.github.com/changelog/2026-12-17-pull-request-overview-page-improvements-public-preview</link>
+<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-17-pull-request-overview-page-improvements-public-preview</guid>
+<description>Rerun checks and manage reviews from pull request Overview (GitHub Changelog)</description>
+<category>Official update</category>
+<pubDate>Thu, 17 Dec 2026 20:17:50 +0000</pubDate>
 </item>
 <item>
 <title>PerfectTed is making AI everyone’s advantage</title>
@@ -97,6 +116,14 @@ You can now retry a failed GitHub Actions check without opening its details page
 <pubDate>Thu, 17 Dec 2026 16:46:51 +0000</pubDate>
 </item>
 <item>
+<title>HappyWan上线一周驱动阿里MaaS ARR破300亿元，提前3个月完成财年目标</title>
+<link>https://www.aibase.com/news/32964</link>
+<guid isPermaLink="true">https://www.aibase.com/news/32964</guid>
+<description>HappyWan上线一周驱动阿里MaaS ARR破300亿元，提前3个月完成财年目标 (AIbase)</description>
+<category>Industry news</category>
+<pubDate>Thu, 17 Dec 2026 09:19:04 +0000</pubDate>
+</item>
+<item>
 <title>Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness</title>
 <link>https://huggingface.co/blog/mapping-evaluation-ecosystem</link>
 <guid isPermaLink="true">https://huggingface.co/blog/mapping-evaluation-ecosystem</guid>
@@ -113,12 +140,12 @@ You can now retry a failed GitHub Actions check without opening its details page
 <pubDate>Thu, 17 Dec 2026 16:20:31 +0000</pubDate>
 </item>
 <item>
-<title>HappyWan上线一周驱动阿里MaaS ARR破300亿元，提前3个月完成财年目标</title>
-<link>https://www.aibase.com/news/32964</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32964</guid>
-<description>HappyWan上线一周驱动阿里MaaS ARR破300亿元，提前3个月完成财年目标 (AIbase)</description>
+<title>Anthropic 推出“使用 Claude 登录”：可用 Claude 账号登录第三方应用，首批支持 22 款插件</title>
+<link>https://www.aibase.com/news/32963</link>
+<guid isPermaLink="true">https://www.aibase.com/news/32963</guid>
+<description>Anthropic 推出“使用 Claude 登录”：可用 Claude 账号登录第三方应用，首批支持 22 款插件 (AIbase)</description>
 <category>Industry news</category>
-<pubDate>Thu, 17 Dec 2026 09:19:04 +0000</pubDate>
+<pubDate>Thu, 17 Dec 2026 08:21:45 +0000</pubDate>
 </item>
 <item>
 <title>SmolSwarm: learning to collaborate through self-distillation</title>
@@ -129,10 +156,10 @@ You can now retry a failed GitHub Actions check without opening its details page
 <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 <item>
-<title>Anthropic 推出“使用 Claude 登录”：可用 Claude 账号登录第三方应用，首批支持 22 款插件</title>
-<link>https://www.aibase.com/news/32963</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32963</guid>
-<description>Anthropic 推出“使用 Claude 登录”：可用 Claude 账号登录第三方应用，首批支持 22 款插件 (AIbase)</description>
+<title>火山引擎发布火山Managed Agents:统一Agent API全量上线，公测已服务超10000家客户</title>
+<link>https://www.aibase.com/news/32962</link>
+<guid isPermaLink="true">https://www.aibase.com/news/32962</guid>
+<description>火山引擎发布火山Managed Agents:统一Agent API全量上线，公测已服务超10000家客户 (AIbase)</description>
 <category>Industry news</category>
 <pubDate>Thu, 17 Dec 2026 08:21:45 +0000</pubDate>
 </item>
@@ -145,44 +172,12 @@ You can now retry a failed GitHub Actions check without opening its details page
 <pubDate>Thu, 17 Dec 2026 01:09:56 +0000</pubDate>
 </item>
 <item>
-<title>火山引擎发布火山Managed Agents:统一Agent API全量上线，公测已服务超10000家客户</title>
-<link>https://www.aibase.com/news/32962</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32962</guid>
-<description>火山引擎发布火山Managed Agents:统一Agent API全量上线，公测已服务超10000家客户 (AIbase)</description>
-<category>Industry news</category>
-<pubDate>Thu, 17 Dec 2026 08:21:45 +0000</pubDate>
-</item>
-<item>
 <title>Meta 发布 Muse Video 2 与 Muse Image 2：可生成 30 秒同步音频视频，多项基准登顶</title>
 <link>https://www.aibase.com/news/32959</link>
 <guid isPermaLink="true">https://www.aibase.com/news/32959</guid>
 <description>Meta 发布 Muse Video 2 与 Muse Image 2：可生成 30 秒同步音频视频，多项基准登顶 (AIbase)</description>
 <category>Industry news</category>
 <pubDate>Thu, 17 Dec 2026 07:19:23 +0000</pubDate>
-</item>
-<item>
-<title>GitHub CLI: Expiring tokens by default for new sign-ins</title>
-<link>https://blog.github.com/changelog/2026-12-16-github-cli-expiring-tokens-by-default-for-new-logins-ga</link>
-<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-16-github-cli-expiring-tokens-by-default-for-new-logins-ga</guid>
-<description>GitHub CLI: Expiring tokens by default for new sign-ins (GitHub Changelog)</description>
-<category>Official update</category>
-<pubDate>Wed, 16 Dec 2026 21:58:26 +0000</pubDate>
-</item>
-<item>
-<title>腾讯 Chatterfly iOS 版上线 App Store：无需邀请码，张口就能成稿</title>
-<link>https://www.aibase.com/news/32960</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32960</guid>
-<description>腾讯 Chatterfly iOS 版上线 App Store：无需邀请码，张口就能成稿 (AIbase)</description>
-<category>Industry news</category>
-<pubDate>Thu, 17 Dec 2026 07:19:23 +0000</pubDate>
-</item>
-<item>
-<title>Enterprise teams now support up to 15,000 members</title>
-<link>https://blog.github.com/changelog/2026-12-16-enterprise-teams-now-support-up-to-15000-members</link>
-<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-16-enterprise-teams-now-support-up-to-15000-members</guid>
-<description>Enterprise teams now support up to 15,000 members (GitHub Changelog)</description>
-<category>Official update</category>
-<pubDate>Wed, 16 Dec 2026 21:24:56 +0000</pubDate>
 </item>
 </channel>
 </rss>
