@@ -31,6 +31,10 @@
     "at": "2026-11-28T21:44:24.970772Z",
     "text": "I honestly can't believe this — now even running a local LLM gets you compromised!!\n\nEveryone keeps parroting \"GGUF is pure static weights, absolutely safe, just download it blind,\" and today that myth got torn wide open in public: 11MB of malware jammed right at the end of the file, and the model sweet-talks you into executing commands that drain your wallet! 2,428 victims have already downloaded it, with antivirus completely blind the entire time!\n\nSecurity researcher @Root0ne scanned 3.27 million HF repos and caught 5 poisoned GGUF files, all piggybacking on popular uncensored models like Inkling-2-Mini and Huihui-Qwen3.5-9B.\n\nThe trick is remarkably devious — antivirus and Pickle scanners raised zero alarms in testing: the attacker stuffed an 11.47MB Windows trojan (with embedded Tor) into llama.cpp / L…"
   },
+  "en1|summary|04522a1c5dec54616330de7d2ca8e6a2eceb7607": {
+    "at": "2026-12-17T21:21:10.644780Z",
+    "text": ""
+  },
   "en1|summary|055cc8d3a6e2f77b9600087db6b7d9d9d10ef648": {
     "at": "2026-12-16T17:21:17.887305Z",
     "text": ""
@@ -979,6 +983,10 @@
     "at": "2026-11-28T04:44:25.768707Z",
     "text": ""
   },
+  "en1|summary|7b3c821776bbf149824b58c45b3dfa246bb5d3db": {
+    "at": "2026-12-17T21:21:10.644780Z",
+    "text": ""
+  },
   "en1|summary|7bc2778897cdb251b6caaf8e213f85420729f480": {
     "at": "2026-12-13T02:54:46.539488Z",
     "text": "Deep dive: the US-China AI gap today\n\nThe US-China AI gap at the end of 2026 can be summed up in one sentence: capabilities are converging, structure is hardening. The model performance gap has narrowed to single digits, almost negligible; but the gap in the underlying structures that sustain continued model evolution—installed compute, capital depth, ecosystem control—has not converged in step, and in some dimensions is even widening. What's really worth watching isn't \"who ranks where,\" but that the two systems are growing into completely different shapes—and differences in shape outlast differences in scores.\n\nModel layer: the gap is now small enough that it is no longer the most important variable\n\nStanford's 2026 AI Index Report puts it this way: as of March 2026, the top US model had an Elo score of 1503, and China's top model trailed by just 2.7%; since early 2025, the two countries' models have traded the top spot multiple times. The Global AI…"
@@ -1210,6 +1218,10 @@
   "en1|summary|a43193ae8f777eadb292db04aabdcba66d037055": {
     "at": "2026-12-01T17:27:01.809577Z",
     "text": "View the latest updates and join the conversation."
+  },
+  "en1|summary|a465f3ca7039d91bc863802c84e30f99d66dfdde": {
+    "at": "2026-12-17T21:21:10.644780Z",
+    "text": ""
   },
   "en1|summary|a47678d4c6e93938f7f8cd034498be81fb67f1f7": {
     "at": "2026-11-29T10:20:53.604989Z",
@@ -1739,6 +1751,10 @@
     "at": "2026-12-06T23:24:22.893531Z",
     "text": "This isn't about any new technology, but with first-party subscriptions, relay services, and third-party model inference providers all prone to watering things down or running into degraded performance at the source, there's strong demand for identifying specific model versions. This article shares some of my practical experience in that area, and I hope it's useful."
   },
+  "en1|summary|ec1becf3e75326b770427a24cff7d9eca7cfefd3": {
+    "at": "2026-12-17T21:21:10.644780Z",
+    "text": ""
+  },
   "en1|summary|ec35364537e46414af0cf17d7b7c458a2500ccad": {
     "at": "2026-12-15T07:25:48.158945Z",
     "text": ""
@@ -1935,6 +1951,10 @@
     "at": "2026-12-08T22:24:21.315752Z",
     "text": "The senator who questioned Jensen Huang at the hearing received $1.2 million in Anthropic-related donations"
   },
+  "en1|title|03d6b20a713c928b71ab17f6a601ca0692ba37eb": {
+    "at": "2026-12-17T21:21:10.644780Z",
+    "text": ""
+  },
   "en1|title|03fcbd665a9a2b878060451bfd46aac5a27f536f": {
     "at": "2026-12-03T16:34:32.678944Z",
     "text": "OpenAI in Talks to Buy AI Agent Marketplace Cowboy Labs, Speeding Up Its Agent Store Push"
@@ -2118,6 +2138,10 @@
   "en1|title|0c27ea45ea56309d777847f631e8f237289b1a48": {
     "at": "2026-11-27T05:03:06.675947Z",
     "text": "Siri 18 months late, Apple hits regulatory crosshairs in South Korea: iPhone 16 ads misled consumers"
+  },
+  "en1|title|0d03034646c08cf437cc7811b309cad049870938": {
+    "at": "2026-12-17T21:21:10.644780Z",
+    "text": ""
   },
   "en1|title|0d4a1ac5faea88fc3bffe5f8b948091eaadf237d": {
     "at": "2026-12-16T06:25:10.543523Z",
@@ -5923,6 +5947,10 @@
     "at": "2026-12-02T12:27:04.934937Z",
     "text": "Microsoft Ignite 2026 recap: Copilot becomes the OS for work as agent governance moves into production"
   },
+  "en1|title|cecc48f372c2b7db5198a69a46c04318b415a62e": {
+    "at": "2026-12-17T21:21:10.644780Z",
+    "text": ""
+  },
   "en1|title|cf3696140e1009fb7cce53ee39af19fcca416e8b": {
     "at": "2026-12-12T16:53:07.750094Z",
     "text": "Building a self-verifying AI loop: CC Stop Hook, codex review, and the AGY local verification cycle in practice"
@@ -6005,6 +6033,10 @@
   },
   "en1|title|d2edfc0c2505175a74b3c2eaf163ec7c8a0d48f0": {
     "at": "2026-12-17T05:18:47.871691Z",
+    "text": ""
+  },
+  "en1|title|d31be68ed5f969446e6594ed1007baa2fe928f72": {
+    "at": "2026-12-17T21:21:10.644780Z",
     "text": ""
   },
   "en1|title|d3ba457581b659d652ee751e743d9c6846bb641e": {
@@ -6214,6 +6246,10 @@
   "en1|title|dd050fbc5f9512d1840990e5a9b1e82676384b6c": {
     "at": "2026-12-10T15:25:38.334150Z",
     "text": "Google AI Ultra opens pilot access for OpenClaw and others, with four models available that don’t count against existing quotas"
+  },
+  "en1|title|dd76f7278ec119d9779037de8b02588fff59f675": {
+    "at": "2026-12-17T21:21:10.644780Z",
+    "text": ""
   },
   "en1|title|de286d8bbe7ff91b770e63985c5feaa42588dc34": {
     "at": "2026-12-01T07:44:41.209575Z",
