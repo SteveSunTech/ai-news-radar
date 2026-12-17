@@ -1711,6 +1711,10 @@
     "at": "2026-12-04T23:56:10.001369Z",
     "text": "LLM Agent trace analysis survey: from failure attribution to optimization\n\nTakeaway: A survey of 55 papers on LLM agent trace analysis finds that step-level failure attribution accuracy remains limited, and that fault localization and program repair from software engineering could be borrowed to diagnose and improve agents.\n\nLLM agents complete tasks autonomously through natural-language reasoning, multi-agent collaboration and tool calling. Their decisions are uncertain and their interactions complex, so the causes of failure in long execution traces are often hard to see, complicating diagnosis and repair. This paper surveys research on agent trace analysis for failure attribution and system enhancement, covering 55 papers from software engineering, artificial intelligence and human-computer interaction published between early 2025 and April 2026. It organizes the literature along five dimensions: failure taxonomy, failure attribution, system enhancement and optimization, trace monitoring and analysis tools, and datasets and benchmarks."
   },
+  "en1|summary|e3efeac78028999619c09f591e34936b53200d38": {
+    "at": "2026-12-17T08:21:45.994174Z",
+    "text": ""
+  },
   "en1|summary|e41e1cf860ec290c8090e72d528e640151bf3b0a": {
     "at": "2026-11-28T10:24:13.550040Z",
     "text": "Google's at it again: Gemini can now pull its weight inside Claude Code/Codex\n\nGemini 4 Neon's capabilities are no longer in doubt—even the Antigravity app has become genuinely usable lately. And beyond that, Antigravity skins are starting to take off, even though the official app doesn't support them yet.\n\nOf course, if you're already used to Claude Code, Codex or Pi and don't want to use Antigravity but still want Gemini 4 Neon, you can hook it up through gemini-api. It bundles models like Gemini 4 Neon, image generation and voice, long-document parsing and cloud-hosted Agents into a single-file command that you drop into your system path, so your existing Agent can call Gemini in for backup from the terminal whenever it likes. It works with just one API key, which you can apply for in Google's AI Studio.\n\nSeeing the repo name gemini-api-cli, many people's first reaction is: didn't Google already ship a gemini-cli? Why is there another command-line tool? The two are different—all I can say is that Google's original"
@@ -2395,6 +2399,10 @@
     "at": "2026-11-26T09:37:20.482643Z",
     "text": "Anthropic CEO rejects \"ceding free will\" criticism: handing governance to AI is a bad idea, and peers are all just paying lip service"
   },
+  "en1|title|164d15d09e573ca69e93635ecdb619355f0e8ee4": {
+    "at": "2026-12-17T08:21:45.994174Z",
+    "text": ""
+  },
   "en1|title|165855b115e65273fb4369990092b87c4bf8e41a": {
     "at": "2026-11-27T01:01:18.146328Z",
     "text": "Everyone should go learn AI Agent on YouTube — it genuinely closes the information gap."
@@ -2911,6 +2919,10 @@
     "at": "2026-12-01T07:44:41.209575Z",
     "text": "A three-and-a-half-hour podcast that took me two or three days of listening on and off — the content quality is excellent. Highly recommended!"
   },
+  "en1|title|2d1368e345af8bc850cfd44294cfc4d1cbb08a53": {
+    "at": "2026-12-17T08:21:45.994174Z",
+    "text": ""
+  },
   "en1|title|2d169b2b0a08049abd2827012e68e0c5fca6d029": {
     "at": "2026-12-09T12:52:40.569779Z",
     "text": "I had 3 AIs write my raise request — the version most likely to get approved asked for 1K less"
@@ -3081,6 +3093,10 @@
   },
   "en1|title|36da4a8eb261ab711cca08dc156b40ef2d021161": {
     "at": "2026-12-17T07:19:23.607025Z",
+    "text": ""
+  },
+  "en1|title|379212a1ce51a75ec523feab49750eef46d7da5d": {
+    "at": "2026-12-17T08:21:45.994174Z",
     "text": ""
   },
   "en1|title|37a82bb63a932cee6c47260140ffd3162a1c208d": {
