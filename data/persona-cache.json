@@ -1,42 +1,6 @@
 {
   "version": 1,
   "entries": {
-    "story_70e53371dbeb|pragmatic|0a5c5b24": {
-      "score": 66,
-      "review": "想在AMD平台跑本地模型，可直接查这面板估token/s、对比选卡，省得自己测。",
-      "title_hash": "7230fdeb",
-      "scored_at": "2026-11-26T15:36:49.208497Z"
-    },
-    "story_22833905baff|pragmatic|0a5c5b24": {
-      "score": 74,
-      "review": "多 Agent 怎么搭、怎么评有现成套路，做 agent 的可以直接照抄评估部分。",
-      "title_hash": "b4c99a53",
-      "scored_at": "2026-11-26T15:36:50.817614Z"
-    },
-    "story_fe2660f2bc12|pragmatic|0a5c5b24": {
-      "score": 25,
-      "review": "订阅退订流程的官司，跟写代码没关系，除非你在做欧洲市场的付费订阅。",
-      "title_hash": "e7be75ac",
-      "scored_at": "2026-11-26T15:36:52.248869Z"
-    },
-    "story_abf6cd5ba2e3|pragmatic|0a5c5b24": {
-      "score": 72,
-      "review": "IDE 里挂 QA Agent 自动跑回归，能省手点；先确认免费额度和 CI 接入成本再上。",
-      "title_hash": "d48ed149",
-      "scored_at": "2026-11-26T15:36:53.818551Z"
-    },
-    "story_15dbdc0196d0|pragmatic|0a5c5b24": {
-      "score": 38,
-      "review": "面向作者和出版社的书籍翻译工具，开发者没有可接入的东西，扫一眼即可。",
-      "title_hash": "896cc9e2",
-      "scored_at": "2026-11-26T15:36:55.727056Z"
-    },
-    "story_a1f895f7d17a|pragmatic|0a5c5b24": {
-      "score": 68,
-      "review": "多一个聚合 API 备选，但没价格和兼容性细节，先收藏等文档再动手。",
-      "title_hash": "05673097",
-      "scored_at": "2026-11-26T15:37:00.124221Z"
-    },
     "story_1e0690f0af65|pragmatic|0a5c5b24": {
       "score": 45,
       "review": "面 Anthropic 的人改准备项目影响案例，别再刷手写题；其他人不用动。",
