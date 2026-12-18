@@ -363,6 +363,10 @@
     "at": "2026-12-13T15:57:21.969913Z",
     "text": "Kal: I'm sharing a new trick for running high-precision 3D with GPT 6.3 Astra - Feishu Docs\n\nGPT 6.3 Astra is genuinely impressive at 3D, but its performance on other code leaves a lot to be desired — and fine-grained 3D work basically starts at 2–4 hours. After pulling an all-nighter burning through my GPT quota yesterday, I came up with a new prompt ⬇️\n\nThe biggest pitfall is sticking to old habits: capping single files at 5MB in the prompt right from the start. 6.3 Astra then chops fine structures down to a few dozen triangles and smears the textures.\n\nSay only \"make it cinematic\" without specifying a technical route, and 6.3 Astra will happily use Blender for offline frame-by-frame rendering — 7–8 hours of rendering for a ten-minute clip. No way I'm waiting that long!\n\n1️⃣ Drop the capacity limits. Build a high-poly model with hundreds of thousands of faces in Blender, have Cycles bake real lighting and seam shadows into the textures ahead of time, then compress the model with Meshopt and hand it back to Three.js in the browser for 60fps real-time rendering.\n\n2️⃣ Keep text and layout locked down with pre-written art specs — text styling drifts easily when doing 3D.\n\n3️⃣ Audio: since 6.3 Astra can understand audio tracks, music and voiceover..."
   },
+  "en1|summary|2e2243c5c465c13fbda5e86257ec979305df8127": {
+    "at": "2026-12-18T07:20:11.186725Z",
+    "text": ""
+  },
   "en1|summary|2e977c439f4e82d4ca1c5fc6657c29c24357969c": {
     "at": "2026-12-04T11:32:32.576990Z",
     "text": ""
@@ -590,6 +594,10 @@
   "en1|summary|4a3f2149c0638ad9be7529ca28eab8dcc268fb12": {
     "at": "2026-12-07T04:16:38.785146Z",
     "text": "What engineering problems are unavoidable when enterprises build their own AI application development platforms?"
+  },
+  "en1|summary|4bb0764a98dc5d08c4dda3ec180b33d0a9ec5ce3": {
+    "at": "2026-12-18T07:20:11.186725Z",
+    "text": ""
   },
   "en1|summary|4bbcc42d5a1bffb37bb56fec91c306790e9e868b": {
     "at": "2026-12-18T05:18:27.263624Z",
@@ -1581,6 +1589,10 @@
   },
   "en1|summary|d60b06d9501ba30c6ac55e0110f7958976c890f2": {
     "at": "2026-12-17T17:20:52.343052Z",
+    "text": ""
+  },
+  "en1|summary|d6a688051318ec292a75e195601376dd37ec1e65": {
+    "at": "2026-12-18T07:20:11.186725Z",
     "text": ""
   },
   "en1|summary|d708fe32fc4d866e308fe9f1f9f1263e236d26d2": {
@@ -3143,6 +3155,10 @@
     "at": "2026-12-11T12:01:53.842037Z",
     "text": "How to make authentic pixel art games with AI"
   },
+  "en1|title|3f0319c3d4e42ac94489fbd0cff681a4dc26990e": {
+    "at": "2026-12-18T07:20:11.186725Z",
+    "text": ""
+  },
   "en1|title|3f23eeaea8a6073097b151d0edee77804d6992a2": {
     "at": "2026-12-18T05:18:27.263624Z",
     "text": ""
@@ -3519,6 +3535,10 @@
     "at": "2026-12-10T01:29:53.694975Z",
     "text": "ChatGPT tops Apple's 2026 annual list for the second straight year as the battle for the AI gateway heats up"
   },
+  "en1|title|547390aa2e88c99e4807c460703ecade80c71e96": {
+    "at": "2026-12-18T07:20:11.186725Z",
+    "text": ""
+  },
   "en1|title|54a7eb97ed55b51cbae50e27082fa31a99adff84": {
     "at": "2026-12-02T12:27:04.934937Z",
     "text": "Even the chief Gemini hater admits it’s actually great, as DeepMind’s post-training lead reveals a Google comeback fed by 100,000 people battle-testing it in the real world."
@@ -3822,6 +3842,10 @@
   "en1|title|64cdc06e609db92d839e9e35c02542d79c7345a4": {
     "at": "2026-12-10T06:53:29.950694Z",
     "text": "langbot-app/LangBot — Production-grade platform for building agentic IM bots — a production-grade multi-platform bot development platform with Workflow, Agent, and knowledge base orchestration plus a plugin system / bots for Discord, Slack, LINE, Telegram, WeChat (WeCom, WeCom smart bots, Official Accounts), Feishu…"
+  },
+  "en1|title|64da3604931d4c69280bfa862f1c62e88499e560": {
+    "at": "2026-12-18T07:20:11.186725Z",
+    "text": ""
   },
   "en1|title|651dad50cb6a98505c9bed53ca01a2f5c05a861f": {
     "at": "2026-11-30T09:55:26.538367Z",
@@ -6362,6 +6386,10 @@
   "en1|title|e7685d55d674d801cd4d1fa4faaf8eb0df6c8b44": {
     "at": "2026-12-04T22:00:00.569504Z",
     "text": "Concerns that OpenAI fell short of its revenue targets trigger a tech stock selloff"
+  },
+  "en1|title|e7c1279e8c83b20814dbd99a5c91df86ef2f346b": {
+    "at": "2026-12-18T07:20:11.186725Z",
+    "text": ""
   },
   "en1|title|e7ffe730690c6d6524cace68e9b020dd8546600a": {
     "at": "2026-12-11T12:01:53.842037Z",
