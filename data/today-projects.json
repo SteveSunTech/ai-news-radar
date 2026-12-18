@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-18T14:22:53.234032Z",
-  "date": "2026-12-18",
+  "generated_at": "2026-12-18T17:24:45.292343Z",
+  "date": "2026-12-19",
   "total_items": 4,
   "items": [
     {
@@ -15,21 +15,21 @@
       "published_at": null,
       "updated_at": null,
       "recency_basis": null,
-      "observed_at": "2026-12-18T14:19:17.911365Z"
+      "observed_at": "2026-12-18T17:21:01.661549Z"
     },
     {
-      "id": "project_63c384b7653d",
-      "project_name": "Sprocket",
-      "url": "https://www.producthunt.com/products/sprocket-2",
-      "summary": "AI agent for building hardware products",
+      "id": "project_1b557bd5e38b",
+      "project_name": "TinySearch",
+      "url": "https://www.producthunt.com/products/tinysearch",
+      "summary": "Web search API built for agents",
       "site_id": "producthunt",
       "site_name": "Product Hunt",
-      "recommend_reason_zh": "体验它主打的「AI agent for building hardware products」，看看是否解决你当前的问题。",
-      "recommend_reason_en": "Try what it promises (\"AI agent for building hardware products\") and see whether it solves a problem you have right now.",
-      "published_at": "2026-12-17T16:57:41Z",
-      "updated_at": "2026-12-18T14:18:20Z",
+      "recommend_reason_zh": "体验它主打的「Web search API built for agents」，看看是否解决你当前的问题。",
+      "recommend_reason_en": "Try what it promises (\"Web search API built for agents\") and see whether it solves a problem you have right now.",
+      "published_at": "2026-12-18T05:44:34Z",
+      "updated_at": "2026-12-18T15:46:52Z",
       "recency_basis": "updated_at",
-      "observed_at": "2026-12-18T14:22:42.534595Z"
+      "observed_at": "2026-12-18T17:24:35.299774Z"
     },
     {
       "id": "project_9846d6d6f7aa",
@@ -43,21 +43,21 @@
       "published_at": null,
       "updated_at": null,
       "recency_basis": null,
-      "observed_at": "2026-12-18T14:19:17.911365Z"
+      "observed_at": "2026-12-18T17:21:01.661549Z"
     },
     {
-      "id": "project_1b557bd5e38b",
-      "project_name": "TinySearch",
-      "url": "https://www.producthunt.com/products/tinysearch",
-      "summary": "Web search API built for agents",
+      "id": "project_cbbadfad6968",
+      "project_name": "Agentcall",
+      "url": "https://www.producthunt.com/products/agentcall-3",
+      "summary": "Your AI agents join meetings and speak 90+ languages",
       "site_id": "producthunt",
       "site_name": "Product Hunt",
-      "recommend_reason_zh": "体验它主打的「Web search API built for agents」，看看是否解决你当前的问题。",
-      "recommend_reason_en": "Try what it promises (\"Web search API built for agents\") and see whether it solves a problem you have right now.",
-      "published_at": "2026-12-18T05:44:34Z",
-      "updated_at": "2026-12-18T13:32:59Z",
+      "recommend_reason_zh": "体验它主打的「Your AI agents join meetings and speak 90+ languages」，看看是否解决你当前的问题。",
+      "recommend_reason_en": "Try what it promises (\"Your AI agents join meetings and speak 90+ languages\") and see whether it solves a problem you have right now.",
+      "published_at": "2026-12-11T08:59:36Z",
+      "updated_at": "2026-12-18T17:24:29Z",
       "recency_basis": "updated_at",
-      "observed_at": "2026-12-18T14:22:42.534595Z"
+      "observed_at": "2026-12-18T17:24:35.299774Z"
     }
   ],
   "sources": [
@@ -66,7 +66,7 @@
       "site_name": "GitHub Trending",
       "ok": true,
       "item_count": 13,
-      "duration_ms": 1444,
+      "duration_ms": 488,
       "error": null
     },
     {
@@ -74,7 +74,7 @@
       "site_name": "Product Hunt",
       "ok": true,
       "item_count": 50,
-      "duration_ms": 158,
+      "duration_ms": 170,
       "error": null
     }
   ]
