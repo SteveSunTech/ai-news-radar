@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T21:21:12.125299Z",
+  "generated_at": "2026-12-18T23:18:43.652010Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
@@ -148,15 +148,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.8784,
-      "importance": 0.8784,
-      "importance_score": 0.8784,
+      "score": 0.8743,
+      "importance": 0.8743,
+      "importance_score": 0.8743,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.95,
-        "recency": 0.8246,
+        "recency": 0.8016,
         "story_heat": 0.5
       },
       "category": "official",
@@ -200,7 +200,7 @@
           "title_zh": null,
           "title_en": "Gemini Helium in GitHub Copilot",
           "title_original": "Gemini Helium in GitHub Copilot",
-          "summary": "Google's Gemini Helium is now generally available in GitHub Copilot. Its intended use includes agentic coding, working through a task using a sequence of tool calls. Try it for tool-assisted, multist…\nGoogle's Gemini Helium is now generally available in GitHub Copilot. Its intended use includes agentic coding, working through a task using a sequence of tool calls. Try it for tool-assisted, multist…\nDecember 18, 2026 • 1 minute read\nGoogle's Gemini Helium is now generally available in GitHub Copi",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot",
           "source": "GitHub Changelog",
@@ -227,7 +227,7 @@
           "title_zh": null,
           "title_en": "Gemini Helium in GitHub Copilot",
           "title_original": "Gemini Helium in GitHub Copilot",
-          "summary": "Google's Gemini Helium is now generally available in GitHub Copilot. Its intended use includes agentic coding, working through a task using a sequence of tool calls. Try it for tool-assisted, multist…\nGoogle's Gemini Helium is now generally available in GitHub Copilot. Its intended use includes agentic coding, working through a task using a sequence of tool calls. Try it for tool-assisted, multist…\nDecember 18, 2026 • 1 minute read\nGoogle's Gemini Helium is now generally available in GitHub Copi",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot",
           "source": "GitHub Changelog",
@@ -245,15 +245,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8539,
-      "importance": 0.8539,
-      "importance_score": 0.8539,
+      "score": 0.8491,
+      "importance": 0.8491,
+      "importance_score": 0.8491,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.95,
-        "recency": 0.9663,
+        "recency": 0.9393,
         "story_heat": 0.0
       },
       "category": "official",
@@ -270,202 +270,10 @@
         "title_zh": null,
         "title_en": "Gemini Helium in GitHub Copilot",
         "title_original": "Gemini Helium in GitHub Copilot",
-        "summary": "Google's Gemini Helium is now generally available in GitHub Copilot. Its intended use includes agentic coding, working through a task using a sequence of tool calls. Try it for tool-assisted, multist…\nGoogle's Gemini Helium is now generally available in GitHub Copilot. Its intended use includes agentic coding, working through a task using a sequence of tool calls. Try it for tool-assisted, multist…\nDecember 18, 2026 • 1 minute read\nGoogle's Gemini Helium is now generally available in GitHub Copi",
+        "summary": null,
         "recommend_reason_zh": null,
         "url": "https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot",
         "source": "GitHub Changelog",
-        "source_name": "Official AI Updates",
-        "en": {
-          "title": null,
-          "summary": null,
-          "reason": null
-        }
-      }
-    },
-    {
-      "story_id": "story_6d479058974b",
-      "title": "将自定义 CodeQL 查询添加到代码扫描 / Adding custom CodeQL queries to Code Scanning",
-      "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning",
-      "primary_url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning",
-      "source": "GitHub AI & ML",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "a0bea8e2a21660c0d153d00db0819110436b3ada",
-          "title": "将自定义 CodeQL 查询添加到代码扫描 / Adding custom CodeQL queries to Code Scanning",
-          "title_zh": "将自定义 CodeQL 查询添加到代码扫描",
-          "title_en": "Adding custom CodeQL queries to Code Scanning",
-          "title_original": "Adding custom CodeQL queries to Code Scanning",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning",
-          "source": "GitHub AI & ML",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-18T16:00:00Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "GitHub AI & ML"
-      ],
-      "items": [
-        {
-          "id": "a0bea8e2a21660c0d153d00db0819110436b3ada",
-          "title": "将自定义 CodeQL 查询添加到代码扫描 / Adding custom CodeQL queries to Code Scanning",
-          "title_zh": "将自定义 CodeQL 查询添加到代码扫描",
-          "title_en": "Adding custom CodeQL queries to Code Scanning",
-          "title_original": "Adding custom CodeQL queries to Code Scanning",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning",
-          "source": "GitHub AI & ML",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-18T16:00:00Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8306,
-      "importance": 0.8306,
-      "importance_score": 0.8306,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.87,
-        "recency": 0.9256,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-18T16:00:00Z",
-      "latest_at": "2026-12-18T16:00:00Z",
-      "primary_item": {
-        "id": "a0bea8e2a21660c0d153d00db0819110436b3ada",
-        "title": "将自定义 CodeQL 查询添加到代码扫描 / Adding custom CodeQL queries to Code Scanning",
-        "title_zh": "将自定义 CodeQL 查询添加到代码扫描",
-        "title_en": "Adding custom CodeQL queries to Code Scanning",
-        "title_original": "Adding custom CodeQL queries to Code Scanning",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning",
-        "source": "GitHub AI & ML",
-        "source_name": "Official AI Updates",
-        "en": {
-          "title": null,
-          "summary": null,
-          "reason": null
-        }
-      }
-    },
-    {
-      "story_id": "story_46db83d6d02e",
-      "title": "谷歌2026年回顾：代理时代的研究突破 / Google’s 2026 year in review: Research breakthroughs for the agentic era",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review",
-      "primary_url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review",
-      "source": "Google AI Blog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "5d74dd6a575c3adc9aed5a72609e8c4739c442e2",
-          "title": "谷歌2026年回顾：代理时代的研究突破 / Google’s 2026 year in review: Research breakthroughs for the agentic era",
-          "title_zh": "谷歌2026年回顾：代理时代的研究突破",
-          "title_en": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-          "title_original": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-          "summary": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.\nGoogle recaps its 2026 AI research breakthroughs, from new Gemini models to custom TPUs and science tools. Read the full review.\nLook back on a year of progress at Google that transformed how people work, create, and solve problems.\nDec 18, 2026\nThis year, advances at the frontier transformed how people work, create, and solve problems.\nJames Manyika\nSVP, Research, Labs, Technology & Society, ",
-          "recommend_reason_zh": null,
-          "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review",
-          "source": "Google AI Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-18T16:00:00Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Google AI Blog"
-      ],
-      "items": [
-        {
-          "id": "5d74dd6a575c3adc9aed5a72609e8c4739c442e2",
-          "title": "谷歌2026年回顾：代理时代的研究突破 / Google’s 2026 year in review: Research breakthroughs for the agentic era",
-          "title_zh": "谷歌2026年回顾：代理时代的研究突破",
-          "title_en": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-          "title_original": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-          "summary": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.\nGoogle recaps its 2026 AI research breakthroughs, from new Gemini models to custom TPUs and science tools. Read the full review.\nLook back on a year of progress at Google that transformed how people work, create, and solve problems.\nDec 18, 2026\nThis year, advances at the frontier transformed how people work, create, and solve problems.\nJames Manyika\nSVP, Research, Labs, Technology & Society, ",
-          "recommend_reason_zh": null,
-          "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review",
-          "source": "Google AI Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-18T16:00:00Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8306,
-      "importance": 0.8306,
-      "importance_score": 0.8306,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.87,
-        "recency": 0.9256,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-18T16:00:00Z",
-      "latest_at": "2026-12-18T16:00:00Z",
-      "primary_item": {
-        "id": "5d74dd6a575c3adc9aed5a72609e8c4739c442e2",
-        "title": "谷歌2026年回顾：代理时代的研究突破 / Google’s 2026 year in review: Research breakthroughs for the agentic era",
-        "title_zh": "谷歌2026年回顾：代理时代的研究突破",
-        "title_en": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-        "title_original": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-        "summary": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.\nGoogle recaps its 2026 AI research breakthroughs, from new Gemini models to custom TPUs and science tools. Read the full review.\nLook back on a year of progress at Google that transformed how people work, create, and solve problems.\nDec 18, 2026\nThis year, advances at the frontier transformed how people work, create, and solve problems.\nJames Manyika\nSVP, Research, Labs, Technology & Society, ",
-        "recommend_reason_zh": null,
-        "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review",
-        "source": "Google AI Blog",
         "source_name": "Official AI Updates",
         "en": {
           "title": null,
@@ -533,15 +341,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8301,
-      "importance": 0.8301,
-      "importance_score": 0.8301,
+      "score": 0.8262,
+      "importance": 0.8262,
+      "importance_score": 0.8262,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.99,
-        "recency": 0.7897,
+        "recency": 0.7677,
         "story_heat": 0.0
       },
       "category": "official",
@@ -571,6 +379,198 @@
       }
     },
     {
+      "story_id": "story_6d479058974b",
+      "title": "将自定义 CodeQL 查询添加到代码扫描 / Adding custom CodeQL queries to Code Scanning",
+      "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning",
+      "primary_url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning",
+      "source": "GitHub AI & ML",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "a0bea8e2a21660c0d153d00db0819110436b3ada",
+          "title": "将自定义 CodeQL 查询添加到代码扫描 / Adding custom CodeQL queries to Code Scanning",
+          "title_zh": "将自定义 CodeQL 查询添加到代码扫描",
+          "title_en": "Adding custom CodeQL queries to Code Scanning",
+          "title_original": "Adding custom CodeQL queries to Code Scanning",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning",
+          "source": "GitHub AI & ML",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-18T16:00:00Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "GitHub AI & ML"
+      ],
+      "items": [
+        {
+          "id": "a0bea8e2a21660c0d153d00db0819110436b3ada",
+          "title": "将自定义 CodeQL 查询添加到代码扫描 / Adding custom CodeQL queries to Code Scanning",
+          "title_zh": "将自定义 CodeQL 查询添加到代码扫描",
+          "title_en": "Adding custom CodeQL queries to Code Scanning",
+          "title_original": "Adding custom CodeQL queries to Code Scanning",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning",
+          "source": "GitHub AI & ML",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-18T16:00:00Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.826,
+      "importance": 0.826,
+      "importance_score": 0.826,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.87,
+        "recency": 0.8998,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-18T16:00:00Z",
+      "latest_at": "2026-12-18T16:00:00Z",
+      "primary_item": {
+        "id": "a0bea8e2a21660c0d153d00db0819110436b3ada",
+        "title": "将自定义 CodeQL 查询添加到代码扫描 / Adding custom CodeQL queries to Code Scanning",
+        "title_zh": "将自定义 CodeQL 查询添加到代码扫描",
+        "title_en": "Adding custom CodeQL queries to Code Scanning",
+        "title_original": "Adding custom CodeQL queries to Code Scanning",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning",
+        "source": "GitHub AI & ML",
+        "source_name": "Official AI Updates",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": null
+        }
+      }
+    },
+    {
+      "story_id": "story_46db83d6d02e",
+      "title": "谷歌2026年回顾：代理时代的研究突破 / Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review",
+      "primary_url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review",
+      "source": "Google AI Blog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "5d74dd6a575c3adc9aed5a72609e8c4739c442e2",
+          "title": "谷歌2026年回顾：代理时代的研究突破 / Google’s 2026 year in review: Research breakthroughs for the agentic era",
+          "title_zh": "谷歌2026年回顾：代理时代的研究突破",
+          "title_en": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+          "title_original": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review",
+          "source": "Google AI Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-18T16:00:00Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Google AI Blog"
+      ],
+      "items": [
+        {
+          "id": "5d74dd6a575c3adc9aed5a72609e8c4739c442e2",
+          "title": "谷歌2026年回顾：代理时代的研究突破 / Google’s 2026 year in review: Research breakthroughs for the agentic era",
+          "title_zh": "谷歌2026年回顾：代理时代的研究突破",
+          "title_en": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+          "title_original": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review",
+          "source": "Google AI Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-18T16:00:00Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.826,
+      "importance": 0.826,
+      "importance_score": 0.826,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.87,
+        "recency": 0.8998,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-18T16:00:00Z",
+      "latest_at": "2026-12-18T16:00:00Z",
+      "primary_item": {
+        "id": "5d74dd6a575c3adc9aed5a72609e8c4739c442e2",
+        "title": "谷歌2026年回顾：代理时代的研究突破 / Google’s 2026 year in review: Research breakthroughs for the agentic era",
+        "title_zh": "谷歌2026年回顾：代理时代的研究突破",
+        "title_en": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+        "title_original": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review",
+        "source": "Google AI Blog",
+        "source_name": "Official AI Updates",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": null
+        }
+      }
+    },
+    {
       "story_id": "story_3d90968c8468",
       "title": "GitHub Copilot 模型已于 2026 年 12 月 18 日弃用 / GitHub Copilot models deprecated on December 18, 2026",
       "url": "https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026",
@@ -584,7 +584,7 @@
           "title_zh": "GitHub Copilot 模型已于 2026 年 12 月 18 日弃用",
           "title_en": "GitHub Copilot models deprecated on December 18, 2026",
           "title_original": "GitHub Copilot models deprecated on December 18, 2026",
-          "summary": "As of today, December 18, 2026, we have deprecated the following models across all GitHub Copilot experiences (including Copilot Chat, inline edits, ask and agent modes, and code completions).\nAs of today, December 18, 2026, we have deprecated the following models across all GitHub Copilot experiences (including Copilot Chat, inline edits, ask and agent modes, and code completions).\nDecember 18, 2026 • 1 minute read\nAs of today, December 18, 2026, we have deprecated the following models across a",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026",
           "source": "GitHub Changelog",
@@ -611,7 +611,7 @@
           "title_zh": "GitHub Copilot 模型已于 2026 年 12 月 18 日弃用",
           "title_en": "GitHub Copilot models deprecated on December 18, 2026",
           "title_original": "GitHub Copilot models deprecated on December 18, 2026",
-          "summary": "As of today, December 18, 2026, we have deprecated the following models across all GitHub Copilot experiences (including Copilot Chat, inline edits, ask and agent modes, and code completions).\nAs of today, December 18, 2026, we have deprecated the following models across all GitHub Copilot experiences (including Copilot Chat, inline edits, ask and agent modes, and code completions).\nDecember 18, 2026 • 1 minute read\nAs of today, December 18, 2026, we have deprecated the following models across a",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026",
           "source": "GitHub Changelog",
@@ -629,15 +629,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8467,
-      "importance": 0.8467,
-      "importance_score": 0.8467,
+      "score": 0.8419,
+      "importance": 0.8419,
+      "importance_score": 0.8419,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.9708,
+        "recency": 0.9437,
         "story_heat": 0.0
       },
       "category": "official",
@@ -654,7 +654,7 @@
         "title_zh": "GitHub Copilot 模型已于 2026 年 12 月 18 日弃用",
         "title_en": "GitHub Copilot models deprecated on December 18, 2026",
         "title_original": "GitHub Copilot models deprecated on December 18, 2026",
-        "summary": "As of today, December 18, 2026, we have deprecated the following models across all GitHub Copilot experiences (including Copilot Chat, inline edits, ask and agent modes, and code completions).\nAs of today, December 18, 2026, we have deprecated the following models across all GitHub Copilot experiences (including Copilot Chat, inline edits, ask and agent modes, and code completions).\nDecember 18, 2026 • 1 minute read\nAs of today, December 18, 2026, we have deprecated the following models across a",
+        "summary": null,
         "recommend_reason_zh": null,
         "url": "https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026",
         "source": "GitHub Changelog",
@@ -725,15 +725,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8284,
-      "importance": 0.8284,
-      "importance_score": 0.8284,
+      "score": 0.8243,
+      "importance": 0.8243,
+      "importance_score": 0.8243,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.95,
-        "recency": 0.8246,
+        "recency": 0.8016,
         "story_heat": 0.0
       },
       "category": "official",
@@ -821,15 +821,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8122,
-      "importance": 0.8122,
-      "importance_score": 0.8122,
+      "score": 0.8085,
+      "importance": 0.8085,
+      "importance_score": 0.8085,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.95,
-        "recency": 0.7347,
+        "recency": 0.7142,
         "story_heat": 0.0
       },
       "category": "official",
@@ -872,7 +872,7 @@
           "title_zh": "GitHub Apps 现在信任 Actions 工作流程作为凭证",
           "title_en": "GitHub Apps now trust Actions workflows as credentials",
           "title_original": "GitHub Apps now trust Actions workflows as credentials",
-          "summary": "As part of our continued efforts to strengthen GitHub Actions security, GitHub Apps introduced workload federation support for GitHub Actions workflows, now in public preview. A trusted workflow can…\nAs part of our continued efforts to strengthen GitHub Actions security, GitHub Apps introduced workload federation support for GitHub Actions workflows, now in public preview. A trusted workflow can…\nDecember 18, 2026 • 2 minutes read\nAs part of our continued efforts to strengthen GitHub Actions sec",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials",
           "source": "GitHub Changelog",
@@ -899,7 +899,7 @@
           "title_zh": "GitHub Apps 现在信任 Actions 工作流程作为凭证",
           "title_en": "GitHub Apps now trust Actions workflows as credentials",
           "title_original": "GitHub Apps now trust Actions workflows as credentials",
-          "summary": "As part of our continued efforts to strengthen GitHub Actions security, GitHub Apps introduced workload federation support for GitHub Actions workflows, now in public preview. A trusted workflow can…\nAs part of our continued efforts to strengthen GitHub Actions security, GitHub Apps introduced workload federation support for GitHub Actions workflows, now in public preview. A trusted workflow can…\nDecember 18, 2026 • 2 minutes read\nAs part of our continued efforts to strengthen GitHub Actions sec",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials",
           "source": "GitHub Changelog",
@@ -917,15 +917,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8385,
-      "importance": 0.8385,
-      "importance_score": 0.8385,
+      "score": 0.8337,
+      "importance": 0.8337,
+      "importance_score": 0.8337,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.9696,
+        "recency": 0.9426,
         "story_heat": 0.0
       },
       "category": "official",
@@ -942,7 +942,7 @@
         "title_zh": "GitHub Apps 现在信任 Actions 工作流程作为凭证",
         "title_en": "GitHub Apps now trust Actions workflows as credentials",
         "title_original": "GitHub Apps now trust Actions workflows as credentials",
-        "summary": "As part of our continued efforts to strengthen GitHub Actions security, GitHub Apps introduced workload federation support for GitHub Actions workflows, now in public preview. A trusted workflow can…\nAs part of our continued efforts to strengthen GitHub Actions security, GitHub Apps introduced workload federation support for GitHub Actions workflows, now in public preview. A trusted workflow can…\nDecember 18, 2026 • 2 minutes read\nAs part of our continued efforts to strengthen GitHub Actions sec",
+        "summary": null,
         "recommend_reason_zh": null,
         "url": "https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials",
         "source": "GitHub Changelog",
@@ -1013,15 +1013,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8034,
-      "importance": 0.8034,
-      "importance_score": 0.8034,
+      "score": 0.7998,
+      "importance": 0.7998,
+      "importance_score": 0.7998,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.7301,
+        "recency": 0.7097,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1064,7 +1064,7 @@
           "title_zh": null,
           "title_en": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
           "title_original": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-          "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.\nOpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.\nOpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.\nDecember 18, 2026\nWe believe that p",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://openai.com/index/human-oversight-of-ai-research",
           "source": "OpenAI News",
@@ -1091,7 +1091,7 @@
           "title_zh": null,
           "title_en": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
           "title_original": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-          "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.\nOpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.\nOpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.\nDecember 18, 2026\nWe believe that p",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://openai.com/index/human-oversight-of-ai-research",
           "source": "OpenAI News",
@@ -1109,15 +1109,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8281,
-      "importance": 0.8281,
-      "importance_score": 0.8281,
+      "score": 0.8238,
+      "importance": 0.8238,
+      "importance_score": 0.8238,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.8674,
+        "recency": 0.8432,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1134,7 +1134,7 @@
         "title_zh": null,
         "title_en": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
         "title_original": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-        "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.\nOpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.\nOpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.\nDecember 18, 2026\nWe believe that p",
+        "summary": null,
         "recommend_reason_zh": null,
         "url": "https://openai.com/index/human-oversight-of-ai-research",
         "source": "OpenAI News",
@@ -1147,104 +1147,8 @@
       }
     },
     {
-      "story_id": "story_397d1b11bc2b",
-      "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
-      "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
-      "primary_url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
-      "source": "Hugging Face Blog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "a7998d7e17dcd635835c091bd00277c57d17bba4",
-          "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
-          "title_zh": null,
-          "title_en": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
-          "title_original": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
-          "source": "Hugging Face Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-17T22:51:03Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Hugging Face Blog"
-      ],
-      "items": [
-        {
-          "id": "a7998d7e17dcd635835c091bd00277c57d17bba4",
-          "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
-          "title_zh": null,
-          "title_en": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
-          "title_original": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
-          "source": "Hugging Face Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-17T22:51:03Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8101,
-      "importance": 0.8101,
-      "importance_score": 0.8101,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.95,
-        "recency": 0.7226,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-17T22:51:03Z",
-      "latest_at": "2026-12-17T22:51:03Z",
-      "primary_item": {
-        "id": "a7998d7e17dcd635835c091bd00277c57d17bba4",
-        "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
-        "title_zh": null,
-        "title_en": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
-        "title_original": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
-        "source": "Hugging Face Blog",
-        "source_name": "Official AI Updates",
-        "en": {
-          "title": null,
-          "summary": null,
-          "reason": null
-        }
-      }
-    },
-    {
       "story_id": "story_185e99471056",
-      "title": "GitHub Mobile 中针对 Copilot 的单独政策 / Separate policy for Copilot in GitHub Mobile",
+      "title": "Separate policy for Copilot in GitHub Mobile",
       "url": "https://blog.github.com/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga",
       "primary_url": "https://blog.github.com/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga",
       "source": "GitHub Changelog",
@@ -1252,8 +1156,8 @@
       "sources": [
         {
           "id": "bd1e21edfffa8c6d0253b5bc73cc03b77889513c",
-          "title": "GitHub Mobile 中针对 Copilot 的单独政策 / Separate policy for Copilot in GitHub Mobile",
-          "title_zh": "GitHub Mobile 中针对 Copilot 的单独政策",
+          "title": "Separate policy for Copilot in GitHub Mobile",
+          "title_zh": null,
           "title_en": "Separate policy for Copilot in GitHub Mobile",
           "title_original": "Separate policy for Copilot in GitHub Mobile",
           "summary": null,
@@ -1279,8 +1183,8 @@
       "items": [
         {
           "id": "bd1e21edfffa8c6d0253b5bc73cc03b77889513c",
-          "title": "GitHub Mobile 中针对 Copilot 的单独政策 / Separate policy for Copilot in GitHub Mobile",
-          "title_zh": "GitHub Mobile 中针对 Copilot 的单独政策",
+          "title": "Separate policy for Copilot in GitHub Mobile",
+          "title_zh": null,
           "title_en": "Separate policy for Copilot in GitHub Mobile",
           "title_original": "Separate policy for Copilot in GitHub Mobile",
           "summary": null,
@@ -1301,15 +1205,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8328,
-      "importance": 0.8328,
-      "importance_score": 0.8328,
+      "score": 0.8283,
+      "importance": 0.8283,
+      "importance_score": 0.8283,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.8933,
+        "recency": 0.8684,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1322,8 +1226,8 @@
       "latest_at": "2026-12-18T13:32:36Z",
       "primary_item": {
         "id": "bd1e21edfffa8c6d0253b5bc73cc03b77889513c",
-        "title": "GitHub Mobile 中针对 Copilot 的单独政策 / Separate policy for Copilot in GitHub Mobile",
-        "title_zh": "GitHub Mobile 中针对 Copilot 的单独政策",
+        "title": "Separate policy for Copilot in GitHub Mobile",
+        "title_zh": null,
         "title_en": "Separate policy for Copilot in GitHub Mobile",
         "title_original": "Separate policy for Copilot in GitHub Mobile",
         "summary": null,
@@ -1397,15 +1301,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7389,
-      "importance": 0.7389,
-      "importance_score": 0.7389,
+      "score": 0.7347,
+      "importance": 0.7347,
+      "importance_score": 0.7347,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8406,
+        "recency": 0.8172,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1433,22 +1337,22 @@
       }
     },
     {
-      "story_id": "story_6337695e01f5",
-      "title": "Market beyond your means",
-      "url": "https://openai.com/index/market-beyond-your-means",
-      "primary_url": "https://openai.com/index/market-beyond-your-means",
+      "story_id": "story_a15eb0a86055",
+      "title": "From better models to faster inference with Etched",
+      "url": "https://openai.com/index/faster-inference-with-etched",
+      "primary_url": "https://openai.com/index/faster-inference-with-etched",
       "source": "OpenAI News",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "3e984ea9171061e56c5dd33d4f83781257d0f383",
-          "title": "Market beyond your means",
+          "id": "7fac849a7408356076e72c9b59cd8b37514a944d",
+          "title": "From better models to faster inference with Etched",
           "title_zh": null,
-          "title_en": "Market beyond your means",
-          "title_original": "Market beyond your means",
-          "summary": null,
+          "title_en": "From better models to faster inference with Etched",
+          "title_original": "From better models to faster inference with Etched",
+          "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.\nOpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.\nOpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.\nDecember 18, 2026\nDeveloping and op",
           "recommend_reason_zh": null,
-          "url": "https://openai.com/index/market-beyond-your-means",
+          "url": "https://openai.com/index/faster-inference-with-etched",
           "source": "OpenAI News",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
@@ -1468,14 +1372,14 @@
       ],
       "items": [
         {
-          "id": "3e984ea9171061e56c5dd33d4f83781257d0f383",
-          "title": "Market beyond your means",
+          "id": "7fac849a7408356076e72c9b59cd8b37514a944d",
+          "title": "From better models to faster inference with Etched",
           "title_zh": null,
-          "title_en": "Market beyond your means",
-          "title_original": "Market beyond your means",
-          "summary": null,
+          "title_en": "From better models to faster inference with Etched",
+          "title_original": "From better models to faster inference with Etched",
+          "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.\nOpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.\nOpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.\nDecember 18, 2026\nDeveloping and op",
           "recommend_reason_zh": null,
-          "url": "https://openai.com/index/market-beyond-your-means",
+          "url": "https://openai.com/index/faster-inference-with-etched",
           "source": "OpenAI News",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
@@ -1491,15 +1395,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8042,
-      "importance": 0.8042,
-      "importance_score": 0.8042,
+      "score": 0.8005,
+      "importance": 0.8005,
+      "importance_score": 0.8005,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.7347,
+        "recency": 0.7142,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1511,14 +1415,14 @@
       "earliest_at": "2026-12-18T00:00:00Z",
       "latest_at": "2026-12-18T00:00:00Z",
       "primary_item": {
-        "id": "3e984ea9171061e56c5dd33d4f83781257d0f383",
-        "title": "Market beyond your means",
+        "id": "7fac849a7408356076e72c9b59cd8b37514a944d",
+        "title": "From better models to faster inference with Etched",
         "title_zh": null,
-        "title_en": "Market beyond your means",
-        "title_original": "Market beyond your means",
-        "summary": null,
+        "title_en": "From better models to faster inference with Etched",
+        "title_original": "From better models to faster inference with Etched",
+        "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.\nOpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.\nOpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.\nDecember 18, 2026\nDeveloping and op",
         "recommend_reason_zh": null,
-        "url": "https://openai.com/index/market-beyond-your-means",
+        "url": "https://openai.com/index/faster-inference-with-etched",
         "source": "OpenAI News",
         "source_name": "Official AI Updates",
         "en": {
@@ -1587,15 +1491,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7389,
-      "importance": 0.7389,
-      "importance_score": 0.7389,
+      "score": 0.7347,
+      "importance": 0.7347,
+      "importance_score": 0.7347,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8406,
+        "recency": 0.8172,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1624,7 +1528,7 @@
     },
     {
       "story_id": "story_77543f6498a1",
-      "title": "AI Scan 添加了针对弱加密和经典加密的警报 / AI Scan adds alerts for weak and classical cryptography",
+      "title": "AI Scan adds alerts for weak and classical cryptography",
       "url": "https://blog.github.com/changelog/2026-12-18-ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ",
       "primary_url": "https://blog.github.com/changelog/2026-12-18-ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ",
       "source": "GitHub Changelog",
@@ -1632,8 +1536,8 @@
       "sources": [
         {
           "id": "bb3b81fc8878408953a227409becb506ded315a0",
-          "title": "AI Scan 添加了针对弱加密和经典加密的警报 / AI Scan adds alerts for weak and classical cryptography",
-          "title_zh": "AI Scan 添加了针对弱加密和经典加密的警报",
+          "title": "AI Scan adds alerts for weak and classical cryptography",
+          "title_zh": null,
           "title_en": "AI Scan adds alerts for weak and classical cryptography",
           "title_original": "AI Scan adds alerts for weak and classical cryptography",
           "summary": null,
@@ -1659,8 +1563,8 @@
       "items": [
         {
           "id": "bb3b81fc8878408953a227409becb506ded315a0",
-          "title": "AI Scan 添加了针对弱加密和经典加密的警报 / AI Scan adds alerts for weak and classical cryptography",
-          "title_zh": "AI Scan 添加了针对弱加密和经典加密的警报",
+          "title": "AI Scan adds alerts for weak and classical cryptography",
+          "title_zh": null,
           "title_en": "AI Scan adds alerts for weak and classical cryptography",
           "title_original": "AI Scan adds alerts for weak and classical cryptography",
           "summary": null,
@@ -1681,15 +1585,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.825,
-      "importance": 0.825,
-      "importance_score": 0.825,
+      "score": 0.8205,
+      "importance": 0.8205,
+      "importance_score": 0.8205,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.8944,
+        "recency": 0.8694,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1702,14 +1606,110 @@
       "latest_at": "2026-12-18T13:37:18Z",
       "primary_item": {
         "id": "bb3b81fc8878408953a227409becb506ded315a0",
-        "title": "AI Scan 添加了针对弱加密和经典加密的警报 / AI Scan adds alerts for weak and classical cryptography",
-        "title_zh": "AI Scan 添加了针对弱加密和经典加密的警报",
+        "title": "AI Scan adds alerts for weak and classical cryptography",
+        "title_zh": null,
         "title_en": "AI Scan adds alerts for weak and classical cryptography",
         "title_original": "AI Scan adds alerts for weak and classical cryptography",
         "summary": null,
         "recommend_reason_zh": null,
         "url": "https://blog.github.com/changelog/2026-12-18-ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ",
         "source": "GitHub Changelog",
+        "source_name": "Official AI Updates",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": null
+        }
+      }
+    },
+    {
+      "story_id": "story_6337695e01f5",
+      "title": "Market beyond your means",
+      "url": "https://openai.com/index/market-beyond-your-means",
+      "primary_url": "https://openai.com/index/market-beyond-your-means",
+      "source": "OpenAI News",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "3e984ea9171061e56c5dd33d4f83781257d0f383",
+          "title": "Market beyond your means",
+          "title_zh": null,
+          "title_en": "Market beyond your means",
+          "title_original": "Market beyond your means",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://openai.com/index/market-beyond-your-means",
+          "source": "OpenAI News",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-18T00:00:00Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "OpenAI News"
+      ],
+      "items": [
+        {
+          "id": "3e984ea9171061e56c5dd33d4f83781257d0f383",
+          "title": "Market beyond your means",
+          "title_zh": null,
+          "title_en": "Market beyond your means",
+          "title_original": "Market beyond your means",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://openai.com/index/market-beyond-your-means",
+          "source": "OpenAI News",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-18T00:00:00Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8005,
+      "importance": 0.8005,
+      "importance_score": 0.8005,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.91,
+        "recency": 0.7142,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-18T00:00:00Z",
+      "latest_at": "2026-12-18T00:00:00Z",
+      "primary_item": {
+        "id": "3e984ea9171061e56c5dd33d4f83781257d0f383",
+        "title": "Market beyond your means",
+        "title_zh": null,
+        "title_en": "Market beyond your means",
+        "title_original": "Market beyond your means",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://openai.com/index/market-beyond-your-means",
+        "source": "OpenAI News",
         "source_name": "Official AI Updates",
         "en": {
           "title": null,
@@ -1819,15 +1819,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.6827,
-      "importance": 0.6827,
-      "importance_score": 0.6827,
+      "score": 0.6779,
+      "importance": 0.6779,
+      "importance_score": 0.6779,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.5472,
         "source_tier": 0.78,
         "ai_relevance": 0.76,
-        "recency": 0.9438,
+        "recency": 0.9175,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1913,15 +1913,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7389,
-      "importance": 0.7389,
-      "importance_score": 0.7389,
+      "score": 0.7347,
+      "importance": 0.7347,
+      "importance_score": 0.7347,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8406,
+        "recency": 0.8172,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -2007,15 +2007,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8061,
-      "importance": 0.8061,
-      "importance_score": 0.8061,
+      "score": 0.8024,
+      "importance": 0.8024,
+      "importance_score": 0.8024,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.7451,
+        "recency": 0.7243,
         "story_heat": 0.0
       },
       "category": "official",
