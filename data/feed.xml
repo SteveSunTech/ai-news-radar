@@ -5,7 +5,7 @@
 <link>https://news.learnprompt.pro</link>
 <description>24 小时 AI 更新雷达的策展精选：官方发布、模型上新、高信号讨论。</description>
 <language>zh-cn</language>
-<lastBuildDate>Fri, 18 Dec 2026 01:20:34 +0000</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 02:22:10 +0000</lastBuildDate>
 <atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" type="application/rss+xml" href="https://news.learnprompt.pro/data/feed.xml"/>
 <item>
 <title>微调 NVIDIA Nemotron 3.5 代理模型切换决策 / Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents</title>
@@ -19,10 +19,7 @@
 <title>更正了 Copilot 使用指标中的 VS Code 代理计数 / Corrected VS Code agent counts in Copilot usage metrics</title>
 <link>https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics</link>
 <guid isPermaLink="true">https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics</guid>
-<description>We fixed a bug in Copilot usage metrics that counted Copilot agent activity in Visual Studio Code twice. Your developers' actual Copilot usage hasn't changed. Only how it's counted has.
-We fixed a bug in Copilot usage metrics that counted Copilot agent activity in Visual Studio Code twice. Your developers' actual Copilot usage hasn't changed. Only how it's counted has.
-December 17, 2026 • 1 minute read
-We fixed a bug in Copilot usage metrics that counted Copilot agent activity in Visual Studio C（GitHub Changelog）</description>
+<description>GitHub Changelog</description>
 <category>官方更新</category>
 <pubDate>Fri, 18 Dec 2026 00:58:37 +0000</pubDate>
 </item>
@@ -30,11 +27,7 @@ We fixed a bug in Copilot usage metrics that counted Copilot agent activity in V
 <title>GitHub Copilot Fusion 如何选择模型，以及 GitHub Copilot Day 中的其他问题 / How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day</title>
 <link>https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day</link>
 <guid isPermaLink="true">https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day</guid>
-<description>Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping AI costs predictable.
-Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping AI costs predictable.
-Categories
-Learn about artificial intelligence and machine learning across the GitHub ecosystem and the wider industry.
-Learn how to build（GitHub AI &amp; ML）</description>
+<description>GitHub AI &amp; ML</description>
 <category>官方更新</category>
 <pubDate>Thu, 17 Dec 2026 23:34:10 +0000</pubDate>
 </item>
@@ -66,12 +59,7 @@ Learn how to build（GitHub AI &amp; ML）</description>
 <title>GitHub Copilot 应用程序版本现已在使用指标 API 中提供 / GitHub Copilot app versions now available in the usage metrics API</title>
 <link>https://blog.github.com/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga</link>
 <guid isPermaLink="true">https://blog.github.com/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga</guid>
-<description>You can now see the latest Copilot app version recorded for each user in per-user Copilot usage metrics reports.
-You can now see the latest Copilot app version recorded for each user in per-user Copilot usage metrics reports.
-December 17, 2026 • 1 minute read
-You can now see the latest Copilot app version recorded for each user in per-user Copilot usage metrics reports.
-Use it to track app rollouts, find users on older versions, and check versions when troubleshooting.
-Visit the Copilot usage me（GitHub Changelog）</description>
+<description>GitHub Changelog</description>
 <category>官方更新</category>
 <pubDate>Fri, 18 Dec 2026 00:46:43 +0000</pubDate>
 </item>
@@ -100,15 +88,15 @@ Visit the Copilot usage me（GitHub Changelog）</description>
 <pubDate>Thu, 17 Dec 2026 17:52:43 +0000</pubDate>
 </item>
 <item>
-<title>Anthropic 桌面端上线测试版 Quick Write，支持跨应用语音输入与60种语言识别</title>
-<link>https://www.aibase.com/news/32970</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32970</guid>
-<description>Anthropic recently launched a beta voice input feature in the desktop Claude app, Quick Write, which lets users dictate directly with a keyboard shortcut in mos
-Anthropic recently launched a beta voice input feature in the desktop Claude app, Quick Write, which lets users dictate directly with a keyboard shortcut in mos
-Anthropic recently launched a beta voice input feature in the desktop Claude app, Quick Write, which lets users dictate directly with a keyboard shortcut in mos
-Explore AI Fronti（AIbase）</description>
+<title>GPT-6.3 Astra 解析马赛克实测：22 分钟补全聊天记录，靠推理而非还原像素</title>
+<link>https://www.aibase.com/news/32971</link>
+<guid isPermaLink="true">https://www.aibase.com/news/32971</guid>
+<description>Is pixelation still reliable? A hands-on test by Yicai gave an intriguing answer. A reporter used OpenAI's latest flagship model, GPT-6.3 Astra, and found that
+Is pixelation still reliable? A hands-on test by Yicai gave an intriguing answer. A reporter used OpenAI's latest flagship model, GPT-6.3 Astra, and found that
+Is pixelation still reliable? A hands-on test by Yicai gave an intriguing answer. A reporter used OpenAI's latest flagship model, GPT-6.3 Astra, and found that
+Explore AI Frontiers（AIbase）</description>
 <category>行业动态</category>
-<pubDate>Fri, 18 Dec 2026 01:20:34 +0000</pubDate>
+<pubDate>Fri, 18 Dec 2026 02:22:10 +0000</pubDate>
 </item>
 <item>
 <title>Customize GitHub Copilot in the cloud with dotfiles</title>
@@ -119,15 +107,15 @@ Explore AI Fronti（AIbase）</description>
 <pubDate>Thu, 17 Dec 2026 17:45:23 +0000</pubDate>
 </item>
 <item>
-<title>Mistral发布开放权重模型 Mistral Nano 与 Flash5，对标 DeepSeek V4.1Flash</title>
-<link>https://www.aibase.com/news/32969</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32969</guid>
-<description>On December 17, French AI startup Mistral released two open-weight models, Mistral Nano and Mistral Flash5, only four months after its previous-generation flags
-On December 17, French AI startup Mistral released two open-weight models, Mistral Nano and Mistral Flash5, only four months after its previous-generation flags
-On December 17, French AI startup Mistral released two open-weight models, Mistral Nano and Mistral Flash5, only four months after its previous-generation flags
+<title>工信部部署电信诈骗前端治理：加强电话卡入网风控，推进 AI 赋能反诈</title>
+<link>https://www.aibase.com/news/32975</link>
+<guid isPermaLink="true">https://www.aibase.com/news/32975</guid>
+<description>How can telecom and online fraud be prevented? The Ministry of Industry and Information Technology (MIIT)'s answer is to move the checkpoint forward. On Decembe
+How can telecom and online fraud be prevented? The Ministry of Industry and Information Technology (MIIT)'s answer is to move the checkpoint forward. On Decembe
+How can telecom and online fraud be prevented? The Ministry of Industry and Information Technology (MIIT)'s answer is to move the checkpoint forward. On Decembe
 Explore AI Fronti（AIbase）</description>
 <category>行业动态</category>
-<pubDate>Fri, 18 Dec 2026 01:20:34 +0000</pubDate>
+<pubDate>Fri, 18 Dec 2026 02:22:10 +0000</pubDate>
 </item>
 <item>
 <title>重新运行检查并管理拉取请求中的评论 / Rerun checks and manage reviews from pull request Overview</title>
@@ -138,26 +126,26 @@ Explore AI Fronti（AIbase）</description>
 <pubDate>Thu, 17 Dec 2026 20:17:50 +0000</pubDate>
 </item>
 <item>
-<title>OpenAI 智能音箱跳票至 2027 年春：开发延期叠加供应链，定位转向企业用户</title>
-<link>https://www.aibase.com/news/32967</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32967</guid>
-<description>The Information reported on December 18 that, according to a person familiar with the matter, OpenAI has delayed the launch of its smart speaker, and the new pr
-The Information reported on December 18 that, according to a person familiar with the matter, OpenAI has delayed the launch of its smart speaker, and the new pr
-The Information reported on December 18 that, according to a person familiar with the matter, OpenAI has delayed the launch of its smart speaker, and the new pr
-Explore AI Fronti（AIbase）</description>
+<title>谷歌内部文件曝光向儿童强推 Gemini：高管要求员工别当"乖孩子""老好人"</title>
+<link>https://www.aibase.com/news/32972</link>
+<guid isPermaLink="true">https://www.aibase.com/news/32972</guid>
+<description>Internal Google documents disclosed by Bloomberg on the 17th brought a controversy over promoting to child users into the open. In 2025, Google planned to turn
+Internal Google documents disclosed by Bloomberg on the 17th brought a controversy over promoting to child users into the open. In 2025, Google planned to turn
+Internal Google documents disclosed by Bloomberg on the 17th brought a controversy over promoting to child users into the open. In 2025, Google planned to turn
+Explore AI Frontiers（AIbase）</description>
 <category>行业动态</category>
-<pubDate>Fri, 18 Dec 2026 01:20:34 +0000</pubDate>
+<pubDate>Fri, 18 Dec 2026 02:22:10 +0000</pubDate>
 </item>
 <item>
-<title>Suno推出免提示混音功能 Spin，底层搭载 v6模型并登陆双端</title>
-<link>https://www.aibase.com/news/32968</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32968</guid>
-<description>On December 17, AI music company Suno launched a new feature called Spin, breaking away from its previous creation model that relied heavily on text prompts. It
-On December 17, AI music company Suno launched a new feature called Spin, breaking away from its previous creation model that relied heavily on text prompts. It
-On December 17, AI music company Suno launched a new feature called Spin, breaking away from its previous creation model that relied heavily on text prompts. It
-Explore AI Fronti（AIbase）</description>
+<title>谷歌推出 iOS 版 Google Finance 应用，内置 AI 解答投资组合问题</title>
+<link>https://www.aibase.com/news/32973</link>
+<guid isPermaLink="true">https://www.aibase.com/news/32973</guid>
+<description>Google has now launched the Google Finance app for iOS worldwide, about six months after the global debut of its Android version. iPhone users can track market
+Google has now launched the Google Finance app for iOS worldwide, about six months after the global debut of its Android version. iPhone users can track market
+Google has now launched the Google Finance app for iOS worldwide, about six months after the global debut of its Android version. iPhone users can track market
+Explore AI Frontiers（AIbase）</description>
 <category>行业动态</category>
-<pubDate>Fri, 18 Dec 2026 01:20:34 +0000</pubDate>
+<pubDate>Fri, 18 Dec 2026 02:22:10 +0000</pubDate>
 </item>
 <item>
 <title>Secret risk assessments now show enterprise public leaks</title>
@@ -168,13 +156,10 @@ Explore AI Fronti（AIbase）</description>
 <pubDate>Thu, 17 Dec 2026 16:46:51 +0000</pubDate>
 </item>
 <item>
-<title>三星折叠机跑起本地版 OpenAI Skydive：0.1 秒听懂指令，AI 看菜单找最便宜拉面</title>
-<link>https://www.aibase.com/news/32966</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32966</guid>
-<description>OpenAI's Skydive was originally a computer-controlling AI agent that can take over a computer and perform actions on command—officially, it is said to be up to
-OpenAI's Skydive was originally a computer-controlling AI agent that can take over a computer and perform actions on command—officially, it is said to be up to
-OpenAI's Skydive was originally a computer-controlling AI agent that can take over a computer and perform actions on command—officially, it is said to be up to
-Explore AI Frontiers（AIbase）</description>
+<title>Anthropic 桌面端上线测试版 Quick Write，支持跨应用语音输入与60种语言识别</title>
+<link>https://www.aibase.com/news/32970</link>
+<guid isPermaLink="true">https://www.aibase.com/news/32970</guid>
+<description>AIbase</description>
 <category>行业动态</category>
 <pubDate>Fri, 18 Dec 2026 01:20:34 +0000</pubDate>
 </item>
@@ -187,12 +172,12 @@ Explore AI Frontiers（AIbase）</description>
 <pubDate>Thu, 17 Dec 2026 16:20:31 +0000</pubDate>
 </item>
 <item>
-<title>Clueso AI — 通过聊天编辑任何视频 / Clueso AI — Edit any video by chatting</title>
-<link>https://www.producthunt.com/products/clueso</link>
-<guid isPermaLink="true">https://www.producthunt.com/products/clueso</guid>
-<description>Edit any video by chatting（Product Hunt）</description>
-<category>值得关注</category>
-<pubDate>Fri, 18 Dec 2026 01:23:23 +0000</pubDate>
+<title>Mistral发布开放权重模型 Mistral Nano 与 Flash5，对标 DeepSeek V4.1Flash</title>
+<link>https://www.aibase.com/news/32969</link>
+<guid isPermaLink="true">https://www.aibase.com/news/32969</guid>
+<description>AIbase</description>
+<category>行业动态</category>
+<pubDate>Fri, 18 Dec 2026 01:20:34 +0000</pubDate>
 </item>
 </channel>
 </rss>
