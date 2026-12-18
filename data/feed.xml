@@ -5,29 +5,38 @@
 <link>https://news.learnprompt.pro</link>
 <description>24 小时 AI 更新雷达的策展精选：官方发布、模型上新、高信号讨论。</description>
 <language>zh-cn</language>
-<lastBuildDate>Thu, 17 Dec 2026 23:18:44 +0000</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 01:20:34 +0000</lastBuildDate>
 <atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" type="application/rss+xml" href="https://news.learnprompt.pro/data/feed.xml"/>
 <item>
 <title>微调 NVIDIA Nemotron 3.5 代理模型切换决策 / Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents</title>
 <link>https://huggingface.co/blog/nvidia/nemotron-decide-handoff</link>
 <guid isPermaLink="true">https://huggingface.co/blog/nvidia/nemotron-decide-handoff</guid>
-<description>A Blog post by NVIDIA on Hugging Face
-A Blog post by NVIDIA on Hugging Face
-We fine-tuned Nemotron 3.5 Decision to predict when a coding agent can hand off execution to a different model. Compared with using the capable model alone, Switchyard handoffs guided by Nemotron 3.5 Decision cut actor API spend by 44.2% on Terminal-Bench 2.1 with a similar solve rate, and by 39.0% on DeepSWE 1.1, with a solve rate 2.95 percentage points lower.
-For example, in Terminal-Bench 2.1’s fix-git task, a develop（Hugging Face Blog）</description>
+<description>Hugging Face Blog</description>
 <category>官方更新</category>
 <pubDate>Thu, 17 Dec 2026 22:51:03 +0000</pubDate>
 </item>
 <item>
-<title>使用 GitHub MCP 服务器列出 GitHub 代码质量调查结果 / List GitHub Code Quality findings with the GitHub MCP server</title>
-<link>https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server</link>
-<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server</guid>
-<description>The GitHub MCP server now includes a list_code_quality_findings tool, so your AI agents can find and triage GitHub Code Quality findings in a repository without you looking up finding numbers first.
-The GitHub MCP server now includes a list_code_quality_findings tool, so your AI agents can find and triage GitHub Code Quality findings in a repository without you looking up finding numbers first.
+<title>更正了 Copilot 使用指标中的 VS Code 代理计数 / Corrected VS Code agent counts in Copilot usage metrics</title>
+<link>https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics</link>
+<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics</guid>
+<description>We fixed a bug in Copilot usage metrics that counted Copilot agent activity in Visual Studio Code twice. Your developers' actual Copilot usage hasn't changed. Only how it's counted has.
+We fixed a bug in Copilot usage metrics that counted Copilot agent activity in Visual Studio Code twice. Your developers' actual Copilot usage hasn't changed. Only how it's counted has.
 December 17, 2026 • 1 minute read
-The GitHub MCP server now includes a list_code_quality_findings tool（GitHub Changelog）</description>
+We fixed a bug in Copilot usage metrics that counted Copilot agent activity in Visual Studio C（GitHub Changelog）</description>
 <category>官方更新</category>
-<pubDate>Thu, 17 Dec 2026 21:38:38 +0000</pubDate>
+<pubDate>Fri, 18 Dec 2026 00:58:37 +0000</pubDate>
+</item>
+<item>
+<title>GitHub Copilot Fusion 如何选择模型，以及 GitHub Copilot Day 中的其他问题 / How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day</title>
+<link>https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day</link>
+<guid isPermaLink="true">https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day</guid>
+<description>Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping AI costs predictable.
+Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping AI costs predictable.
+Categories
+Learn about artificial intelligence and machine learning across the GitHub ecosystem and the wider industry.
+Learn how to build（GitHub AI &amp; ML）</description>
+<category>官方更新</category>
+<pubDate>Thu, 17 Dec 2026 23:34:10 +0000</pubDate>
 </item>
 <item>
 <title>Global post-election report</title>
@@ -54,26 +63,17 @@ The GitHub MCP server now includes a list_code_quality_findings tool（GitHub Ch
 <pubDate>Thu, 17 Dec 2026 19:24:18 +0000</pubDate>
 </item>
 <item>
-<title>Codex CLI 0.179.0</title>
-<link>https://developers.openai.com/codex/changelog</link>
-<guid isPermaLink="true">https://developers.openai.com/codex/changelog</guid>
-<description>Latest updates to ChatGPT and Codex
-Latest updates to ChatGPT and Codex
-Latest updates to ChatGPT and Codex
-Latest updates to ChatGPT and Codex
-Full Changelog: rust-v0.178.0...rust-v0.179.0
-Full release on Github
-Full Changelog: rust-v0.177.0...rust-v0.178.0（OpenAI Codex Changelog）</description>
+<title>GitHub Copilot 应用程序版本现已在使用指标 API 中提供 / GitHub Copilot app versions now available in the usage metrics API</title>
+<link>https://blog.github.com/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga</link>
+<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga</guid>
+<description>You can now see the latest Copilot app version recorded for each user in per-user Copilot usage metrics reports.
+You can now see the latest Copilot app version recorded for each user in per-user Copilot usage metrics reports.
+December 17, 2026 • 1 minute read
+You can now see the latest Copilot app version recorded for each user in per-user Copilot usage metrics reports.
+Use it to track app rollouts, find users on older versions, and check versions when troubleshooting.
+Visit the Copilot usage me（GitHub Changelog）</description>
 <category>官方更新</category>
-<pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-<item>
-<title>使用点文件在云中自定义 GitHub Copilot / Customize GitHub Copilot in the cloud with dotfiles</title>
-<link>https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles</link>
-<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles</guid>
-<description>GitHub Changelog</description>
-<category>官方更新</category>
-<pubDate>Thu, 17 Dec 2026 17:45:23 +0000</pubDate>
+<pubDate>Fri, 18 Dec 2026 00:46:43 +0000</pubDate>
 </item>
 <item>
 <title>What artists taught us about creative tools in 2026</title>
@@ -84,12 +84,50 @@ Full Changelog: rust-v0.177.0...rust-v0.178.0（OpenAI Codex Changelog）</descr
 <pubDate>Thu, 17 Dec 2026 14:00:00 +0000</pubDate>
 </item>
 <item>
-<title>Granite Switch 4.1.2：使用 Granite Switch 增强前沿模型 / Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch</title>
+<title>使用 GitHub MCP 服务器列出 GitHub 代码质量调查结果 / List GitHub Code Quality findings with the GitHub MCP server</title>
+<link>https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server</link>
+<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server</guid>
+<description>GitHub Changelog</description>
+<category>官方更新</category>
+<pubDate>Thu, 17 Dec 2026 21:38:38 +0000</pubDate>
+</item>
+<item>
+<title>Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch</title>
 <link>https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2</link>
 <guid isPermaLink="true">https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2</guid>
 <description>Hugging Face Blog</description>
 <category>官方更新</category>
 <pubDate>Thu, 17 Dec 2026 17:52:43 +0000</pubDate>
+</item>
+<item>
+<title>Anthropic 桌面端上线测试版 Quick Write，支持跨应用语音输入与60种语言识别</title>
+<link>https://www.aibase.com/news/32970</link>
+<guid isPermaLink="true">https://www.aibase.com/news/32970</guid>
+<description>Anthropic recently launched a beta voice input feature in the desktop Claude app, Quick Write, which lets users dictate directly with a keyboard shortcut in mos
+Anthropic recently launched a beta voice input feature in the desktop Claude app, Quick Write, which lets users dictate directly with a keyboard shortcut in mos
+Anthropic recently launched a beta voice input feature in the desktop Claude app, Quick Write, which lets users dictate directly with a keyboard shortcut in mos
+Explore AI Fronti（AIbase）</description>
+<category>行业动态</category>
+<pubDate>Fri, 18 Dec 2026 01:20:34 +0000</pubDate>
+</item>
+<item>
+<title>Customize GitHub Copilot in the cloud with dotfiles</title>
+<link>https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles</link>
+<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles</guid>
+<description>GitHub Changelog</description>
+<category>官方更新</category>
+<pubDate>Thu, 17 Dec 2026 17:45:23 +0000</pubDate>
+</item>
+<item>
+<title>Mistral发布开放权重模型 Mistral Nano 与 Flash5，对标 DeepSeek V4.1Flash</title>
+<link>https://www.aibase.com/news/32969</link>
+<guid isPermaLink="true">https://www.aibase.com/news/32969</guid>
+<description>On December 17, French AI startup Mistral released two open-weight models, Mistral Nano and Mistral Flash5, only four months after its previous-generation flags
+On December 17, French AI startup Mistral released two open-weight models, Mistral Nano and Mistral Flash5, only four months after its previous-generation flags
+On December 17, French AI startup Mistral released two open-weight models, Mistral Nano and Mistral Flash5, only four months after its previous-generation flags
+Explore AI Fronti（AIbase）</description>
+<category>行业动态</category>
+<pubDate>Fri, 18 Dec 2026 01:20:34 +0000</pubDate>
 </item>
 <item>
 <title>重新运行检查并管理拉取请求中的评论 / Rerun checks and manage reviews from pull request Overview</title>
@@ -100,12 +138,26 @@ Full Changelog: rust-v0.177.0...rust-v0.178.0（OpenAI Codex Changelog）</descr
 <pubDate>Thu, 17 Dec 2026 20:17:50 +0000</pubDate>
 </item>
 <item>
-<title>PerfectTed is making AI everyone’s advantage</title>
-<link>https://openai.com/business/customer-stories/perfectted</link>
-<guid isPermaLink="true">https://openai.com/business/customer-stories/perfectted</guid>
-<description>OpenAI News</description>
-<category>官方更新</category>
-<pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+<title>OpenAI 智能音箱跳票至 2027 年春：开发延期叠加供应链，定位转向企业用户</title>
+<link>https://www.aibase.com/news/32967</link>
+<guid isPermaLink="true">https://www.aibase.com/news/32967</guid>
+<description>The Information reported on December 18 that, according to a person familiar with the matter, OpenAI has delayed the launch of its smart speaker, and the new pr
+The Information reported on December 18 that, according to a person familiar with the matter, OpenAI has delayed the launch of its smart speaker, and the new pr
+The Information reported on December 18 that, according to a person familiar with the matter, OpenAI has delayed the launch of its smart speaker, and the new pr
+Explore AI Fronti（AIbase）</description>
+<category>行业动态</category>
+<pubDate>Fri, 18 Dec 2026 01:20:34 +0000</pubDate>
+</item>
+<item>
+<title>Suno推出免提示混音功能 Spin，底层搭载 v6模型并登陆双端</title>
+<link>https://www.aibase.com/news/32968</link>
+<guid isPermaLink="true">https://www.aibase.com/news/32968</guid>
+<description>On December 17, AI music company Suno launched a new feature called Spin, breaking away from its previous creation model that relied heavily on text prompts. It
+On December 17, AI music company Suno launched a new feature called Spin, breaking away from its previous creation model that relied heavily on text prompts. It
+On December 17, AI music company Suno launched a new feature called Spin, breaking away from its previous creation model that relied heavily on text prompts. It
+Explore AI Fronti（AIbase）</description>
+<category>行业动态</category>
+<pubDate>Fri, 18 Dec 2026 01:20:34 +0000</pubDate>
 </item>
 <item>
 <title>Secret risk assessments now show enterprise public leaks</title>
@@ -116,20 +168,15 @@ Full Changelog: rust-v0.177.0...rust-v0.178.0（OpenAI Codex Changelog）</descr
 <pubDate>Thu, 17 Dec 2026 16:46:51 +0000</pubDate>
 </item>
 <item>
-<title>HappyWan上线一周驱动阿里MaaS ARR破300亿元，提前3个月完成财年目标</title>
-<link>https://www.aibase.com/news/32964</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32964</guid>
-<description>AIbase</description>
+<title>三星折叠机跑起本地版 OpenAI Skydive：0.1 秒听懂指令，AI 看菜单找最便宜拉面</title>
+<link>https://www.aibase.com/news/32966</link>
+<guid isPermaLink="true">https://www.aibase.com/news/32966</guid>
+<description>OpenAI's Skydive was originally a computer-controlling AI agent that can take over a computer and perform actions on command—officially, it is said to be up to
+OpenAI's Skydive was originally a computer-controlling AI agent that can take over a computer and perform actions on command—officially, it is said to be up to
+OpenAI's Skydive was originally a computer-controlling AI agent that can take over a computer and perform actions on command—officially, it is said to be up to
+Explore AI Frontiers（AIbase）</description>
 <category>行业动态</category>
-<pubDate>Thu, 17 Dec 2026 09:19:04 +0000</pubDate>
-</item>
-<item>
-<title>Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness</title>
-<link>https://huggingface.co/blog/mapping-evaluation-ecosystem</link>
-<guid isPermaLink="true">https://huggingface.co/blog/mapping-evaluation-ecosystem</guid>
-<description>Hugging Face Blog</description>
-<category>官方更新</category>
-<pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+<pubDate>Fri, 18 Dec 2026 01:20:34 +0000</pubDate>
 </item>
 <item>
 <title>GitHub Code Quality checks billing before you enable it</title>
@@ -140,44 +187,12 @@ Full Changelog: rust-v0.177.0...rust-v0.178.0（OpenAI Codex Changelog）</descr
 <pubDate>Thu, 17 Dec 2026 16:20:31 +0000</pubDate>
 </item>
 <item>
-<title>Anthropic 推出“使用 Claude 登录”：可用 Claude 账号登录第三方应用，首批支持 22 款插件</title>
-<link>https://www.aibase.com/news/32963</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32963</guid>
-<description>AIbase</description>
-<category>行业动态</category>
-<pubDate>Thu, 17 Dec 2026 08:21:45 +0000</pubDate>
-</item>
-<item>
-<title>SmolSwarm: learning to collaborate through self-distillation</title>
-<link>https://huggingface.co/blog/smolswarm</link>
-<guid isPermaLink="true">https://huggingface.co/blog/smolswarm</guid>
-<description>Hugging Face Blog</description>
-<category>官方更新</category>
-<pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-<item>
-<title>火山引擎发布火山Managed Agents:统一Agent API全量上线，公测已服务超10000家客户</title>
-<link>https://www.aibase.com/news/32962</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32962</guid>
-<description>AIbase</description>
-<category>行业动态</category>
-<pubDate>Thu, 17 Dec 2026 08:21:45 +0000</pubDate>
-</item>
-<item>
-<title>GitHub Copilot is now generally available in Xcode</title>
-<link>https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga</link>
-<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga</guid>
-<description>GitHub Changelog</description>
-<category>官方更新</category>
-<pubDate>Thu, 17 Dec 2026 01:09:56 +0000</pubDate>
-</item>
-<item>
-<title>Meta 发布 Muse Video 2 与 Muse Image 2：可生成 30 秒同步音频视频，多项基准登顶</title>
-<link>https://www.aibase.com/news/32959</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32959</guid>
-<description>AIbase</description>
-<category>行业动态</category>
-<pubDate>Thu, 17 Dec 2026 07:19:23 +0000</pubDate>
+<title>Clueso AI — 通过聊天编辑任何视频 / Clueso AI — Edit any video by chatting</title>
+<link>https://www.producthunt.com/products/clueso</link>
+<guid isPermaLink="true">https://www.producthunt.com/products/clueso</guid>
+<description>Edit any video by chatting（Product Hunt）</description>
+<category>值得关注</category>
+<pubDate>Fri, 18 Dec 2026 01:23:23 +0000</pubDate>
 </item>
 </channel>
 </rss>
