@@ -5,17 +5,13 @@
 <link>https://news.learnprompt.pro</link>
 <description>24 小时 AI 更新雷达的策展精选：官方发布、模型上新、高信号讨论。</description>
 <language>zh-cn</language>
-<lastBuildDate>Fri, 18 Dec 2026 05:18:27 +0000</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 06:25:07 +0000</lastBuildDate>
 <atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" type="application/rss+xml" href="https://news.learnprompt.pro/data/feed.xml"/>
 <item>
 <title>使用 NVIDIA Nemotron 3.5 转录的阿拉伯语 ASR：为什么提示语言很重要 / Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters</title>
 <link>https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts</link>
 <guid isPermaLink="true">https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts</guid>
-<description>A Blog post by NVIDIA on Hugging Face
-A Blog post by NVIDIA on Hugging Face
-If the prompt already says “Use Arabic script only,” does it matter whether it’s written in English or Arabic?
-For Arabic transcription, it’s worth testing both. On the 6,189-clip SADA test set, NVIDIA Nemotron 3.5 Transcribe’s word error rate (WER) was 19.9% lower with the Arabic instruction. Follow-up experiments showed that both instruction language and wording contributed to the improvement.
-On one Arabic recording, （Hugging Face Blog）</description>
+<description>Hugging Face Blog</description>
 <category>官方更新</category>
 <pubDate>Fri, 18 Dec 2026 05:00:13 +0000</pubDate>
 </item>
@@ -92,15 +88,15 @@ On one Arabic recording, （Hugging Face Blog）</description>
 <pubDate>Thu, 17 Dec 2026 21:38:38 +0000</pubDate>
 </item>
 <item>
-<title>美国男子全程用 AI 上大学：16 个月修完 22 门课拿到毕业证，一次书没看</title>
-<link>https://www.aibase.com/news/32979</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32979</guid>
-<description>American software engineer Riley Walz wrote in The New York Times about his experience of &amp;quot;doing college entirely with AI.&amp;quot; In May 2025, he enrolled a
-American software engineer Riley Walz wrote in The New York Times about his experience of &amp;quot;doing college entirely with AI.&amp;quot; In May 2025, he enrolled a
-American software engineer Riley Walz wrote in The New York Times about his experience of &amp;quot;doing college entirely with AI.&amp;quot; In May 2025, he enrolled a
+<title>OpenCode 桌面版告别 Electron 转投 Rust：内存占用低至 40MB，性能最高提升 100 倍</title>
+<link>https://www.aibase.com/news/32980</link>
+<guid isPermaLink="true">https://www.aibase.com/news/32980</guid>
+<description>OpenCode, an open-source AI coding tool, has taken quite a few detours in its technology choices. On December 17, it announced on X that starting with version 2
+OpenCode, an open-source AI coding tool, has taken quite a few detours in its technology choices. On December 17, it announced on X that starting with version 2
+OpenCode, an open-source AI coding tool, has taken quite a few detours in its technology choices. On December 17, it announced on X that starting with version 2
 Explore AI Fronti（AIbase）</description>
 <category>行业动态</category>
-<pubDate>Fri, 18 Dec 2026 05:18:27 +0000</pubDate>
+<pubDate>Fri, 18 Dec 2026 06:25:07 +0000</pubDate>
 </item>
 <item>
 <title>Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch</title>
@@ -119,20 +115,26 @@ Explore AI Fronti（AIbase）</description>
 <pubDate>Thu, 17 Dec 2026 17:45:23 +0000</pubDate>
 </item>
 <item>
-<title>B站网页内容发布平台Toy开放公测：一键把网页变小游戏</title>
-<link>https://www.aibase.com/news/32977</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32977</guid>
-<description>AIbase</description>
+<title>微软 Copilot 负责人称软件工程师工作方式已变：内部酝酿新职称，生产力提升 3 至 5 倍</title>
+<link>https://www.aibase.com/news/32982</link>
+<guid isPermaLink="true">https://www.aibase.com/news/32982</guid>
+<description>Put an engineer’s computer from a year ago next to one from today, and the apps used, workflows, and time allocation are completely different—this is the observ
+Put an engineer’s computer from a year ago next to one from today, and the apps used, workflows, and time allocation are completely different—this is the observ
+Put an engineer’s computer from a year ago next to one from today, and the apps used, workflows, and time allocation are completely different—this is the observ
+Explore AI Fronti（AIbase）</description>
 <category>行业动态</category>
-<pubDate>Fri, 18 Dec 2026 03:19:55 +0000</pubDate>
+<pubDate>Fri, 18 Dec 2026 06:25:07 +0000</pubDate>
 </item>
 <item>
-<title>Meta发布Muse Realtime Voice，开放实时语音模型API</title>
-<link>https://www.aibase.com/news/32976</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32976</guid>
-<description>AIbase</description>
+<title>研考防AI作弊升级:多地要求摘镜核查，湖北禁带智能戒指</title>
+<link>https://www.aibase.com/news/32981</link>
+<guid isPermaLink="true">https://www.aibase.com/news/32981</guid>
+<description>The 2027 National Postgraduate Entrance Examination will be held from December 19 to 20, 2026. The Ministry of Education and education examination authorities i
+The 2027 National Postgraduate Entrance Examination will be held from December 19 to 20, 2026. The Ministry of Education and education examination authorities i
+The 2027 National Postgraduate Entrance Examination will be held from December 19 to 20, 2026. The Ministry of Education and education examination authorities i
+Explore AI Fronti（AIbase）</description>
 <category>行业动态</category>
-<pubDate>Fri, 18 Dec 2026 03:19:55 +0000</pubDate>
+<pubDate>Fri, 18 Dec 2026 06:25:07 +0000</pubDate>
 </item>
 <item>
 <title>重新运行检查并管理拉取请求中的评论 / Rerun checks and manage reviews from pull request Overview</title>
@@ -143,12 +145,12 @@ Explore AI Fronti（AIbase）</description>
 <pubDate>Thu, 17 Dec 2026 20:17:50 +0000</pubDate>
 </item>
 <item>
-<title>OpenAI上线首款Apple Watch版ChatGPT应用，支持表盘直连Dot代理与Mac菜单栏入口</title>
-<link>https://www.aibase.com/news/32978</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32978</guid>
+<title>美国男子全程用 AI 上大学：16 个月修完 22 门课拿到毕业证，一次书没看</title>
+<link>https://www.aibase.com/news/32979</link>
+<guid isPermaLink="true">https://www.aibase.com/news/32979</guid>
 <description>AIbase</description>
 <category>行业动态</category>
-<pubDate>Fri, 18 Dec 2026 03:19:55 +0000</pubDate>
+<pubDate>Fri, 18 Dec 2026 05:18:27 +0000</pubDate>
 </item>
 <item>
 <title>Secret risk assessments now show enterprise public leaks</title>
@@ -159,12 +161,12 @@ Explore AI Fronti（AIbase）</description>
 <pubDate>Thu, 17 Dec 2026 16:46:51 +0000</pubDate>
 </item>
 <item>
-<title>GPT-6.3 Astra 解析马赛克实测：22 分钟补全聊天记录，靠推理而非还原像素</title>
-<link>https://www.aibase.com/news/32971</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32971</guid>
+<title>B站网页内容发布平台Toy开放公测：一键把网页变小游戏</title>
+<link>https://www.aibase.com/news/32977</link>
+<guid isPermaLink="true">https://www.aibase.com/news/32977</guid>
 <description>AIbase</description>
 <category>行业动态</category>
-<pubDate>Fri, 18 Dec 2026 02:22:10 +0000</pubDate>
+<pubDate>Fri, 18 Dec 2026 03:19:55 +0000</pubDate>
 </item>
 <item>
 <title>GitHub Code Quality checks billing before you enable it</title>
