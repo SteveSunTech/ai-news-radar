@@ -5,7 +5,7 @@
 <link>https://news.learnprompt.pro</link>
 <description>24 小时 AI 更新雷达的策展精选：官方发布、模型上新、高信号讨论。</description>
 <language>zh-cn</language>
-<lastBuildDate>Fri, 18 Dec 2026 09:19:49 +0000</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 11:18:39 +0000</lastBuildDate>
 <atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" type="application/rss+xml" href="https://news.learnprompt.pro/data/feed.xml"/>
 <item>
 <title>使用 NVIDIA Nemotron 3.5 转录的阿拉伯语 ASR：为什么提示语言很重要 / Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters</title>
@@ -16,7 +16,7 @@
 <pubDate>Fri, 18 Dec 2026 05:00:13 +0000</pubDate>
 </item>
 <item>
-<title>更正了 Copilot 使用指标中的 VS Code 代理计数 / Corrected VS Code agent counts in Copilot usage metrics</title>
+<title>Corrected VS Code agent counts in Copilot usage metrics</title>
 <link>https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics</link>
 <guid isPermaLink="true">https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics</guid>
 <description>GitHub Changelog</description>
@@ -24,7 +24,7 @@
 <pubDate>Fri, 18 Dec 2026 00:58:37 +0000</pubDate>
 </item>
 <item>
-<title>GitHub Copilot Fusion 如何选择模型，以及 GitHub Copilot Day 中的其他问题 / How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day</title>
+<title>How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day</title>
 <link>https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day</link>
 <guid isPermaLink="true">https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day</guid>
 <description>GitHub AI &amp; ML</description>
@@ -56,7 +56,7 @@
 <pubDate>Thu, 17 Dec 2026 19:24:18 +0000</pubDate>
 </item>
 <item>
-<title>GitHub Copilot 应用程序版本现已在使用指标 API 中提供 / GitHub Copilot app versions now available in the usage metrics API</title>
+<title>GitHub Copilot app versions now available in the usage metrics API</title>
 <link>https://blog.github.com/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga</link>
 <guid isPermaLink="true">https://blog.github.com/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga</guid>
 <description>GitHub Changelog</description>
@@ -64,7 +64,7 @@
 <pubDate>Fri, 18 Dec 2026 00:46:43 +0000</pubDate>
 </item>
 <item>
-<title>微调 NVIDIA Nemotron 3.5 代理模型切换决策 / Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents</title>
+<title>Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents</title>
 <link>https://huggingface.co/blog/nvidia/nemotron-decide-handoff</link>
 <guid isPermaLink="true">https://huggingface.co/blog/nvidia/nemotron-decide-handoff</guid>
 <description>Hugging Face Blog</description>
@@ -83,10 +83,7 @@
 <title>Anthropic 发布 270 条 AI 生物学猜想：设最高 1 亿美元资助验证</title>
 <link>https://www.aibase.com/news/32989</link>
 <guid isPermaLink="true">https://www.aibase.com/news/32989</guid>
-<description>Anthropic has released an open catalog of &amp;quot;Claude Conjectures,&amp;quot; featuring 270 biology hypotheses autonomously uncovered by AI and screened by human sc
-Anthropic has released an open catalog of &amp;quot;Claude Conjectures,&amp;quot; featuring 270 biology hypotheses autonomously uncovered by AI and screened by human sc
-Anthropic has released an open catalog of &amp;quot;Claude Conjectures,&amp;quot; featuring 270 biology hypotheses autonomously uncovered by AI and screened by human sc
-Explore AI Fronti（AIbase）</description>
+<description>AIbase</description>
 <category>行业动态</category>
 <pubDate>Fri, 18 Dec 2026 09:19:49 +0000</pubDate>
 </item>
@@ -102,10 +99,7 @@ Explore AI Fronti（AIbase）</description>
 <title>Anthropic发布“Claude猜想”目录含270条生物学假设，最高资助1亿美元推进验证</title>
 <link>https://www.aibase.com/news/32988</link>
 <guid isPermaLink="true">https://www.aibase.com/news/32988</guid>
-<description>On Thursday, December 18 local time, Anthropic officially launched an open catalog, “Claude Conjectures,” containing 270 biological hypotheses autonomously unco
-On Thursday, December 18 local time, Anthropic officially launched an open catalog, “Claude Conjectures,” containing 270 biological hypotheses autonomously unco
-On Thursday, December 18 local time, Anthropic officially launched an open catalog, “Claude Conjectures,” containing 270 biological hypotheses autonomously unco
-Explore AI Fronti（AIbase）</description>
+<description>AIbase</description>
 <category>行业动态</category>
 <pubDate>Fri, 18 Dec 2026 09:19:49 +0000</pubDate>
 </item>
@@ -129,10 +123,7 @@ Explore AI Fronti（AIbase）</description>
 <title>DeepSeek 上线语音助手：四种海洋音色可选，接入灵动岛像打电话</title>
 <link>https://www.aibase.com/news/32990</link>
 <guid isPermaLink="true">https://www.aibase.com/news/32990</guid>
-<description>DeepSeek's voice capabilities recently went official. Unlike the &amp;quot;tap the record button&amp;quot; entry point in many apps, this time it is built directly into
-DeepSeek's voice capabilities recently went official. Unlike the &amp;quot;tap the record button&amp;quot; entry point in many apps, this time it is built directly into
-DeepSeek's voice capabilities recently went official. Unlike the &amp;quot;tap the record button&amp;quot; entry point in many apps, this time it is built directly into
-Explore AI Fronti（AIbase）</description>
+<description>AIbase</description>
 <category>行业动态</category>
 <pubDate>Fri, 18 Dec 2026 09:19:49 +0000</pubDate>
 </item>
