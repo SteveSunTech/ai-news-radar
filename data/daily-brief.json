@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-19T11:18:28.051106Z",
+  "generated_at": "2026-12-19T14:18:31.209908Z",
   "window_hours": 24,
-  "total_items": 20,
+  "total_items": 19,
   "items": [
     {
       "story_id": "story_46361161c9bc",
@@ -62,15 +62,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8222,
-      "importance": 0.8222,
-      "importance_score": 0.8222,
+      "score": 0.8162,
+      "importance": 0.8162,
+      "importance_score": 0.8162,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.95,
-        "recency": 0.7899,
+        "recency": 0.7564,
         "story_heat": 0.0
       },
       "category": "official",
@@ -158,15 +158,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8002,
-      "importance": 0.8002,
-      "importance_score": 0.8002,
+      "score": 0.7944,
+      "importance": 0.7944,
+      "importance_score": 0.7944,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.7567,
+        "recency": 0.7246,
         "story_heat": 0.0
       },
       "category": "official",
@@ -254,15 +254,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8002,
-      "importance": 0.8002,
-      "importance_score": 0.8002,
+      "score": 0.7944,
+      "importance": 0.7944,
+      "importance_score": 0.7944,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.7567,
+        "recency": 0.7246,
         "story_heat": 0.0
       },
       "category": "official",
@@ -292,104 +292,8 @@
       }
     },
     {
-      "story_id": "story_d6e090885571",
-      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-      "url": "https://openai.com/index/human-oversight-of-ai-research",
-      "primary_url": "https://openai.com/index/human-oversight-of-ai-research",
-      "source": "OpenAI News",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "1df426554047a014cf6262e649a7cfdd6742071c",
-          "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-          "title_zh": null,
-          "title_en": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-          "title_original": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://openai.com/index/human-oversight-of-ai-research",
-          "source": "OpenAI News",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-18T11:30:00Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "OpenAI News"
-      ],
-      "items": [
-        {
-          "id": "1df426554047a014cf6262e649a7cfdd6742071c",
-          "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-          "title_zh": null,
-          "title_en": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-          "title_original": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://openai.com/index/human-oversight-of-ai-research",
-          "source": "OpenAI News",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-18T11:30:00Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7996,
-      "importance": 0.7996,
-      "importance_score": 0.7996,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.91,
-        "recency": 0.7091,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-18T11:30:00Z",
-      "latest_at": "2026-12-18T11:30:00Z",
-      "primary_item": {
-        "id": "1df426554047a014cf6262e649a7cfdd6742071c",
-        "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-        "title_zh": null,
-        "title_en": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-        "title_original": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://openai.com/index/human-oversight-of-ai-research",
-        "source": "OpenAI News",
-        "source_name": "Official AI Updates",
-        "en": {
-          "title": null,
-          "summary": null,
-          "reason": null
-        }
-      }
-    },
-    {
       "story_id": "story_3d90968c8468",
-      "title": "GitHub Copilot 模型已于 2026 年 12 月 18 日弃用 / GitHub Copilot models deprecated on December 18, 2026",
+      "title": "GitHub Copilot models deprecated on December 18, 2026",
       "url": "https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026",
       "primary_url": "https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026",
       "source": "GitHub Changelog",
@@ -397,8 +301,8 @@
       "sources": [
         {
           "id": "c0991ccaf7c07449fad8e27d8f9e9a316d6e345e",
-          "title": "GitHub Copilot 模型已于 2026 年 12 月 18 日弃用 / GitHub Copilot models deprecated on December 18, 2026",
-          "title_zh": "GitHub Copilot 模型已于 2026 年 12 月 18 日弃用",
+          "title": "GitHub Copilot models deprecated on December 18, 2026",
+          "title_zh": null,
           "title_en": "GitHub Copilot models deprecated on December 18, 2026",
           "title_original": "GitHub Copilot models deprecated on December 18, 2026",
           "summary": null,
@@ -424,8 +328,8 @@
       "items": [
         {
           "id": "c0991ccaf7c07449fad8e27d8f9e9a316d6e345e",
-          "title": "GitHub Copilot 模型已于 2026 年 12 月 18 日弃用 / GitHub Copilot models deprecated on December 18, 2026",
-          "title_zh": "GitHub Copilot 模型已于 2026 年 12 月 18 日弃用",
+          "title": "GitHub Copilot models deprecated on December 18, 2026",
+          "title_zh": null,
           "title_en": "GitHub Copilot models deprecated on December 18, 2026",
           "title_original": "GitHub Copilot models deprecated on December 18, 2026",
           "summary": null,
@@ -446,15 +350,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8149,
-      "importance": 0.8149,
-      "importance_score": 0.8149,
+      "score": 0.8088,
+      "importance": 0.8088,
+      "importance_score": 0.8088,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.7936,
+        "recency": 0.76,
         "story_heat": 0.0
       },
       "category": "official",
@@ -467,8 +371,8 @@
       "latest_at": "2026-12-18T19:18:01Z",
       "primary_item": {
         "id": "c0991ccaf7c07449fad8e27d8f9e9a316d6e345e",
-        "title": "GitHub Copilot 模型已于 2026 年 12 月 18 日弃用 / GitHub Copilot models deprecated on December 18, 2026",
-        "title_zh": "GitHub Copilot 模型已于 2026 年 12 月 18 日弃用",
+        "title": "GitHub Copilot models deprecated on December 18, 2026",
+        "title_zh": null,
         "title_en": "GitHub Copilot models deprecated on December 18, 2026",
         "title_original": "GitHub Copilot models deprecated on December 18, 2026",
         "summary": null,
@@ -485,7 +389,7 @@
     },
     {
       "story_id": "story_0ca638711cb6",
-      "title": "GitHub Apps 现在信任 Actions 工作流程作为凭证 / GitHub Apps now trust Actions workflows as credentials",
+      "title": "GitHub Apps now trust Actions workflows as credentials",
       "url": "https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials",
       "primary_url": "https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials",
       "source": "GitHub Changelog",
@@ -493,8 +397,8 @@
       "sources": [
         {
           "id": "dbcf30b97b2a9a78a381d6ad887a32f289684584",
-          "title": "GitHub Apps 现在信任 Actions 工作流程作为凭证 / GitHub Apps now trust Actions workflows as credentials",
-          "title_zh": "GitHub Apps 现在信任 Actions 工作流程作为凭证",
+          "title": "GitHub Apps now trust Actions workflows as credentials",
+          "title_zh": null,
           "title_en": "GitHub Apps now trust Actions workflows as credentials",
           "title_original": "GitHub Apps now trust Actions workflows as credentials",
           "summary": null,
@@ -520,8 +424,8 @@
       "items": [
         {
           "id": "dbcf30b97b2a9a78a381d6ad887a32f289684584",
-          "title": "GitHub Apps 现在信任 Actions 工作流程作为凭证 / GitHub Apps now trust Actions workflows as credentials",
-          "title_zh": "GitHub Apps 现在信任 Actions 工作流程作为凭证",
+          "title": "GitHub Apps now trust Actions workflows as credentials",
+          "title_zh": null,
           "title_en": "GitHub Apps now trust Actions workflows as credentials",
           "title_original": "GitHub Apps now trust Actions workflows as credentials",
           "summary": null,
@@ -542,15 +446,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8067,
-      "importance": 0.8067,
-      "importance_score": 0.8067,
+      "score": 0.8006,
+      "importance": 0.8006,
+      "importance_score": 0.8006,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.7927,
+        "recency": 0.759,
         "story_heat": 0.0
       },
       "category": "official",
@@ -563,205 +467,13 @@
       "latest_at": "2026-12-18T19:13:01Z",
       "primary_item": {
         "id": "dbcf30b97b2a9a78a381d6ad887a32f289684584",
-        "title": "GitHub Apps 现在信任 Actions 工作流程作为凭证 / GitHub Apps now trust Actions workflows as credentials",
-        "title_zh": "GitHub Apps 现在信任 Actions 工作流程作为凭证",
+        "title": "GitHub Apps now trust Actions workflows as credentials",
+        "title_zh": null,
         "title_en": "GitHub Apps now trust Actions workflows as credentials",
         "title_original": "GitHub Apps now trust Actions workflows as credentials",
         "summary": null,
         "recommend_reason_zh": null,
         "url": "https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials",
-        "source": "GitHub Changelog",
-        "source_name": "Official AI Updates",
-        "en": {
-          "title": null,
-          "summary": null,
-          "reason": null
-        }
-      }
-    },
-    {
-      "story_id": "story_185e99471056",
-      "title": "Separate policy for Copilot in GitHub Mobile",
-      "url": "https://blog.github.com/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga",
-      "primary_url": "https://blog.github.com/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga",
-      "source": "GitHub Changelog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "bd1e21edfffa8c6d0253b5bc73cc03b77889513c",
-          "title": "Separate policy for Copilot in GitHub Mobile",
-          "title_zh": null,
-          "title_en": "Separate policy for Copilot in GitHub Mobile",
-          "title_original": "Separate policy for Copilot in GitHub Mobile",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-18T13:32:36Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "GitHub Changelog"
-      ],
-      "items": [
-        {
-          "id": "bd1e21edfffa8c6d0253b5bc73cc03b77889513c",
-          "title": "Separate policy for Copilot in GitHub Mobile",
-          "title_zh": null,
-          "title_en": "Separate policy for Copilot in GitHub Mobile",
-          "title_original": "Separate policy for Copilot in GitHub Mobile",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-18T13:32:36Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8035,
-      "importance": 0.8035,
-      "importance_score": 0.8035,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.91,
-        "recency": 0.7303,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-18T13:32:36Z",
-      "latest_at": "2026-12-18T13:32:36Z",
-      "primary_item": {
-        "id": "bd1e21edfffa8c6d0253b5bc73cc03b77889513c",
-        "title": "Separate policy for Copilot in GitHub Mobile",
-        "title_zh": null,
-        "title_en": "Separate policy for Copilot in GitHub Mobile",
-        "title_original": "Separate policy for Copilot in GitHub Mobile",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://blog.github.com/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga",
-        "source": "GitHub Changelog",
-        "source_name": "Official AI Updates",
-        "en": {
-          "title": null,
-          "summary": null,
-          "reason": null
-        }
-      }
-    },
-    {
-      "story_id": "story_77543f6498a1",
-      "title": "AI Scan adds alerts for weak and classical cryptography",
-      "url": "https://blog.github.com/changelog/2026-12-18-ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ",
-      "primary_url": "https://blog.github.com/changelog/2026-12-18-ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ",
-      "source": "GitHub Changelog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "bb3b81fc8878408953a227409becb506ded315a0",
-          "title": "AI Scan adds alerts for weak and classical cryptography",
-          "title_zh": null,
-          "title_en": "AI Scan adds alerts for weak and classical cryptography",
-          "title_original": "AI Scan adds alerts for weak and classical cryptography",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-18-ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-18T13:37:18Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "GitHub Changelog"
-      ],
-      "items": [
-        {
-          "id": "bb3b81fc8878408953a227409becb506ded315a0",
-          "title": "AI Scan adds alerts for weak and classical cryptography",
-          "title_zh": null,
-          "title_en": "AI Scan adds alerts for weak and classical cryptography",
-          "title_original": "AI Scan adds alerts for weak and classical cryptography",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-18-ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-18T13:37:18Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7956,
-      "importance": 0.7956,
-      "importance_score": 0.7956,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.87,
-        "recency": 0.7311,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-18T13:37:18Z",
-      "latest_at": "2026-12-18T13:37:18Z",
-      "primary_item": {
-        "id": "bb3b81fc8878408953a227409becb506ded315a0",
-        "title": "AI Scan adds alerts for weak and classical cryptography",
-        "title_zh": null,
-        "title_en": "AI Scan adds alerts for weak and classical cryptography",
-        "title_original": "AI Scan adds alerts for weak and classical cryptography",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://blog.github.com/changelog/2026-12-18-ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ",
         "source": "GitHub Changelog",
         "source_name": "Official AI Updates",
         "en": {
@@ -806,7 +518,7 @@
           "title_zh": null,
           "title_en": "0x4m4 /      hexstrike-ai",
           "title_original": "0x4m4 /      hexstrike-ai",
-          "summary": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug b...\nHexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security cap",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://github.com/0x4m4/hexstrike-ai",
           "source": "github",
@@ -855,7 +567,7 @@
           "title_zh": null,
           "title_en": "0x4m4 /      hexstrike-ai",
           "title_original": "0x4m4 /      hexstrike-ai",
-          "summary": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug b...\nHexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security cap",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://github.com/0x4m4/hexstrike-ai",
           "source": "github",
@@ -873,15 +585,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.6275,
-      "importance": 0.6275,
-      "importance_score": 0.6275,
+      "score": 0.6198,
+      "importance": 0.6198,
+      "importance_score": 0.6198,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.5256,
         "source_tier": 0.54,
         "ai_relevance": 0.73,
-        "recency": 1.0,
+        "recency": 0.9576,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -901,6 +613,143 @@
         "url": "https://github.com/0x4m4/hexstrike-ai",
         "source": "GitHub Trending",
         "source_name": "GitHub Trending",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": null
+        }
+      }
+    },
+    {
+      "story_id": "story_2dc6e737eac5",
+      "title": "DeepSeek-V4.1-Flash-1214 — 具有并行工具执行的开放权重 1M 上下文模型 / DeepSeek-V4.1-Flash-1214 — Open-weight 1M-context model with parallel tool execution",
+      "url": "https://www.producthunt.com/products/deepseek",
+      "primary_url": "https://www.producthunt.com/products/deepseek",
+      "source": "Product Hunt",
+      "source_name": "Product Hunt",
+      "sources": [
+        {
+          "id": "f448435cb7e3307023093b1f5a801a0f8ccb4fcc",
+          "title": "DeepSeek-V4.1-Flash-1214 — 具有并行工具执行的开放权重 1M 上下文模型 / DeepSeek-V4.1-Flash-1214 — Open-weight 1M-context model with parallel tool execution",
+          "title_zh": "DeepSeek-V4.1-Flash-1214 — 具有并行工具执行的开放权重 1M 上下文模型",
+          "title_en": "DeepSeek-V4.1-Flash-1214 — Open-weight 1M-context model with parallel tool execution",
+          "title_original": "DeepSeek-V4.1-Flash-1214 — Open-weight 1M-context model with parallel tool execution",
+          "summary": "Open-weight 1M-context model with parallel tool execution",
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/deepseek",
+          "source": "Product Hunt",
+          "source_name": "Product Hunt",
+          "site_id": "producthunt",
+          "published_at": "2026-12-14T12:34:12Z",
+          "updated_at": "2026-12-19T14:20:03Z",
+          "recency_basis": "updated_at",
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "2466163aeba3c991b1c47368ac339e0a3afcf6f6",
+          "title": "DeepSeek-V4.1-Flash-1214",
+          "title_zh": null,
+          "title_en": "DeepSeek-V4.1-Flash-1214",
+          "title_original": "DeepSeek-V4.1-Flash-1214",
+          "summary": "Title: Just a moment...\nWarning: Target URL returned error 403: Forbidden\nWarning: This page maybe not yet fully loaded, consider explicitly specify a timeout.\nEnable JavaScript and cookies to continue",
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/deepseek",
+          "source": "producthunt",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-19T14:21:59.337000Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Product Hunt",
+        "producthunt"
+      ],
+      "items": [
+        {
+          "id": "f448435cb7e3307023093b1f5a801a0f8ccb4fcc",
+          "title": "DeepSeek-V4.1-Flash-1214 — 具有并行工具执行的开放权重 1M 上下文模型 / DeepSeek-V4.1-Flash-1214 — Open-weight 1M-context model with parallel tool execution",
+          "title_zh": "DeepSeek-V4.1-Flash-1214 — 具有并行工具执行的开放权重 1M 上下文模型",
+          "title_en": "DeepSeek-V4.1-Flash-1214 — Open-weight 1M-context model with parallel tool execution",
+          "title_original": "DeepSeek-V4.1-Flash-1214 — Open-weight 1M-context model with parallel tool execution",
+          "summary": "Open-weight 1M-context model with parallel tool execution",
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/deepseek",
+          "source": "Product Hunt",
+          "source_name": "Product Hunt",
+          "site_id": "producthunt",
+          "published_at": "2026-12-14T12:34:12Z",
+          "updated_at": "2026-12-19T14:20:03Z",
+          "recency_basis": "updated_at",
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "2466163aeba3c991b1c47368ac339e0a3afcf6f6",
+          "title": "DeepSeek-V4.1-Flash-1214",
+          "title_zh": null,
+          "title_en": "DeepSeek-V4.1-Flash-1214",
+          "title_original": "DeepSeek-V4.1-Flash-1214",
+          "summary": "Title: Just a moment...\nWarning: Target URL returned error 403: Forbidden\nWarning: This page maybe not yet fully loaded, consider explicitly specify a timeout.\nEnable JavaScript and cookies to continue",
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/deepseek",
+          "source": "producthunt",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-19T14:21:59.337000Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5942,
+      "importance": 0.5942,
+      "importance_score": 0.5942,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.54,
+        "ai_relevance": 0.65,
+        "recency": 1.0,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-19T14:20:03Z",
+      "latest_at": "2026-12-19T14:21:59.337000Z",
+      "primary_item": {
+        "id": "f448435cb7e3307023093b1f5a801a0f8ccb4fcc",
+        "title": "DeepSeek-V4.1-Flash-1214 — 具有并行工具执行的开放权重 1M 上下文模型 / DeepSeek-V4.1-Flash-1214 — Open-weight 1M-context model with parallel tool execution",
+        "title_zh": "DeepSeek-V4.1-Flash-1214 — 具有并行工具执行的开放权重 1M 上下文模型",
+        "title_en": "DeepSeek-V4.1-Flash-1214 — Open-weight 1M-context model with parallel tool execution",
+        "title_original": "DeepSeek-V4.1-Flash-1214 — Open-weight 1M-context model with parallel tool execution",
+        "summary": "Open-weight 1M-context model with parallel tool execution",
+        "recommend_reason_zh": null,
+        "url": "https://www.producthunt.com/products/deepseek",
+        "source": "Product Hunt",
+        "source_name": "Product Hunt",
         "en": {
           "title": null,
           "summary": null,
@@ -929,7 +778,7 @@
           "source_name": "Product Hunt",
           "site_id": "producthunt",
           "published_at": "2026-12-17T13:48:13Z",
-          "updated_at": "2026-12-19T11:18:33Z",
+          "updated_at": "2026-12-19T14:02:32Z",
           "recency_basis": "updated_at",
           "en": {
             "title": null,
@@ -978,7 +827,7 @@
           "source_name": "Product Hunt",
           "site_id": "producthunt",
           "published_at": "2026-12-17T13:48:13Z",
-          "updated_at": "2026-12-19T11:18:33Z",
+          "updated_at": "2026-12-19T14:02:32Z",
           "recency_basis": "updated_at",
           "en": {
             "title": null,
@@ -1010,15 +859,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5942,
-      "importance": 0.5942,
-      "importance_score": 0.5942,
+      "score": 0.5935,
+      "importance": 0.5935,
+      "importance_score": 0.5935,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.54,
         "ai_relevance": 0.65,
-        "recency": 1.0,
+        "recency": 0.9962,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1026,7 +875,7 @@
         "multi_source"
       ],
       "earliest_at": "2026-12-18T14:22:40.920000Z",
-      "latest_at": "2026-12-19T11:18:33Z",
+      "latest_at": "2026-12-19T14:02:32Z",
       "primary_item": {
         "id": "c00e5251ac1aa8e938e3dc22d0528ed560ebc5d7",
         "title": "Inflow AI — 将 AI 引入每个文本字段以实现上下文感知输出 / Inflow AI — Bring AI to every text field for context aware output",
@@ -1080,7 +929,7 @@
           "title_zh": null,
           "title_en": "HiveForensics-AI /      knolo-core",
           "title_original": "HiveForensics-AI /      knolo-core",
-          "summary": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was use...\nThe open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required. - HiveForensics-AI/knolo-core\nThe open framework",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://github.com/HiveForensics-AI/knolo-core",
           "source": "github",
@@ -1129,7 +978,7 @@
           "title_zh": null,
           "title_en": "HiveForensics-AI /      knolo-core",
           "title_original": "HiveForensics-AI /      knolo-core",
-          "summary": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was use...\nThe open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required. - HiveForensics-AI/knolo-core\nThe open framework",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://github.com/HiveForensics-AI/knolo-core",
           "source": "github",
@@ -1147,15 +996,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5942,
-      "importance": 0.5942,
-      "importance_score": 0.5942,
+      "score": 0.5866,
+      "importance": 0.5866,
+      "importance_score": 0.5866,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.54,
         "ai_relevance": 0.65,
-        "recency": 1.0,
+        "recency": 0.9576,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1327,15 +1176,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5528,
-      "importance": 0.5528,
-      "importance_score": 0.5528,
+      "score": 0.5459,
+      "importance": 0.5459,
+      "importance_score": 0.5459,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8997,
+        "recency": 0.8616,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1355,6 +1204,143 @@
         "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
         "source": "www.anthropic.com",
         "source_name": "Buzzing",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": null
+        }
+      }
+    },
+    {
+      "story_id": "story_0d3dc98e2373",
+      "title": "前员工表示 OpenAI 和 Anthropic 优先考虑的是安全而不是安全 / Former employees say OpenAI and Anthropic prioritized winning over safety",
+      "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+      "primary_url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+      "source": "HN Algolia · AI 24h",
+      "source_name": "Hacker News",
+      "sources": [
+        {
+          "id": "b5200fe398b888d837319b347b0996134cb14329",
+          "title": "前员工表示 OpenAI 和 Anthropic 优先考虑的是安全而不是安全 / Former employees say OpenAI and Anthropic prioritized winning over safety",
+          "title_zh": "前员工表示 OpenAI 和 Anthropic 优先考虑的是安全而不是安全",
+          "title_en": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+          "title_original": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+          "summary": "In lawsuit filings, former employees detailed how company leadership relaxed their safety commitments and revealed new information about OpenAI's hack on Hugging Face.\nIn lawsuit filings, former employees detailed how company leadership relaxed their safety commitments and revealed new information about OpenAI's hack on Hugging Face.\nBy\nHuo Jingnan\nIn lawsuit filings, former employees of OpenAI and Anthropic detailed how company leadership relaxed their safety commitments. From left to right, Mr",
+          "recommend_reason_zh": null,
+          "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+          "source": "HN Algolia · AI 24h",
+          "source_name": "Hacker News",
+          "site_id": "hackernews",
+          "published_at": "2026-12-19T13:39:22Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "f84a8dba562ceb775fb5503982c35f26f225c0f3",
+          "title": "前员工表示 OpenAI 和 Anthropic 优先考虑的是安全而不是安全 / Former employees say OpenAI and Anthropic prioritized winning over safety",
+          "title_zh": "前员工表示 OpenAI 和 Anthropic 优先考虑的是安全而不是安全",
+          "title_en": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+          "title_original": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+          "summary": "reply\nreply\nreply\nBut Dario is using AI safety as an excuse to kill competitors,  despite Anthropic themselves so far being the only company involved in serious AI incidents. US government is helping them as this is a good excuse for removing competition from China. But in a more sane world Anthropic would be in court for unsafe AI instead of preaching to everyone about AI safety.\nreply\nreply\nI do feel that safety against technical and physical harms is important, but there’s no clear baseline f",
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50964854",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-19T13:39:22Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "HN Algolia · AI 24h",
+        "hackernews"
+      ],
+      "items": [
+        {
+          "id": "b5200fe398b888d837319b347b0996134cb14329",
+          "title": "前员工表示 OpenAI 和 Anthropic 优先考虑的是安全而不是安全 / Former employees say OpenAI and Anthropic prioritized winning over safety",
+          "title_zh": "前员工表示 OpenAI 和 Anthropic 优先考虑的是安全而不是安全",
+          "title_en": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+          "title_original": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+          "summary": "In lawsuit filings, former employees detailed how company leadership relaxed their safety commitments and revealed new information about OpenAI's hack on Hugging Face.\nIn lawsuit filings, former employees detailed how company leadership relaxed their safety commitments and revealed new information about OpenAI's hack on Hugging Face.\nBy\nHuo Jingnan\nIn lawsuit filings, former employees of OpenAI and Anthropic detailed how company leadership relaxed their safety commitments. From left to right, Mr",
+          "recommend_reason_zh": null,
+          "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+          "source": "HN Algolia · AI 24h",
+          "source_name": "Hacker News",
+          "site_id": "hackernews",
+          "published_at": "2026-12-19T13:39:22Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "f84a8dba562ceb775fb5503982c35f26f225c0f3",
+          "title": "前员工表示 OpenAI 和 Anthropic 优先考虑的是安全而不是安全 / Former employees say OpenAI and Anthropic prioritized winning over safety",
+          "title_zh": "前员工表示 OpenAI 和 Anthropic 优先考虑的是安全而不是安全",
+          "title_en": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+          "title_original": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+          "summary": "reply\nreply\nreply\nBut Dario is using AI safety as an excuse to kill competitors,  despite Anthropic themselves so far being the only company involved in serious AI incidents. US government is helping them as this is a good excuse for removing competition from China. But in a more sane world Anthropic would be in court for unsafe AI instead of preaching to everyone about AI safety.\nreply\nreply\nI do feel that safety against technical and physical harms is important, but there’s no clear baseline f",
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50964854",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-19T13:39:22Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5441,
+      "importance": 0.5441,
+      "importance_score": 0.5441,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9906,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-19T13:39:22Z",
+      "latest_at": "2026-12-19T13:39:22Z",
+      "primary_item": {
+        "id": "b5200fe398b888d837319b347b0996134cb14329",
+        "title": "前员工表示 OpenAI 和 Anthropic 优先考虑的是安全而不是安全 / Former employees say OpenAI and Anthropic prioritized winning over safety",
+        "title_zh": "前员工表示 OpenAI 和 Anthropic 优先考虑的是安全而不是安全",
+        "title_en": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+        "title_original": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+        "summary": "In lawsuit filings, former employees detailed how company leadership relaxed their safety commitments and revealed new information about OpenAI's hack on Hugging Face.\nIn lawsuit filings, former employees detailed how company leadership relaxed their safety commitments and revealed new information about OpenAI's hack on Hugging Face.\nBy\nHuo Jingnan\nIn lawsuit filings, former employees of OpenAI and Anthropic detailed how company leadership relaxed their safety commitments. From left to right, Mr",
+        "recommend_reason_zh": null,
+        "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+        "source": "HN Algolia · AI 24h",
+        "source_name": "Hacker News",
         "en": {
           "title": null,
           "summary": null,
@@ -1507,15 +1493,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5449,
-      "importance": 0.5449,
-      "importance_score": 0.5449,
+      "score": 0.5383,
+      "importance": 0.5383,
+      "importance_score": 0.5383,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8559,
+        "recency": 0.8196,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1687,15 +1673,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5437,
-      "importance": 0.5437,
-      "importance_score": 0.5437,
+      "score": 0.5372,
+      "importance": 0.5372,
+      "importance_score": 0.5372,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8493,
+        "recency": 0.8133,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1867,15 +1853,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5396,
-      "importance": 0.5396,
-      "importance_score": 0.5396,
+      "score": 0.5333,
+      "importance": 0.5333,
+      "importance_score": 0.5333,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8267,
+        "recency": 0.7916,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1954,8 +1940,8 @@
         },
         {
           "id": "79195d49109f78fb22ddad92aa6d84362084185c",
-          "title": "我今天从谷歌辞职了。我管理 AI 可解释性团队 3 年 / I resigned from Google today. I ran the AI interpretability team for 3 years",
-          "title_zh": "我今天从谷歌辞职了。我管理 AI 可解释性团队 3 年",
+          "title": "I resigned from Google today. I ran the AI interpretability team for 3 years",
+          "title_zh": null,
           "title_en": "I resigned from Google today. I ran the AI interpretability team for 3 years",
           "title_original": "I resigned from Google today. I ran the AI interpretability team for 3 years",
           "summary": null,
@@ -2025,8 +2011,8 @@
         },
         {
           "id": "79195d49109f78fb22ddad92aa6d84362084185c",
-          "title": "我今天从谷歌辞职了。我管理 AI 可解释性团队 3 年 / I resigned from Google today. I ran the AI interpretability team for 3 years",
-          "title_zh": "我今天从谷歌辞职了。我管理 AI 可解释性团队 3 年",
+          "title": "I resigned from Google today. I ran the AI interpretability team for 3 years",
+          "title_zh": null,
           "title_en": "I resigned from Google today. I ran the AI interpretability team for 3 years",
           "title_original": "I resigned from Google today. I ran the AI interpretability team for 3 years",
           "summary": null,
@@ -2047,15 +2033,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5379,
-      "importance": 0.5379,
-      "importance_score": 0.5379,
+      "score": 0.5317,
+      "importance": 0.5317,
+      "importance_score": 0.5317,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8172,
+        "recency": 0.7826,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -2096,7 +2082,7 @@
           "title_zh": "Show HN：ML News – 机器学习相关内容的黑客新闻",
           "title_en": "Show HN: ML News – Hacker News for machine learning related content",
           "title_original": "Show HN: ML News – Hacker News for machine learning related content",
-          "summary": "Machine learning papers, systems deep-dives, and live LLM evals, pricing, and model releases.\nMachine learning papers, systems deep-dives, and live LLM evals, pricing, and model releases.\nMachine learning papers, systems deep-dives, and live LLM evals, pricing, and model releases.\nTurn research papers and agent sessions into visual slide explainers, live benchmark sheets, and a searchable Cloud library.\nDaily ML papers with visual explainers, researcher opinions, podcasts, and guides — plus live",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://mlnews.fyi",
           "source": "Hacker News",
@@ -2117,7 +2103,7 @@
           "title_zh": "Show HN：ML News – 机器学习相关内容的黑客新闻",
           "title_en": "Show HN: ML News – Hacker News for machine learning related content",
           "title_original": "Show HN: ML News – Hacker News for machine learning related content",
-          "summary": "ML News ( https://mlnews.fyi/ ) is for ML. Every day it finds interesting ML papers, opinion articles, educational articles + YT videos and podcasts. It also has: * A dashboard (also updated daily) which shows the latest rankings on evals, their history and examples to show you what they actually evaluate - e.g. https://mlnews.fyi/?eval=vending-bench-2 . * A place to quickly see OpenRouter's latest traffic + spend stats: https://mlnews.fyi/?mltab=traffic Another fun thing I have the content rese",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://news.ycombinator.com/item?id=50962553",
           "source": "hackernews",
@@ -2145,7 +2131,7 @@
           "title_zh": "Show HN：ML News – 机器学习相关内容的黑客新闻",
           "title_en": "Show HN: ML News – Hacker News for machine learning related content",
           "title_original": "Show HN: ML News – Hacker News for machine learning related content",
-          "summary": "Machine learning papers, systems deep-dives, and live LLM evals, pricing, and model releases.\nMachine learning papers, systems deep-dives, and live LLM evals, pricing, and model releases.\nMachine learning papers, systems deep-dives, and live LLM evals, pricing, and model releases.\nTurn research papers and agent sessions into visual slide explainers, live benchmark sheets, and a searchable Cloud library.\nDaily ML papers with visual explainers, researcher opinions, podcasts, and guides — plus live",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://mlnews.fyi",
           "source": "Hacker News",
@@ -2166,7 +2152,7 @@
           "title_zh": "Show HN：ML News – 机器学习相关内容的黑客新闻",
           "title_en": "Show HN: ML News – Hacker News for machine learning related content",
           "title_original": "Show HN: ML News – Hacker News for machine learning related content",
-          "summary": "ML News ( https://mlnews.fyi/ ) is for ML. Every day it finds interesting ML papers, opinion articles, educational articles + YT videos and podcasts. It also has: * A dashboard (also updated daily) which shows the latest rankings on evals, their history and examples to show you what they actually evaluate - e.g. https://mlnews.fyi/?eval=vending-bench-2 . * A place to quickly see OpenRouter's latest traffic + spend stats: https://mlnews.fyi/?mltab=traffic Another fun thing I have the content rese",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://news.ycombinator.com/item?id=50962553",
           "source": "hackernews",
@@ -2184,15 +2170,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.536,
-      "importance": 0.536,
-      "importance_score": 0.536,
+      "score": 0.5288,
+      "importance": 0.5288,
+      "importance_score": 0.5288,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9455,
+        "recency": 0.9054,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -2207,7 +2193,7 @@
         "title_zh": "Show HN：ML News – 机器学习相关内容的黑客新闻",
         "title_en": "Show HN: ML News – Hacker News for machine learning related content",
         "title_original": "Show HN: ML News – Hacker News for machine learning related content",
-        "summary": "Machine learning papers, systems deep-dives, and live LLM evals, pricing, and model releases.\nMachine learning papers, systems deep-dives, and live LLM evals, pricing, and model releases.\nMachine learning papers, systems deep-dives, and live LLM evals, pricing, and model releases.\nTurn research papers and agent sessions into visual slide explainers, live benchmark sheets, and a searchable Cloud library.\nDaily ML papers with visual explainers, researcher opinions, podcasts, and guides — plus live",
+        "summary": null,
         "recommend_reason_zh": null,
         "url": "https://mlnews.fyi",
         "source": "Hacker News",
@@ -2364,15 +2350,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5286,
-      "importance": 0.5286,
-      "importance_score": 0.5286,
+      "score": 0.5227,
+      "importance": 0.5227,
+      "importance_score": 0.5227,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.7654,
+        "recency": 0.733,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -2501,15 +2487,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5163,
-      "importance": 0.5163,
-      "importance_score": 0.5163,
+      "score": 0.5099,
+      "importance": 0.5099,
+      "importance_score": 0.5099,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8363,
+        "recency": 0.8008,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -2638,15 +2624,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5041,
-      "importance": 0.5041,
-      "importance_score": 0.5041,
+      "score": 0.4982,
+      "importance": 0.4982,
+      "importance_score": 0.4982,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.7684,
+        "recency": 0.7358,
         "story_heat": 0.25
       },
       "category": "watch",
