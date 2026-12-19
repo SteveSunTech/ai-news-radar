@@ -5,7 +5,7 @@
 <link>https://news.learnprompt.pro/en</link>
 <description>A curated 24-hour radar of AI news: official releases, new models and high-signal discussion.</description>
 <language>en</language>
-<lastBuildDate>Sat, 19 Dec 2026 02:22:48 +0000</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 05:18:32 +0000</lastBuildDate>
 <atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" type="application/rss+xml" href="https://news.learnprompt.pro/en/feed.xml"/>
 <item>
 <title>Introducing GPT-Live-1.2 with full-duplex video</title>
@@ -22,14 +22,6 @@
 <description>Gemini Helium in GitHub Copilot (GitHub Changelog)</description>
 <category>Official update</category>
 <pubDate>Fri, 18 Dec 2026 18:58:43 +0000</pubDate>
-</item>
-<item>
-<title>Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters</title>
-<link>https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts</link>
-<guid isPermaLink="true">https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts</guid>
-<description>Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters (Hugging Face Blog)</description>
-<category>Official update</category>
-<pubDate>Fri, 18 Dec 2026 05:00:13 +0000</pubDate>
 </item>
 <item>
 <title>Google’s 2026 year in review: Research breakthroughs for the agentic era</title>
@@ -149,27 +141,33 @@
 <guid isPermaLink="true">https://www.producthunt.com/products/meridian-16</guid>
 <description>Bring AI to every text field for context aware output (Product Hunt)</description>
 <category>Worth watching</category>
-<pubDate>Sat, 19 Dec 2026 02:24:47 +0000</pubDate>
+<pubDate>Sat, 19 Dec 2026 05:19:51 +0000</pubDate>
 </item>
 <item>
-<title>ChatGPT 智能体 Dots 登陆 Apple Watch：抬腕即可查看、语音聊天，接入四款苹果原生应用</title>
-<link>https://www.aibase.com/news/32984</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32984</guid>
-<description>ChatGPT 智能体 Dots 登陆 Apple Watch：抬腕即可查看、语音聊天，接入四款苹果原生应用 (AIbase)</description>
-<category>Industry news</category>
-<pubDate>Fri, 18 Dec 2026 07:20:11 +0000</pubDate>
+<title>扩大我们在人工智能研究方面的保障措施</title>
+<link>https://www.anthropic.com/news/expanding-safeguards-ai-research</link>
+<guid isPermaLink="true">https://www.anthropic.com/news/expanding-safeguards-ai-research</guid>
+<description>Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.
+Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.
+Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on (www.anthropic.com)</description>
+<category>Multi-source buzz</category>
+<pubDate>Sat, 19 Dec 2026 03:59:32 +0000</pubDate>
 </item>
 <item>
 <title>Anthropic 已验证的 Rattle 解析器中的三个漏洞</title>
 <link>https://modulovalue.com/blog/bugs-in-a-verified-parser</link>
 <guid isPermaLink="true">https://modulovalue.com/blog/bugs-in-a-verified-parser</guid>
-<description>Rattle's parser is formally verified against its grammar. That grammar rejects three kinds of programs it was probably meant to accept.
-Rattle's parser is formally verified against its grammar. That grammar rejects three kinds of programs it was probably meant to accept.
-Rattle's parser is formally verified against its grammar. That grammar rejects three kinds of programs it was probably meant to accept.
-Dec 19, 2026 • Modestas Valauskas
-I found three bugs in the syntax of Rattle , a new Rust-li (modulovalue.com)</description>
+<description>Anthropic 已验证的 Rattle 解析器中的三个漏洞 (modulovalue.com)</description>
 <category>Multi-source buzz</category>
 <pubDate>Sat, 19 Dec 2026 00:31:45 +0000</pubDate>
+</item>
+<item>
+<title>消费者测试结果令人担忧后，美国大型零售商下架AI聊天机器人玩具</title>
+<link>https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc</link>
+<guid isPermaLink="true">https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc</guid>
+<description>消费者测试结果令人担忧后，美国大型零售商下架AI聊天机器人玩具 (apnews.com)</description>
+<category>Multi-source buzz</category>
+<pubDate>Fri, 18 Dec 2026 23:59:38 +0000</pubDate>
 </item>
 </channel>
 </rss>
