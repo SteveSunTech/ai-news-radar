@@ -1723,6 +1723,10 @@
     "at": "2026-11-30T04:14:17.722702Z",
     "text": "If you've used Claude Code, Codex, or Cursor to build a feature that spans multiple days, you've probably run into the same class of problem: the requirements exist only across dozens of rounds of conversation, and by the time you're editing the tenth file, no one remembers the behavior that was originally agreed on; hand it off to someone else and they can only guess at intent from the diff.\n\nOpenSpec goes after that opening stretch: before writing any code, turn \"what to build\" into Markdown files in the repo, so humans and AI are talking about the same file.\n\nSimpleBase is serverless infrastructure built for AI (github.com/SimpleAI202…). Its AI coding work is entirely spec-driven development with AGENTS.md + OpenSpec. As of 2026-11-27, the repo has 12 capability baselines, 7 archived changes, and 7 in-flight changes. The first half of this article covers OpenSpec itself; the practice and supplementary cases are all drawn from this real directory rather than a hypothetical project.\n\nProject address: github.com/Fission-AI/… open"
   },
+  "en1|summary|f40959446569a02dd508e2121ba5a7577379f1ca": {
+    "at": "2026-12-19T17:20:46.542898Z",
+    "text": ""
+  },
   "en1|summary|f64f7b30213cb78c72e4dcc1bd74d92fcd260db3": {
     "at": "2026-12-06T23:24:22.893531Z",
     "text": "When most people hear Sandbox, their first reaction is: isn’t it just an isolated environment you can reset or delete with one click after running something? That understanding is only a small part of the picture. The author recently read the sandbox source code of DeepSeek Harness and, following its engineering approach, learned from scratch how to design and build an Agent Sandbox."
@@ -1813,6 +1817,10 @@
   },
   "en1|title|010433f21900869845d8d9cbbb604bf01cf6da7a": {
     "at": "2026-12-17T05:18:47.871691Z",
+    "text": ""
+  },
+  "en1|title|0146f61ff55b15743e62f3d695a42a80fc595dbf": {
+    "at": "2026-12-19T17:20:46.542898Z",
     "text": ""
   },
   "en1|title|014e84dc342c3075a00510921f1f2cc52ec6b34d": {
@@ -4403,6 +4411,10 @@
     "at": "2026-12-04T02:01:55.439151Z",
     "text": "Flux 3.1 image"
   },
+  "en1|title|888b73b430358cc853640fe70413ddeb68be8407": {
+    "at": "2026-12-19T17:20:46.542898Z",
+    "text": ""
+  },
   "en1|title|89112024362ec143212dc8a0b7f17533cbd535af": {
     "at": "2026-12-15T03:26:43.652865Z",
     "text": ""
@@ -5391,6 +5403,10 @@
     "at": "2026-12-10T06:53:29.950694Z",
     "text": "No cloud upload required: WhatsApp introduces small on-device AI models to tackle \"storage anxiety\" over chat screenshots"
   },
+  "en1|title|bccb0246a41754812364fc7113e73fa3b8517e56": {
+    "at": "2026-12-19T17:20:46.542898Z",
+    "text": ""
+  },
   "en1|title|bd18becd409802c62e4c553a945e6c6163be97f0": {
     "at": "2026-12-02T12:27:04.934937Z",
     "text": "AI has been out for four years now"
@@ -6210,6 +6226,10 @@
   "en1|title|e7ffe730690c6d6524cace68e9b020dd8546600a": {
     "at": "2026-12-11T12:01:53.842037Z",
     "text": "Gemini just launched Nano Banana 3 — and it's seriously exciting."
+  },
+  "en1|title|e833ec15aa1bf690cd9187624b6ed92378554b4e": {
+    "at": "2026-12-19T17:20:46.542898Z",
+    "text": ""
   },
   "en1|title|e8a2d9030ff94482dd24e6a829700cb23125eecd": {
     "at": "2026-12-06T03:56:50.333372Z",
