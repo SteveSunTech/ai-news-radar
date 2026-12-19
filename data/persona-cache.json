@@ -1,42 +1,6 @@
 {
   "version": 1,
   "entries": {
-    "story_f9a1d0c00400|pragmatic|0a5c5b24": {
-      "score": 68,
-      "review": "手里有 GB10 的可以照抄调优配置，省几天试错；没这硬件的扫一眼即可。",
-      "title_hash": "b5295d9e",
-      "scored_at": "2026-11-28T10:38:33.508509Z"
-    },
-    "story_42df241d4b16|pragmatic|0a5c5b24": {
-      "score": 58,
-      "review": "代理付款的监管口子开了条缝，做 agent 代付的盯着 TrueLayer 接口，其余人知道即可。",
-      "title_hash": "c8da811b",
-      "scored_at": "2026-11-28T10:38:36.010949Z"
-    },
-    "story_f9a1d0c00400|cynic|f4237a62": {
-      "score": 62,
-      "review": "101 tok/s 报得响亮，可量化精度、并发数、上下文长度全没提，这速度是跑给谁看的？",
-      "title_hash": "b5295d9e",
-      "scored_at": "2026-11-28T10:38:38.314310Z"
-    },
-    "story_f9a1d0c00400|paper-police|966065bf": {
-      "score": 45,
-      "review": "博客给了101 tok/s具体数字，但没代码和复现脚本，单方数据只能算有迹可循。",
-      "title_hash": "b5295d9e",
-      "scored_at": "2026-11-28T10:38:40.290172Z"
-    },
-    "story_f707740900a2|cynic|f4237a62": {
-      "score": 58,
-      "review": "合并量翻倍听着热闹，可写码批码都在自家闭环里，翻倍的是产出还是自造的活？",
-      "title_hash": "5ee980b0",
-      "scored_at": "2026-11-28T10:38:44.525025Z"
-    },
-    "story_f707740900a2|paper-police|966065bf": {
-      "score": 22,
-      "review": "只有单一转述来源，'合并量翻倍'无数据集也无复现方法，等官方技术报告。",
-      "title_hash": "5ee980b0",
-      "scored_at": "2026-11-28T10:38:46.405524Z"
-    },
     "story_2fe9b77dee4d|pragmatic|0a5c5b24": {
       "score": 70,
       "review": "下载 GGUF 前先查来源和哈希，冷门仓库别乱拉，顺手扫一遍本地模型。",
