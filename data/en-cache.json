@@ -447,6 +447,10 @@
     "at": "2026-12-13T19:56:03.610828Z",
     "text": "The first two installments got Promptfoo and DeepEval up and running; this one covers RAGAS, the specialist tool for RAG evaluation. Knowledge-base Q&A is the most widely deployed LLM application in the enterprise, and evaluating it has its own playbook — retrieval and generation are scored separately, and the metrics that require reference answers differ by scenario. The industry's shared language for that playbook is what RAGAS defines.\n\nRAGAS (RAG Assessment) is an open-source Python evaluation framework from Exploding-Gradients built specifically for RAG retrieval-augmented generation. It uses LLM-as-a-Judge to score the retrieval stage and the generation stage separately through automated scoring, and it can evaluate without large amounts of human-annotated ground-truth answers — making it one of the de facto standard tools in RAG evaluation.\n\nThe positioning matches the previous two articles: this piece teaches how to use the tool itself, walking through everything end-to-end in a demo environment that connects directly to Zhipu's models; the full hands-on walkthrough with a real knowledge-base project will come later in the RAG project tutorial.\n\nThe subject under test is uniformly Zhipu's latest flagship model, GLM-"
   },
+  "en1|summary|3e7a240b338a04eec5b6bf9d80bfd33faf48bf9e": {
+    "at": "2026-12-20T17:23:13.549339Z",
+    "text": ""
+  },
   "en1|summary|3e7c13559e96ee3352e204d543ce1ea224f11c0e": {
     "at": "2026-12-13T02:54:46.539488Z",
     "text": "Seriously not for kids — damn, it's all AI de-pixelation\n\nhttps://t.co/VBSslUEbaW\n\nJasna-LTX resource library #NSFW\nSeriously not for kids — damn, it's all AI de-pixelation\n\nhttps://t.co/VBSslUEbaW\n\nJasna-LTX resource library #NSFW\nSeriously not for kids — damn, it's all AI de-pixelation\n\nhttps://t.co/VBSslUEbaW\n\nJasna-LTX resource library #NSFW\nSee the latest posts and join the conversation"
@@ -5823,6 +5827,10 @@
     "at": "2026-12-10T01:29:53.694975Z",
     "text": "Nvidia, Microsoft, and OpenAI join forces to make Agent context interoperable! Anthropic absent"
   },
+  "en1|title|dab9679daf02899eddb22a4bb83c93cb57f975dc": {
+    "at": "2026-12-20T17:23:13.549339Z",
+    "text": ""
+  },
   "en1|title|dae6d6b8ef0efc674abac0c9589da1be1d6552f0": {
     "at": "2026-12-09T02:38:40.748138Z",
     "text": "Google Gemini 4 Neon moves its cache to SSD: 12 hours of free storage, with cache hits billed at just 5% of the normal rate"
@@ -6020,7 +6028,7 @@
     "text": "Gemini just launched Nano Banana 3 — and it's seriously exciting."
   },
   "en1|title|e833ec15aa1bf690cd9187624b6ed92378554b4e": {
-    "at": "2026-12-19T17:20:46.542898Z",
+    "at": "2026-12-20T17:23:13.549339Z",
     "text": ""
   },
   "en1|title|e8a2d9030ff94482dd24e6a829700cb23125eecd": {
