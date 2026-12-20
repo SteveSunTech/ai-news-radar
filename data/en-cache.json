@@ -167,6 +167,10 @@
     "at": "2026-12-13T15:57:21.969913Z",
     "text": "🚨 Sen. Elizabeth Warren calls for a new federal agency to regulate AI, saying \"executives who set loose AI that puts people at risk\" could even face jail time\nSee the latest updates and join the conversation"
   },
+  "en1|summary|15ab4906c44fc051d04fd39df4f788669ee3cf8c": {
+    "at": "2026-12-20T08:22:19.034691Z",
+    "text": ""
+  },
   "en1|summary|168b556f01b14336b9a82886e36c61947e87e31b": {
     "at": "2026-12-07T04:16:38.785146Z",
     "text": "This week’s AI briefing covers November 30 to December 6, 2026, focusing on feature acceptance for coding agents, decision memory for robots, and action authorization for enterprise agents.\n\nThis week’s AI news centers on feature acceptance, decision memory, and action authorization, reviewing key product developments, industry trends, and risk signals.\n\nIssue 2026 W49 • 2026/12/06\n\nThis week’s keywords: Feature acceptance / Decision memory / Action authorization\n\nEditor’s note: Agents can take over more steps, but what ultimately determines whether work can be delivered is what they act on, who can approve their actions, and how results are accepted item by item.\n\nCoverage period: November 30–December 6, 2026. All seven daily issues are included, organized by calendar week; some papers were first released before this week. The weekly briefing merges duplicate coverage, checks key data against paper abstracts and original vendor materials, does not treat preprint results as independent replication, and does not present unverified mathematical or cryptographic breakthroughs as established conclusions.\n\nNL2Repo-Pro sets the pass standard at the individual feature level: tests that directly cover the feature must all pass. In the two sets"
@@ -250,6 +254,10 @@
   "en1|summary|21d91ef2dd0502676f2ca253f5681bd621081ec1": {
     "at": "2026-12-11T08:32:39.011849Z",
     "text": "The AI's draft isn't good enough, but all you can say is \"optimize it again\"? After switching models, the author noticed a gap at work: delivery quality went up, but their own ability to spot problems and guide revisions didn't necessarily keep pace. Newcomers to the workforce in particular can easily skip the growth that comes from trial, error, and feedback. Here's how they solved it."
+  },
+  "en1|summary|227a53872421e4aac1d75aaeb42b1826270742c8": {
+    "at": "2026-12-20T08:22:19.034691Z",
+    "text": ""
   },
   "en1|summary|2281c86517aec0d4becdc7afbfae250bd755c071": {
     "at": "2026-12-17T05:18:47.871691Z",
@@ -982,6 +990,10 @@
   "en1|summary|8c7ab26555eaadfc09cec39bdc4c996e66b5ed64": {
     "at": "2026-12-04T13:42:50.025669Z",
     "text": "Word count: 4,936 characters\nReading time: about 16 minutes\n\nJiuwenSwarm Enterprise Edition has completed an architecture upgrade, supporting AI Agents at scale in finance and other highly sensitive scenarios. Through multi-replica high availability, full-link security, A+K computing affinity, and coordinated general computing, AI computing, network, and storage, it delivers second-level concurrent response and a stable long-conversation experience. Postal Savings Bank of China has rolled out its agent execution engine broadly across smart office scenarios.\n\nIt supports multi-tenant permission isolation and audit compliance; enables coordinated scheduling of inference, sandbox, network, and storage; and has been validated in a bank production environment for large-scale employee collaboration.\n\nIntended for AI platform engineers, enterprise SREs, and financial industry technical architects.\n\nAs AI Agents stride from personal desktops into enterprise intranets, the industry's core question has long since shifted from \"can it run\" to \"can it run at scale, at low cost, securely and controllably.\" Single-machine swarms have proven the value of multi-agent collaboration, but truly entering enterprise production systems tests far more than collaboration itself. The same system must serve many users and teams at once while meeting enterprise requirements for permissions, isolation, audit, and service continuity. Single-machine architectures have clear limits on all these fronts.\n\nAt the 2026 APEC Informal Leaders' Meeting, which just closed in Shenzhen, AI innovation and application was a key topic under the theme of \"open, innovative, cooperative.\" Turning innovation into real productivity requires AI Agents to enter real enterprise business, in secure"
+  },
+  "en1|summary|8de0b2be3f9e7b8b2ddec746ca213c47eecd9da4": {
+    "at": "2026-12-20T08:22:19.034691Z",
+    "text": ""
   },
   "en1|summary|8e47a9a6050c455a2e2d75075874b265533e563b": {
     "at": "2026-12-13T02:54:46.539488Z",
@@ -1940,7 +1952,7 @@
     "text": ""
   },
   "en1|title|0d15977241945eda8338c0ddab0044780542c213": {
-    "at": "2026-12-19T08:21:33.307266Z",
+    "at": "2026-12-20T08:22:19.034691Z",
     "text": ""
   },
   "en1|title|0d4a1ac5faea88fc3bffe5f8b948091eaadf237d": {
@@ -2422,6 +2434,10 @@
   "en1|title|212f81295cb1785b04c68149e4f4161491e8838c": {
     "at": "2026-12-11T12:01:53.842037Z",
     "text": "I Cut My Skills Down to 12 and My Agent Got More Accurate"
+  },
+  "en1|title|2150011d01874419fd416db90ea1ffbf5e9f7f34": {
+    "at": "2026-12-20T08:22:19.034691Z",
+    "text": ""
   },
   "en1|title|2154eb8e1a7a33ff2ab35b97d0b474902353f03c": {
     "at": "2026-12-08T11:54:01.288835Z",
@@ -4772,7 +4788,7 @@
     "text": "Hands-on with Magpie, the 47.8K-star open-source AI gateway: pooling free quotas across multiple accounts, smart routing, and a complete cloud server deployment guide"
   },
   "en1|title|a4084959fc9d9f5497ec5d02cfbfe72d174453ea": {
-    "at": "2026-12-19T08:21:33.307266Z",
+    "at": "2026-12-20T08:22:19.034691Z",
     "text": ""
   },
   "en1|title|a4195644ec7504cc523256307621e42917734988": {
@@ -5157,6 +5173,10 @@
   },
   "en1|title|b775d9674d1187c151f67ae8146f961f75539b62": {
     "at": "2026-12-16T01:18:50.609433Z",
+    "text": ""
+  },
+  "en1|title|b77e8f82ccdb66fb30a33a93aeae1e21d1a5a512": {
+    "at": "2026-12-20T08:22:19.034691Z",
     "text": ""
   },
   "en1|title|b800ad2490ba3ed156b785f359054347fc2776f9": {
@@ -5593,6 +5613,10 @@
   },
   "en1|title|cda4b1b5deea91c4fbe5733f69f464da1d48dfa0": {
     "at": "2026-12-14T07:34:31.014852Z",
+    "text": ""
+  },
+  "en1|title|cddba844f4dacdb98ee5bf7a33fcff71f6f1a19d": {
+    "at": "2026-12-20T08:22:19.034691Z",
     "text": ""
   },
   "en1|title|ce0c65baf6d328578a4f1610a420189f665b855d": {
@@ -6362,6 +6386,10 @@
   "en1|title|fccbcb5bde574559d8237379dc96d1f20b0c18c9": {
     "at": "2026-12-13T15:57:21.969913Z",
     "text": "Karl reveals a new trick for running high-precision 3D with GPT 6.3 Astra"
+  },
+  "en1|title|fce0a446717cc1edb0220d32f17473d348e82474": {
+    "at": "2026-12-20T08:22:19.034691Z",
+    "text": ""
   },
   "en1|title|fd017011f23895ec01478ddc371ddf9fd1520e70": {
     "at": "2026-12-07T04:16:38.785146Z",

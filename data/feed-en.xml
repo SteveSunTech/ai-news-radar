@@ -5,7 +5,7 @@
 <link>https://news.learnprompt.pro/en</link>
 <description>A curated 24-hour radar of AI news: official releases, new models and high-signal discussion.</description>
 <language>en</language>
-<lastBuildDate>Sun, 20 Dec 2026 05:18:41 +0000</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 08:22:19 +0000</lastBuildDate>
 <atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" type="application/rss+xml" href="https://news.learnprompt.pro/en/feed.xml"/>
 <item>
 <title>DeepSeek-V4.1-Flash-1214 — Open-weight 1M-context model with parallel tool execution</title>
@@ -13,7 +13,7 @@
 <guid isPermaLink="true">https://www.producthunt.com/products/deepseek</guid>
 <description>Open-weight 1M-context model with parallel tool execution (Product Hunt)</description>
 <category>Worth watching</category>
-<pubDate>Sun, 20 Dec 2026 04:55:24 +0000</pubDate>
+<pubDate>Sun, 20 Dec 2026 07:37:23 +0000</pubDate>
 </item>
 <item>
 <title>Mitnc——MIT 许可证，适用于所有人，Anthropic 除外</title>
@@ -51,23 +51,9 @@
 <title>最便宜/最快的无审查 DeepSeek v4.1 1214 Flash – 812 token/s</title>
 <link>https://compute.cheap/models/deepseek-v4-1-flash</link>
 <guid isPermaLink="true">https://compute.cheap/models/deepseek-v4-1-flash</guid>
-<description>Uncensored (abliterated) DeepSeek V4.1 Flash: $0.0938 input / $0.375 output per million tokens. Real cost at typical traffic mix (95.2% cached input): $0.0094 per million tokens. Compared with selected providers of uncensored (abliterated) DeepSeek V4.1 Flash. Checked December 14, 2026.
-Uncensored (abliterated) DeepSeek V4.1 Flash: $0.0938 input / $0.375 output per million tokens. Real cost at typical traffic mix (95.2% cached input): $0.0094 per million tokens. Compared with selected providers (compute.cheap)</description>
+<description>最便宜/最快的无审查 DeepSeek v4.1 1214 Flash – 812 token/s (compute.cheap)</description>
 <category>Worth watching</category>
 <pubDate>Sun, 20 Dec 2026 05:03:29 +0000</pubDate>
-</item>
-<item>
-<title>Google 发布可减少编码智能体 token 使用量的开源工具</title>
-<link>https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner</link>
-<guid isPermaLink="true">https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner</guid>
-<description>SpannerCG is an open-source code-graph indexer and MCP tool for Spanner that allows AI coding agents to use fewer tokens and make fewer tool calls.
-SpannerCG is an open-source code-graph indexer and MCP tool for Spanner that allows AI coding agents to use fewer tokens and make fewer tool calls.
-SpannerCG is an open-source code-graph indexer and MCP tool for Spanner that allows AI coding agents to use fewer tokens and make fewer tool calls.
-Software Engineer
-Group Product Manager
-The front door t (cloud.google.com)</description>
-<category>Worth watching</category>
-<pubDate>Sun, 20 Dec 2026 03:11:37 +0000</pubDate>
 </item>
 <item>
 <title>前员工称，OpenAI 和 Anthropic 将取胜置于安全之上</title>
@@ -76,6 +62,14 @@ The front door t (cloud.google.com)</description>
 <description>前员工称，OpenAI 和 Anthropic 将取胜置于安全之上 (www.npr.org)</description>
 <category>Multi-source buzz</category>
 <pubDate>Sat, 19 Dec 2026 16:15:41 +0000</pubDate>
+</item>
+<item>
+<title>Google 发布可减少编码智能体 token 使用量的开源工具</title>
+<link>https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner</link>
+<guid isPermaLink="true">https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner</guid>
+<description>Google 发布可减少编码智能体 token 使用量的开源工具 (cloud.google.com)</description>
+<category>Worth watching</category>
+<pubDate>Sun, 20 Dec 2026 03:11:37 +0000</pubDate>
 </item>
 <item>
 <title>Anthropic 正在成为对科学自由最大的威胁之一</title>
@@ -121,17 +115,9 @@ The front door t (cloud.google.com)</description>
 <title>Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks</title>
 <link>https://www.manifold.security/blog/chicane-open-source-web-decoy</link>
 <guid isPermaLink="true">https://www.manifold.security/blog/chicane-open-source-web-decoy</guid>
-<description>Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks (Hacker News)</description>
+<description>Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks</description>
 <category>Worth watching</category>
 <pubDate>Sat, 19 Dec 2026 17:41:33 +0000</pubDate>
-</item>
-<item>
-<title>Show HN: ML News – Hacker News for machine learning related content</title>
-<link>https://mlnews.fyi</link>
-<guid isPermaLink="true">https://mlnews.fyi</guid>
-<description>Show HN: ML News – Hacker News for machine learning related content</description>
-<category>Worth watching</category>
-<pubDate>Sat, 19 Dec 2026 07:25:36 +0000</pubDate>
 </item>
 </channel>
 </rss>
