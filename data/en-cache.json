@@ -911,8 +911,16 @@
     "at": "2026-12-07T16:59:57.054160Z",
     "text": "Running the full clinical research workflow with Tencent WorkBuddy: connecting WeChat, ima and Zotero, and covering data de-identification and cleaning, tiered topic selection, PubMed search, literature reviews and Meta-analysis, six-dimension peer review, and one-click reformatting for journal submission.\n\nWho it's for: clinicians, medical master's and PhD students, hospital research leads, and medical science writers. Core goal: break out of the inefficient habit of using LLMs as a Baidu search box, and use WorkBuddy (together with QClaw, Zotero and the ima knowledge base) to run a complete closed loop spanning daily clinical office work, data cleaning and de-identification, research topic selection, literature search and review, Meta-analysis, six-dimension simulated peer review, and one-click journal reformatting and figure creation.\n\nUnder the dual pressure of clinical duties and research, many doctors and graduate students have tried a range of AI tools, only to hit pitfalls with little to show for it — the answers are too generic, or they end up copying and pasting prompts over and over and dragging dozens of PDFs back and forth until they're exhausted.\n\nThe real dividing line isn't which LLM you switch to, but upgrading your way of working from single-sentence questions to an Agent workflow. This article uses Tencent's desktop AI agent WorkBuddy (along with the related \"Lobster\" family of tools) as its core to walk step by step through a hands-on medical research guide that clinicians can pick up at a glance and put to work immediately.\n\nMany clinicians often have one"
   },
+  "en1|summary|7fcef17df77486180e30d8d0000bea2d3a1a971c": {
+    "at": "2026-12-20T02:23:09.257295Z",
+    "text": ""
+  },
   "en1|summary|81a6697f8cb25c948e3f2df84c3114d5f1ec3942": {
     "at": "2026-12-18T11:18:39.503359Z",
+    "text": ""
+  },
+  "en1|summary|81df384d3884f4c0b44c8608f87a709245893f45": {
+    "at": "2026-12-20T02:23:09.257295Z",
     "text": ""
   },
   "en1|summary|82f8a8db02da79e8b660cce6764ba5e59bdd65e1": {
@@ -1506,6 +1514,10 @@
   "en1|summary|de4fe709124967baf14c09995f901de8f3bff57f": {
     "at": "2026-12-09T07:41:07.937461Z",
     "text": "AI is good at climbing the mountain in front of it; humans are responsible for finding the next mountain worth climbing.\nAI is good at climbing the mountain in front of it; humans are responsible for finding the next mountain worth climbing.\nWord count: 18,290 characters\nReading time: about 60 minutes\n\nSpawn used an AI Agent to manage 7 million lines of game engine code and eliminated manual code review, but rewrote the engine five times in rapid succession, highlighting AI's bottleneck in system-level engineering stability and long-term evolution.\n\nAI can generate runnable games but struggles to guarantee architectural consistency in large engines; Agent automation sharply boosts development throughput but heightens the risk of technical debt accumulation; a16z field-validated the feasibility of prompt-driven game generation while exposing the absence of real-time collaboration and a quality closed loop.\n\nSuitable for game engine engineers, AI engineering leads, and technical decision-makers.\n\nCompiled by Lin Qibei | Planned by Tina\n\nFrom frontend to backend, from application development to low-level hardware operators, AI is taking software development strongholds one by one. Now game development seems no exception: it can write code, draw art assets, generate music and sound effects, and even build a multiplayer game from a single prompt. But as the skills required for game development are gradually mastered by AI, has game development itself really been conquered by AI?\n\nAI game creation platform Spawn offers a case with a striking contrast: this company of just 10 employees..."
+  },
+  "en1|summary|de9ca9a28c91cf775c75f63ab95a5411d4ec7f45": {
+    "at": "2026-12-20T02:23:09.257295Z",
+    "text": ""
   },
   "en1|summary|e02efe9befd6689f232a46c019382a42abe0f7ef": {
     "at": "2026-12-12T07:04:16.971074Z",
@@ -2807,6 +2819,10 @@
     "at": "2026-12-03T18:49:45.036664Z",
     "text": "AI adoption is an organizational design problem"
   },
+  "en1|title|33f6cba7bfae749cd75485e566a21909a176d2d4": {
+    "at": "2026-12-20T02:23:09.257295Z",
+    "text": ""
+  },
   "en1|title|3401ff614a269019ce4cac5c6e571b7c9258e9f0": {
     "at": "2026-12-19T05:18:32.577688Z",
     "text": ""
@@ -3233,6 +3249,10 @@
   },
   "en1|title|4e481059b4de6c3833d7fb7afe3229bbf0fb47c9": {
     "at": "2026-12-15T03:26:43.652865Z",
+    "text": ""
+  },
+  "en1|title|4e93122c3a5bc046239bee172d7477ce3c38d87c": {
+    "at": "2026-12-20T02:23:09.257295Z",
     "text": ""
   },
   "en1|title|4eceff9a2adcacadefcff4b202bfcd576dcdb455": {
@@ -4979,6 +4999,10 @@
     "at": "2026-12-02T14:26:57.101870Z",
     "text": "T3 Code wouldn't connect, so I switched to Orca and renamed a test with a single sentence to Codex from my phone"
   },
+  "en1|title|aced3a61b66107cc26ee006066ecea3770cf2608": {
+    "at": "2026-12-20T02:23:09.257295Z",
+    "text": ""
+  },
   "en1|title|acf4732fbb8c506f1bb0970c34cf62d5007bc644": {
     "at": "2026-12-03T18:49:45.036664Z",
     "text": "Holy crap—newest student loophole: a free year of Google AI Pro. Hurry, this one's about to close https://one.google.com/ai-student?"
@@ -5690,6 +5714,10 @@
   "en1|title|d227020fdb8ec7a96630d5146b839cb386fb72e0": {
     "at": "2026-12-07T16:59:57.054160Z",
     "text": "Building a Personal Knowledge Base with DSH + LLM Wiki, Part 2: Connecting DeepSeek Harness to LLM Wiki (Hands-On)"
+  },
+  "en1|title|d229cf4691cf44fef3d90451bab92a2fd4400f28": {
+    "at": "2026-12-20T02:23:09.257295Z",
+    "text": ""
   },
   "en1|title|d29bd9454eeb0fbfb9b207c0cd2847c7706a61af": {
     "at": "2026-12-10T06:53:29.950694Z",
