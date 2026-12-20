@@ -1,8 +1,145 @@
 {
-  "generated_at": "2026-12-20T02:23:09.257295Z",
+  "generated_at": "2026-12-20T05:18:41.562523Z",
   "window_hours": 24,
-  "total_items": 13,
+  "total_items": 15,
   "items": [
+    {
+      "story_id": "story_3414631f57bb",
+      "title": "DeepSeek-V4.1-Flash-1214 — 具有并行工具执行的开放权重 1M 上下文模型 / DeepSeek-V4.1-Flash-1214 — Open-weight 1M-context model with parallel tool execution",
+      "url": "https://www.producthunt.com/products/deepseek",
+      "primary_url": "https://www.producthunt.com/products/deepseek",
+      "source": "Product Hunt",
+      "source_name": "Product Hunt",
+      "sources": [
+        {
+          "id": "f448435cb7e3307023093b1f5a801a0f8ccb4fcc",
+          "title": "DeepSeek-V4.1-Flash-1214 — 具有并行工具执行的开放权重 1M 上下文模型 / DeepSeek-V4.1-Flash-1214 — Open-weight 1M-context model with parallel tool execution",
+          "title_zh": "DeepSeek-V4.1-Flash-1214 — 具有并行工具执行的开放权重 1M 上下文模型",
+          "title_en": "DeepSeek-V4.1-Flash-1214 — Open-weight 1M-context model with parallel tool execution",
+          "title_original": "DeepSeek-V4.1-Flash-1214 — Open-weight 1M-context model with parallel tool execution",
+          "summary": "Open-weight 1M-context model with parallel tool execution",
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/deepseek",
+          "source": "Product Hunt",
+          "source_name": "Product Hunt",
+          "site_id": "producthunt",
+          "published_at": "2026-12-14T12:34:12Z",
+          "updated_at": "2026-12-20T04:55:24Z",
+          "recency_basis": "updated_at",
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "2466163aeba3c991b1c47368ac339e0a3afcf6f6",
+          "title": "DeepSeek-V4.1-Flash-1214",
+          "title_zh": null,
+          "title_en": "DeepSeek-V4.1-Flash-1214",
+          "title_original": "DeepSeek-V4.1-Flash-1214",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/deepseek",
+          "source": "producthunt",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-19T14:21:59.337000Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Product Hunt",
+        "producthunt"
+      ],
+      "items": [
+        {
+          "id": "f448435cb7e3307023093b1f5a801a0f8ccb4fcc",
+          "title": "DeepSeek-V4.1-Flash-1214 — 具有并行工具执行的开放权重 1M 上下文模型 / DeepSeek-V4.1-Flash-1214 — Open-weight 1M-context model with parallel tool execution",
+          "title_zh": "DeepSeek-V4.1-Flash-1214 — 具有并行工具执行的开放权重 1M 上下文模型",
+          "title_en": "DeepSeek-V4.1-Flash-1214 — Open-weight 1M-context model with parallel tool execution",
+          "title_original": "DeepSeek-V4.1-Flash-1214 — Open-weight 1M-context model with parallel tool execution",
+          "summary": "Open-weight 1M-context model with parallel tool execution",
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/deepseek",
+          "source": "Product Hunt",
+          "source_name": "Product Hunt",
+          "site_id": "producthunt",
+          "published_at": "2026-12-14T12:34:12Z",
+          "updated_at": "2026-12-20T04:55:24Z",
+          "recency_basis": "updated_at",
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "2466163aeba3c991b1c47368ac339e0a3afcf6f6",
+          "title": "DeepSeek-V4.1-Flash-1214",
+          "title_zh": null,
+          "title_en": "DeepSeek-V4.1-Flash-1214",
+          "title_original": "DeepSeek-V4.1-Flash-1214",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/deepseek",
+          "source": "producthunt",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-19T14:21:59.337000Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5932,
+      "importance": 0.5932,
+      "importance_score": 0.5932,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.54,
+        "ai_relevance": 0.65,
+        "recency": 0.9944,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-19T14:21:59.337000Z",
+      "latest_at": "2026-12-20T04:55:24Z",
+      "primary_item": {
+        "id": "f448435cb7e3307023093b1f5a801a0f8ccb4fcc",
+        "title": "DeepSeek-V4.1-Flash-1214 — 具有并行工具执行的开放权重 1M 上下文模型 / DeepSeek-V4.1-Flash-1214 — Open-weight 1M-context model with parallel tool execution",
+        "title_zh": "DeepSeek-V4.1-Flash-1214 — 具有并行工具执行的开放权重 1M 上下文模型",
+        "title_en": "DeepSeek-V4.1-Flash-1214 — Open-weight 1M-context model with parallel tool execution",
+        "title_original": "DeepSeek-V4.1-Flash-1214 — Open-weight 1M-context model with parallel tool execution",
+        "summary": "Open-weight 1M-context model with parallel tool execution",
+        "recommend_reason_zh": null,
+        "url": "https://www.producthunt.com/products/deepseek",
+        "source": "Product Hunt",
+        "source_name": "Product Hunt",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": null
+        }
+      }
+    },
     {
       "story_id": "story_bd7e066a4177",
       "title": "Mitnc——MIT 许可证，适用于所有人，Anthropic 除外",
@@ -233,15 +370,15 @@
       ],
       "item_count": 5,
       "duplicate_count": 5,
-      "score": 0.5975,
-      "importance": 0.5975,
-      "importance_score": 0.5975,
+      "score": 0.591,
+      "importance": 0.591,
+      "importance_score": 0.591,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8706,
+        "recency": 0.8346,
         "story_heat": 1.0
       },
       "category": "multi_source",
@@ -261,143 +398,6 @@
         "url": "https://github.com/the-shop/mitnc",
         "source": "github.com",
         "source_name": "Buzzing",
-        "en": {
-          "title": null,
-          "summary": null,
-          "reason": null
-        }
-      }
-    },
-    {
-      "story_id": "story_3414631f57bb",
-      "title": "DeepSeek-V4.1-Flash-1214 — 具有并行工具执行的开放权重 1M 上下文模型 / DeepSeek-V4.1-Flash-1214 — Open-weight 1M-context model with parallel tool execution",
-      "url": "https://www.producthunt.com/products/deepseek",
-      "primary_url": "https://www.producthunt.com/products/deepseek",
-      "source": "Product Hunt",
-      "source_name": "Product Hunt",
-      "sources": [
-        {
-          "id": "f448435cb7e3307023093b1f5a801a0f8ccb4fcc",
-          "title": "DeepSeek-V4.1-Flash-1214 — 具有并行工具执行的开放权重 1M 上下文模型 / DeepSeek-V4.1-Flash-1214 — Open-weight 1M-context model with parallel tool execution",
-          "title_zh": "DeepSeek-V4.1-Flash-1214 — 具有并行工具执行的开放权重 1M 上下文模型",
-          "title_en": "DeepSeek-V4.1-Flash-1214 — Open-weight 1M-context model with parallel tool execution",
-          "title_original": "DeepSeek-V4.1-Flash-1214 — Open-weight 1M-context model with parallel tool execution",
-          "summary": "Open-weight 1M-context model with parallel tool execution",
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/deepseek",
-          "source": "Product Hunt",
-          "source_name": "Product Hunt",
-          "site_id": "producthunt",
-          "published_at": "2026-12-14T12:34:12Z",
-          "updated_at": "2026-12-20T02:17:56Z",
-          "recency_basis": "updated_at",
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "2466163aeba3c991b1c47368ac339e0a3afcf6f6",
-          "title": "DeepSeek-V4.1-Flash-1214",
-          "title_zh": null,
-          "title_en": "DeepSeek-V4.1-Flash-1214",
-          "title_original": "DeepSeek-V4.1-Flash-1214",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/deepseek",
-          "source": "producthunt",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-19T14:21:59.337000Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Product Hunt",
-        "producthunt"
-      ],
-      "items": [
-        {
-          "id": "f448435cb7e3307023093b1f5a801a0f8ccb4fcc",
-          "title": "DeepSeek-V4.1-Flash-1214 — 具有并行工具执行的开放权重 1M 上下文模型 / DeepSeek-V4.1-Flash-1214 — Open-weight 1M-context model with parallel tool execution",
-          "title_zh": "DeepSeek-V4.1-Flash-1214 — 具有并行工具执行的开放权重 1M 上下文模型",
-          "title_en": "DeepSeek-V4.1-Flash-1214 — Open-weight 1M-context model with parallel tool execution",
-          "title_original": "DeepSeek-V4.1-Flash-1214 — Open-weight 1M-context model with parallel tool execution",
-          "summary": "Open-weight 1M-context model with parallel tool execution",
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/deepseek",
-          "source": "Product Hunt",
-          "source_name": "Product Hunt",
-          "site_id": "producthunt",
-          "published_at": "2026-12-14T12:34:12Z",
-          "updated_at": "2026-12-20T02:17:56Z",
-          "recency_basis": "updated_at",
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "2466163aeba3c991b1c47368ac339e0a3afcf6f6",
-          "title": "DeepSeek-V4.1-Flash-1214",
-          "title_zh": null,
-          "title_en": "DeepSeek-V4.1-Flash-1214",
-          "title_original": "DeepSeek-V4.1-Flash-1214",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/deepseek",
-          "source": "producthunt",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-19T14:21:59.337000Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.594,
-      "importance": 0.594,
-      "importance_score": 0.594,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.54,
-        "ai_relevance": 0.65,
-        "recency": 0.9987,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-19T14:21:59.337000Z",
-      "latest_at": "2026-12-20T02:17:56Z",
-      "primary_item": {
-        "id": "f448435cb7e3307023093b1f5a801a0f8ccb4fcc",
-        "title": "DeepSeek-V4.1-Flash-1214 — 具有并行工具执行的开放权重 1M 上下文模型 / DeepSeek-V4.1-Flash-1214 — Open-weight 1M-context model with parallel tool execution",
-        "title_zh": "DeepSeek-V4.1-Flash-1214 — 具有并行工具执行的开放权重 1M 上下文模型",
-        "title_en": "DeepSeek-V4.1-Flash-1214 — Open-weight 1M-context model with parallel tool execution",
-        "title_original": "DeepSeek-V4.1-Flash-1214 — Open-weight 1M-context model with parallel tool execution",
-        "summary": "Open-weight 1M-context model with parallel tool execution",
-        "recommend_reason_zh": null,
-        "url": "https://www.producthunt.com/products/deepseek",
-        "source": "Product Hunt",
-        "source_name": "Product Hunt",
         "en": {
           "title": null,
           "summary": null,
@@ -507,15 +507,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5923,
-      "importance": 0.5923,
-      "importance_score": 0.5923,
+      "score": 0.5863,
+      "importance": 0.5863,
+      "importance_score": 0.5863,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.5256,
         "source_tier": 0.54,
         "ai_relevance": 0.73,
-        "recency": 0.8043,
+        "recency": 0.7711,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -556,7 +556,7 @@
           "title_zh": "别按 Claude API 的费率付费",
           "title_en": null,
           "title_original": "别按 Claude API 的费率付费",
-          "summary": "If you’re paying Claude’s API rates, are you sure they aren’t\nfleecing you? Maybe you’re building an application that uses Anthropic’s\nmodels for intelligence. Maybe you use Opus 5.5 in Pi. Maybe, like me,\nyou’re developing a little benchmark and you just want to see how\nAnthropic’s models stack up.\nI think they might be fleecing you. Anthropic’s API proved so\nexpensive, and yielded such non-competitive results for the price,\nthat I dropped Claude from my analysis altogether. Maybe you’re spendi",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
           "source": "lukasschwab.me",
@@ -598,7 +598,7 @@
           "title_zh": "不支付 Claude API 费率",
           "title_en": "Don't pay Claude API rates",
           "title_original": "Don't pay Claude API rates",
-          "summary": "1. Models have “benchmark awareness” and will try harder if the question looks like a benchmark. 2. Models are post trained on questions that are very much like popular benchmarks. Cost performance will be different the more out of sample you get. 3. Real world tasks are heavily multi turn and variable with some very short tasks and other very long ones. (Famously, artificial analysis doesn’t even support compaction.) 4. Benchmarks are calibrated for performance which leaves their cost signal no",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://news.ycombinator.com/item?id=50971112",
           "source": "hackernews",
@@ -627,7 +627,7 @@
           "title_zh": "别按 Claude API 的费率付费",
           "title_en": null,
           "title_original": "别按 Claude API 的费率付费",
-          "summary": "If you’re paying Claude’s API rates, are you sure they aren’t\nfleecing you? Maybe you’re building an application that uses Anthropic’s\nmodels for intelligence. Maybe you use Opus 5.5 in Pi. Maybe, like me,\nyou’re developing a little benchmark and you just want to see how\nAnthropic’s models stack up.\nI think they might be fleecing you. Anthropic’s API proved so\nexpensive, and yielded such non-competitive results for the price,\nthat I dropped Claude from my analysis altogether. Maybe you’re spendi",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
           "source": "lukasschwab.me",
@@ -669,7 +669,7 @@
           "title_zh": "不支付 Claude API 费率",
           "title_en": "Don't pay Claude API rates",
           "title_original": "Don't pay Claude API rates",
-          "summary": "1. Models have “benchmark awareness” and will try harder if the question looks like a benchmark. 2. Models are post trained on questions that are very much like popular benchmarks. Cost performance will be different the more out of sample you get. 3. Real world tasks are heavily multi turn and variable with some very short tasks and other very long ones. (Famously, artificial analysis doesn’t even support compaction.) 4. Benchmarks are calibrated for performance which leaves their cost signal no",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://news.ycombinator.com/item?id=50971112",
           "source": "hackernews",
@@ -687,15 +687,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5634,
-      "importance": 0.5634,
-      "importance_score": 0.5634,
+      "score": 0.5563,
+      "importance": 0.5563,
+      "importance_score": 0.5563,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.959,
+        "recency": 0.9193,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -710,7 +710,7 @@
         "title_zh": "别按 Claude API 的费率付费",
         "title_en": null,
         "title_original": "别按 Claude API 的费率付费",
-        "summary": "If you’re paying Claude’s API rates, are you sure they aren’t\nfleecing you? Maybe you’re building an application that uses Anthropic’s\nmodels for intelligence. Maybe you use Opus 5.5 in Pi. Maybe, like me,\nyou’re developing a little benchmark and you just want to see how\nAnthropic’s models stack up.\nI think they might be fleecing you. Anthropic’s API proved so\nexpensive, and yielded such non-competitive results for the price,\nthat I dropped Claude from my analysis altogether. Maybe you’re spendi",
+        "summary": null,
         "recommend_reason_zh": null,
         "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
         "source": "lukasschwab.me",
@@ -778,7 +778,7 @@
           "title_zh": "LLM之地的 Linux [视频]",
           "title_en": "Linux in the Land of LLMs [video]",
           "title_original": "Linux in the Land of LLMs [video]",
-          "summary": "reply\nreply\nreply\nreply\nThe code not only will continue to compile, but also a cursory look at 80% of the code, wont allow you to see the model started to subtly hallucinate in the wrong direction. We need a site similar to this one: https://www.damiencharlotin.com/hallucinations/ but for code and tech. I pity this generation raised on vide coding. They are like musicians raised on AI generated music, who think changing a prompt is composing.\nWe need a site similar to this one: https://www.damie",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://news.ycombinator.com/item?id=50966500",
           "source": "hackernews",
@@ -849,7 +849,7 @@
           "title_zh": "LLM之地的 Linux [视频]",
           "title_en": "Linux in the Land of LLMs [video]",
           "title_original": "Linux in the Land of LLMs [video]",
-          "summary": "reply\nreply\nreply\nreply\nThe code not only will continue to compile, but also a cursory look at 80% of the code, wont allow you to see the model started to subtly hallucinate in the wrong direction. We need a site similar to this one: https://www.damiencharlotin.com/hallucinations/ but for code and tech. I pity this generation raised on vide coding. They are like musicians raised on AI generated music, who think changing a prompt is composing.\nWe need a site similar to this one: https://www.damie",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://news.ycombinator.com/item?id=50966500",
           "source": "hackernews",
@@ -867,15 +867,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5523,
-      "importance": 0.5523,
-      "importance_score": 0.5523,
+      "score": 0.5456,
+      "importance": 0.5456,
+      "importance_score": 0.5456,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8972,
+        "recency": 0.8601,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -895,6 +895,280 @@
         "url": "https://www.youtube.com/watch?v=WBFmvjLVSio",
         "source": "Hacker News",
         "source_name": "TechURLs",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": null
+        }
+      }
+    },
+    {
+      "story_id": "story_5abae71da673",
+      "title": "最便宜/最快的无审查 DeepSeek v4.1 1214 Flash – 812 token/s",
+      "url": "https://compute.cheap/models/deepseek-v4-1-flash",
+      "primary_url": "https://compute.cheap/models/deepseek-v4-1-flash",
+      "source": "compute.cheap",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "20966d9ce1305949ec47cfd5611edd06577e91a2",
+          "title": "最便宜/最快的无审查 DeepSeek v4.1 1214 Flash – 812 token/s",
+          "title_zh": "最便宜/最快的无审查 DeepSeek v4.1 1214 Flash – 812 token/s",
+          "title_en": null,
+          "title_original": "最便宜/最快的无审查 DeepSeek v4.1 1214 Flash – 812 token/s",
+          "summary": "Uncensored (abliterated) DeepSeek V4.1 Flash: $0.0938 input / $0.375 output per million tokens. Real cost at typical traffic mix (95.2% cached input): $0.0094 per million tokens. Compared with selected providers of uncensored (abliterated) DeepSeek V4.1 Flash. Checked December 14, 2026.\nUncensored (abliterated) DeepSeek V4.1 Flash: $0.0938 input / $0.375 output per million tokens. Real cost at typical traffic mix (95.2% cached input): $0.0094 per million tokens. Compared with selected providers ",
+          "recommend_reason_zh": null,
+          "url": "https://compute.cheap/models/deepseek-v4-1-flash",
+          "source": "compute.cheap",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-20T05:03:29.867000Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "52ebd8f4f747caad62bc7b888c7ca625db75f86b",
+          "title": "最便宜/最快的无审查 DeepSeek v4.1 1214 Flash – 812 token/s / Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
+          "title_zh": "最便宜/最快的无审查 DeepSeek v4.1 1214 Flash – 812 token/s",
+          "title_en": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
+          "title_original": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
+          "summary": "Uncensored (abliterated) DeepSeek V4.1 Flash: $0.0938 input / $0.375 output per million tokens. Real cost at typical traffic mix (95.2% cached input): $0.0094 per million tokens. Compared with selected providers of uncensored (abliterated) DeepSeek V4.1 Flash. Checked December 14, 2026.\nUncensored (abliterated) DeepSeek V4.1 Flash: $0.0938 input / $0.375 output per million tokens. Real cost at typical traffic mix (95.2% cached input): $0.0094 per million tokens. Compared with selected providers ",
+          "recommend_reason_zh": null,
+          "url": "https://compute.cheap/models/deepseek-v4-1-flash",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-20T02:44:21Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News",
+        "compute.cheap"
+      ],
+      "items": [
+        {
+          "id": "20966d9ce1305949ec47cfd5611edd06577e91a2",
+          "title": "最便宜/最快的无审查 DeepSeek v4.1 1214 Flash – 812 token/s",
+          "title_zh": "最便宜/最快的无审查 DeepSeek v4.1 1214 Flash – 812 token/s",
+          "title_en": null,
+          "title_original": "最便宜/最快的无审查 DeepSeek v4.1 1214 Flash – 812 token/s",
+          "summary": "Uncensored (abliterated) DeepSeek V4.1 Flash: $0.0938 input / $0.375 output per million tokens. Real cost at typical traffic mix (95.2% cached input): $0.0094 per million tokens. Compared with selected providers of uncensored (abliterated) DeepSeek V4.1 Flash. Checked December 14, 2026.\nUncensored (abliterated) DeepSeek V4.1 Flash: $0.0938 input / $0.375 output per million tokens. Real cost at typical traffic mix (95.2% cached input): $0.0094 per million tokens. Compared with selected providers ",
+          "recommend_reason_zh": null,
+          "url": "https://compute.cheap/models/deepseek-v4-1-flash",
+          "source": "compute.cheap",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-20T05:03:29.867000Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "52ebd8f4f747caad62bc7b888c7ca625db75f86b",
+          "title": "最便宜/最快的无审查 DeepSeek v4.1 1214 Flash – 812 token/s / Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
+          "title_zh": "最便宜/最快的无审查 DeepSeek v4.1 1214 Flash – 812 token/s",
+          "title_en": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
+          "title_original": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
+          "summary": "Uncensored (abliterated) DeepSeek V4.1 Flash: $0.0938 input / $0.375 output per million tokens. Real cost at typical traffic mix (95.2% cached input): $0.0094 per million tokens. Compared with selected providers of uncensored (abliterated) DeepSeek V4.1 Flash. Checked December 14, 2026.\nUncensored (abliterated) DeepSeek V4.1 Flash: $0.0938 input / $0.375 output per million tokens. Real cost at typical traffic mix (95.2% cached input): $0.0094 per million tokens. Compared with selected providers ",
+          "recommend_reason_zh": null,
+          "url": "https://compute.cheap/models/deepseek-v4-1-flash",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-20T02:44:21Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5451,
+      "importance": 0.5451,
+      "importance_score": 0.5451,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9963,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-20T02:44:21Z",
+      "latest_at": "2026-12-20T05:03:29.867000Z",
+      "primary_item": {
+        "id": "20966d9ce1305949ec47cfd5611edd06577e91a2",
+        "title": "最便宜/最快的无审查 DeepSeek v4.1 1214 Flash – 812 token/s",
+        "title_zh": "最便宜/最快的无审查 DeepSeek v4.1 1214 Flash – 812 token/s",
+        "title_en": null,
+        "title_original": "最便宜/最快的无审查 DeepSeek v4.1 1214 Flash – 812 token/s",
+        "summary": "Uncensored (abliterated) DeepSeek V4.1 Flash: $0.0938 input / $0.375 output per million tokens. Real cost at typical traffic mix (95.2% cached input): $0.0094 per million tokens. Compared with selected providers of uncensored (abliterated) DeepSeek V4.1 Flash. Checked December 14, 2026.\nUncensored (abliterated) DeepSeek V4.1 Flash: $0.0938 input / $0.375 output per million tokens. Real cost at typical traffic mix (95.2% cached input): $0.0094 per million tokens. Compared with selected providers ",
+        "recommend_reason_zh": null,
+        "url": "https://compute.cheap/models/deepseek-v4-1-flash",
+        "source": "compute.cheap",
+        "source_name": "Buzzing",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": null
+        }
+      }
+    },
+    {
+      "story_id": "story_bb41396c6145",
+      "title": "Google 发布可减少编码智能体 token 使用量的开源工具",
+      "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+      "primary_url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+      "source": "cloud.google.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "c4c4849ad635044da87da592e80bc6680773b537",
+          "title": "Google 发布可减少编码智能体 token 使用量的开源工具",
+          "title_zh": "Google 发布可减少编码智能体 token 使用量的开源工具",
+          "title_en": null,
+          "title_original": "Google 发布可减少编码智能体 token 使用量的开源工具",
+          "summary": "SpannerCG is an open-source code-graph indexer and MCP tool for Spanner that allows AI coding agents to use fewer tokens and make fewer tool calls.\nSpannerCG is an open-source code-graph indexer and MCP tool for Spanner that allows AI coding agents to use fewer tokens and make fewer tool calls.\nSpannerCG is an open-source code-graph indexer and MCP tool for Spanner that allows AI coding agents to use fewer tokens and make fewer tool calls.\nSoftware Engineer\nGroup Product Manager\nThe front door t",
+          "recommend_reason_zh": null,
+          "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+          "source": "cloud.google.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-20T03:11:37.872000Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "ebdb3c111087bf3757d164d617fed820c74a966d",
+          "title": "Google 发布可减少编码智能体 token 使用量的开源工具 / Google releases an open-source tool that reduces coding agent token usage",
+          "title_zh": "Google 发布可减少编码智能体 token 使用量的开源工具",
+          "title_en": "Google releases an open-source tool that reduces coding agent token usage",
+          "title_original": "Google releases an open-source tool that reduces coding agent token usage",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-19T16:58:16Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News · 24h最热",
+        "cloud.google.com"
+      ],
+      "items": [
+        {
+          "id": "c4c4849ad635044da87da592e80bc6680773b537",
+          "title": "Google 发布可减少编码智能体 token 使用量的开源工具",
+          "title_zh": "Google 发布可减少编码智能体 token 使用量的开源工具",
+          "title_en": null,
+          "title_original": "Google 发布可减少编码智能体 token 使用量的开源工具",
+          "summary": "SpannerCG is an open-source code-graph indexer and MCP tool for Spanner that allows AI coding agents to use fewer tokens and make fewer tool calls.\nSpannerCG is an open-source code-graph indexer and MCP tool for Spanner that allows AI coding agents to use fewer tokens and make fewer tool calls.\nSpannerCG is an open-source code-graph indexer and MCP tool for Spanner that allows AI coding agents to use fewer tokens and make fewer tool calls.\nSoftware Engineer\nGroup Product Manager\nThe front door t",
+          "recommend_reason_zh": null,
+          "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+          "source": "cloud.google.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-20T03:11:37.872000Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "ebdb3c111087bf3757d164d617fed820c74a966d",
+          "title": "Google 发布可减少编码智能体 token 使用量的开源工具 / Google releases an open-source tool that reduces coding agent token usage",
+          "title_zh": "Google 发布可减少编码智能体 token 使用量的开源工具",
+          "title_en": "Google releases an open-source tool that reduces coding agent token usage",
+          "title_original": "Google releases an open-source tool that reduces coding agent token usage",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-19T16:58:16Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5404,
+      "importance": 0.5404,
+      "importance_score": 0.5404,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9699,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-19T16:58:16Z",
+      "latest_at": "2026-12-20T03:11:37.872000Z",
+      "primary_item": {
+        "id": "c4c4849ad635044da87da592e80bc6680773b537",
+        "title": "Google 发布可减少编码智能体 token 使用量的开源工具",
+        "title_zh": "Google 发布可减少编码智能体 token 使用量的开源工具",
+        "title_en": null,
+        "title_original": "Google 发布可减少编码智能体 token 使用量的开源工具",
+        "summary": "SpannerCG is an open-source code-graph indexer and MCP tool for Spanner that allows AI coding agents to use fewer tokens and make fewer tool calls.\nSpannerCG is an open-source code-graph indexer and MCP tool for Spanner that allows AI coding agents to use fewer tokens and make fewer tool calls.\nSpannerCG is an open-source code-graph indexer and MCP tool for Spanner that allows AI coding agents to use fewer tokens and make fewer tool calls.\nSoftware Engineer\nGroup Product Manager\nThe front door t",
+        "recommend_reason_zh": null,
+        "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+        "source": "cloud.google.com",
+        "source_name": "Buzzing",
         "en": {
           "title": null,
           "summary": null,
@@ -1047,15 +1321,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5463,
-      "importance": 0.5463,
-      "importance_score": 0.5463,
+      "score": 0.5399,
+      "importance": 0.5399,
+      "importance_score": 0.5399,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.864,
+        "recency": 0.8282,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1227,15 +1501,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5445,
-      "importance": 0.5445,
-      "importance_score": 0.5445,
+      "score": 0.5382,
+      "importance": 0.5382,
+      "importance_score": 0.5382,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8541,
+        "recency": 0.8187,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1276,7 +1550,7 @@
           "title_zh": "OpenAI 对 Birch 和 Swinnerton-Dyer 对 EC 的秩猜想的证明 ℚ",
           "title_en": "OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ",
           "title_original": "OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ",
-          "summary": "Contribute to openai/math development by creating an account on GitHub.\nContribute to openai/math development by creating an account on GitHub.\nContribute to openai/math development by creating an account on GitHub.\nOpenAI · December 19, 2026 edition · The Birch and Swinnerton-Dyer rank conjecture and Tate–Shafarevich groups\nFor every elliptic curve $E$ over ℚ, the rank of $E(\\mathbb Q)$ equals the order of vanishing of $L(E,s)$ at $s=1$ . The paper proves both inequalities separately, using res",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026",
           "source": "Hacker News · 24h最热",
@@ -1297,7 +1571,7 @@
           "title_zh": "OpenAI 对 Birch 和 Swinnerton-Dyer 对 EC 的秩猜想的证明 ℚ",
           "title_en": "OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ",
           "title_original": "OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ",
-          "summary": "reply\nIt's over 800 pages long(!)\nreply\nreply\nreply\nreply\nreply\nreply\nreply\nDan Roberts: https://x.com/danintheory/status/2134458685774876774\nreply\nreply\nreply\nreply\nhttps://polymarket.com/de/event/which-math-problems-will-be-... (end of 2027): P versus NP: 44% Hodge Conjecture: 41% Yang-Mills: 42% -- https://polymarket.com/de/event/which-math-problems-will-be-... (end of 2028) P versus NP: 60% Yang-Mills: 57%\nP versus NP: 44% Hodge Conjecture: 41% Yang-Mills: 42% -- https://polymarket.com/de/ev",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://news.ycombinator.com/item?id=50972351",
           "source": "hackernews",
@@ -1325,7 +1599,7 @@
           "title_zh": "OpenAI 对 Birch 和 Swinnerton-Dyer 对 EC 的秩猜想的证明 ℚ",
           "title_en": "OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ",
           "title_original": "OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ",
-          "summary": "Contribute to openai/math development by creating an account on GitHub.\nContribute to openai/math development by creating an account on GitHub.\nContribute to openai/math development by creating an account on GitHub.\nOpenAI · December 19, 2026 edition · The Birch and Swinnerton-Dyer rank conjecture and Tate–Shafarevich groups\nFor every elliptic curve $E$ over ℚ, the rank of $E(\\mathbb Q)$ equals the order of vanishing of $L(E,s)$ at $s=1$ . The paper proves both inequalities separately, using res",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026",
           "source": "Hacker News · 24h最热",
@@ -1346,7 +1620,7 @@
           "title_zh": "OpenAI 对 Birch 和 Swinnerton-Dyer 对 EC 的秩猜想的证明 ℚ",
           "title_en": "OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ",
           "title_original": "OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ",
-          "summary": "reply\nIt's over 800 pages long(!)\nreply\nreply\nreply\nreply\nreply\nreply\nreply\nDan Roberts: https://x.com/danintheory/status/2134458685774876774\nreply\nreply\nreply\nreply\nhttps://polymarket.com/de/event/which-math-problems-will-be-... (end of 2027): P versus NP: 44% Hodge Conjecture: 41% Yang-Mills: 42% -- https://polymarket.com/de/event/which-math-problems-will-be-... (end of 2028) P versus NP: 60% Yang-Mills: 57%\nP versus NP: 44% Hodge Conjecture: 41% Yang-Mills: 42% -- https://polymarket.com/de/ev",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://news.ycombinator.com/item?id=50972351",
           "source": "hackernews",
@@ -1364,15 +1638,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5432,
-      "importance": 0.5432,
-      "importance_score": 0.5432,
+      "score": 0.5359,
+      "importance": 0.5359,
+      "importance_score": 0.5359,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9855,
+        "recency": 0.9447,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1387,7 +1661,7 @@
         "title_zh": "OpenAI 对 Birch 和 Swinnerton-Dyer 对 EC 的秩猜想的证明 ℚ",
         "title_en": "OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ",
         "title_original": "OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ",
-        "summary": "Contribute to openai/math development by creating an account on GitHub.\nContribute to openai/math development by creating an account on GitHub.\nContribute to openai/math development by creating an account on GitHub.\nOpenAI · December 19, 2026 edition · The Birch and Swinnerton-Dyer rank conjecture and Tate–Shafarevich groups\nFor every elliptic curve $E$ over ℚ, the rank of $E(\\mathbb Q)$ equals the order of vanishing of $L(E,s)$ at $s=1$ . The paper proves both inequalities separately, using res",
+        "summary": null,
         "recommend_reason_zh": null,
         "url": "https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026",
         "source": "Hacker News · 24h最热",
@@ -1501,15 +1775,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5351,
-      "importance": 0.5351,
-      "importance_score": 0.5351,
+      "score": 0.5281,
+      "importance": 0.5281,
+      "importance_score": 0.5281,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9404,
+        "recency": 0.9015,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1638,15 +1912,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.559,
-      "importance": 0.559,
-      "importance_score": 0.559,
+      "score": 0.553,
+      "importance": 0.553,
+      "importance_score": 0.553,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.54,
         "ai_relevance": 0.65,
-        "recency": 0.8043,
+        "recency": 0.7711,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1775,15 +2049,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5312,
-      "importance": 0.5312,
-      "importance_score": 0.5312,
+      "score": 0.5244,
+      "importance": 0.5244,
+      "importance_score": 0.5244,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9189,
+        "recency": 0.8809,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1912,15 +2186,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5246,
-      "importance": 0.5246,
-      "importance_score": 0.5246,
+      "score": 0.518,
+      "importance": 0.518,
+      "importance_score": 0.518,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.882,
+        "recency": 0.8455,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -2049,15 +2323,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5027,
-      "importance": 0.5027,
-      "importance_score": 0.5027,
+      "score": 0.497,
+      "importance": 0.497,
+      "importance_score": 0.497,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.7605,
+        "recency": 0.729,
         "story_heat": 0.25
       },
       "category": "watch",

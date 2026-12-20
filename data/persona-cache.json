@@ -1,18 +1,6 @@
 {
   "version": 1,
   "entries": {
-    "story_d58c738816c5|cynic|f4237a62": {
-      "score": 50,
-      "review": "运行时改代码是老理想，能不能扛住真实状态和并发，README 只给了口号。",
-      "title_hash": "b64fb759",
-      "scored_at": "2026-11-29T03:51:58.273754Z"
-    },
-    "story_d58c738816c5|paper-police|966065bf": {
-      "score": 47,
-      "review": "只有 GitHub 仓库，没有基准测试也没有论文，所谓 AI 可重新编程尚未量化，需要外部复现后再下结论。",
-      "title_hash": "b64fb759",
-      "scored_at": "2026-11-29T03:52:00.108223Z"
-    },
     "story_63a7d954eb54|cynic|f4237a62": {
       "score": 42,
       "review": "题目自己都写了“初步”基准，就敢定性“遭破坏”；对照实验和复现步骤呢？",

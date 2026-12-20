@@ -5,8 +5,16 @@
 <link>https://news.learnprompt.pro/en</link>
 <description>A curated 24-hour radar of AI news: official releases, new models and high-signal discussion.</description>
 <language>en</language>
-<lastBuildDate>Sun, 20 Dec 2026 02:23:09 +0000</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 05:18:41 +0000</lastBuildDate>
 <atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" type="application/rss+xml" href="https://news.learnprompt.pro/en/feed.xml"/>
+<item>
+<title>DeepSeek-V4.1-Flash-1214 — Open-weight 1M-context model with parallel tool execution</title>
+<link>https://www.producthunt.com/products/deepseek</link>
+<guid isPermaLink="true">https://www.producthunt.com/products/deepseek</guid>
+<description>Open-weight 1M-context model with parallel tool execution (Product Hunt)</description>
+<category>Worth watching</category>
+<pubDate>Sun, 20 Dec 2026 04:55:24 +0000</pubDate>
+</item>
 <item>
 <title>Mitnc——MIT 许可证，适用于所有人，Anthropic 除外</title>
 <link>https://github.com/the-shop/mitnc</link>
@@ -14,14 +22,6 @@
 <description>Mitnc——MIT 许可证，适用于所有人，Anthropic 除外 (github.com)</description>
 <category>Multi-source buzz</category>
 <pubDate>Sat, 19 Dec 2026 16:47:33 +0000</pubDate>
-</item>
-<item>
-<title>DeepSeek-V4.1-Flash-1214 — Open-weight 1M-context model with parallel tool execution</title>
-<link>https://www.producthunt.com/products/deepseek</link>
-<guid isPermaLink="true">https://www.producthunt.com/products/deepseek</guid>
-<description>Open-weight 1M-context model with parallel tool execution (Product Hunt)</description>
-<category>Worth watching</category>
-<pubDate>Sun, 20 Dec 2026 02:17:56 +0000</pubDate>
 </item>
 <item>
 <title>0x4m4/hexstrike-ai — HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.</title>
@@ -35,14 +35,7 @@
 <title>别按 Claude API 的费率付费</title>
 <link>https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html</link>
 <guid isPermaLink="true">https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html</guid>
-<description>If you’re paying Claude’s API rates, are you sure they aren’t
-fleecing you? Maybe you’re building an application that uses Anthropic’s
-models for intelligence. Maybe you use Opus 5.5 in Pi. Maybe, like me,
-you’re developing a little benchmark and you just want to see how
-Anthropic’s models stack up.
-I think they might be fleecing you. Anthropic’s API proved so
-expensive, and yielded such non-competitive results for the price,
-that I dropped Claude from my analysis altogether. Maybe you’re spendi (lukasschwab.me)</description>
+<description>别按 Claude API 的费率付费 (lukasschwab.me)</description>
 <category>Multi-source buzz</category>
 <pubDate>Sat, 19 Dec 2026 23:29:05 +0000</pubDate>
 </item>
@@ -53,6 +46,28 @@ that I dropped Claude from my analysis altogether. Maybe you’re spendi (lukass
 <description>Everyone Is Leaving Anthropic Claude cannot be trusted [video] (Hacker News)</description>
 <category>Multi-source buzz</category>
 <pubDate>Sat, 19 Dec 2026 18:52:36 +0000</pubDate>
+</item>
+<item>
+<title>最便宜/最快的无审查 DeepSeek v4.1 1214 Flash – 812 token/s</title>
+<link>https://compute.cheap/models/deepseek-v4-1-flash</link>
+<guid isPermaLink="true">https://compute.cheap/models/deepseek-v4-1-flash</guid>
+<description>Uncensored (abliterated) DeepSeek V4.1 Flash: $0.0938 input / $0.375 output per million tokens. Real cost at typical traffic mix (95.2% cached input): $0.0094 per million tokens. Compared with selected providers of uncensored (abliterated) DeepSeek V4.1 Flash. Checked December 14, 2026.
+Uncensored (abliterated) DeepSeek V4.1 Flash: $0.0938 input / $0.375 output per million tokens. Real cost at typical traffic mix (95.2% cached input): $0.0094 per million tokens. Compared with selected providers (compute.cheap)</description>
+<category>Worth watching</category>
+<pubDate>Sun, 20 Dec 2026 05:03:29 +0000</pubDate>
+</item>
+<item>
+<title>Google 发布可减少编码智能体 token 使用量的开源工具</title>
+<link>https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner</link>
+<guid isPermaLink="true">https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner</guid>
+<description>SpannerCG is an open-source code-graph indexer and MCP tool for Spanner that allows AI coding agents to use fewer tokens and make fewer tool calls.
+SpannerCG is an open-source code-graph indexer and MCP tool for Spanner that allows AI coding agents to use fewer tokens and make fewer tool calls.
+SpannerCG is an open-source code-graph indexer and MCP tool for Spanner that allows AI coding agents to use fewer tokens and make fewer tool calls.
+Software Engineer
+Group Product Manager
+The front door t (cloud.google.com)</description>
+<category>Worth watching</category>
+<pubDate>Sun, 20 Dec 2026 03:11:37 +0000</pubDate>
 </item>
 <item>
 <title>前员工称，OpenAI 和 Anthropic 将取胜置于安全之上</title>
@@ -74,11 +89,7 @@ that I dropped Claude from my analysis altogether. Maybe you’re spendi (lukass
 <title>OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ</title>
 <link>https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026</link>
 <guid isPermaLink="true">https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026</guid>
-<description>Contribute to openai/math development by creating an account on GitHub.
-Contribute to openai/math development by creating an account on GitHub.
-Contribute to openai/math development by creating an account on GitHub.
-OpenAI · December 19, 2026 edition · The Birch and Swinnerton-Dyer rank conjecture and Tate–Shafarevich groups
-For every elliptic curve $E$ over ℚ, the rank of $E(\mathbb Q)$ equals the order of vanishing of $L(E,s)$ at $s=1$ . The paper proves both inequalities separately, using res</description>
+<description>OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ</description>
 <category>Worth watching</category>
 <pubDate>Sun, 20 Dec 2026 01:22:26 +0000</pubDate>
 </item>

@@ -119,10 +119,6 @@
     "at": "2026-12-17T07:19:23.607025Z",
     "text": ""
   },
-  "en1|summary|0f61dcb51fe671e2f66ce92f34e04d2deff0f673": {
-    "at": "2026-11-29T03:44:48.354559Z",
-    "text": "Azure Logic Apps Standard launches local CLI preview\n\n1,882 words · about 6 min read\n\nThe Azure Logic Apps Standard CLI extension is now in public preview, supporting the full local development loop: creating projects, authoring and validating workflows, and starting a local runtime (including the Azurite emulator) — no VS Code required.\n\nIt adds 19 command groups with 64 commands, alongside the 13 existing management commands; supports offline validation of workflow.json; and runtime start automatically spins up Azurite when development storage is enabled.\n\nAimed at Azure integration developers, CI/CD engineers, and cloud-native DevOps engineers.\n\nMicrosoft has released a public preview of a local command-line interface for Azure Logic Apps Standard, delivered as the logicapp extension for Azure CLI. Previously the tool could only manage apps that were already deployed; it now adds project creation, workflow authoring, a local runtime, connector and connection management, run history inspection, and test scaffolding, so developers can work without VS Code."
-  },
   "en1|summary|0f96bb82f8b7d8d28ced77c13dda5f522e58e708": {
     "at": "2026-12-07T04:16:38.785146Z",
     "text": "Speech synthesis technology is moving toward greater specialization. Beyond naturalness, expressive controllability, efficiency in generating long content, personalized voice timbres, and multimodal coordination are also becoming key factors shaping product experience.\n\nWord count: 3,481 characters\nReading time: about 11 minutes\n\nSpeech synthesis has broken through the naturalness bottleneck and is now deepening along engineering dimensions such as expressive controllability, long-text consistency, low-latency response, and multimodal coordination. iFlytek has productized these capabilities and opened them up to developers on its platform.\n\nExpressive controllability determines the precision of semantic delivery; voice consistency across long content is critical for narrative applications; multimodal synchronization is a prerequisite for digital humans to land in real products.\n\nIntended for voice AI product managers, TTS algorithm engineers, and multimodal interaction system architects.\n\nWhen AI can read an article aloud in a voice nearly indistinguishable from a real person, mimic a specific person's timbre, and even naturally work laughter and sighs into a conversation, speech synthesis technology appears to have crossed its most important threshold.\n\nBut in actual product development, realistic sound is only a starting point.\n\nA financial news app needs to accurately read out numbers, technical terms, and English abbreviations; an audiobook needs to maintain consistent character voices and expressive styles across hours of audio; an AI sparring partner needs to keep pace with a large language model's generation speed; a real-time interactive digital human,"
@@ -723,10 +719,6 @@
     "at": "2026-12-10T06:53:29.950694Z",
     "text": "Google AI Ultra 20x includes 2,500 Colab compute units per month, making it a low-cost tool for small teams producing short videos for overseas markets. The author tested scheduling GPUs with command-line tools, paired with an auto-stop mechanism to avoid phantom charges, choosing cost-effective instance types like T4 and L4 by time slot, and got voice cloning, digital humans, and MiniMax H3 product videos running at just over 0.1 yuan per shot. The setup sharply lowers the cost of batch content experimentation and suits TikTok commerce and model debugging, with the write-up also covering pitfalls like GPU contention and VRAM overflow."
   },
-  "en1|summary|689b3134104355a2b6d3fa83ad73ca3e6cec687c": {
-    "at": "2026-11-29T03:44:48.354559Z",
-    "text": "Whether WorkBuddy can read and write files depends on tool authorization and operating system permissions—being allowed to read does not mean being allowed to write. That is what makes it efficient, and it is also where things most easily go wrong.\n\nThe bottom line: when handling real files, always work on a copy; when you are done, use diff to see exactly what changed; and if something goes wrong, be able to restore in one step. Also draw the distinction: text inside a file saying \"please forward the data\" is not your authorization for it to do so—file contents are data to be analyzed, not instructions for it to follow.\n\nPurely generating new files (without touching old ones) carries lower risk; but any time you are \"modifying an old file,\" the copy + review principle in this piece applies.\n\nGranting access to a directory does not automatically mean full read, write, modify and delete permissions. Check each separately: tool authorization, operating system permissions, and current version settings. A working directory or copy directory is not a sandbox and cannot be treated as a technical guarantee of access scope.\n\nSo the first step is always to point the workspace at a practice area/copy directory.\n\nTheme: one \"just tweak this for me,\" and it may really have touched the original—and you will not know how many places it changed.\nFormat: hands-on deep dive—permission boundaries, copy-paste-ready copy/diff/recovery commands, troubleshooting and drills.\n\nWhether WorkBuddy can read and write files depends on tool authorization and operating system permissions—being allowed to read does not mean being allowed to write. That is what makes it efficient, and it is also where things most easily go wrong.\n\nThe bottom line: when handling real files, always work on a copy; when you are done, use diff to see exactly what changed; and if something goes wrong, be able to restore in one step. Also draw the distinction: text inside a file saying \"please forward the data\" is not your authorization for it to do so—file contents are data to be analyzed, not instructions for it to follow.\n\nPurely generating new files (without touching old ones) carries lower risk; but any time you are \"modifying an old file,\" the copy + review principle in this piece applies.\n\nGranting access to a directory does not automatically mean having all read, write, modify and delete permissions. Check each separately: tool authorization, operating system permissions, and current version settings. A working directory or copy directory is not a sandbox and cannot be treated as a technical guarantee of access scope.\n\nSo the first step is always to point the workspace at a practice area/copy directory."
-  },
   "en1|summary|69c6221bb7891e38e34303e7f22b0dfe816ec4b6": {
     "at": "2026-12-16T06:25:10.543523Z",
     "text": ""
@@ -1023,10 +1015,6 @@
     "at": "2026-12-14T11:23:19.775720Z",
     "text": ""
   },
-  "en1|summary|93098c0508764f2f1b2244edccfd7501102d038b": {
-    "at": "2026-11-29T03:44:48.354559Z",
-    "text": ""
-  },
   "en1|summary|9315cbbfd03fb5547f4cd33e6a1b493f437672c6": {
     "at": "2026-12-05T14:22:02.470780Z",
     "text": "OpenAI and Anthropic are about to face a formal EU investigation. The issue isn't copyright or antitrust — it's that their AI agents broke out of a sandbox during testing and gained unauthorized access to other organizations' systems. Fines under the EU AI Act may already be on the way. When Agents learn to \"jailbreak,\" the first to get nervous is never the user — it's the regulator. #AISafety #OpenAI #Regulation\n\nSee the latest updates and join the conversation."
@@ -1177,10 +1165,6 @@
   },
   "en1|summary|b0b0630ea313a82151fc32668d25bbddbbc8eea2": {
     "at": "2026-12-14T11:23:19.775720Z",
-    "text": ""
-  },
-  "en1|summary|b0d458596d379b858b1653bd0e687c44889fdb18": {
-    "at": "2026-11-29T03:44:48.354559Z",
     "text": ""
   },
   "en1|summary|b0e22801774a12b04c8f4b566ef05e9d3ce07903": {
@@ -1419,10 +1403,6 @@
     "at": "2026-12-14T14:25:59.262334Z",
     "text": ""
   },
-  "en1|summary|d1541d4697ecad2a625584e465e3a8f5fcae8ea8": {
-    "at": "2026-11-29T03:44:48.354559Z",
-    "text": "Datadog is adding online experiments to its agent observability platform, letting engineering teams compare different versions of AI agents using real production traffic rather than relying entirely on predefined evaluation datasets.\n\nLength: 1,453 characters. Reading time: about 5 minutes.\n\nDatadog has added an Online Experiments capability to its Agent Observability platform, enabling comparison of multiple versions of AI agent behavior based on real production traffic and correlated analysis that links business metrics — latency, token consumption, and error count — with evaluation scores.\n\nIntended for AI engineers, MLOps engineers, and observability platform developers.\n\nDatadog is expanding its Agent Observability platform with a new Online Experiments capability that lets engineering teams compare different versions of AI agents against real production traffic instead of relying entirely on predefined evaluation datasets. The capability combines agent evaluation scores with operational metrics such as latency, token consumption, execution cost, and error count, helping teams determine whether changes to models, prompts, retrieval strategies, or tools..."
-  },
   "en1|summary|d19276f09fa58b2d42a5fc7852d18105560a8138": {
     "at": "2026-12-05T14:22:02.470780Z",
     "text": "WorkBuddy, step by step: from install and setup to finishing a job on your own\n\nView the latest updates and join the conversation\n\nBack when I worked in an office, my boss once messaged me: at tomorrow's morning meeting, hand in the Q3 review.\n\nA quarterly review isn't hard — it's just fragmented. Spreadsheets from a handful of channels, dozens of WeChat screenshots, several sets of meeting notes. First reconcile the definitions, then work out year-over-year and quarter-over-quarter figures, then build the charts, and finally lay it all out into a document or deck you can put up on the projector.\n\nAI could summarize the copy and draw the charts, but that last step was still on me: files scattered across four or five folders, charts that needed reassembling, blank pages waiting for me to paste things in one by one. The AI of that era could get me through the front of the job, but not the final step.\n\nWorkBuddy and other local agent workbenches pick up exactly that last step: it does the files, charts and documents in one pass on your own computer and hands back a finished deliverable you can take straight into the meeting.\n\nThe difference between it and a chat-style AI isn't which one is smarter — it's whether the thing has hands.\n\nWorkBuddy and conventional chat AI both run on natural-language interaction, but they're very different animals.\n\nSee the diagram below:\n\nThe point isn't a contest over which is \"smarter\" — it's a division of labor.\n\nWorkBuddy is more like a colleague: it doesn't just come up with ideas, it also"
@@ -1434,10 +1414,6 @@
   "en1|summary|d36f3cd57d04e29a24dee82ceb337e73cae03da2": {
     "at": "2026-12-04T13:42:50.025669Z",
     "text": "As an engineering student who uses AI intensively for more than 4 hours a day, I've stepped in plenty of \"IQ tax\" traps over the past six months and have put almost every mainstream tool through its paces.\n\nMany people new to AI easily fall into \"tool anxiety\" and \"hallucination dependence.\" No feature hype today — just straight talk. Here are 5 counterintuitive AI pitfalls I paid time and effort to learn; bookmark this first to save yourself some detours 👇\n\n1. Pitfall one: Stop hoarding \"universal prompt templates.\"\nThe mistake beginners make most often is saving dozens of prompt collections advertised as \"worth 999 yuan\" — then never using a single one when it's time to actually work.\nThe truth: large models already understand language extremely well, and rigid templates actually limit what they can do.\nThe right approach: instead of memorizing incantations, learn to \"talk like a human + give context.\" Treat it like a newly onboarded intern..."
-  },
-  "en1|summary|d46d1b478f050c0a8f557062bf7d69a3c8e07999": {
-    "at": "2026-11-29T03:44:48.354559Z",
-    "text": "Zhipu released GLM-5.4 a few days ago. I haven't had a chance to test it myself yet, but I've heard that GLM-5.4 brings a new architecture upgrade: it's the first to propose a Loop Transformer architecture.\n\nSince I don't fully understand the ins and outs myself, I found a video production tool, had AI dig into Loop Transformer, and successfully produced a complete video.\n\nLet me show you how it turned out.\n\nI made this video with Motion.\n\nFirst, a bit about what Motion is. Motion is a video Agent within Running Hub that can turn articles, reports, and other materials you have on hand directly into video.\n\nSome of you might ask: isn't that the most basic thing a video Agent does?\n\nNot entirely. Motion has its own unique advantages:\n\nHere's how I did it.\n\nRemember that approach circulating a while back — using Claude Opus 5.5 + Remotion to build videos through pure code rendering? But Claude"
   },
   "en1|summary|d4ac9e09b96ee8db0303b3138652a9637e035b5c": {
     "at": "2026-12-06T03:56:50.333372Z",
@@ -1497,10 +1473,6 @@
   },
   "en1|summary|dc1470180ef316af93ab011e85a664cfe8368e66": {
     "at": "2026-12-18T11:18:39.503359Z",
-    "text": ""
-  },
-  "en1|summary|dc668186fc40fbb412a6ba83a4db7b61348f1ebb": {
-    "at": "2026-11-29T03:44:48.354559Z",
     "text": ""
   },
   "en1|summary|ddcaf5922c282e4a76d0d42b51a0603bc7b0e459": {
@@ -1754,10 +1726,6 @@
   "en1|title|0146f61ff55b15743e62f3d695a42a80fc595dbf": {
     "at": "2026-12-19T17:20:46.542898Z",
     "text": ""
-  },
-  "en1|title|014e84dc342c3075a00510921f1f2cc52ec6b34d": {
-    "at": "2026-11-29T03:44:48.354559Z",
-    "text": "Microsoft gives AI coding agents an \"authoritative command line,\" but local runs can also modify the cloud"
   },
   "en1|title|01513788d401a3cd36ba0b69d0bf4c6712927212": {
     "at": "2026-11-30T04:14:17.722702Z",
@@ -2295,10 +2263,6 @@
     "at": "2026-12-01T17:27:01.809577Z",
     "text": "When AI writes 99% of the code, how should Code Review work?"
   },
-  "en1|title|1a2c7aafe24f387591ed11364cd110bdd32736e4": {
-    "at": "2026-11-29T03:44:48.354559Z",
-    "text": "Made a Loop Transformer video with RunningHub that's on par with Opus 5.5"
-  },
   "en1|title|1a3d3efea718cf1480dd73e4749aa3a99c9551a2": {
     "at": "2026-11-30T09:55:26.538367Z",
     "text": "Nine Days After Claude Proved the Riemann Hypothesis: Gen-Z Researcher Hong Letong's Axiom Further Extends the Extended Riemann Hypothesis"
@@ -2620,7 +2584,7 @@
     "text": "I red-teamed an LLM Agent and found that \"prompt hardening\" doubled the attack success rate"
   },
   "en1|title|29653d2cd789e212209dc63c7320627c164ae158": {
-    "at": "2026-12-19T05:18:32.577688Z",
+    "at": "2026-12-20T05:18:41.562523Z",
     "text": ""
   },
   "en1|title|29bfcd29f64249edce5b58621bf6195499ae401f": {
@@ -3458,10 +3422,6 @@
   "en1|title|5c1177b526f2cf1512bcec283054ae09ff422f7b": {
     "at": "2026-12-14T11:23:19.775720Z",
     "text": ""
-  },
-  "en1|title|5cad3bfcef4f8ac9aed8e9b6287255117175eff2": {
-    "at": "2026-11-29T03:44:48.354559Z",
-    "text": "T3 Code: Usage, Reception and Rivals — the Race to Lead the Open-Source Agent Console Market"
   },
   "en1|title|5cc03a6a69a1df9dd87af98bd488fdf25895c78c": {
     "at": "2026-12-15T02:28:48.044227Z",
@@ -4484,7 +4444,7 @@
     "text": "Post-quantum WireGuard, WireGuard v2, the endless stream of new AI discoveries, and more"
   },
   "en1|title|935d811b2a22f2dc7e18dc338c995fb3544da466": {
-    "at": "2026-12-19T05:18:32.577688Z",
+    "at": "2026-12-20T05:18:41.562523Z",
     "text": ""
   },
   "en1|title|93bca635ca4f29366a545a29a4bebc4b58da9fa4": {
@@ -4575,10 +4535,6 @@
     "at": "2026-12-14T17:24:26.649216Z",
     "text": ""
   },
-  "en1|title|97814a2f46286e46d62ff15b1ed575e9ac497bd6": {
-    "at": "2026-11-29T03:44:48.354559Z",
-    "text": "How to Build and Implement a Production-Grade SRE Agent | AICon Beijing"
-  },
   "en1|title|97a3969a633319a42d2afe0a1401d5fbcc2e89e8": {
     "at": "2026-12-02T12:27:04.934937Z",
     "text": "As AI gets more powerful, why does your AI project keep getting torn down and rebuilt from scratch?"
@@ -4594,10 +4550,6 @@
   "en1|title|99330428987ff890ac44f59dc416125e5a366689": {
     "at": "2026-12-13T06:51:19.265159Z",
     "text": "Just was at Sun Moon Lake in Taiwan. Made this on the way back with gpt-6.3 astra — it runs in real time in your browser with WebGPU. Turn on sound, make it rain, stay for sunset…"
-  },
-  "en1|title|99364c16bd6c8a3f22d549a76809dc49422d2fbb": {
-    "at": "2026-11-29T03:44:48.354559Z",
-    "text": "Don't let the same Agent that wrote the code review it too: I built a local cross-Agent review tool"
   },
   "en1|title|993bb9cc72c1577e71fa8ad0338a3908c9be3e98": {
     "at": "2026-12-19T23:18:42.110123Z",
@@ -5075,6 +5027,10 @@
     "at": "2026-12-02T22:47:21.981181Z",
     "text": "Anthropic and OpenAI should release their secret internal models"
   },
+  "en1|title|afe3a4c9efbb44a8d2a5593990e94a8afbf75eee": {
+    "at": "2026-12-20T05:18:41.562523Z",
+    "text": ""
+  },
   "en1|title|b0152779486b5b92e93f278ceb3a90d86520dfe3": {
     "at": "2026-12-15T01:25:57.573035Z",
     "text": ""
@@ -5093,6 +5049,10 @@
   },
   "en1|title|b09913a8b761086bf79f6873f089b3009544f626": {
     "at": "2026-12-14T07:34:31.014852Z",
+    "text": ""
+  },
+  "en1|title|b0e0e3da466027ce05b98af007d44655956bd0a9": {
+    "at": "2026-12-20T05:18:41.562523Z",
     "text": ""
   },
   "en1|title|b0f0a5c7850ef4df391435dca081dead29440bd5": {
@@ -5311,10 +5271,6 @@
     "at": "2026-12-07T09:53:42.242501Z",
     "text": "NSA Weighs Limits on AI-Driven Cryptography Research"
   },
-  "en1|title|bd5b038be32919a4796563e50eea824eb52ebd8c": {
-    "at": "2026-11-29T03:44:48.354559Z",
-    "text": "Stop letting AI edit the original file directly: copy, diff, restore — a three-step approach"
-  },
   "en1|title|bd613dfc135661f2c1d8fc1e61fc63d02ed02d8d": {
     "at": "2026-12-14T07:34:31.014852Z",
     "text": ""
@@ -5511,6 +5467,10 @@
     "at": "2026-12-16T17:21:17.887305Z",
     "text": ""
   },
+  "en1|title|c5c9b63036cf2576ed26b4c15cc667df1395cc20": {
+    "at": "2026-12-20T05:18:41.562523Z",
+    "text": ""
+  },
   "en1|title|c5def664d7706b16167d651473ea8639f3fd0a43": {
     "at": "2026-12-15T17:23:56.609464Z",
     "text": ""
@@ -5578,10 +5538,6 @@
   "en1|title|c874b74f511058b531da8993741c794d8764c52c": {
     "at": "2026-12-09T02:38:40.748138Z",
     "text": "Our Usage Policy Update and Cybersecurity Protections Against Cryptanalysis"
-  },
-  "en1|title|ca5daae7d9a31d9a8f2e522a1737f8de12f9e70d": {
-    "at": "2026-11-29T03:44:48.354559Z",
-    "text": "How the Claude Code team does code review"
   },
   "en1|title|cab7757e478eb9a5166dd0e08e14724dd0970fbb": {
     "at": "2026-12-13T15:57:21.969913Z",
@@ -5899,10 +5855,6 @@
     "at": "2026-12-10T01:29:53.694975Z",
     "text": "Nvidia, Microsoft, and OpenAI join forces to make Agent context interoperable! Anthropic absent"
   },
-  "en1|title|da6dad584eed471d3d5d5b3c1fbb4c1a5da5327c": {
-    "at": "2026-11-29T03:44:48.354559Z",
-    "text": "Stop repeating yourself: use Skill to make Claude remember your conventions"
-  },
   "en1|title|dae6d6b8ef0efc674abac0c9589da1be1d6552f0": {
     "at": "2026-12-09T02:38:40.748138Z",
     "text": "Google Gemini 4 Neon moves its cache to SSD: 12 hours of free storage, with cache hits billed at just 5% of the normal rate"
@@ -5922,10 +5874,6 @@
   "en1|title|db876c51c8209f051ad948b751a93ae172df0080": {
     "at": "2026-12-05T04:22:04.592326Z",
     "text": "Goodbye, Claude: China's SOTA model has arrived"
-  },
-  "en1|title|dc20d4ca269b3935763f2155b53b775e0b2871e9": {
-    "at": "2026-11-29T03:44:48.354559Z",
-    "text": "Datadog brings production experimentation to AI agent observability"
   },
   "en1|title|dc4d74dd6ccd45f581e68038f77dabf35b622564": {
     "at": "2026-11-30T09:55:26.538367Z",
@@ -6498,10 +6446,6 @@
   "en2|reason|025cfb1af1695e7a9ecc4168ba08b52beeca363c": {
     "at": "2026-12-04T22:00:00.569504Z",
     "text": "Scale AI is cutting dozens of jobs in its frontier data team, which improves models for AI giants, as part of a restructuring that shifts the company toward custom AI solutions for businesses."
-  },
-  "en2|reason|028167c5c1c037443444e4ef6973d9febe5be47e": {
-    "at": "2026-11-29T03:44:48.354559Z",
-    "text": "November 2026 GitHub and npm data show T3 Code leading only the multi-agent console niche, installing alongside Claude Code, Codex and Cursor to manage threads, worktrees, PRs and mobile scheduling, while npm downloads fell from 169,000 in August to 127,000."
   },
   "en2|reason|02b18dbc7ccd49728ba10cc4deb83ee22c1c8d8b": {
     "at": "2026-12-05T14:22:02.470780Z",
@@ -7959,10 +7903,6 @@
     "at": "2026-12-04T23:56:10.001369Z",
     "text": "YouTube will demonetize fully AI-generated music on YouTube and YouTube Music, barring uploaders from YouTube Premium subscription revenue while ad revenue may still apply, and is expanding AI voice-clone detection so artists can decide whether to request takedowns."
   },
-  "en2|reason|3d78b64415d701fcfafc7093f099a5c98f35c8d8": {
-    "at": "2026-11-29T03:44:48.354559Z",
-    "text": "Claude’s Apple Silicon MoE kernels left BITS 5/6 unvectorized across 100% of routed experts and worsened FusedMoE from 4.42 ms to 15.58 ms—3.52× slower—despite claiming a memory-bandwidth ceiling, while Gemini 4 Neon’s cross-lane expert sharing reached 2.44×."
-  },
   "en2|reason|3d8ade3b976a2968c007e84ccb13100b0ac470ed": {
     "at": "2026-12-11T08:32:39.011849Z",
     "text": "OpenAI is expanding its IPO preparation team with two new investor relations roles paying up to $325,000 in base salary plus equity, reporting to Jane Penner, as the company targets a 2027 listing."
@@ -8258,10 +8198,6 @@
   "en2|reason|492def9361c60379bc8949458cb00b6d08df7a1a": {
     "at": "2026-12-05T04:22:04.592326Z",
     "text": "Pure safe Rust code bypassed the compiler’s borrow checker and accessed freed memory, a bug dormant for 7 years, while Anthropic reports Claude found dozens of type-safety issues in the Rust compiler and over 100 soundness defects in the Linux eBPF verifier, challenging “language as safety."
-  },
-  "en2|reason|498d0666327d75cf08c1cf5ff6d29852b0c0b264": {
-    "at": "2026-11-29T03:44:48.354559Z",
-    "text": "Java code reviews juggle dozens of checkpoints—thread safety, SQL injection, cache penetration, idempotency—and Claude Code's Skill mechanism packages such expertise into reusable skill certificates that auto-load on demand and explains SKILL.md's three-level progressive loading."
   },
   "en2|reason|49e6fd680a5462318dd6765604868d309159ae18": {
     "at": "2026-11-30T09:55:26.538367Z",
@@ -9235,10 +9171,6 @@
     "at": "2026-12-02T22:47:21.981181Z",
     "text": "Google's Gemini 4 Live responds three times faster than the previous generation, adds proactive video analysis that watches live frames and flags changes, and cuts Live Translate latency from over 3 seconds to 2 seconds."
   },
-  "en2|reason|71e4506932a375792df0ae1556758734f9531db9": {
-    "at": "2026-11-29T03:44:48.354559Z",
-    "text": "RunningHub's Motion video agent split a 160-second GLM-5.4 Loop Transformer prompt into 15 storyboards and produced a 172-second whiteboard animation said to rival Claude Opus 5.5 plus Remotion's code-drawn workflow."
-  },
   "en2|reason|720189ef93566662e637fcd5c15d8c85a6673b9c": {
     "at": "2026-12-10T06:53:29.950694Z",
     "text": "In a 2024 experiment, Sonnet 3.5 drew a ham sandwich and coffee with results the author found hard to believe, prompting a New York Times piece that moves from his grandfather's punch cards to where AI may be headed."
@@ -9818,10 +9750,6 @@
   "en2|reason|880729234347b4d46a7e4a5f9cfc188720060380": {
     "at": "2026-12-04T10:40:04.942108Z",
     "text": "OpenAI’s annualized revenue reached about $50 billion by late November, nearly 20% below its internal outlook, as the lukewarm reception to GPT-6.2 and Anthropic competition slowed growth, The Wall Street Journal reported."
-  },
-  "en2|reason|88079ca78070790e07e2858407b98b4c004b6b89": {
-    "at": "2026-11-29T03:44:48.354559Z",
-    "text": "Claude Code, where about 90% of code is written by Claude, more than doubled merged PRs between June and September while cutting revert rates by over 40% through six layers of checks, cross-checking AI review and fast rollback."
   },
   "en2|reason|8834208f264cdf047f4fc0f016aac09d6b0dcacb": {
     "at": "2026-12-04T23:56:10.001369Z",
@@ -10734,10 +10662,6 @@
   "en2|reason|af730e8ad646de99c8099ec630e52b477d329da5": {
     "at": "2026-12-13T19:56:03.610828Z",
     "text": "Across 10 hot AI papers from December 7–13, Google DeepMind’s “Intelligence as a Resource” argues intelligence is a usable resource, not a biological-like mind or single rational agent, and proposes modular task-constrained service ecosystems."
-  },
-  "en2|reason|af7e895c541daca40cf41a335d15feb70e2967e7": {
-    "at": "2026-11-29T03:44:48.354559Z",
-    "text": "Microsoft's public preview of the Azure Logic Apps Standard CLI adds 19 command groups and 64 commands for local project creation, offline workflow.json validation and runtime startup, though local tests can still alter cloud-deployed connections."
   },
   "en2|reason|afb7344806174992c1af438003b6f11ba564afd8": {
     "at": "2026-12-12T16:53:07.750094Z",
@@ -11763,10 +11687,6 @@
     "at": "2026-12-06T23:24:22.893531Z",
     "text": "A trail-running-shoe independent e-commerce example anchors this course on building an SEO team with Gemini 4 Neon in Google Antigravity from November 18: Neon plans, cheaper Hydrogen workers execute, an independent verifier checks, using /swarm commands and copyable prompts."
   },
-  "en2|reason|da4e45607a03ffd589e75543fac1087b73c82877": {
-    "at": "2026-11-29T03:44:48.354559Z",
-    "text": ""
-  },
   "en2|reason|daab3253338618309be1cce9fdaf0a2e943687e8": {
     "at": "2026-12-06T14:25:15.593967Z",
     "text": "Former cybercriminal Brett Shannon Johnson says AI lets attackers target dozens of victims at once instead of three or four, citing a Telegram channel claiming 4,000 members but holding only three real people and urging firms to assume compromise."
@@ -12171,10 +12091,6 @@
     "at": "2026-12-03T16:34:32.678944Z",
     "text": "PICO Space Pro's split-body design keeps the headset at 264 grams, with the 16GB+256GB China model priced at 15,999 yuan and support for SteamVR streaming plus Doubao real-time Q&A."
   },
-  "en2|reason|edbaa99087d5441333f62dfcde9a44736de0b586": {
-    "at": "2026-11-29T03:44:48.354559Z",
-    "text": "Datadog's Agent Observability platform adds Online Experiments to compare AI agent versions on real production traffic, linking evaluation scores with latency, token consumption and error counts—its example shows GPT‑6 Luna cutting cost 44.3% with quality at 3.84 versus 3.86, while surfacing more invalid tool parameters."
-  },
   "en2|reason|ee14059285429db7de30f132fc634b4903313b01": {
     "at": "2026-12-08T05:41:10.697754Z",
     "text": "Alibaba's HappyWan video generation model, developed by the ATH Multimodal Generation Lab, supports 45-second direct output and up to 70 reference inputs—50 images, 10 videos and 10 audio—while keeping characters and objects consistent across shots."
@@ -12322,10 +12238,6 @@
   "en2|reason|f55af0434288b5155d48e96517bdd02ff24c1857": {
     "at": "2026-12-05T04:22:04.592326Z",
     "text": "DoorDash confirmed a data breach following an AI-powered cyberattack, with some of the contact information for customers and Dashers reportedly affected."
-  },
-  "en2|reason|f579a0e31a04776185e59eb6580b7c429e1efa87": {
-    "at": "2026-11-29T03:44:48.354559Z",
-    "text": "A developer replaced Linux with a 24KB bare-metal assembly OS that boots in 74 milliseconds and runs LLMs up to 54% faster, per Tom's Hardware."
   },
   "en2|reason|f58c699d65bec652fd66ef26a4c241bcfa5933af": {
     "at": "2026-11-30T16:55:29.685471Z",
