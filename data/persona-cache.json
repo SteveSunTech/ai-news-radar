@@ -1,48 +1,6 @@
 {
   "version": 1,
   "entries": {
-    "story_ee6aebb2957f|pragmatic|0a5c5b24": {
-      "score": 46,
-      "review": "能下载试用，但语音操控光标更像演示品，暂时替不了键鼠，别指望它改善工作流。",
-      "title_hash": "fcbb1ad8",
-      "scored_at": "2026-11-29T22:03:33.459138Z"
-    },
-    "story_7cef53f81f93|pragmatic|0a5c5b24": {
-      "score": 62,
-      "review": "做 GDPR 合规、必须 EU 数据落地的项目可以试接；否则换不换无所谓，价格和吞吐还得自己压测。",
-      "title_hash": "e4642512",
-      "scored_at": "2026-11-29T22:03:35.397633Z"
-    },
-    "story_4ef7655d7941|pragmatic|0a5c5b24": {
-      "score": 60,
-      "review": "免费是真免费，但只解决发 LinkedIn 这一件事；做内容运营的可以顺手接上，纯写代码的不用看。",
-      "title_hash": "50b58731",
-      "scored_at": "2026-11-29T22:03:37.150179Z"
-    },
-    "story_7cef53f81f93|cynic|f4237a62": {
-      "score": 42,
-      "review": "「默认隐私」四个字谁都会写，日志留不留、机房在哪个国家、跑哪些模型，一样没交代。",
-      "title_hash": "e4642512",
-      "scored_at": "2026-11-29T22:03:39.874587Z"
-    },
-    "story_7cef53f81f93|paper-police|966065bf": {
-      "score": 22,
-      "review": "只有产品页和\"隐私默认\"口号，无基准无代码，两个来源还都是 Product Hunt。",
-      "title_hash": "e4642512",
-      "scored_at": "2026-11-29T22:03:41.574091Z"
-    },
-    "story_4ef7655d7941|cynic|f4237a62": {
-      "score": 40,
-      "review": "定时发帖加进对话框就成“Agents”了？Buffer 干了十年，两个信源还都是 Product Hunt。",
-      "title_hash": "50b58731",
-      "scored_at": "2026-11-29T22:03:44.462095Z"
-    },
-    "story_4ef7655d7941|paper-police|966065bf": {
-      "score": 42,
-      "review": "两个来源都是 Product Hunt，算双源？产品可试用，但无第三方评测、无代码，先自己跑一遍再算数。",
-      "title_hash": "50b58731",
-      "scored_at": "2026-11-29T22:03:46.800134Z"
-    },
     "story_51a6b0e3a12f|pragmatic|0a5c5b24": {
       "score": 38,
       "review": "只是研讨会讨论，没论文没代码，做密码学的等正式结果再动手。",

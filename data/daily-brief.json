@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-20T21:22:06.413688Z",
+  "generated_at": "2026-12-20T23:18:47.509261Z",
   "window_hours": 24,
-  "total_items": 10,
+  "total_items": 8,
   "items": [
     {
       "story_id": "story_f47a7648848f",
@@ -24,7 +24,7 @@
           "source_name": "Product Hunt",
           "site_id": "producthunt",
           "published_at": "2026-12-10T09:50:29Z",
-          "updated_at": "2026-12-20T21:21:12Z",
+          "updated_at": "2026-12-20T23:07:22Z",
           "recency_basis": "updated_at",
           "en": {
             "title": null,
@@ -73,7 +73,7 @@
           "source_name": "Product Hunt",
           "site_id": "producthunt",
           "published_at": "2026-12-10T09:50:29Z",
-          "updated_at": "2026-12-20T21:21:12Z",
+          "updated_at": "2026-12-20T23:07:22Z",
           "recency_basis": "updated_at",
           "en": {
             "title": null,
@@ -105,15 +105,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5942,
-      "importance": 0.5942,
-      "importance_score": 0.5942,
+      "score": 0.5937,
+      "importance": 0.5937,
+      "importance_score": 0.5937,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.54,
         "ai_relevance": 0.65,
-        "recency": 0.9998,
+        "recency": 0.9973,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -121,7 +121,7 @@
         "multi_source"
       ],
       "earliest_at": "2026-12-20T14:07:09.976000Z",
-      "latest_at": "2026-12-20T21:21:12Z",
+      "latest_at": "2026-12-20T23:07:22Z",
       "primary_item": {
         "id": "8fccad9076ffc1c4dd33005af91a35fbddcbf0d5",
         "title": "Morgen MCP — 通过询问 Claude 或 ChatGPT 来计划您的一天 / Morgen MCP — Plan your day by asking Claude or ChatGPT",
@@ -242,15 +242,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5769,
-      "importance": 0.5769,
-      "importance_score": 0.5769,
+      "score": 0.5724,
+      "importance": 0.5724,
+      "importance_score": 0.5724,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.54,
         "ai_relevance": 0.65,
-        "recency": 0.9037,
+        "recency": 0.8786,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -278,6 +278,186 @@
       }
     },
     {
+      "story_id": "story_7474579c20e3",
+      "title": "我实时看到了所有人的 Gemini 聊天标题",
+      "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+      "primary_url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+      "source": "paul.koeck.dev",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "ce56f7c9a99a536226fb23ff3dba057e3220d09d",
+          "title": "我实时看到了所有人的 Gemini 聊天标题",
+          "title_zh": "我实时看到了所有人的 Gemini 聊天标题",
+          "title_en": null,
+          "title_original": "我实时看到了所有人的 Gemini 聊天标题",
+          "summary": "If Gemini sent a title update for your chat over this feed, it could show up in my browser. I didn’t need your user ID, a link to your chat, or even a Google account.\nIf Gemini sent a title update for your chat over this feed, it could show up in my browser. I didn’t need your user ID, a link to your chat, or even a Google account.\nIf Gemini sent a title update for your chat over this feed, it could show up in my browser. I didn’t need your user ID, a link to your chat, or even a Google account.",
+          "recommend_reason_zh": null,
+          "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+          "source": "paul.koeck.dev",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-20T21:51:51.593000Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "38efe8c15fbe5157c50e20d92c2264600998b3b0",
+          "title": "我实时看到了所有人的 Gemini 聊天标题 / I Got a Live Feed of Everyone's Gemini Chat Titles",
+          "title_zh": "我实时看到了所有人的 Gemini 聊天标题",
+          "title_en": "I Got a Live Feed of Everyone's Gemini Chat Titles",
+          "title_original": "I Got a Live Feed of Everyone's Gemini Chat Titles",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-20T19:52:05Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "e60e0873d6f6504ada715efb738a5752d5c876f5",
+          "title": "我收到了每个人的Gemini聊天标题的实时动态 / I got a live feed of everyone's Gemini chat titles",
+          "title_zh": "我收到了每个人的Gemini聊天标题的实时动态",
+          "title_en": "I got a live feed of everyone's Gemini chat titles",
+          "title_original": "I got a live feed of everyone's Gemini chat titles",
+          "summary": "I know why this number was selected, obviously, but can we just pause for a moment and consider why these numbers are not adjusted for the times? I mean this seems relatively low for a very consequential issue that could have been a PR nightmare for Google. They could easily reward their bounties like $31,337 + $10,000 or something to keep the fun numbers, but appropriately scaled up. It has been a long time for this to be one of their highest awards.\nreply\nIt's not complete chats. How much can ",
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50980867",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-20T19:52:05Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "Hacker News",
+        "hackernews",
+        "paul.koeck.dev"
+      ],
+      "items": [
+        {
+          "id": "ce56f7c9a99a536226fb23ff3dba057e3220d09d",
+          "title": "我实时看到了所有人的 Gemini 聊天标题",
+          "title_zh": "我实时看到了所有人的 Gemini 聊天标题",
+          "title_en": null,
+          "title_original": "我实时看到了所有人的 Gemini 聊天标题",
+          "summary": "If Gemini sent a title update for your chat over this feed, it could show up in my browser. I didn’t need your user ID, a link to your chat, or even a Google account.\nIf Gemini sent a title update for your chat over this feed, it could show up in my browser. I didn’t need your user ID, a link to your chat, or even a Google account.\nIf Gemini sent a title update for your chat over this feed, it could show up in my browser. I didn’t need your user ID, a link to your chat, or even a Google account.",
+          "recommend_reason_zh": null,
+          "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+          "source": "paul.koeck.dev",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-20T21:51:51.593000Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "38efe8c15fbe5157c50e20d92c2264600998b3b0",
+          "title": "我实时看到了所有人的 Gemini 聊天标题 / I Got a Live Feed of Everyone's Gemini Chat Titles",
+          "title_zh": "我实时看到了所有人的 Gemini 聊天标题",
+          "title_en": "I Got a Live Feed of Everyone's Gemini Chat Titles",
+          "title_original": "I Got a Live Feed of Everyone's Gemini Chat Titles",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-20T19:52:05Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "e60e0873d6f6504ada715efb738a5752d5c876f5",
+          "title": "我收到了每个人的Gemini聊天标题的实时动态 / I got a live feed of everyone's Gemini chat titles",
+          "title_zh": "我收到了每个人的Gemini聊天标题的实时动态",
+          "title_en": "I got a live feed of everyone's Gemini chat titles",
+          "title_original": "I got a live feed of everyone's Gemini chat titles",
+          "summary": "I know why this number was selected, obviously, but can we just pause for a moment and consider why these numbers are not adjusted for the times? I mean this seems relatively low for a very consequential issue that could have been a PR nightmare for Google. They could easily reward their bounties like $31,337 + $10,000 or something to keep the fun numbers, but appropriately scaled up. It has been a long time for this to be one of their highest awards.\nreply\nIt's not complete chats. How much can ",
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50980867",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-20T19:52:05Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.5671,
+      "importance": 0.5671,
+      "importance_score": 0.5671,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9793,
+        "story_heat": 0.5
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-20T19:52:05Z",
+      "latest_at": "2026-12-20T21:51:51.593000Z",
+      "primary_item": {
+        "id": "ce56f7c9a99a536226fb23ff3dba057e3220d09d",
+        "title": "我实时看到了所有人的 Gemini 聊天标题",
+        "title_zh": "我实时看到了所有人的 Gemini 聊天标题",
+        "title_en": null,
+        "title_original": "我实时看到了所有人的 Gemini 聊天标题",
+        "summary": "If Gemini sent a title update for your chat over this feed, it could show up in my browser. I didn’t need your user ID, a link to your chat, or even a Google account.\nIf Gemini sent a title update for your chat over this feed, it could show up in my browser. I didn’t need your user ID, a link to your chat, or even a Google account.\nIf Gemini sent a title update for your chat over this feed, it could show up in my browser. I didn’t need your user ID, a link to your chat, or even a Google account.",
+        "recommend_reason_zh": null,
+        "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+        "source": "paul.koeck.dev",
+        "source_name": "Buzzing",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": null
+        }
+      }
+    },
+    {
       "story_id": "story_ded69fed6acb",
       "title": "Ask HN: AI的未来？",
       "url": "https://news.ycombinator.com/item?id=50977135",
@@ -291,7 +471,7 @@
           "title_zh": "Ask HN: AI的未来？",
           "title_en": null,
           "title_original": "Ask HN: AI的未来？",
-          "summary": "And as for competitive advantage, I would expect almost all big companies to be run by AI sooner or later, since AI will be better at the job then any human, just like with any other field. Maybe the AI will hire a few humans to do tasks in meat space, but a lot of that can be done by robots as well. They don't call it the technological singularity for nothing, since nobody knows what lurks behind the horizon. Predicting the next five years is already hard, the next 20 or 50? No idea.\nThey don't",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://news.ycombinator.com/item?id=50977135",
           "source": "news.ycombinator.com",
@@ -312,7 +492,7 @@
           "title_zh": "Ask HN: AI的未来？",
           "title_en": "Ask HN: Future of AI?",
           "title_original": "Ask HN: Future of AI?",
-          "summary": "And as for competitive advantage, I would expect almost all big companies to be run by AI sooner or later, since AI will be better at the job then any human, just like with any other field. Maybe the AI will hire a few humans to do tasks in meat space, but a lot of that can be done by robots as well. They don't call it the technological singularity for nothing, since nobody knows what lurks behind the horizon. Predicting the next five years is already hard, the next 20 or 50? No idea.\nThey don't",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://news.ycombinator.com/item?id=50977135",
           "source": "hackernews",
@@ -362,7 +542,7 @@
           "title_zh": "Ask HN: AI的未来？",
           "title_en": null,
           "title_original": "Ask HN: AI的未来？",
-          "summary": "And as for competitive advantage, I would expect almost all big companies to be run by AI sooner or later, since AI will be better at the job then any human, just like with any other field. Maybe the AI will hire a few humans to do tasks in meat space, but a lot of that can be done by robots as well. They don't call it the technological singularity for nothing, since nobody knows what lurks behind the horizon. Predicting the next five years is already hard, the next 20 or 50? No idea.\nThey don't",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://news.ycombinator.com/item?id=50977135",
           "source": "news.ycombinator.com",
@@ -383,7 +563,7 @@
           "title_zh": "Ask HN: AI的未来？",
           "title_en": "Ask HN: Future of AI?",
           "title_original": "Ask HN: Future of AI?",
-          "summary": "And as for competitive advantage, I would expect almost all big companies to be run by AI sooner or later, since AI will be better at the job then any human, just like with any other field. Maybe the AI will hire a few humans to do tasks in meat space, but a lot of that can be done by robots as well. They don't call it the technological singularity for nothing, since nobody knows what lurks behind the horizon. Predicting the next five years is already hard, the next 20 or 50? No idea.\nThey don't",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://news.ycombinator.com/item?id=50977135",
           "source": "hackernews",
@@ -422,15 +602,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5679,
-      "importance": 0.5679,
-      "importance_score": 0.5679,
+      "score": 0.563,
+      "importance": 0.563,
+      "importance_score": 0.563,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9842,
+        "recency": 0.9569,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -445,7 +625,7 @@
         "title_zh": "Ask HN: AI的未来？",
         "title_en": null,
         "title_original": "Ask HN: AI的未来？",
-        "summary": "And as for competitive advantage, I would expect almost all big companies to be run by AI sooner or later, since AI will be better at the job then any human, just like with any other field. Maybe the AI will hire a few humans to do tasks in meat space, but a lot of that can be done by robots as well. They don't call it the technological singularity for nothing, since nobody knows what lurks behind the horizon. Predicting the next five years is already hard, the next 20 or 50? No idea.\nThey don't",
+        "summary": null,
         "recommend_reason_zh": null,
         "url": "https://news.ycombinator.com/item?id=50977135",
         "source": "news.ycombinator.com",
@@ -602,15 +782,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5511,
-      "importance": 0.5511,
-      "importance_score": 0.5511,
+      "score": 0.5466,
+      "importance": 0.5466,
+      "importance_score": 0.5466,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8904,
+        "recency": 0.8657,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -638,26 +818,26 @@
       }
     },
     {
-      "story_id": "story_7474579c20e3",
-      "title": "我收到了每个人的Gemini聊天标题的实时动态 / I Got a Live Feed of Everyone's Gemini Chat Titles",
-      "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
-      "primary_url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
-      "source": "Hacker News",
-      "source_name": "TechURLs",
+      "story_id": "story_6e3ed26fc32c",
+      "title": "Can Archives Remain Open in the Age of AI?",
+      "url": "https://publicseminar.org/2026/12/archives-in-the-age-of-ai",
+      "primary_url": "https://publicseminar.org/2026/12/archives-in-the-age-of-ai",
+      "source": "Hacker News · 24h最热",
+      "source_name": "Zeli",
       "sources": [
         {
-          "id": "38efe8c15fbe5157c50e20d92c2264600998b3b0",
-          "title": "我收到了每个人的Gemini聊天标题的实时动态 / I Got a Live Feed of Everyone's Gemini Chat Titles",
-          "title_zh": "我收到了每个人的Gemini聊天标题的实时动态",
-          "title_en": "I Got a Live Feed of Everyone's Gemini Chat Titles",
-          "title_original": "I Got a Live Feed of Everyone's Gemini Chat Titles",
-          "summary": "If Gemini sent a title update for your chat over this feed, it could show up in my browser. I didn’t need your user ID, a link to your chat, or even a Google account.\nIf Gemini sent a title update for your chat over this feed, it could show up in my browser. I didn’t need your user ID, a link to your chat, or even a Google account.\nIf Gemini sent a title update for your chat over this feed, it could show up in my browser. I didn’t need your user ID, a link to your chat, or even a Google account.",
+          "id": "164654673b2e897ce580bb3df9a8d784e2dab576",
+          "title": "Can Archives Remain Open in the Age of AI?",
+          "title_zh": null,
+          "title_en": "Can Archives Remain Open in the Age of AI?",
+          "title_original": "Can Archives Remain Open in the Age of AI?",
+          "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-20T19:52:05Z",
+          "url": "https://publicseminar.org/2026/12/archives-in-the-age-of-ai",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-20T07:51:46Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
@@ -667,18 +847,18 @@
           }
         },
         {
-          "id": "e60e0873d6f6504ada715efb738a5752d5c876f5",
-          "title": "我收到了每个人的Gemini聊天标题的实时动态 / I Got a Live Feed of Everyone's Gemini Chat Titles",
-          "title_zh": "我收到了每个人的Gemini聊天标题的实时动态",
-          "title_en": "I Got a Live Feed of Everyone's Gemini Chat Titles",
-          "title_original": "I Got a Live Feed of Everyone's Gemini Chat Titles",
-          "summary": "I know why this number was selected, obviously, but can we just pause for a moment and consider why these numbers are not adjusted for the times? I mean this seems relatively low for a very consequential issue that could have been a PR nightmare for Google. They could easily reward their bounties like $31,337 + $10,000 or something to keep the fun numbers, but appropriately scaled up. It has been a long time for this to be one of their highest awards.\nreply\nIf you start arguing that they should ",
+          "id": "7279d3504d2e0793319cb68287a36b52b3331e88",
+          "title": "Can Archives Remain Open in the Age of AI?",
+          "title_zh": null,
+          "title_en": "Can Archives Remain Open in the Age of AI?",
+          "title_original": "Can Archives Remain Open in the Age of AI?",
+          "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50980867",
+          "url": "https://news.ycombinator.com/item?id=50974465",
           "source": "hackernews",
           "source_name": "NewsNow",
           "site_id": "newsnow",
-          "published_at": "2026-12-20T19:52:05Z",
+          "published_at": "2026-12-20T07:51:46Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
@@ -690,23 +870,23 @@
       ],
       "source_count": 2,
       "source_names": [
-        "Hacker News",
+        "Hacker News · 24h最热",
         "hackernews"
       ],
       "items": [
         {
-          "id": "38efe8c15fbe5157c50e20d92c2264600998b3b0",
-          "title": "我收到了每个人的Gemini聊天标题的实时动态 / I Got a Live Feed of Everyone's Gemini Chat Titles",
-          "title_zh": "我收到了每个人的Gemini聊天标题的实时动态",
-          "title_en": "I Got a Live Feed of Everyone's Gemini Chat Titles",
-          "title_original": "I Got a Live Feed of Everyone's Gemini Chat Titles",
-          "summary": "If Gemini sent a title update for your chat over this feed, it could show up in my browser. I didn’t need your user ID, a link to your chat, or even a Google account.\nIf Gemini sent a title update for your chat over this feed, it could show up in my browser. I didn’t need your user ID, a link to your chat, or even a Google account.\nIf Gemini sent a title update for your chat over this feed, it could show up in my browser. I didn’t need your user ID, a link to your chat, or even a Google account.",
+          "id": "164654673b2e897ce580bb3df9a8d784e2dab576",
+          "title": "Can Archives Remain Open in the Age of AI?",
+          "title_zh": null,
+          "title_en": "Can Archives Remain Open in the Age of AI?",
+          "title_original": "Can Archives Remain Open in the Age of AI?",
+          "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-20T19:52:05Z",
+          "url": "https://publicseminar.org/2026/12/archives-in-the-age-of-ai",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-20T07:51:46Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
@@ -716,18 +896,18 @@
           }
         },
         {
-          "id": "e60e0873d6f6504ada715efb738a5752d5c876f5",
-          "title": "我收到了每个人的Gemini聊天标题的实时动态 / I Got a Live Feed of Everyone's Gemini Chat Titles",
-          "title_zh": "我收到了每个人的Gemini聊天标题的实时动态",
-          "title_en": "I Got a Live Feed of Everyone's Gemini Chat Titles",
-          "title_original": "I Got a Live Feed of Everyone's Gemini Chat Titles",
-          "summary": "I know why this number was selected, obviously, but can we just pause for a moment and consider why these numbers are not adjusted for the times? I mean this seems relatively low for a very consequential issue that could have been a PR nightmare for Google. They could easily reward their bounties like $31,337 + $10,000 or something to keep the fun numbers, but appropriately scaled up. It has been a long time for this to be one of their highest awards.\nreply\nIf you start arguing that they should ",
+          "id": "7279d3504d2e0793319cb68287a36b52b3331e88",
+          "title": "Can Archives Remain Open in the Age of AI?",
+          "title_zh": null,
+          "title_en": "Can Archives Remain Open in the Age of AI?",
+          "title_original": "Can Archives Remain Open in the Age of AI?",
+          "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50980867",
+          "url": "https://news.ycombinator.com/item?id=50974465",
           "source": "hackernews",
           "source_name": "NewsNow",
           "site_id": "newsnow",
-          "published_at": "2026-12-20T19:52:05Z",
+          "published_at": "2026-12-20T07:51:46Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
@@ -739,214 +919,34 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5419,
-      "importance": 0.5419,
-      "importance_score": 0.5419,
+      "score": 0.5098,
+      "importance": 0.5098,
+      "importance_score": 0.5098,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9786,
+        "recency": 0.8,
         "story_heat": 0.25
       },
       "category": "watch",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-20T19:52:05Z",
-      "latest_at": "2026-12-20T19:52:05Z",
+      "earliest_at": "2026-12-20T07:51:46Z",
+      "latest_at": "2026-12-20T07:51:46Z",
       "primary_item": {
-        "id": "38efe8c15fbe5157c50e20d92c2264600998b3b0",
-        "title": "我收到了每个人的Gemini聊天标题的实时动态 / I Got a Live Feed of Everyone's Gemini Chat Titles",
-        "title_zh": "我收到了每个人的Gemini聊天标题的实时动态",
-        "title_en": "I Got a Live Feed of Everyone's Gemini Chat Titles",
-        "title_original": "I Got a Live Feed of Everyone's Gemini Chat Titles",
-        "summary": "If Gemini sent a title update for your chat over this feed, it could show up in my browser. I didn’t need your user ID, a link to your chat, or even a Google account.\nIf Gemini sent a title update for your chat over this feed, it could show up in my browser. I didn’t need your user ID, a link to your chat, or even a Google account.\nIf Gemini sent a title update for your chat over this feed, it could show up in my browser. I didn’t need your user ID, a link to your chat, or even a Google account.",
-        "recommend_reason_zh": null,
-        "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
-        "source": "Hacker News",
-        "source_name": "TechURLs",
-        "en": {
-          "title": null,
-          "summary": null,
-          "reason": null
-        }
-      }
-    },
-    {
-      "story_id": "story_885fba7b8464",
-      "title": "别按 Claude API 的费率付费",
-      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
-      "primary_url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
-      "source": "lukasschwab.me",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "08df85c93b9e3a1e173bcc3f13844a5498f830f7",
-          "title": "别按 Claude API 的费率付费",
-          "title_zh": "别按 Claude API 的费率付费",
-          "title_en": null,
-          "title_original": "别按 Claude API 的费率付费",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
-          "source": "lukasschwab.me",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-19T23:29:05.559000Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "561cb31f3d0a9013ec9173f6f77655e8edf1de1f",
-          "title": "别按 Claude API 的费率付费 / Don't Pay Claude API Rates",
-          "title_zh": "别按 Claude API 的费率付费",
-          "title_en": "Don't Pay Claude API Rates",
-          "title_original": "Don't Pay Claude API Rates",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-19T22:47:07Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "cd368f3eb9389a7fe6039a814455eec56a6197c9",
-          "title": "Don't pay Claude API rates",
-          "title_zh": null,
-          "title_en": "Don't pay Claude API rates",
-          "title_original": "Don't pay Claude API rates",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50971112",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-19T22:47:07Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "Hacker News",
-        "hackernews",
-        "lukasschwab.me"
-      ],
-      "items": [
-        {
-          "id": "08df85c93b9e3a1e173bcc3f13844a5498f830f7",
-          "title": "别按 Claude API 的费率付费",
-          "title_zh": "别按 Claude API 的费率付费",
-          "title_en": null,
-          "title_original": "别按 Claude API 的费率付费",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
-          "source": "lukasschwab.me",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-19T23:29:05.559000Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "561cb31f3d0a9013ec9173f6f77655e8edf1de1f",
-          "title": "别按 Claude API 的费率付费 / Don't Pay Claude API Rates",
-          "title_zh": "别按 Claude API 的费率付费",
-          "title_en": "Don't Pay Claude API Rates",
-          "title_original": "Don't Pay Claude API Rates",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-19T22:47:07Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "cd368f3eb9389a7fe6039a814455eec56a6197c9",
-          "title": "Don't pay Claude API rates",
-          "title_zh": null,
-          "title_en": "Don't pay Claude API rates",
-          "title_original": "Don't pay Claude API rates",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50971112",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-19T22:47:07Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.522,
-      "importance": 0.522,
-      "importance_score": 0.522,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.7291,
-        "story_heat": 0.5
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-19T22:47:07Z",
-      "latest_at": "2026-12-19T23:29:05.559000Z",
-      "primary_item": {
-        "id": "08df85c93b9e3a1e173bcc3f13844a5498f830f7",
-        "title": "别按 Claude API 的费率付费",
-        "title_zh": "别按 Claude API 的费率付费",
-        "title_en": null,
-        "title_original": "别按 Claude API 的费率付费",
+        "id": "164654673b2e897ce580bb3df9a8d784e2dab576",
+        "title": "Can Archives Remain Open in the Age of AI?",
+        "title_zh": null,
+        "title_en": "Can Archives Remain Open in the Age of AI?",
+        "title_original": "Can Archives Remain Open in the Age of AI?",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
-        "source": "lukasschwab.me",
-        "source_name": "Buzzing",
+        "url": "https://publicseminar.org/2026/12/archives-in-the-age-of-ai",
+        "source": "Hacker News · 24h最热",
+        "source_name": "Zeli",
         "en": {
           "title": null,
           "summary": null,
@@ -984,7 +984,7 @@
           }
         },
         {
-          "id": "52ebd8f4f747caad62bc7b888c7ca625db75f86b",
+          "id": "b9471f42bd2f8aec263b3ad7a914b1d4b5b1b98b",
           "title": "最便宜/最快的无审查 DeepSeek v4.1 1214 Flash – 812 token/s / Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
           "title_zh": "最便宜/最快的无审查 DeepSeek v4.1 1214 Flash – 812 token/s",
           "title_en": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
@@ -992,9 +992,9 @@
           "summary": null,
           "recommend_reason_zh": null,
           "url": "https://compute.cheap/models/deepseek-v4-1-flash",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
           "published_at": "2026-12-20T02:44:21Z",
           "updated_at": null,
           "recency_basis": null,
@@ -1007,7 +1007,7 @@
       ],
       "source_count": 2,
       "source_names": [
-        "Hacker News",
+        "Hacker News · 24h最热",
         "compute.cheap"
       ],
       "items": [
@@ -1033,7 +1033,7 @@
           }
         },
         {
-          "id": "52ebd8f4f747caad62bc7b888c7ca625db75f86b",
+          "id": "b9471f42bd2f8aec263b3ad7a914b1d4b5b1b98b",
           "title": "最便宜/最快的无审查 DeepSeek v4.1 1214 Flash – 812 token/s / Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
           "title_zh": "最便宜/最快的无审查 DeepSeek v4.1 1214 Flash – 812 token/s",
           "title_en": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
@@ -1041,9 +1041,9 @@
           "summary": null,
           "recommend_reason_zh": null,
           "url": "https://compute.cheap/models/deepseek-v4-1-flash",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
           "published_at": "2026-12-20T02:44:21Z",
           "updated_at": null,
           "recency_basis": null,
@@ -1056,15 +1056,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.508,
-      "importance": 0.508,
-      "importance_score": 0.508,
+      "score": 0.5041,
+      "importance": 0.5041,
+      "importance_score": 0.5041,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.7902,
+        "recency": 0.7683,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1193,15 +1193,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5007,
-      "importance": 0.5007,
-      "importance_score": 0.5007,
+      "score": 0.4969,
+      "importance": 0.4969,
+      "importance_score": 0.4969,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.7492,
+        "recency": 0.7285,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1221,280 +1221,6 @@
         "url": "https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026",
         "source": "Hacker News · 24h最热",
         "source_name": "Zeli",
-        "en": {
-          "title": null,
-          "summary": null,
-          "reason": null
-        }
-      }
-    },
-    {
-      "story_id": "story_d14de16559e3",
-      "title": "取消 Claude，保持 AI 研究开放",
-      "url": "https://dumpclaude.com",
-      "primary_url": "https://dumpclaude.com",
-      "source": "dumpclaude.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "fc4f4eb772ce2e1c8a873e0ef9a6f2d0fbf95d53",
-          "title": "取消 Claude，保持 AI 研究开放",
-          "title_zh": "取消 Claude，保持 AI 研究开放",
-          "title_en": null,
-          "title_original": "取消 Claude，保持 AI 研究开放",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://dumpclaude.com",
-          "source": "dumpclaude.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-19T22:07:42.752000Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "023c72ff9dff4e7f15b728c099c7e8d81db34e1c",
-          "title": "取消 Claude，保持 AI 研究开放 / Cancel Claude and Keep AI Research Open",
-          "title_zh": "取消 Claude，保持 AI 研究开放",
-          "title_en": "Cancel Claude and Keep AI Research Open",
-          "title_original": "Cancel Claude and Keep AI Research Open",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://dumpclaude.com",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-19T21:29:21Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "dumpclaude.com"
-      ],
-      "items": [
-        {
-          "id": "fc4f4eb772ce2e1c8a873e0ef9a6f2d0fbf95d53",
-          "title": "取消 Claude，保持 AI 研究开放",
-          "title_zh": "取消 Claude，保持 AI 研究开放",
-          "title_en": null,
-          "title_original": "取消 Claude，保持 AI 研究开放",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://dumpclaude.com",
-          "source": "dumpclaude.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-19T22:07:42.752000Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "023c72ff9dff4e7f15b728c099c7e8d81db34e1c",
-          "title": "取消 Claude，保持 AI 研究开放 / Cancel Claude and Keep AI Research Open",
-          "title_zh": "取消 Claude，保持 AI 研究开放",
-          "title_en": "Cancel Claude and Keep AI Research Open",
-          "title_original": "Cancel Claude and Keep AI Research Open",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://dumpclaude.com",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-19T21:29:21Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.4945,
-      "importance": 0.4945,
-      "importance_score": 0.4945,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.7149,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-19T21:29:21Z",
-      "latest_at": "2026-12-19T22:07:42.752000Z",
-      "primary_item": {
-        "id": "fc4f4eb772ce2e1c8a873e0ef9a6f2d0fbf95d53",
-        "title": "取消 Claude，保持 AI 研究开放",
-        "title_zh": "取消 Claude，保持 AI 研究开放",
-        "title_en": null,
-        "title_original": "取消 Claude，保持 AI 研究开放",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://dumpclaude.com",
-        "source": "dumpclaude.com",
-        "source_name": "Buzzing",
-        "en": {
-          "title": null,
-          "summary": null,
-          "reason": null
-        }
-      }
-    },
-    {
-      "story_id": "story_6e3ed26fc32c",
-      "title": "Can Archives Remain Open in the Age of AI?",
-      "url": "https://publicseminar.org/2026/12/archives-in-the-age-of-ai",
-      "primary_url": "https://publicseminar.org/2026/12/archives-in-the-age-of-ai",
-      "source": "Hacker News",
-      "source_name": "TechURLs",
-      "sources": [
-        {
-          "id": "938c2f5d48a85d7a07823913cb9446aeb68a3251",
-          "title": "Can Archives Remain Open in the Age of AI?",
-          "title_zh": null,
-          "title_en": "Can Archives Remain Open in the Age of AI?",
-          "title_original": "Can Archives Remain Open in the Age of AI?",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://publicseminar.org/2026/12/archives-in-the-age-of-ai",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-20T07:51:46Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "7279d3504d2e0793319cb68287a36b52b3331e88",
-          "title": "Can Archives Remain Open in the Age of AI?",
-          "title_zh": null,
-          "title_en": "Can Archives Remain Open in the Age of AI?",
-          "title_original": "Can Archives Remain Open in the Age of AI?",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50974465",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-20T07:51:46Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News",
-        "hackernews"
-      ],
-      "items": [
-        {
-          "id": "938c2f5d48a85d7a07823913cb9446aeb68a3251",
-          "title": "Can Archives Remain Open in the Age of AI?",
-          "title_zh": null,
-          "title_en": "Can Archives Remain Open in the Age of AI?",
-          "title_original": "Can Archives Remain Open in the Age of AI?",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://publicseminar.org/2026/12/archives-in-the-age-of-ai",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-20T07:51:46Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "7279d3504d2e0793319cb68287a36b52b3331e88",
-          "title": "Can Archives Remain Open in the Age of AI?",
-          "title_zh": null,
-          "title_en": "Can Archives Remain Open in the Age of AI?",
-          "title_original": "Can Archives Remain Open in the Age of AI?",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50974465",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-20T07:51:46Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5139,
-      "importance": 0.5139,
-      "importance_score": 0.5139,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.8228,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-20T07:51:46Z",
-      "latest_at": "2026-12-20T07:51:46Z",
-      "primary_item": {
-        "id": "938c2f5d48a85d7a07823913cb9446aeb68a3251",
-        "title": "Can Archives Remain Open in the Age of AI?",
-        "title_zh": null,
-        "title_en": "Can Archives Remain Open in the Age of AI?",
-        "title_original": "Can Archives Remain Open in the Age of AI?",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://publicseminar.org/2026/12/archives-in-the-age-of-ai",
-        "source": "Hacker News",
-        "source_name": "TechURLs",
         "en": {
           "title": null,
           "summary": null,
