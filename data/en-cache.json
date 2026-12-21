@@ -75,6 +75,10 @@
     "at": "2026-12-13T02:54:46.539488Z",
     "text": "On December 11, 2026, as OpenAI marked its 11th anniversary, it dropped its new flagship, GPT-6.3 Astra. It landed less than 25 days after the previous generation, GPT-6.2 Astra. Heh, that was fast.\n\nAs a longtime Codex user, I’ve been on the $100-a-month plan for a while. When I saw the official announcement first thing this morning, I was instantly wide awake and excited. I rolled out of bed and went straight to my computer to start testing.\n\nX, GitHub, and Chinese AI circles are almost all buzzing about it. Some have had Blender running for hours rendering 4K period-style footage, while others say they opened a dozen or so chats at once and their Codex quota barely dropped.\n\nI updated the Codex desktop app to the latest version, and GPT-6.3 Astra (high reasoning tier) is now directly selectable from the model list in the lower-right corner.\n\nIf you’re short on time, here are five quick takeaways on the most notable updates in GPT-6.3 Astra:\n• Quota tripled at no extra cost: API pricing stays flat and..."
   },
+  "en1|summary|0a5dc1de15565ca8cfb9fedc125f0eefc1ad2e71": {
+    "at": "2026-12-21T06:33:20.241418Z",
+    "text": ""
+  },
   "en1|summary|0a9e727d2bfcc0866723a3d862ad2eaba987f18a": {
     "at": "2026-12-08T05:41:10.697754Z",
     "text": "Voice models get a new name every week — so which page do you open first when you need to dub something? This piece rounds up recent AI voice models into two tables so you can pick whichever fits your needs."
@@ -394,6 +398,10 @@
   "en1|summary|3954300ae1166c562adf5e114a24485a296b092f": {
     "at": "2026-12-08T22:24:21.315752Z",
     "text": "The whole company is using AI, accounts have been handed out—but has the amount of work actually getting done increased over the past six months? MIT tracked more than 300 enterprise projects, and 95% of them contributed almost nothing to profit. Anthropic’s randomized experiment is even more blunt: when it offered free $200-a-month memberships, adoption at one point rose to 80%, but final output increased by only 4%. What’s really behind this?"
+  },
+  "en1|summary|39ff71f459d30723608379bb5142ac9451b1fec4": {
+    "at": "2026-12-21T06:33:20.241418Z",
+    "text": ""
   },
   "en1|summary|3a5f4e54fc72e7e653c98e3322aef7ba12363031": {
     "at": "2026-12-17T03:19:00.052459Z",
@@ -895,6 +903,10 @@
     "at": "2026-12-18T05:18:27.263624Z",
     "text": ""
   },
+  "en1|summary|87fdc6754f9d48ff40cbd119d20130ac27a8c109": {
+    "at": "2026-12-21T06:33:20.241418Z",
+    "text": ""
+  },
   "en1|summary|8805c03b410555cbbed9f5496f8e12f2ce550bc8": {
     "at": "2026-12-11T08:32:39.011849Z",
     "text": "When you let AI run code on its own, how do you keep it from changing the wrong directory or deleting files on your computer? Using a metaphor of a big house, a butler, and a glass isolation room, this piece explains how a sandbox limits what a program can see, where it can make changes, and whether it can connect to the internet."
@@ -1229,6 +1241,10 @@
   },
   "en1|summary|c6776a6a130113b5af02ce01e1a603673721b173": {
     "at": "2026-12-21T01:24:36.507137Z",
+    "text": ""
+  },
+  "en1|summary|c694fa2c5d9b9f3a3d255a2bc6f7498f513f9e3d": {
+    "at": "2026-12-21T06:33:20.241418Z",
     "text": ""
   },
   "en1|summary|c6dcc496c6f5211485455845bd3b3ac35a9c46ce": {
@@ -2087,6 +2103,10 @@
     "at": "2026-12-03T16:34:32.678944Z",
     "text": ""
   },
+  "en1|title|17f16ed0a70ac9e39afc0693c8f718c61d9d8d91": {
+    "at": "2026-12-21T06:33:20.241418Z",
+    "text": ""
+  },
   "en1|title|17f792f78be53a86e79ccdd0004d9e61726b29fa": {
     "at": "2026-12-01T11:51:30.788794Z",
     "text": "Why we don't recommend blindly building multi-Agent systems"
@@ -2647,6 +2667,10 @@
     "at": "2026-12-18T14:19:17.911365Z",
     "text": ""
   },
+  "en1|title|320c9558b52606aed66f5fcf46aa894d34669a39": {
+    "at": "2026-12-21T06:33:20.241418Z",
+    "text": ""
+  },
   "en1|title|3259ff8784c218682cb6ec8e85119f6e29f9b0d9": {
     "at": "2026-12-01T07:44:41.209575Z",
     "text": "Dou Xiaobao Pocket AI Terminal launches from 999 yuan, putting Doubao on your wrist with a pull-out, rotating camera"
@@ -3175,6 +3199,10 @@
     "at": "2026-12-17T06:25:46.204603Z",
     "text": ""
   },
+  "en1|title|5387c34e71920a4c5e96b504f0bb3f776df9a63e": {
+    "at": "2026-12-21T06:33:20.241418Z",
+    "text": ""
+  },
   "en1|title|539c9ebdde94037a1b1e6dc725df3ee8ef0e658c": {
     "at": "2026-12-14T07:34:31.014852Z",
     "text": ""
@@ -3534,6 +3562,10 @@
   "en1|title|672950073f031a87773b639a952ecc3979c40b88": {
     "at": "2026-12-04T13:42:50.025669Z",
     "text": "Hold off on frameworks: build a production-ready Agent loop in 300 lines"
+  },
+  "en1|title|676008d5c050afdb926d18574c6177b1b04b0da6": {
+    "at": "2026-12-21T06:33:20.241418Z",
+    "text": ""
   },
   "en1|title|6777a608d038318dee6059588ad6a461baec9b8d": {
     "at": "2026-12-07T09:53:42.242501Z",
@@ -4145,6 +4177,14 @@
   },
   "en1|title|888b73b430358cc853640fe70413ddeb68be8407": {
     "at": "2026-12-19T17:20:46.542898Z",
+    "text": ""
+  },
+  "en1|title|88cb5401cc386738b26fbf8ba3d327c801b0cf8b": {
+    "at": "2026-12-21T06:33:20.241418Z",
+    "text": ""
+  },
+  "en1|title|88fb648534208438ee7d0e8825f73a31ca35e570": {
+    "at": "2026-12-21T06:33:20.241418Z",
     "text": ""
   },
   "en1|title|89112024362ec143212dc8a0b7f17533cbd535af": {
@@ -5371,6 +5411,10 @@
     "at": "2026-12-15T08:28:38.100908Z",
     "text": ""
   },
+  "en1|title|c67bf20da494ffe7402a6d737e9c7d24ab058a4c": {
+    "at": "2026-12-21T06:33:20.241418Z",
+    "text": ""
+  },
   "en1|title|c6a8f1cd50649f98088451ce9d022f3539540a54": {
     "at": "2026-12-09T02:38:40.748138Z",
     "text": "ByteDance restructures its organization, with Liang Rubo additionally taking charge of the large model division"
@@ -5631,6 +5675,10 @@
     "at": "2026-12-17T17:20:52.343052Z",
     "text": ""
   },
+  "en1|title|d5b49db187dcdf2550be56351316092f2578075b": {
+    "at": "2026-12-21T06:33:20.241418Z",
+    "text": ""
+  },
   "en1|title|d5cbf0c4ecad8b1ad38b80798414f45caadd771c": {
     "at": "2026-12-14T07:34:31.014852Z",
     "text": ""
@@ -5879,6 +5927,10 @@
     "at": "2026-12-11T12:01:53.842037Z",
     "text": "Open-sourced meme-radar, a small tool that keeps Claude Code up to speed on Chinese internet memes: it periodically scrapes trending lists for new memes and stores them locally, and once a hook is attached, it automatically feeds the AI definitions and origins whenever one comes up in conversation."
   },
+  "en1|title|e40aa3a8cd3d8b9ef8791a88b26397dd67792d10": {
+    "at": "2026-12-21T06:33:20.241418Z",
+    "text": ""
+  },
   "en1|title|e47d5168cce0aab65f4de769f1c6fe0fb16c59e4": {
     "at": "2026-12-10T01:29:53.694975Z",
     "text": "Anthropic launches a new Explore page for Claude, enabling enterprises to share and reuse AI creations internally"
@@ -5930,6 +5982,10 @@
   "en1|title|e7685d55d674d801cd4d1fa4faaf8eb0df6c8b44": {
     "at": "2026-12-04T22:00:00.569504Z",
     "text": "Concerns that OpenAI fell short of its revenue targets trigger a tech stock selloff"
+  },
+  "en1|title|e79aac26dd4b96ed76abca649a56d4a2c4bfeb5d": {
+    "at": "2026-12-21T06:33:20.241418Z",
+    "text": ""
   },
   "en1|title|e7a94fb98a40b21a2708547eb2314c8d09102506": {
     "at": "2026-12-21T01:24:36.507137Z",

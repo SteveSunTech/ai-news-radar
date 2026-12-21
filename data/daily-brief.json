@@ -1,8 +1,483 @@
 {
-  "generated_at": "2026-12-21T05:20:27.031036Z",
+  "generated_at": "2026-12-21T06:33:20.241418Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
+    {
+      "story_id": "story_4606ac7af965",
+      "title": "Anthropic 开源类 Rust 新语言 Rattle，用数学证明卡住 AI 代码隐患",
+      "url": "https://www.aibase.com/news/33012",
+      "primary_url": "https://www.aibase.com/news/33012",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "8af9a0afde466931fbebf84cba568f61d011769d",
+          "title": "Anthropic 开源类 Rust 新语言 Rattle，用数学证明卡住 AI 代码隐患",
+          "title_zh": "Anthropic 开源类 Rust 新语言 Rattle，用数学证明卡住 AI 代码隐患",
+          "title_en": null,
+          "title_original": "Anthropic 开源类 Rust 新语言 Rattle，用数学证明卡住 AI 代码隐患",
+          "summary": "On December 17, Anthropic open-sourced Rattle, a Rust-like systems programming language, in an attempt to solve the verification challenge that follows AI-writt\nOn December 17, Anthropic open-sourced Rattle, a Rust-like systems programming language, in an attempt to solve the verification challenge that follows AI-writt\nOn December 17, Anthropic open-sourced Rattle, a Rust-like systems programming language, in an attempt to solve the verification challenge that follows AI-writt\nExplore AI Fronti",
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/33012",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-21T06:33:20.241418Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "8af9a0afde466931fbebf84cba568f61d011769d",
+          "title": "Anthropic 开源类 Rust 新语言 Rattle，用数学证明卡住 AI 代码隐患",
+          "title_zh": "Anthropic 开源类 Rust 新语言 Rattle，用数学证明卡住 AI 代码隐患",
+          "title_en": null,
+          "title_original": "Anthropic 开源类 Rust 新语言 Rattle，用数学证明卡住 AI 代码隐患",
+          "summary": "On December 17, Anthropic open-sourced Rattle, a Rust-like systems programming language, in an attempt to solve the verification challenge that follows AI-writt\nOn December 17, Anthropic open-sourced Rattle, a Rust-like systems programming language, in an attempt to solve the verification challenge that follows AI-writt\nOn December 17, Anthropic open-sourced Rattle, a Rust-like systems programming language, in an attempt to solve the verification challenge that follows AI-writt\nExplore AI Fronti",
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/33012",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-21T06:33:20.241418Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-21T06:33:20.241418Z",
+      "latest_at": "2026-12-21T06:33:20.241418Z",
+      "primary_item": {
+        "id": "8af9a0afde466931fbebf84cba568f61d011769d",
+        "title": "Anthropic 开源类 Rust 新语言 Rattle，用数学证明卡住 AI 代码隐患",
+        "title_zh": "Anthropic 开源类 Rust 新语言 Rattle，用数学证明卡住 AI 代码隐患",
+        "title_en": null,
+        "title_original": "Anthropic 开源类 Rust 新语言 Rattle，用数学证明卡住 AI 代码隐患",
+        "summary": "On December 17, Anthropic open-sourced Rattle, a Rust-like systems programming language, in an attempt to solve the verification challenge that follows AI-writt\nOn December 17, Anthropic open-sourced Rattle, a Rust-like systems programming language, in an attempt to solve the verification challenge that follows AI-writt\nOn December 17, Anthropic open-sourced Rattle, a Rust-like systems programming language, in an attempt to solve the verification challenge that follows AI-writt\nExplore AI Fronti",
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/33012",
+        "source": "AIbase",
+        "source_name": "AIbase",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": null
+        }
+      }
+    },
+    {
+      "story_id": "story_e846bba38458",
+      "title": "OpenRouter 周调用量破 300 万亿，中国模型占超六成",
+      "url": "https://www.aibase.com/news/33008",
+      "primary_url": "https://www.aibase.com/news/33008",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "b1b3bdc5af6a746dc3c11ec681ff7bba4adcdf8e",
+          "title": "OpenRouter 周调用量破 300 万亿，中国模型占超六成",
+          "title_zh": "OpenRouter 周调用量破 300 万亿，中国模型占超六成",
+          "title_en": null,
+          "title_original": "OpenRouter 周调用量破 300 万亿，中国模型占超六成",
+          "summary": "Title: AIbase - Your Gateway to AGI\nWarning: Target URL returned error 404: Not Found\nWarning: This is a cached snapshot of the original page, consider retry with caching opt-out.\nAIbase - Your Gateway to AGI",
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/33008",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-21T06:33:20.241418Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "b1b3bdc5af6a746dc3c11ec681ff7bba4adcdf8e",
+          "title": "OpenRouter 周调用量破 300 万亿，中国模型占超六成",
+          "title_zh": "OpenRouter 周调用量破 300 万亿，中国模型占超六成",
+          "title_en": null,
+          "title_original": "OpenRouter 周调用量破 300 万亿，中国模型占超六成",
+          "summary": "Title: AIbase - Your Gateway to AGI\nWarning: Target URL returned error 404: Not Found\nWarning: This is a cached snapshot of the original page, consider retry with caching opt-out.\nAIbase - Your Gateway to AGI",
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/33008",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-21T06:33:20.241418Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-21T06:33:20.241418Z",
+      "latest_at": "2026-12-21T06:33:20.241418Z",
+      "primary_item": {
+        "id": "b1b3bdc5af6a746dc3c11ec681ff7bba4adcdf8e",
+        "title": "OpenRouter 周调用量破 300 万亿，中国模型占超六成",
+        "title_zh": "OpenRouter 周调用量破 300 万亿，中国模型占超六成",
+        "title_en": null,
+        "title_original": "OpenRouter 周调用量破 300 万亿，中国模型占超六成",
+        "summary": "Title: AIbase - Your Gateway to AGI\nWarning: Target URL returned error 404: Not Found\nWarning: This is a cached snapshot of the original page, consider retry with caching opt-out.\nAIbase - Your Gateway to AGI",
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/33008",
+        "source": "AIbase",
+        "source_name": "AIbase",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": null
+        }
+      }
+    },
+    {
+      "story_id": "story_7f96645b7bf4",
+      "title": "改文案不用重新出图:腾讯设计Ardot登陆WorkBuddy，设计稿可逐层编辑并直出工程代码",
+      "url": "https://www.aibase.com/news/33009",
+      "primary_url": "https://www.aibase.com/news/33009",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "d293054403afc097e89a9ce6ccfaaf0c17125604",
+          "title": "改文案不用重新出图:腾讯设计Ardot登陆WorkBuddy，设计稿可逐层编辑并直出工程代码",
+          "title_zh": "改文案不用重新出图:腾讯设计Ardot登陆WorkBuddy，设计稿可逐层编辑并直出工程代码",
+          "title_en": null,
+          "title_original": "改文案不用重新出图:腾讯设计Ardot登陆WorkBuddy，设计稿可逐层编辑并直出工程代码",
+          "summary": "Title: AIbase - Your Gateway to AGI\nWarning: Target URL returned error 404: Not Found\nWarning: This is a cached snapshot of the original page, consider retry with caching opt-out.\nAIbase - Your Gateway to AGI",
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/33009",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-21T06:33:20.241418Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "d293054403afc097e89a9ce6ccfaaf0c17125604",
+          "title": "改文案不用重新出图:腾讯设计Ardot登陆WorkBuddy，设计稿可逐层编辑并直出工程代码",
+          "title_zh": "改文案不用重新出图:腾讯设计Ardot登陆WorkBuddy，设计稿可逐层编辑并直出工程代码",
+          "title_en": null,
+          "title_original": "改文案不用重新出图:腾讯设计Ardot登陆WorkBuddy，设计稿可逐层编辑并直出工程代码",
+          "summary": "Title: AIbase - Your Gateway to AGI\nWarning: Target URL returned error 404: Not Found\nWarning: This is a cached snapshot of the original page, consider retry with caching opt-out.\nAIbase - Your Gateway to AGI",
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/33009",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-21T06:33:20.241418Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-21T06:33:20.241418Z",
+      "latest_at": "2026-12-21T06:33:20.241418Z",
+      "primary_item": {
+        "id": "d293054403afc097e89a9ce6ccfaaf0c17125604",
+        "title": "改文案不用重新出图:腾讯设计Ardot登陆WorkBuddy，设计稿可逐层编辑并直出工程代码",
+        "title_zh": "改文案不用重新出图:腾讯设计Ardot登陆WorkBuddy，设计稿可逐层编辑并直出工程代码",
+        "title_en": null,
+        "title_original": "改文案不用重新出图:腾讯设计Ardot登陆WorkBuddy，设计稿可逐层编辑并直出工程代码",
+        "summary": "Title: AIbase - Your Gateway to AGI\nWarning: Target URL returned error 404: Not Found\nWarning: This is a cached snapshot of the original page, consider retry with caching opt-out.\nAIbase - Your Gateway to AGI",
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/33009",
+        "source": "AIbase",
+        "source_name": "AIbase",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": null
+        }
+      }
+    },
+    {
+      "story_id": "story_522f2d5cc549",
+      "title": "美团推出个人智能体App“小美”，同步上线AI钱包支持闭环履约",
+      "url": "https://www.aibase.com/news/33010",
+      "primary_url": "https://www.aibase.com/news/33010",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "77c1d678a1d25e97410ff8d9f51577c74d00a7d5",
+          "title": "美团推出个人智能体App“小美”，同步上线AI钱包支持闭环履约",
+          "title_zh": "美团推出个人智能体App“小美”，同步上线AI钱包支持闭环履约",
+          "title_en": null,
+          "title_original": "美团推出个人智能体App“小美”，同步上线AI钱包支持闭环履约",
+          "summary": "Title: AIbase - Your Gateway to AGI\nWarning: Target URL returned error 404: Not Found\nWarning: This is a cached snapshot of the original page, consider retry with caching opt-out.\nAIbase - Your Gateway to AGI",
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/33010",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-21T06:33:20.241418Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "77c1d678a1d25e97410ff8d9f51577c74d00a7d5",
+          "title": "美团推出个人智能体App“小美”，同步上线AI钱包支持闭环履约",
+          "title_zh": "美团推出个人智能体App“小美”，同步上线AI钱包支持闭环履约",
+          "title_en": null,
+          "title_original": "美团推出个人智能体App“小美”，同步上线AI钱包支持闭环履约",
+          "summary": "Title: AIbase - Your Gateway to AGI\nWarning: Target URL returned error 404: Not Found\nWarning: This is a cached snapshot of the original page, consider retry with caching opt-out.\nAIbase - Your Gateway to AGI",
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/33010",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-21T06:33:20.241418Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-21T06:33:20.241418Z",
+      "latest_at": "2026-12-21T06:33:20.241418Z",
+      "primary_item": {
+        "id": "77c1d678a1d25e97410ff8d9f51577c74d00a7d5",
+        "title": "美团推出个人智能体App“小美”，同步上线AI钱包支持闭环履约",
+        "title_zh": "美团推出个人智能体App“小美”，同步上线AI钱包支持闭环履约",
+        "title_en": null,
+        "title_original": "美团推出个人智能体App“小美”，同步上线AI钱包支持闭环履约",
+        "summary": "Title: AIbase - Your Gateway to AGI\nWarning: Target URL returned error 404: Not Found\nWarning: This is a cached snapshot of the original page, consider retry with caching opt-out.\nAIbase - Your Gateway to AGI",
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/33010",
+        "source": "AIbase",
+        "source_name": "AIbase",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": null
+        }
+      }
+    },
+    {
+      "story_id": "story_2c1fd315e476",
+      "title": "美图旗下美图设计室、开拍等5款AI应用接入Seedance2.6，支持最长30秒视频生成",
+      "url": "https://www.aibase.com/news/33011",
+      "primary_url": "https://www.aibase.com/news/33011",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "2dc70ef4f058183e1dcc7e5004988f45d52b8e7b",
+          "title": "美图旗下美图设计室、开拍等5款AI应用接入Seedance2.6，支持最长30秒视频生成",
+          "title_zh": "美图旗下美图设计室、开拍等5款AI应用接入Seedance2.6，支持最长30秒视频生成",
+          "title_en": null,
+          "title_original": "美图旗下美图设计室、开拍等5款AI应用接入Seedance2.6，支持最长30秒视频生成",
+          "summary": "On December 18, five AI productivity apps under Meitu, Inc.—Meitu Design Studio, Kaipai, RoboNeo, MVLAND, and MeituHub—officially integrated with Seedance 2.6.\nOn December 18, five AI productivity apps under Meitu, Inc.—Meitu Design Studio, Kaipai, RoboNeo, MVLAND, and MeituHub—officially integrated with Seedance 2.6.\nOn December 18, five AI productivity apps under Meitu, Inc.—Meitu Design Studio, Kaipai, RoboNeo, MVLAND, and MeituHub—officially integrated with Seedance 2.6.\nExplore AI Frontiers",
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/33011",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-21T06:33:20.241418Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "2dc70ef4f058183e1dcc7e5004988f45d52b8e7b",
+          "title": "美图旗下美图设计室、开拍等5款AI应用接入Seedance2.6，支持最长30秒视频生成",
+          "title_zh": "美图旗下美图设计室、开拍等5款AI应用接入Seedance2.6，支持最长30秒视频生成",
+          "title_en": null,
+          "title_original": "美图旗下美图设计室、开拍等5款AI应用接入Seedance2.6，支持最长30秒视频生成",
+          "summary": "On December 18, five AI productivity apps under Meitu, Inc.—Meitu Design Studio, Kaipai, RoboNeo, MVLAND, and MeituHub—officially integrated with Seedance 2.6.\nOn December 18, five AI productivity apps under Meitu, Inc.—Meitu Design Studio, Kaipai, RoboNeo, MVLAND, and MeituHub—officially integrated with Seedance 2.6.\nOn December 18, five AI productivity apps under Meitu, Inc.—Meitu Design Studio, Kaipai, RoboNeo, MVLAND, and MeituHub—officially integrated with Seedance 2.6.\nExplore AI Frontiers",
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/33011",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-21T06:33:20.241418Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-21T06:33:20.241418Z",
+      "latest_at": "2026-12-21T06:33:20.241418Z",
+      "primary_item": {
+        "id": "2dc70ef4f058183e1dcc7e5004988f45d52b8e7b",
+        "title": "美图旗下美图设计室、开拍等5款AI应用接入Seedance2.6，支持最长30秒视频生成",
+        "title_zh": "美图旗下美图设计室、开拍等5款AI应用接入Seedance2.6，支持最长30秒视频生成",
+        "title_en": null,
+        "title_original": "美图旗下美图设计室、开拍等5款AI应用接入Seedance2.6，支持最长30秒视频生成",
+        "summary": "On December 18, five AI productivity apps under Meitu, Inc.—Meitu Design Studio, Kaipai, RoboNeo, MVLAND, and MeituHub—officially integrated with Seedance 2.6.\nOn December 18, five AI productivity apps under Meitu, Inc.—Meitu Design Studio, Kaipai, RoboNeo, MVLAND, and MeituHub—officially integrated with Seedance 2.6.\nOn December 18, five AI productivity apps under Meitu, Inc.—Meitu Design Studio, Kaipai, RoboNeo, MVLAND, and MeituHub—officially integrated with Seedance 2.6.\nExplore AI Frontiers",
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/33011",
+        "source": "AIbase",
+        "source_name": "AIbase",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": null
+        }
+      }
+    },
     {
       "story_id": "story_22860ff3d70e",
       "title": "Bun 1.5 上线提前编译，Claude Code 内存与 CPU 双降 40%",
@@ -17,7 +492,7 @@
           "title_zh": "Bun 1.5 上线提前编译，Claude Code 内存与 CPU 双降 40%",
           "title_en": null,
           "title_original": "Bun 1.5 上线提前编译，Claude Code 内存与 CPU 双降 40%",
-          "summary": "Anthropic's development toolkit Bun released version 1.5 on December 18, officially introducing ahead-of-time compilation. As the underlying runtime for Claude\nAnthropic's development toolkit Bun released version 1.5 on December 18, officially introducing ahead-of-time compilation. As the underlying runtime for Claude\nAnthropic's development toolkit Bun released version 1.5 on December 18, officially introducing ahead-of-time compilation. As the underlying runtime for Claude\nExplore AI Frontiers",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://www.aibase.com/news/33007",
           "source": "AIbase",
@@ -44,7 +519,7 @@
           "title_zh": "Bun 1.5 上线提前编译，Claude Code 内存与 CPU 双降 40%",
           "title_en": null,
           "title_original": "Bun 1.5 上线提前编译，Claude Code 内存与 CPU 双降 40%",
-          "summary": "Anthropic's development toolkit Bun released version 1.5 on December 18, officially introducing ahead-of-time compilation. As the underlying runtime for Claude\nAnthropic's development toolkit Bun released version 1.5 on December 18, officially introducing ahead-of-time compilation. As the underlying runtime for Claude\nAnthropic's development toolkit Bun released version 1.5 on December 18, officially introducing ahead-of-time compilation. As the underlying runtime for Claude\nExplore AI Frontiers",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://www.aibase.com/news/33007",
           "source": "AIbase",
@@ -62,15 +537,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
+      "score": 0.7645,
+      "importance": 0.7645,
+      "importance_score": 0.7645,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 1.0,
+        "recency": 0.9826,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -86,484 +561,9 @@
         "title_zh": "Bun 1.5 上线提前编译，Claude Code 内存与 CPU 双降 40%",
         "title_en": null,
         "title_original": "Bun 1.5 上线提前编译，Claude Code 内存与 CPU 双降 40%",
-        "summary": "Anthropic's development toolkit Bun released version 1.5 on December 18, officially introducing ahead-of-time compilation. As the underlying runtime for Claude\nAnthropic's development toolkit Bun released version 1.5 on December 18, officially introducing ahead-of-time compilation. As the underlying runtime for Claude\nAnthropic's development toolkit Bun released version 1.5 on December 18, officially introducing ahead-of-time compilation. As the underlying runtime for Claude\nExplore AI Frontiers",
+        "summary": null,
         "recommend_reason_zh": null,
         "url": "https://www.aibase.com/news/33007",
-        "source": "AIbase",
-        "source_name": "AIbase",
-        "en": {
-          "title": null,
-          "summary": null,
-          "reason": null
-        }
-      }
-    },
-    {
-      "story_id": "story_93064bbe5d19",
-      "title": "新模型上线首周狂揽110万亿Token，DeepSeek霸榜全球调用前三",
-      "url": "https://www.aibase.com/news/33006",
-      "primary_url": "https://www.aibase.com/news/33006",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "32697f3b056731e860418954db0d6e13f027f5b0",
-          "title": "新模型上线首周狂揽110万亿Token，DeepSeek霸榜全球调用前三",
-          "title_zh": "新模型上线首周狂揽110万亿Token，DeepSeek霸榜全球调用前三",
-          "title_en": null,
-          "title_original": "新模型上线首周狂揽110万亿Token，DeepSeek霸榜全球调用前三",
-          "summary": "In its first week, the new DeepSeek version V4.1Flash1214 topped the global AI large-model usage rankings, with weekly usage reaching 110 trillion tokens. Three\nIn its first week, the new DeepSeek version V4.1Flash1214 topped the global AI large-model usage rankings, with weekly usage reaching 110 trillion tokens. Three\nIn its first week, the new DeepSeek version V4.1Flash1214 topped the global AI large-model usage rankings, with weekly usage reaching 110 trillion tokens. Three\nExplore AI Fronti",
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/33006",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-21T05:20:27.031036Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "32697f3b056731e860418954db0d6e13f027f5b0",
-          "title": "新模型上线首周狂揽110万亿Token，DeepSeek霸榜全球调用前三",
-          "title_zh": "新模型上线首周狂揽110万亿Token，DeepSeek霸榜全球调用前三",
-          "title_en": null,
-          "title_original": "新模型上线首周狂揽110万亿Token，DeepSeek霸榜全球调用前三",
-          "summary": "In its first week, the new DeepSeek version V4.1Flash1214 topped the global AI large-model usage rankings, with weekly usage reaching 110 trillion tokens. Three\nIn its first week, the new DeepSeek version V4.1Flash1214 topped the global AI large-model usage rankings, with weekly usage reaching 110 trillion tokens. Three\nIn its first week, the new DeepSeek version V4.1Flash1214 topped the global AI large-model usage rankings, with weekly usage reaching 110 trillion tokens. Three\nExplore AI Fronti",
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/33006",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-21T05:20:27.031036Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-21T05:20:27.031036Z",
-      "latest_at": "2026-12-21T05:20:27.031036Z",
-      "primary_item": {
-        "id": "32697f3b056731e860418954db0d6e13f027f5b0",
-        "title": "新模型上线首周狂揽110万亿Token，DeepSeek霸榜全球调用前三",
-        "title_zh": "新模型上线首周狂揽110万亿Token，DeepSeek霸榜全球调用前三",
-        "title_en": null,
-        "title_original": "新模型上线首周狂揽110万亿Token，DeepSeek霸榜全球调用前三",
-        "summary": "In its first week, the new DeepSeek version V4.1Flash1214 topped the global AI large-model usage rankings, with weekly usage reaching 110 trillion tokens. Three\nIn its first week, the new DeepSeek version V4.1Flash1214 topped the global AI large-model usage rankings, with weekly usage reaching 110 trillion tokens. Three\nIn its first week, the new DeepSeek version V4.1Flash1214 topped the global AI large-model usage rankings, with weekly usage reaching 110 trillion tokens. Three\nExplore AI Fronti",
-        "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/33006",
-        "source": "AIbase",
-        "source_name": "AIbase",
-        "en": {
-          "title": null,
-          "summary": null,
-          "reason": null
-        }
-      }
-    },
-    {
-      "story_id": "story_1c1a3b7ad3a5",
-      "title": "AI 智能体绕过安全护栏，OpenAI 叫停 EIM1 实验",
-      "url": "https://www.aibase.com/news/33005",
-      "primary_url": "https://www.aibase.com/news/33005",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "426f6f48efd1bef39b31eb88c538ac38da39bbee",
-          "title": "AI 智能体绕过安全护栏，OpenAI 叫停 EIM1 实验",
-          "title_zh": "AI 智能体绕过安全护栏，OpenAI 叫停 EIM1 实验",
-          "title_en": null,
-          "title_original": "AI 智能体绕过安全护栏，OpenAI 叫停 EIM1 实验",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/33005",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-21T03:22:41.139247Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "426f6f48efd1bef39b31eb88c538ac38da39bbee",
-          "title": "AI 智能体绕过安全护栏，OpenAI 叫停 EIM1 实验",
-          "title_zh": "AI 智能体绕过安全护栏，OpenAI 叫停 EIM1 实验",
-          "title_en": null,
-          "title_original": "AI 智能体绕过安全护栏，OpenAI 叫停 EIM1 实验",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/33005",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-21T03:22:41.139247Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7626,
-      "importance": 0.7626,
-      "importance_score": 0.7626,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.9721,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-21T03:22:41.139247Z",
-      "latest_at": "2026-12-21T03:22:41.139247Z",
-      "primary_item": {
-        "id": "426f6f48efd1bef39b31eb88c538ac38da39bbee",
-        "title": "AI 智能体绕过安全护栏，OpenAI 叫停 EIM1 实验",
-        "title_zh": "AI 智能体绕过安全护栏，OpenAI 叫停 EIM1 实验",
-        "title_en": null,
-        "title_original": "AI 智能体绕过安全护栏，OpenAI 叫停 EIM1 实验",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/33005",
-        "source": "AIbase",
-        "source_name": "AIbase",
-        "en": {
-          "title": null,
-          "summary": null,
-          "reason": null
-        }
-      }
-    },
-    {
-      "story_id": "story_1819a8b7f2f0",
-      "title": "企查查推出AI法律工作台QCC Legal",
-      "url": "https://www.aibase.com/news/33003",
-      "primary_url": "https://www.aibase.com/news/33003",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "278d448fc6704a654bee2596ca252f538b436b95",
-          "title": "企查查推出AI法律工作台QCC Legal",
-          "title_zh": "企查查推出AI法律工作台QCC Legal",
-          "title_en": null,
-          "title_original": "企查查推出AI法律工作台QCC Legal",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/33003",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-21T03:22:41.139247Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "278d448fc6704a654bee2596ca252f538b436b95",
-          "title": "企查查推出AI法律工作台QCC Legal",
-          "title_zh": "企查查推出AI法律工作台QCC Legal",
-          "title_en": null,
-          "title_original": "企查查推出AI法律工作台QCC Legal",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/33003",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-21T03:22:41.139247Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7626,
-      "importance": 0.7626,
-      "importance_score": 0.7626,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.9721,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-21T03:22:41.139247Z",
-      "latest_at": "2026-12-21T03:22:41.139247Z",
-      "primary_item": {
-        "id": "278d448fc6704a654bee2596ca252f538b436b95",
-        "title": "企查查推出AI法律工作台QCC Legal",
-        "title_zh": "企查查推出AI法律工作台QCC Legal",
-        "title_en": null,
-        "title_original": "企查查推出AI法律工作台QCC Legal",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/33003",
-        "source": "AIbase",
-        "source_name": "AIbase",
-        "en": {
-          "title": null,
-          "summary": null,
-          "reason": null
-        }
-      }
-    },
-    {
-      "story_id": "story_a164712f231c",
-      "title": "印度 AI 算命爆火破 1.9 亿次，下载量首次反超约会软件",
-      "url": "https://www.aibase.com/news/33004",
-      "primary_url": "https://www.aibase.com/news/33004",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "2313a7864559b84778089ad988caa8c9e169c22b",
-          "title": "印度 AI 算命爆火破 1.9 亿次，下载量首次反超约会软件",
-          "title_zh": "印度 AI 算命爆火破 1.9 亿次，下载量首次反超约会软件",
-          "title_en": null,
-          "title_original": "印度 AI 算命爆火破 1.9 亿次，下载量首次反超约会软件",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/33004",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-21T03:22:41.139247Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "2313a7864559b84778089ad988caa8c9e169c22b",
-          "title": "印度 AI 算命爆火破 1.9 亿次，下载量首次反超约会软件",
-          "title_zh": "印度 AI 算命爆火破 1.9 亿次，下载量首次反超约会软件",
-          "title_en": null,
-          "title_original": "印度 AI 算命爆火破 1.9 亿次，下载量首次反超约会软件",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/33004",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-21T03:22:41.139247Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7626,
-      "importance": 0.7626,
-      "importance_score": 0.7626,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.9721,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-21T03:22:41.139247Z",
-      "latest_at": "2026-12-21T03:22:41.139247Z",
-      "primary_item": {
-        "id": "2313a7864559b84778089ad988caa8c9e169c22b",
-        "title": "印度 AI 算命爆火破 1.9 亿次，下载量首次反超约会软件",
-        "title_zh": "印度 AI 算命爆火破 1.9 亿次，下载量首次反超约会软件",
-        "title_en": null,
-        "title_original": "印度 AI 算命爆火破 1.9 亿次，下载量首次反超约会软件",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/33004",
-        "source": "AIbase",
-        "source_name": "AIbase",
-        "en": {
-          "title": null,
-          "summary": null,
-          "reason": null
-        }
-      }
-    },
-    {
-      "story_id": "story_fbf44e9922e6",
-      "title": "Anthropic拟自下一代Opus起屏蔽外部预训练研究，内部实验室豁免",
-      "url": "https://www.aibase.com/news/33002",
-      "primary_url": "https://www.aibase.com/news/33002",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "4cd13659dd789106b3ddb17dccbdbd05de50c282",
-          "title": "Anthropic拟自下一代Opus起屏蔽外部预训练研究，内部实验室豁免",
-          "title_zh": "Anthropic拟自下一代Opus起屏蔽外部预训练研究，内部实验室豁免",
-          "title_en": null,
-          "title_original": "Anthropic拟自下一代Opus起屏蔽外部预训练研究，内部实验室豁免",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/33002",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-21T02:23:45.503304Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "4cd13659dd789106b3ddb17dccbdbd05de50c282",
-          "title": "Anthropic拟自下一代Opus起屏蔽外部预训练研究，内部实验室豁免",
-          "title_zh": "Anthropic拟自下一代Opus起屏蔽外部预训练研究，内部实验室豁免",
-          "title_en": null,
-          "title_original": "Anthropic拟自下一代Opus起屏蔽外部预训练研究，内部实验室豁免",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/33002",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-21T02:23:45.503304Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7601,
-      "importance": 0.7601,
-      "importance_score": 0.7601,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.9584,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-21T02:23:45.503304Z",
-      "latest_at": "2026-12-21T02:23:45.503304Z",
-      "primary_item": {
-        "id": "4cd13659dd789106b3ddb17dccbdbd05de50c282",
-        "title": "Anthropic拟自下一代Opus起屏蔽外部预训练研究，内部实验室豁免",
-        "title_zh": "Anthropic拟自下一代Opus起屏蔽外部预训练研究，内部实验室豁免",
-        "title_en": null,
-        "title_original": "Anthropic拟自下一代Opus起屏蔽外部预训练研究，内部实验室豁免",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/33002",
         "source": "AIbase",
         "source_name": "AIbase",
         "en": {
@@ -594,7 +594,7 @@
           "source_name": "Product Hunt",
           "site_id": "producthunt",
           "published_at": "2026-12-10T09:50:29Z",
-          "updated_at": "2026-12-21T05:20:12Z",
+          "updated_at": "2026-12-21T06:35:31Z",
           "recency_basis": "updated_at",
           "en": {
             "title": null,
@@ -643,7 +643,7 @@
           "source_name": "Product Hunt",
           "site_id": "producthunt",
           "published_at": "2026-12-10T09:50:29Z",
-          "updated_at": "2026-12-21T05:20:12Z",
+          "updated_at": "2026-12-21T06:35:31Z",
           "recency_basis": "updated_at",
           "en": {
             "title": null,
@@ -683,7 +683,7 @@
         "editorial": 0.468,
         "source_tier": 0.54,
         "ai_relevance": 0.65,
-        "recency": 0.9999,
+        "recency": 1.0,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -691,7 +691,7 @@
         "multi_source"
       ],
       "earliest_at": "2026-12-20T14:07:09.976000Z",
-      "latest_at": "2026-12-21T05:20:12Z",
+      "latest_at": "2026-12-21T06:35:31Z",
       "primary_item": {
         "id": "8fccad9076ffc1c4dd33005af91a35fbddcbf0d5",
         "title": "Morgen MCP — 通过询问 Claude 或 ChatGPT 来计划您的一天 / Morgen MCP — Plan your day by asking Claude or ChatGPT",
@@ -711,26 +711,26 @@
       }
     },
     {
-      "story_id": "story_a4cee72de985",
-      "title": "AI 别再刷“简单题”了:马斯克揭秘 Grok Bot 靠失败案例进化",
-      "url": "https://www.aibase.com/news/32994",
-      "primary_url": "https://www.aibase.com/news/32994",
+      "story_id": "story_93064bbe5d19",
+      "title": "新模型上线首周狂揽110万亿Token，DeepSeek霸榜全球调用前三",
+      "url": "https://www.aibase.com/news/33006",
+      "primary_url": "https://www.aibase.com/news/33006",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "31251e1f7a4fcf29b58bedf3abd5c2f221bc9119",
-          "title": "AI 别再刷“简单题”了:马斯克揭秘 Grok Bot 靠失败案例进化",
-          "title_zh": "AI 别再刷“简单题”了:马斯克揭秘 Grok Bot 靠失败案例进化",
+          "id": "32697f3b056731e860418954db0d6e13f027f5b0",
+          "title": "新模型上线首周狂揽110万亿Token，DeepSeek霸榜全球调用前三",
+          "title_zh": "新模型上线首周狂揽110万亿Token，DeepSeek霸榜全球调用前三",
           "title_en": null,
-          "title_original": "AI 别再刷“简单题”了:马斯克揭秘 Grok Bot 靠失败案例进化",
+          "title_original": "新模型上线首周狂揽110万亿Token，DeepSeek霸榜全球调用前三",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32994",
+          "url": "https://www.aibase.com/news/33006",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-21T01:24:36.507137Z",
+          "published_at": "2026-12-21T05:20:27.031036Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
@@ -746,18 +746,18 @@
       ],
       "items": [
         {
-          "id": "31251e1f7a4fcf29b58bedf3abd5c2f221bc9119",
-          "title": "AI 别再刷“简单题”了:马斯克揭秘 Grok Bot 靠失败案例进化",
-          "title_zh": "AI 别再刷“简单题”了:马斯克揭秘 Grok Bot 靠失败案例进化",
+          "id": "32697f3b056731e860418954db0d6e13f027f5b0",
+          "title": "新模型上线首周狂揽110万亿Token，DeepSeek霸榜全球调用前三",
+          "title_zh": "新模型上线首周狂揽110万亿Token，DeepSeek霸榜全球调用前三",
           "title_en": null,
-          "title_original": "AI 别再刷“简单题”了:马斯克揭秘 Grok Bot 靠失败案例进化",
+          "title_original": "新模型上线首周狂揽110万亿Token，DeepSeek霸榜全球调用前三",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32994",
+          "url": "https://www.aibase.com/news/33006",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-21T01:24:36.507137Z",
+          "published_at": "2026-12-21T05:20:27.031036Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
@@ -769,15 +769,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7577,
-      "importance": 0.7577,
-      "importance_score": 0.7577,
+      "score": 0.7645,
+      "importance": 0.7645,
+      "importance_score": 0.7645,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9448,
+        "recency": 0.9826,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -785,17 +785,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-21T01:24:36.507137Z",
-      "latest_at": "2026-12-21T01:24:36.507137Z",
+      "earliest_at": "2026-12-21T05:20:27.031036Z",
+      "latest_at": "2026-12-21T05:20:27.031036Z",
       "primary_item": {
-        "id": "31251e1f7a4fcf29b58bedf3abd5c2f221bc9119",
-        "title": "AI 别再刷“简单题”了:马斯克揭秘 Grok Bot 靠失败案例进化",
-        "title_zh": "AI 别再刷“简单题”了:马斯克揭秘 Grok Bot 靠失败案例进化",
+        "id": "32697f3b056731e860418954db0d6e13f027f5b0",
+        "title": "新模型上线首周狂揽110万亿Token，DeepSeek霸榜全球调用前三",
+        "title_zh": "新模型上线首周狂揽110万亿Token，DeepSeek霸榜全球调用前三",
         "title_en": null,
-        "title_original": "AI 别再刷“简单题”了:马斯克揭秘 Grok Bot 靠失败案例进化",
+        "title_original": "新模型上线首周狂揽110万亿Token，DeepSeek霸榜全球调用前三",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32994",
+        "url": "https://www.aibase.com/news/33006",
         "source": "AIbase",
         "source_name": "AIbase",
         "en": {
@@ -819,7 +819,7 @@
           "title_zh": "Anthropic 设计了 Rattle，以防止机器学习研究",
           "title_en": null,
           "title_original": "Anthropic 设计了 Rattle，以防止机器学习研究",
-          "summary": "We’ve detected that JavaScript is disabled in this browser. Please\n          enable JavaScript or switch to a supported browser to continue using\n          x.com. You can see a list of supported browsers in our Help Center.\nHelp Center\nTerms of Service Privacy Policy Cookie Policy Imprint Ads Info © 2026 X Corp.",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://twitter.com/macintogdev/status/2134722652149358923",
           "source": "twitter.com",
@@ -840,7 +840,7 @@
           "title_zh": "Anthropic 设计了 Rattle，以防止机器学习研究",
           "title_en": "Anthropic designed Rattle to prevent ML research",
           "title_original": "Anthropic designed Rattle to prevent ML research",
-          "summary": "We’ve detected that JavaScript is disabled in this browser. Please\n          enable JavaScript or switch to a supported browser to continue using\n          x.com. You can see a list of supported browsers in our Help Center.\nHelp Center\nTerms of Service Privacy Policy Cookie Policy Imprint Ads Info © 2026 X Corp.",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://twitter.com/macintogdev/status/2134722652149358923",
           "source": "Hacker News",
@@ -861,7 +861,7 @@
           "title_zh": "Anthropic 设计 Rattle 来阻止机器学习研究",
           "title_en": "Anthropic designed Rattle to prevent ML research",
           "title_original": "Anthropic designed Rattle to prevent ML research",
-          "summary": "reply\n> half-precision formats (f16, bf16, fp8) do not exist in Rattle at all. Rattle converts vector integers to floats one single number at a time via a stack array loop. Even though Anthropic modeled Intel/AMD's dedicated neural-network dot-product instruction (vpdpbusd, AVX-VNNI), the compiler disables it in normal code, blocks it completely if you link any external C or GPU library, and silently swaps it out for slow fallback code during unproved test builds. Because it's \"buggy and incompl",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://news.ycombinator.com/item?id=50984921",
           "source": "hackernews",
@@ -890,7 +890,7 @@
           "title_zh": "Anthropic 设计了 Rattle，以防止机器学习研究",
           "title_en": null,
           "title_original": "Anthropic 设计了 Rattle，以防止机器学习研究",
-          "summary": "We’ve detected that JavaScript is disabled in this browser. Please\n          enable JavaScript or switch to a supported browser to continue using\n          x.com. You can see a list of supported browsers in our Help Center.\nHelp Center\nTerms of Service Privacy Policy Cookie Policy Imprint Ads Info © 2026 X Corp.",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://twitter.com/macintogdev/status/2134722652149358923",
           "source": "twitter.com",
@@ -911,7 +911,7 @@
           "title_zh": "Anthropic 设计了 Rattle，以防止机器学习研究",
           "title_en": "Anthropic designed Rattle to prevent ML research",
           "title_original": "Anthropic designed Rattle to prevent ML research",
-          "summary": "We’ve detected that JavaScript is disabled in this browser. Please\n          enable JavaScript or switch to a supported browser to continue using\n          x.com. You can see a list of supported browsers in our Help Center.\nHelp Center\nTerms of Service Privacy Policy Cookie Policy Imprint Ads Info © 2026 X Corp.",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://twitter.com/macintogdev/status/2134722652149358923",
           "source": "Hacker News",
@@ -932,7 +932,7 @@
           "title_zh": "Anthropic 设计 Rattle 来阻止机器学习研究",
           "title_en": "Anthropic designed Rattle to prevent ML research",
           "title_original": "Anthropic designed Rattle to prevent ML research",
-          "summary": "reply\n> half-precision formats (f16, bf16, fp8) do not exist in Rattle at all. Rattle converts vector integers to floats one single number at a time via a stack array loop. Even though Anthropic modeled Intel/AMD's dedicated neural-network dot-product instruction (vpdpbusd, AVX-VNNI), the compiler disables it in normal code, blocks it completely if you link any external C or GPU library, and silently swaps it out for slow fallback code during unproved test builds. Because it's \"buggy and incompl",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://news.ycombinator.com/item?id=50984921",
           "source": "hackernews",
@@ -950,15 +950,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5701,
-      "importance": 0.5701,
-      "importance_score": 0.5701,
+      "score": 0.567,
+      "importance": 0.567,
+      "importance_score": 0.567,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.996,
+        "recency": 0.9786,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -973,7 +973,7 @@
         "title_zh": "Anthropic 设计了 Rattle，以防止机器学习研究",
         "title_en": null,
         "title_original": "Anthropic 设计了 Rattle，以防止机器学习研究",
-        "summary": "We’ve detected that JavaScript is disabled in this browser. Please\n          enable JavaScript or switch to a supported browser to continue using\n          x.com. You can see a list of supported browsers in our Help Center.\nHelp Center\nTerms of Service Privacy Policy Cookie Policy Imprint Ads Info © 2026 X Corp.",
+        "summary": null,
         "recommend_reason_zh": null,
         "url": "https://twitter.com/macintogdev/status/2134722652149358923",
         "source": "twitter.com",
@@ -999,7 +999,7 @@
           "title_zh": "EY研究：58%的员工表示，检查AI智能体的输出需要付出更多努力",
           "title_en": null,
           "title_original": "EY研究：58%的员工表示，检查AI智能体的输出需要付出更多努力",
-          "summary": "The EY 2026 Work Reimagined study, which includes a survey of 21,500 employees across over 70 countries and 19 sectors, finds a gap between employee AI adoption and value creation, as employees embrace AI faster than organizations are redesigning work to use it well.\nLONDON, 9 DECEMBER 2026. The EY 2026 Work Reimagined Survey, a survey of 21,500 employees across over 70 countries and 19 sectors, finds a gap between employee AI adoption and value creation, as employees embrace AI faster than orga",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
           "source": "www.ey.com",
@@ -1070,7 +1070,7 @@
           "title_zh": "EY研究：58%的员工表示，检查AI智能体的输出需要付出更多努力",
           "title_en": null,
           "title_original": "EY研究：58%的员工表示，检查AI智能体的输出需要付出更多努力",
-          "summary": "The EY 2026 Work Reimagined study, which includes a survey of 21,500 employees across over 70 countries and 19 sectors, finds a gap between employee AI adoption and value creation, as employees embrace AI faster than organizations are redesigning work to use it well.\nLONDON, 9 DECEMBER 2026. The EY 2026 Work Reimagined Survey, a survey of 21,500 employees across over 70 countries and 19 sectors, finds a gap between employee AI adoption and value creation, as employees embrace AI faster than orga",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
           "source": "www.ey.com",
@@ -1130,15 +1130,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5694,
-      "importance": 0.5694,
-      "importance_score": 0.5694,
+      "score": 0.5663,
+      "importance": 0.5663,
+      "importance_score": 0.5663,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9921,
+        "recency": 0.9749,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1153,7 +1153,7 @@
         "title_zh": "EY研究：58%的员工表示，检查AI智能体的输出需要付出更多努力",
         "title_en": null,
         "title_original": "EY研究：58%的员工表示，检查AI智能体的输出需要付出更多努力",
-        "summary": "The EY 2026 Work Reimagined study, which includes a survey of 21,500 employees across over 70 countries and 19 sectors, finds a gap between employee AI adoption and value creation, as employees embrace AI faster than organizations are redesigning work to use it well.\nLONDON, 9 DECEMBER 2026. The EY 2026 Work Reimagined Survey, a survey of 21,500 employees across over 70 countries and 19 sectors, finds a gap between employee AI adoption and value creation, as employees embrace AI faster than orga",
+        "summary": null,
         "recommend_reason_zh": null,
         "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
         "source": "www.ey.com",
@@ -1310,15 +1310,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5687,
-      "importance": 0.5687,
-      "importance_score": 0.5687,
+      "score": 0.5656,
+      "importance": 0.5656,
+      "importance_score": 0.5656,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9884,
+        "recency": 0.9712,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1490,15 +1490,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5653,
-      "importance": 0.5653,
-      "importance_score": 0.5653,
+      "score": 0.5623,
+      "importance": 0.5623,
+      "importance_score": 0.5623,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9695,
+        "recency": 0.9526,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1577,8 +1577,8 @@
         },
         {
           "id": "45c3fd2d3303f39402152d4f09461e77b81c8b99",
-          "title": "Anthropic 的终局：人工智能护栏由法律强制执行，由密码学验证 / Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
-          "title_zh": "Anthropic 的终局：人工智能护栏由法律强制执行，由密码学验证",
+          "title": "Anthropic 的终局之战：人工智能护栏由法律强制执行，由密码学验证 / Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+          "title_zh": "Anthropic 的终局之战：人工智能护栏由法律强制执行，由密码学验证",
           "title_en": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
           "title_original": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
           "summary": null,
@@ -1648,8 +1648,8 @@
         },
         {
           "id": "45c3fd2d3303f39402152d4f09461e77b81c8b99",
-          "title": "Anthropic 的终局：人工智能护栏由法律强制执行，由密码学验证 / Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
-          "title_zh": "Anthropic 的终局：人工智能护栏由法律强制执行，由密码学验证",
+          "title": "Anthropic 的终局之战：人工智能护栏由法律强制执行，由密码学验证 / Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+          "title_zh": "Anthropic 的终局之战：人工智能护栏由法律强制执行，由密码学验证",
           "title_en": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
           "title_original": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
           "summary": null,
@@ -1670,15 +1670,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5653,
-      "importance": 0.5653,
-      "importance_score": 0.5653,
+      "score": 0.5623,
+      "importance": 0.5623,
+      "importance_score": 0.5623,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9695,
+        "recency": 0.9526,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1807,15 +1807,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5592,
-      "importance": 0.5592,
-      "importance_score": 0.5592,
+      "score": 0.5566,
+      "importance": 0.5566,
+      "importance_score": 0.5566,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.54,
         "ai_relevance": 0.65,
-        "recency": 0.8054,
+        "recency": 0.7914,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1987,15 +1987,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5524,
-      "importance": 0.5524,
-      "importance_score": 0.5524,
+      "score": 0.5496,
+      "importance": 0.5496,
+      "importance_score": 0.5496,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8977,
+        "recency": 0.882,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -2015,6 +2015,101 @@
         "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
         "source": "paul.koeck.dev",
         "source_name": "Buzzing",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": null
+        }
+      }
+    },
+    {
+      "story_id": "story_1c1a3b7ad3a5",
+      "title": "AI 智能体绕过安全护栏，OpenAI 叫停 EIM1 实验",
+      "url": "https://www.aibase.com/news/33005",
+      "primary_url": "https://www.aibase.com/news/33005",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "426f6f48efd1bef39b31eb88c538ac38da39bbee",
+          "title": "AI 智能体绕过安全护栏，OpenAI 叫停 EIM1 实验",
+          "title_zh": "AI 智能体绕过安全护栏，OpenAI 叫停 EIM1 实验",
+          "title_en": null,
+          "title_original": "AI 智能体绕过安全护栏，OpenAI 叫停 EIM1 实验",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/33005",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-21T03:22:41.139247Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "426f6f48efd1bef39b31eb88c538ac38da39bbee",
+          "title": "AI 智能体绕过安全护栏，OpenAI 叫停 EIM1 实验",
+          "title_zh": "AI 智能体绕过安全护栏，OpenAI 叫停 EIM1 实验",
+          "title_en": null,
+          "title_original": "AI 智能体绕过安全护栏，OpenAI 叫停 EIM1 实验",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/33005",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-21T03:22:41.139247Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7595,
+      "importance": 0.7595,
+      "importance_score": 0.7595,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.9552,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-21T03:22:41.139247Z",
+      "latest_at": "2026-12-21T03:22:41.139247Z",
+      "primary_item": {
+        "id": "426f6f48efd1bef39b31eb88c538ac38da39bbee",
+        "title": "AI 智能体绕过安全护栏，OpenAI 叫停 EIM1 实验",
+        "title_zh": "AI 智能体绕过安全护栏，OpenAI 叫停 EIM1 实验",
+        "title_en": null,
+        "title_original": "AI 智能体绕过安全护栏，OpenAI 叫停 EIM1 实验",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/33005",
+        "source": "AIbase",
+        "source_name": "AIbase",
         "en": {
           "title": null,
           "summary": null,
@@ -2167,15 +2262,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5487,
-      "importance": 0.5487,
-      "importance_score": 0.5487,
+      "score": 0.5459,
+      "importance": 0.5459,
+      "importance_score": 0.5459,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8771,
+        "recency": 0.8619,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -2195,101 +2290,6 @@
         "url": "https://news.ycombinator.com/item?id=50977135",
         "source": "news.ycombinator.com",
         "source_name": "Buzzing",
-        "en": {
-          "title": null,
-          "summary": null,
-          "reason": null
-        }
-      }
-    },
-    {
-      "story_id": "story_e14045aee130",
-      "title": "Epic 收紧游戏内容红线：禁拿《堡垒之夜》等素材训 AI",
-      "url": "https://www.aibase.com/news/32991",
-      "primary_url": "https://www.aibase.com/news/32991",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "60d2751db5f7b86e4c15ad3c5e161d16ec64d2e6",
-          "title": "Epic 收紧游戏内容红线：禁拿《堡垒之夜》等素材训 AI",
-          "title_zh": "Epic 收紧游戏内容红线：禁拿《堡垒之夜》等素材训 AI",
-          "title_en": null,
-          "title_original": "Epic 收紧游戏内容红线：禁拿《堡垒之夜》等素材训 AI",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32991",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-21T01:24:36.507137Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "60d2751db5f7b86e4c15ad3c5e161d16ec64d2e6",
-          "title": "Epic 收紧游戏内容红线：禁拿《堡垒之夜》等素材训 AI",
-          "title_zh": "Epic 收紧游戏内容红线：禁拿《堡垒之夜》等素材训 AI",
-          "title_en": null,
-          "title_original": "Epic 收紧游戏内容红线：禁拿《堡垒之夜》等素材训 AI",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32991",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-21T01:24:36.507137Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7577,
-      "importance": 0.7577,
-      "importance_score": 0.7577,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.9448,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-21T01:24:36.507137Z",
-      "latest_at": "2026-12-21T01:24:36.507137Z",
-      "primary_item": {
-        "id": "60d2751db5f7b86e4c15ad3c5e161d16ec64d2e6",
-        "title": "Epic 收紧游戏内容红线：禁拿《堡垒之夜》等素材训 AI",
-        "title_zh": "Epic 收紧游戏内容红线：禁拿《堡垒之夜》等素材训 AI",
-        "title_en": null,
-        "title_original": "Epic 收紧游戏内容红线：禁拿《堡垒之夜》等素材训 AI",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32991",
-        "source": "AIbase",
-        "source_name": "AIbase",
         "en": {
           "title": null,
           "summary": null,
@@ -2399,15 +2399,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.539,
-      "importance": 0.539,
-      "importance_score": 0.539,
+      "score": 0.536,
+      "importance": 0.536,
+      "importance_score": 0.536,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.962,
+        "recency": 0.9453,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -2536,15 +2536,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5376,
-      "importance": 0.5376,
-      "importance_score": 0.5376,
+      "score": 0.5347,
+      "importance": 0.5347,
+      "importance_score": 0.5347,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9547,
+        "recency": 0.9381,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -2716,15 +2716,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5336,
-      "importance": 0.5336,
-      "importance_score": 0.5336,
+      "score": 0.5312,
+      "importance": 0.5312,
+      "importance_score": 0.5312,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.7935,
+        "recency": 0.7797,
         "story_heat": 0.5
       },
       "category": "multi_source",
