@@ -107,6 +107,10 @@
     "at": "2026-12-06T23:24:22.893531Z",
     "text": "Since November 18, Gemini 4 Neon has been able to spin up an entire squad on its own inside Google Antigravity: Neon handles planning, lower-cost Hydrogen workers do the legwork, and an independent verifier checks the goods before the finished product reaches you. See how it performs!"
   },
+  "en1|summary|0d65985a640f0edef88ba256d00add75ca4e5eb7": {
+    "at": "2026-12-21T14:19:22.920756Z",
+    "text": ""
+  },
   "en1|summary|0da521a6beb61e125b9c58ddbfad538701de358c": {
     "at": "2026-12-17T02:21:58.485038Z",
     "text": ""
@@ -567,6 +571,10 @@
     "at": "2026-12-09T07:41:07.937461Z",
     "text": "AWS Context is now generally available, enabling enterprises to build a shared context graph that lets agents query business relationships and reduces reliance on manual prompts and skills.\n\nWord count: 1,127; reading time: about 4 minutes.\n\nAWS Context is a graph service available at no additional cost. It maps enterprise data, terminology, and rules into a queryable shared context graph, enabling agents to securely retrieve and trace results based on IAM permissions.\n\nContext graphs improve agent accuracy more than expanding context windows; source visibility makes production environments auditable; graphs support human governance and continuous evolution and have been validated at millions of queries per day.\n\nIntended for AI platform engineers, MLOps engineers, and enterprise knowledge graph architects.\n\nAWS announced that AWS Context is generally available. The service can build a shared enterprise context graph that maps how data, terminology, and rules relate within an organization, enabling agents to query this map rather than relying solely on hand-written prompts and skills. AWS said creating and storing these graphs for its eligible database and analytics services incurs no additional charge.\n\nThe service connects directly to where data and documents already reside, mapping business terminology, calculation logic, and policies..."
   },
+  "en1|summary|51cd39ae75e3293dcc77571cd1de45d4c3a8ec32": {
+    "at": "2026-12-21T14:19:22.920756Z",
+    "text": ""
+  },
   "en1|summary|51f694ff32936801984a29e0d2561282cb655691": {
     "at": "2026-12-13T19:56:03.610828Z",
     "text": "So how good is GPT-6.3-Astra, really?\n\nOpenAI released GPT-6.3-Astra last night, and a lot of you have been asking me in my DMs whether it's really as strong as the online hype suggests.\n\nThe fact that so many of you are asking means you still trust my reviews. As a tech product blogger, I'll just give it to you straight.\n\nThe previous version, GPT-6.2-Astra, was genuinely weak. It was supposed to take on Opus 5.5 and Fable 5.2, and it couldn't beat them—then out of nowhere came Google Gemini 4 Neon.\n\nBasically, it was originally aimed only at Anthropic, but then Gemini came back swinging. Right after my late-night review I told you all that Neon was extremely strong across the board, and the near-unanimous online verdict afterward bore that out.\n\nSo with pressure on two fronts, GPT-6.3-Astra has finally delivered a model that can actually compete. From that angle, Codex users have already been poached—if it weren't strong, they simply couldn't have released it.\n\nGPT's frontend design has long been criticized, and internally they knew it. They previously acquired NextSlide, a team with product taste, essentially to make a real commitment to improving this. I'd been puzzled, since they'd already been making moves..."
@@ -633,6 +641,10 @@
   },
   "en1|summary|615f52db04674d45349a82e17e1343080bcdb9bc": {
     "at": "2026-12-09T07:41:07.937461Z",
+    "text": ""
+  },
+  "en1|summary|61676481b58254e45e7ca362761fa56c49940b08": {
+    "at": "2026-12-21T14:19:22.920756Z",
     "text": ""
   },
   "en1|summary|617276fb17265e7abc88b7ac7b1506b9909e9026": {
@@ -903,6 +915,10 @@
     "at": "2026-12-20T11:18:42.867872Z",
     "text": ""
   },
+  "en1|summary|83dc8c9f4043201246c17777df668d52222e1237": {
+    "at": "2026-12-21T14:19:22.920756Z",
+    "text": ""
+  },
   "en1|summary|843f0187d8db2f9fa3988b7720c6e5931f52beab": {
     "at": "2026-12-17T02:21:58.485038Z",
     "text": ""
@@ -1079,6 +1095,10 @@
     "at": "2026-12-05T14:22:02.470780Z",
     "text": "# An AI Company Should Let Its Employees Use AI That Isn't Its Own\n\nOn December 4, Tencent issued a rather intriguing internal notice: it was pausing its earlier Token quota management pilot and, starting December 7, scrapping the cap on the share of usage that could go to external models. From January 2027, departments will be free to allocate employee usage quotas themselves based on their total Token budget and actual work needs.\n\nThe backstory is simple enough. To drive internal dogfooding, Tencent had ruled that employees could spend only one-tenth of their monthly budget on non-Hunyuan models. Frontline staff pushed back en masse, and the project team ended up issuing a public apology and withdrawing the pilot.\n\nI have no interest in arguing over how good a model Hunyuan actually is, nor in speculating about the personnel dynamics and inter-departmental jockeying behind the policy. What interests me more is…"
   },
+  "en1|summary|a13b0829cf270fcf0ebd1ae936f00a70b0361757": {
+    "at": "2026-12-21T14:19:22.920756Z",
+    "text": ""
+  },
   "en1|summary|a1491de06a01e7cc106e01e822e58c7cc59f64f2": {
     "at": "2026-12-13T06:51:19.265159Z",
     "text": "Was just at Sun Moon Lake in Taiwan 🇹🇼\n\nMade this on my way back with gpt-6.3 astra\n\nRuns in real time in your browser with webgpu. Turn on sound, make it rain, stay for sunset\n\nhttps://t.co/8utjl19Zi0"
@@ -1145,6 +1165,10 @@
   },
   "en1|summary|b0b0630ea313a82151fc32668d25bbddbbc8eea2": {
     "at": "2026-12-14T11:23:19.775720Z",
+    "text": ""
+  },
+  "en1|summary|b0d13ef9af0f2ced16bef7a5830712f4004d7185": {
+    "at": "2026-12-21T14:19:22.920756Z",
     "text": ""
   },
   "en1|summary|b11bc7dd2f38d692ed47d57cdc51de4447fbef03": {
@@ -1721,6 +1745,10 @@
   },
   "en1|title|03d6b20a713c928b71ab17f6a601ca0692ba37eb": {
     "at": "2026-12-17T21:21:10.644780Z",
+    "text": ""
+  },
+  "en1|title|03fa368c52fa68fe3f7091d8d7128df22628d8b8": {
+    "at": "2026-12-21T14:19:22.920756Z",
     "text": ""
   },
   "en1|title|03fcbd665a9a2b878060451bfd46aac5a27f536f": {
@@ -3219,6 +3247,10 @@
     "at": "2026-12-16T01:18:50.609433Z",
     "text": ""
   },
+  "en1|title|5050eac4f67c6652c74cced625bbf950b265f7b0": {
+    "at": "2026-12-21T14:19:22.920756Z",
+    "text": ""
+  },
   "en1|title|507cf339127fdf335cfd65d5d8cd5d4273cbc70b": {
     "at": "2026-12-15T05:25:02.007138Z",
     "text": ""
@@ -3466,6 +3498,10 @@
   "en1|title|5ff831007bd27b61b4014b00ecaa90e9eaf8d477": {
     "at": "2026-12-06T10:20:30.742489Z",
     "text": "With multiple Coding Agents running in parallel, how should you organize your terminal?"
+  },
+  "en1|title|5fff43a2372fa7e9e7a8e2c70955dc18edc0e81d": {
+    "at": "2026-12-21T14:19:22.920756Z",
+    "text": ""
   },
   "en1|title|600077082febb456ebf3a8d1f64a30e9b1707132": {
     "at": "2026-12-20T11:18:42.867872Z",
@@ -4963,6 +4999,10 @@
     "at": "2026-12-03T16:34:32.678944Z",
     "text": "Tencent Hunyuan Hy4 series tops 100 trillion Tokens in single-day API usage: Hy4flash costs 0.5 yuan per million input Tokens, and both models are open source."
   },
+  "en1|title|adf3367c0cbda25258b5360d411a5282f3f451f5": {
+    "at": "2026-12-21T14:19:22.920756Z",
+    "text": ""
+  },
   "en1|title|ae00d5c23e72b819aeab8000d17e65fc3a010914": {
     "at": "2026-12-18T11:18:39.503359Z",
     "text": ""
@@ -5863,6 +5903,10 @@
     "at": "2026-12-15T08:28:38.100908Z",
     "text": ""
   },
+  "en1|title|dc96cb9a673fcea77d0bdb247e2443ced82c4513": {
+    "at": "2026-12-21T14:19:22.920756Z",
+    "text": ""
+  },
   "en1|title|dca40c6de2ffe388449f423cca602da68a4cfa67": {
     "at": "2026-12-14T08:30:05.401153Z",
     "text": ""
@@ -6187,6 +6231,10 @@
     "at": "2026-12-21T11:19:04.657106Z",
     "text": ""
   },
+  "en1|title|f277b3089c561cf1ad1d67787ff8f055e3b07607": {
+    "at": "2026-12-21T14:19:22.920756Z",
+    "text": ""
+  },
   "en1|title|f2962d87956950cf4bdb2f37925df461ba0d27a7": {
     "at": "2026-12-14T07:34:31.014852Z",
     "text": ""
@@ -6250,6 +6298,10 @@
   "en1|title|f677d310beb2074f8507438acfb12aa99ee7d285": {
     "at": "2026-12-11T08:32:39.011849Z",
     "text": "Google DeepMind launches AlphaFold Kinome, narrowing search scope by nearly two-thirds"
+  },
+  "en1|title|f6c7834eda1859b116d70fdbd7fea1d004a65d04": {
+    "at": "2026-12-21T14:19:22.920756Z",
+    "text": ""
   },
   "en1|title|f72b5754ee459ef89e4eef34932c43df9b6b5c77": {
     "at": "2026-12-01T11:51:30.788794Z",
@@ -8782,6 +8834,10 @@
   "en2|reason|6ec8c6e69a2bad9333a2b2eac2fb7cfba88b48bc": {
     "at": "2026-12-05T14:22:02.470780Z",
     "text": "Figma's mcp-server-guide explains how to feed design context to AI agents for code generation, and notes that Starter and View/Collab seats get at most 6 tool calls per month while Dev/Full seats are rate-limited per minute."
+  },
+  "en2|reason|6f1ca9e5ff375bfa855f777738a955cf26b67baa": {
+    "at": "2026-12-21T14:19:22.920756Z",
+    "text": ""
   },
   "en2|reason|6f37cf0d9cb1292de8afe065d5c8d177ca2f48f5": {
     "at": "2026-12-08T05:41:10.697754Z",
