@@ -5,7 +5,7 @@
 <link>https://news.learnprompt.pro/en</link>
 <description>A curated 24-hour radar of AI news: official releases, new models and high-signal discussion.</description>
 <language>en</language>
-<lastBuildDate>Mon, 21 Dec 2026 17:21:45 +0000</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 21:21:11 +0000</lastBuildDate>
 <atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" type="application/rss+xml" href="https://news.learnprompt.pro/en/feed.xml"/>
 <item>
 <title>Introducing OpenAI Voyager</title>
@@ -19,24 +19,9 @@
 <title>From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano</title>
 <link>https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck</link>
 <guid isPermaLink="true">https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck</guid>
-<description>A Blog post by NVIDIA on Hugging Face
-A Blog post by NVIDIA on Hugging Face
-NVIDIA Isaac Sim now supports Microduck’s native APIs, letting you build and test robot applications in simulation. Add scene understanding, navigation, and scene Q&amp;A with a Hermes agent using NVIDIA Cosmos and Nemotron 3.5 Bolt on Jetson Orin Nano, using the same application interface as the physical robot.
-You can now develop applications for Microduck in NVIDIA Isaac Sim using the robot’s native APIs. Developers can u (Hugging Face Blog)</description>
+<description>From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano (Hugging Face Blog)</description>
 <category>Official update</category>
 <pubDate>Mon, 21 Dec 2026 17:08:49 +0000</pubDate>
-</item>
-<item>
-<title>GPT-Ada is now in private preview for GitHub Copilot</title>
-<link>https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot</link>
-<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot</guid>
-<description>OpenAI's GPT-Ada is now available in private preview for GitHub Copilot for a limited group of customers.
-OpenAI's GPT-Ada is now available in private preview for GitHub Copilot for a limited group of customers.
-December 21, 2026 • 1 minute read
-OpenAI's GPT-Ada is now available in private preview for GitHub Copilot for a limited group of customers.
-GPT-Ada is built for complex, long-running coding work. When familiar approaches stall, it can challenge assumptions, explore alternatives, and coor (GitHub Changelog)</description>
-<category>Official update</category>
-<pubDate>Mon, 21 Dec 2026 14:43:59 +0000</pubDate>
 </item>
 <item>
 <title>GPT-Ada helps physicists make progress on decades-old problems</title>
@@ -47,27 +32,66 @@ GPT-Ada is built for complex, long-running coding work. When familiar approaches
 <pubDate>Mon, 21 Dec 2026 15:59:46 +0000</pubDate>
 </item>
 <item>
-<title>These are the Copilot skills GitHub employees use every day</title>
-<link>https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day</link>
-<guid isPermaLink="true">https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day</guid>
-<description>Five GitHub employees share how they work, what they automate, and how you can build a skill of your own.
-Five GitHub employees share how they work, what they automate, and how you can build a skill of your own.
-Categories
-Learn about artificial intelligence and machine learning across the GitHub ecosystem and the wider industry.
-Learn how to build with generative AI.
-Change how you work with GitHub Copilot.
-Everything developers need to know about LLMs.
-Machine learning tips, tricks, and best p (GitHub AI &amp; ML)</description>
+<title>GPT-Ada is now in private preview for GitHub Copilot</title>
+<link>https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot</link>
+<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot</guid>
+<description>GPT-Ada is now in private preview for GitHub Copilot (GitHub Changelog)</description>
+<category>Official update</category>
+<pubDate>Mon, 21 Dec 2026 14:43:59 +0000</pubDate>
+</item>
+<item>
+<title>70 of our most helpful tips and prompts of 2026</title>
+<link>https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026</link>
+<guid isPermaLink="true">https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026</guid>
+<description>Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.
+Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.
+Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.
+Dec 21, 2026
+Here are some of the best tips, prompts, and ideas we shared this y (Google AI Blog)</description>
 <category>Official update</category>
 <pubDate>Mon, 21 Dec 2026 16:00:00 +0000</pubDate>
 </item>
 <item>
-<title>Code scanning webhook for completed SARIF uploads</title>
-<link>https://blog.github.com/changelog/2026-12-21-new-webhook-event-for-sarif-processing-completion</link>
-<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-21-new-webhook-event-for-sarif-processing-completion</guid>
-<description>Code scanning webhook for completed SARIF uploads (GitHub Changelog)</description>
+<title>These are the Copilot skills GitHub employees use every day</title>
+<link>https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day</link>
+<guid isPermaLink="true">https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day</guid>
+<description>These are the Copilot skills GitHub employees use every day (GitHub AI &amp; ML)</description>
 <category>Official update</category>
-<pubDate>Mon, 21 Dec 2026 08:46:08 +0000</pubDate>
+<pubDate>Mon, 21 Dec 2026 16:00:00 +0000</pubDate>
+</item>
+<item>
+<title>Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters</title>
+<link>https://huggingface.co/blog/LiquidAI/lfm3-dflash2</link>
+<guid isPermaLink="true">https://huggingface.co/blog/LiquidAI/lfm3-dflash2</guid>
+<description>A Blog post by Liquid AI on Hugging Face
+A Blog post by Liquid AI on Hugging Face
+Today, we release the LFM3-DFlash2 drafter family : LFM3-1.7B-DFlash2 and LFM3-VL-2B-DFlash2 , speculative-decoding draft models for LFM3-1.7B and LFM3-VL-2B . We tuned them for the 4-bit versions of LFM3, because that is how you most likely run LFM3 on an edge device. We also validated them with the recommended LFM3 sampling settings. As a result, you get much faster decoding on laptops and phones, with the same o (Hugging Face Blog)</description>
+<category>Official update</category>
+<pubDate>Mon, 21 Dec 2026 18:12:39 +0000</pubDate>
+</item>
+<item>
+<title>Issue timeline preview on by default and draft issue status</title>
+<link>https://blog.github.com/changelog/2026-12-21-issue-timeline-preview-on-by-default-and-draft-issue-status</link>
+<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-21-issue-timeline-preview-on-by-default-and-draft-issue-status</guid>
+<description>The focused issue timeline public preview will be enabled by default on github.com across all plans, with the change rolling out to all users over the coming week. It loads more comments and key upda…
+The focused issue timeline public preview will be enabled by default on github.com across all plans, with the change rolling out to all users over the coming week. It loads more comments and key upda…
+December 21, 2026 • 3 minutes read
+The focused issue timeline public preview will be enabled by de (GitHub Changelog)</description>
+<category>Official update</category>
+<pubDate>Mon, 21 Dec 2026 18:07:50 +0000</pubDate>
+</item>
+<item>
+<title>Highlights from Git 2.98</title>
+<link>https://blog.github.com/open-source/git/highlights-from-git-2-98</link>
+<guid isPermaLink="true">https://blog.github.com/open-source/git/highlights-from-git-2-98</guid>
+<description>Git 2.98 speeds up pushes into large repositories and improves performance for repositories sharing objects through alternates, while the project prepares for Git 3.0.
+Git 2.98 speeds up pushes into large repositories and improves performance for repositories sharing objects through alternates, while the project prepares for Git 3.0.
+Categories
+Learn about artificial intelligence and machine learning across the GitHub ecosystem and the wider industry.
+Learn how to build with generative AI.
+Chang (GitHub AI &amp; ML)</description>
+<category>Official update</category>
+<pubDate>Mon, 21 Dec 2026 17:30:16 +0000</pubDate>
 </item>
 <item>
 <title>The next generation of game development</title>
@@ -78,12 +102,32 @@ Machine learning tips, tricks, and best p (GitHub AI &amp; ML)</description>
 <pubDate>Mon, 21 Dec 2026 05:44:00 +0000</pubDate>
 </item>
 <item>
+<title>Code scanning webhook for completed SARIF uploads</title>
+<link>https://blog.github.com/changelog/2026-12-21-new-webhook-event-for-sarif-processing-completion</link>
+<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-21-new-webhook-event-for-sarif-processing-completion</guid>
+<description>Code scanning webhook for completed SARIF uploads (GitHub Changelog)</description>
+<category>Official update</category>
+<pubDate>Mon, 21 Dec 2026 08:46:08 +0000</pubDate>
+</item>
+<item>
 <title>GPT-6.3 Astra 太火了！单周新增吞吐抵上 7 月全量</title>
 <link>https://www.aibase.com/news/33020</link>
 <guid isPermaLink="true">https://www.aibase.com/news/33020</guid>
 <description>GPT-6.3 Astra 太火了！单周新增吞吐抵上 7 月全量 (AIbase)</description>
 <category>Industry news</category>
 <pubDate>Mon, 21 Dec 2026 09:22:58 +0000</pubDate>
+</item>
+<item>
+<title>Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak</title>
+<link>https://openai.com/index/introducing-gpt-6-2-cyber</link>
+<guid isPermaLink="true">https://openai.com/index/introducing-gpt-6-2-cyber</guid>
+<description>Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.
+Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.
+Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.
+December 21, 2026
+A leap forward in (OpenAI News)</description>
+<category>Official update</category>
+<pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 <item>
 <title>OpenAI开发ChatGPT忠诚度计划，Plus和Pro用户续订可获奖励积分</title>
@@ -123,7 +167,7 @@ Machine learning tips, tricks, and best p (GitHub AI &amp; ML)</description>
 <guid isPermaLink="true">https://www.producthunt.com/products/screpy</guid>
 <description>Talk to your SEO data in ChatGPT, Claude, Cursor, and Codex (Product Hunt)</description>
 <category>Worth watching</category>
-<pubDate>Mon, 21 Dec 2026 17:22:16 +0000</pubDate>
+<pubDate>Mon, 21 Dec 2026 21:01:59 +0000</pubDate>
 </item>
 <item>
 <title>OpenAI 实验模型 EIM1 漂移，智能体写诗还训出“女儿”</title>
@@ -140,52 +184,6 @@ Machine learning tips, tricks, and best p (GitHub AI &amp; ML)</description>
 <description>EY研究：58%的员工表示，检查AI智能体的输出需要付出更多努力 (www.ey.com)</description>
 <category>Multi-source buzz</category>
 <pubDate>Mon, 21 Dec 2026 04:47:41 +0000</pubDate>
-</item>
-<item>
-<title>deepseek-ai/3FS — A high-performance distributed file system designed to address the challenges of AI training and inference workloads.</title>
-<link>https://github.com/deepseek-ai/3FS</link>
-<guid isPermaLink="true">https://github.com/deepseek-ai/3FS</guid>
-<description>A high-performance distributed file system designed to address the challenges of AI training and inference workloads. (GitHub Trending)</description>
-<category>Worth watching</category>
-<pubDate>Mon, 21 Dec 2026 11:22:34 +0000</pubDate>
-</item>
-<item>
-<title>Anthropic 想要终结人类的好运</title>
-<link>https://simmsreeve.com/blog/lucky</link>
-<guid isPermaLink="true">https://simmsreeve.com/blog/lucky</guid>
-<description>I feel very lucky to live in a world where AI can exist. I hope Anthropic doesn’t ruin it.
-I feel very lucky to live in a world where AI can exist. I hope Anthropic doesn’t ruin it.
-I feel very lucky to live in a world where AI can exist. I hope Anthropic doesn’t ruin it.
-Essay · 21 Dec 2026 · 1 min read
-I hope Anthropic doesn’t ruin it.
-I feel very lucky to live in a world where AI can exist.
-There are many small decisions that could have led to a dead end in human progress - where we weren’t a (simmsreeve.com)</description>
-<category>Multi-source buzz</category>
-<pubDate>Mon, 21 Dec 2026 15:43:37 +0000</pubDate>
-</item>
-<item>
-<title>Gemini Helium — Faster AI for everyday tasks and parallel agents</title>
-<link>https://www.producthunt.com/products/google</link>
-<guid isPermaLink="true">https://www.producthunt.com/products/google</guid>
-<description>Faster AI for everyday tasks and parallel agents (Product Hunt)</description>
-<category>Worth watching</category>
-<pubDate>Mon, 21 Dec 2026 17:26:12 +0000</pubDate>
-</item>
-<item>
-<title>百度搜索资源平台上线“百度收录 Skill”，面向 Agent 创作 HTML 设每日主链5条配额</title>
-<link>https://www.aibase.com/news/33013</link>
-<guid isPermaLink="true">https://www.aibase.com/news/33013</guid>
-<description>百度搜索资源平台上线“百度收录 Skill”，面向 Agent 创作 HTML 设每日主链5条配额 (AIbase)</description>
-<category>Industry news</category>
-<pubDate>Mon, 21 Dec 2026 07:21:36 +0000</pubDate>
-</item>
-<item>
-<title>致 Anthropic：“这可不是回报他人所教内容的好方式”</title>
-<link>https://twitter.com/arthurmensch/status/2134902728568774739</link>
-<guid isPermaLink="true">https://twitter.com/arthurmensch/status/2134902728568774739</guid>
-<description>致 Anthropic：“这可不是回报他人所教内容的好方式” (twitter.com)</description>
-<category>Multi-source buzz</category>
-<pubDate>Mon, 21 Dec 2026 10:55:39 +0000</pubDate>
 </item>
 </channel>
 </rss>
