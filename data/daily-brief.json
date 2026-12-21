@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-21T14:19:22.920756Z",
+  "generated_at": "2026-12-21T17:21:45.877287Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
     {
-      "story_id": "story_6da3c107f1a4",
-      "title": "Introducing OpenAI Voyager",
+      "story_id": "story_c582a68e3337",
+      "title": "OpenAI Voyager 已发布 / Introducing OpenAI Voyager",
       "url": "https://openai.com/index/voyager",
       "primary_url": "https://openai.com/index/voyager",
       "source": "OpenAI News",
@@ -13,11 +13,11 @@
       "sources": [
         {
           "id": "92a618814fbd7536d8c082fb8c420dbe81935c44",
-          "title": "Introducing OpenAI Voyager",
-          "title_zh": null,
+          "title": "OpenAI Voyager 已发布 / Introducing OpenAI Voyager",
+          "title_zh": "OpenAI Voyager 已发布",
           "title_en": "Introducing OpenAI Voyager",
           "title_original": "Introducing OpenAI Voyager",
-          "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.\nOpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.\nOpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solv",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://openai.com/index/voyager",
           "source": "OpenAI News",
@@ -31,20 +31,86 @@
             "summary": null,
             "reason": null
           }
+        },
+        {
+          "id": "b34a664f0ea7bab204b4904fd691148043f32074",
+          "title": "OpenAI Voyager 已发布",
+          "title_zh": "OpenAI Voyager 已发布",
+          "title_en": null,
+          "title_original": "OpenAI Voyager 已发布",
+          "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.\nOpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.\nOpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solv",
+          "recommend_reason_zh": null,
+          "url": "https://openai.com/index/voyager",
+          "source": "openai.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-21T14:55:38.025000Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "84c3d54faf60012a2c937c280b31efe1d9f025ec",
+          "title": "OpenAI Voyager 已发布 / OpenAI Voyager",
+          "title_zh": "OpenAI Voyager 已发布",
+          "title_en": "OpenAI Voyager",
+          "title_original": "OpenAI Voyager",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://openai.com/index/voyager",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-21T13:58:01Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "3ddbec642dd310135c0752b4bf3b953dba0b092c",
+          "title": "OpenAI Voyager 已发布 / OpenAI Voyager announced",
+          "title_zh": "OpenAI Voyager 已发布",
+          "title_en": "OpenAI Voyager announced",
+          "title_original": "OpenAI Voyager announced",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://openai.com/index/voyager",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-21T13:58:01Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
         }
       ],
-      "source_count": 1,
+      "source_count": 4,
       "source_names": [
-        "OpenAI News"
+        "Hacker News",
+        "Hacker News · 24h最热",
+        "OpenAI News",
+        "openai.com"
       ],
       "items": [
         {
           "id": "92a618814fbd7536d8c082fb8c420dbe81935c44",
-          "title": "Introducing OpenAI Voyager",
-          "title_zh": null,
+          "title": "OpenAI Voyager 已发布 / Introducing OpenAI Voyager",
+          "title_zh": "OpenAI Voyager 已发布",
           "title_en": "Introducing OpenAI Voyager",
           "title_original": "Introducing OpenAI Voyager",
-          "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.\nOpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.\nOpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solv",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://openai.com/index/voyager",
           "source": "OpenAI News",
@@ -58,36 +124,100 @@
             "summary": null,
             "reason": null
           }
+        },
+        {
+          "id": "b34a664f0ea7bab204b4904fd691148043f32074",
+          "title": "OpenAI Voyager 已发布",
+          "title_zh": "OpenAI Voyager 已发布",
+          "title_en": null,
+          "title_original": "OpenAI Voyager 已发布",
+          "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.\nOpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.\nOpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solv",
+          "recommend_reason_zh": null,
+          "url": "https://openai.com/index/voyager",
+          "source": "openai.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-21T14:55:38.025000Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "84c3d54faf60012a2c937c280b31efe1d9f025ec",
+          "title": "OpenAI Voyager 已发布 / OpenAI Voyager",
+          "title_zh": "OpenAI Voyager 已发布",
+          "title_en": "OpenAI Voyager",
+          "title_original": "OpenAI Voyager",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://openai.com/index/voyager",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-21T13:58:01Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "3ddbec642dd310135c0752b4bf3b953dba0b092c",
+          "title": "OpenAI Voyager 已发布 / OpenAI Voyager announced",
+          "title_zh": "OpenAI Voyager 已发布",
+          "title_en": "OpenAI Voyager announced",
+          "title_original": "OpenAI Voyager announced",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://openai.com/index/voyager",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-21T13:58:01Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
         }
       ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8512,
-      "importance": 0.8512,
-      "importance_score": 0.8512,
+      "item_count": 4,
+      "duplicate_count": 4,
+      "score": 0.9185,
+      "importance": 0.9185,
+      "importance_score": 0.9185,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.9953,
-        "story_heat": 0.0
+        "recency": 0.9526,
+        "story_heat": 0.75
       },
       "category": "official",
       "reasons": [
         "official_source",
+        "multi_source",
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-21T14:00:00Z",
-      "latest_at": "2026-12-21T14:00:00Z",
+      "earliest_at": "2026-12-21T13:58:01Z",
+      "latest_at": "2026-12-21T14:55:38.025000Z",
       "primary_item": {
         "id": "92a618814fbd7536d8c082fb8c420dbe81935c44",
-        "title": "Introducing OpenAI Voyager",
-        "title_zh": null,
+        "title": "OpenAI Voyager 已发布 / Introducing OpenAI Voyager",
+        "title_zh": "OpenAI Voyager 已发布",
         "title_en": "Introducing OpenAI Voyager",
         "title_original": "Introducing OpenAI Voyager",
-        "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.\nOpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.\nOpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solv",
+        "summary": null,
         "recommend_reason_zh": null,
         "url": "https://openai.com/index/voyager",
         "source": "OpenAI News",
@@ -100,8 +230,479 @@
       }
     },
     {
+      "story_id": "story_b3833c4f20af",
+      "title": "从提示到行动：Isaac Sim 和 Jetson Orin Nano 中 Microduck 的代理控制 / From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "primary_url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "source": "Hugging Face Blog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "d3fb1dfe4bab7ebf6333ad79a57672803a576973",
+          "title": "从提示到行动：Isaac Sim 和 Jetson Orin Nano 中 Microduck 的代理控制 / From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+          "title_zh": "从提示到行动：Isaac Sim 和 Jetson Orin Nano 中 Microduck 的代理控制",
+          "title_en": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+          "title_original": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+          "summary": "A Blog post by NVIDIA on Hugging Face\nA Blog post by NVIDIA on Hugging Face\nNVIDIA Isaac Sim now supports Microduck’s native APIs, letting you build and test robot applications in simulation. Add scene understanding, navigation, and scene Q&A with a Hermes agent using NVIDIA Cosmos and Nemotron 3.5 Bolt on Jetson Orin Nano, using the same application interface as the physical robot.\nYou can now develop applications for Microduck in NVIDIA Isaac Sim using the robot’s native APIs. Developers can u",
+          "recommend_reason_zh": null,
+          "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+          "source": "Hugging Face Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-21T17:08:49Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Hugging Face Blog"
+      ],
+      "items": [
+        {
+          "id": "d3fb1dfe4bab7ebf6333ad79a57672803a576973",
+          "title": "从提示到行动：Isaac Sim 和 Jetson Orin Nano 中 Microduck 的代理控制 / From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+          "title_zh": "从提示到行动：Isaac Sim 和 Jetson Orin Nano 中 Microduck 的代理控制",
+          "title_en": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+          "title_original": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+          "summary": "A Blog post by NVIDIA on Hugging Face\nA Blog post by NVIDIA on Hugging Face\nNVIDIA Isaac Sim now supports Microduck’s native APIs, letting you build and test robot applications in simulation. Add scene understanding, navigation, and scene Q&A with a Hermes agent using NVIDIA Cosmos and Nemotron 3.5 Bolt on Jetson Orin Nano, using the same application interface as the physical robot.\nYou can now develop applications for Microduck in NVIDIA Isaac Sim using the robot’s native APIs. Developers can u",
+          "recommend_reason_zh": null,
+          "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+          "source": "Hugging Face Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-21T17:08:49Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8674,
+      "importance": 0.8674,
+      "importance_score": 0.8674,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.99,
+        "recency": 0.9969,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-21T17:08:49Z",
+      "latest_at": "2026-12-21T17:08:49Z",
+      "primary_item": {
+        "id": "d3fb1dfe4bab7ebf6333ad79a57672803a576973",
+        "title": "从提示到行动：Isaac Sim 和 Jetson Orin Nano 中 Microduck 的代理控制 / From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+        "title_zh": "从提示到行动：Isaac Sim 和 Jetson Orin Nano 中 Microduck 的代理控制",
+        "title_en": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+        "title_original": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+        "summary": "A Blog post by NVIDIA on Hugging Face\nA Blog post by NVIDIA on Hugging Face\nNVIDIA Isaac Sim now supports Microduck’s native APIs, letting you build and test robot applications in simulation. Add scene understanding, navigation, and scene Q&A with a Hermes agent using NVIDIA Cosmos and Nemotron 3.5 Bolt on Jetson Orin Nano, using the same application interface as the physical robot.\nYou can now develop applications for Microduck in NVIDIA Isaac Sim using the robot’s native APIs. Developers can u",
+        "recommend_reason_zh": null,
+        "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+        "source": "Hugging Face Blog",
+        "source_name": "Official AI Updates",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": null
+        }
+      }
+    },
+    {
+      "story_id": "story_0fd2b8b9d616",
+      "title": "GPT-Ada 现已提供 GitHub Copilot 的私人预览版 / GPT-Ada is now in private preview for GitHub Copilot",
+      "url": "https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot",
+      "primary_url": "https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot",
+      "source": "GitHub Changelog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "e90f481c833e0b5c44ef56662d07fb98a300f50c",
+          "title": "GPT-Ada 现已提供 GitHub Copilot 的私人预览版 / GPT-Ada is now in private preview for GitHub Copilot",
+          "title_zh": "GPT-Ada 现已提供 GitHub Copilot 的私人预览版",
+          "title_en": "GPT-Ada is now in private preview for GitHub Copilot",
+          "title_original": "GPT-Ada is now in private preview for GitHub Copilot",
+          "summary": "OpenAI's GPT-Ada is now available in private preview for GitHub Copilot for a limited group of customers.\nOpenAI's GPT-Ada is now available in private preview for GitHub Copilot for a limited group of customers.\nDecember 21, 2026 • 1 minute read\nOpenAI's GPT-Ada is now available in private preview for GitHub Copilot for a limited group of customers.\nGPT-Ada is built for complex, long-running coding work. When familiar approaches stall, it can challenge assumptions, explore alternatives, and coor",
+          "recommend_reason_zh": null,
+          "url": "https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-21T14:43:59Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "GitHub Changelog"
+      ],
+      "items": [
+        {
+          "id": "e90f481c833e0b5c44ef56662d07fb98a300f50c",
+          "title": "GPT-Ada 现已提供 GitHub Copilot 的私人预览版 / GPT-Ada is now in private preview for GitHub Copilot",
+          "title_zh": "GPT-Ada 现已提供 GitHub Copilot 的私人预览版",
+          "title_en": "GPT-Ada is now in private preview for GitHub Copilot",
+          "title_original": "GPT-Ada is now in private preview for GitHub Copilot",
+          "summary": "OpenAI's GPT-Ada is now available in private preview for GitHub Copilot for a limited group of customers.\nOpenAI's GPT-Ada is now available in private preview for GitHub Copilot for a limited group of customers.\nDecember 21, 2026 • 1 minute read\nOpenAI's GPT-Ada is now available in private preview for GitHub Copilot for a limited group of customers.\nGPT-Ada is built for complex, long-running coding work. When familiar approaches stall, it can challenge assumptions, explore alternatives, and coor",
+          "recommend_reason_zh": null,
+          "url": "https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-21T14:43:59Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8533,
+      "importance": 0.8533,
+      "importance_score": 0.8533,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.95,
+        "recency": 0.9627,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-21T14:43:59Z",
+      "latest_at": "2026-12-21T14:43:59Z",
+      "primary_item": {
+        "id": "e90f481c833e0b5c44ef56662d07fb98a300f50c",
+        "title": "GPT-Ada 现已提供 GitHub Copilot 的私人预览版 / GPT-Ada is now in private preview for GitHub Copilot",
+        "title_zh": "GPT-Ada 现已提供 GitHub Copilot 的私人预览版",
+        "title_en": "GPT-Ada is now in private preview for GitHub Copilot",
+        "title_original": "GPT-Ada is now in private preview for GitHub Copilot",
+        "summary": "OpenAI's GPT-Ada is now available in private preview for GitHub Copilot for a limited group of customers.\nOpenAI's GPT-Ada is now available in private preview for GitHub Copilot for a limited group of customers.\nDecember 21, 2026 • 1 minute read\nOpenAI's GPT-Ada is now available in private preview for GitHub Copilot for a limited group of customers.\nGPT-Ada is built for complex, long-running coding work. When familiar approaches stall, it can challenge assumptions, explore alternatives, and coor",
+        "recommend_reason_zh": null,
+        "url": "https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot",
+        "source": "GitHub Changelog",
+        "source_name": "Official AI Updates",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": null
+        }
+      }
+    },
+    {
+      "story_id": "story_10d70c2df4c1",
+      "title": "GPT‑Ada 助力物理学家在数十年未解难题上取得进展 / GPT-Ada helps physicists make progress on decades-old problems",
+      "url": "https://openai.com/index/gpt-ada-physics",
+      "primary_url": "https://openai.com/index/gpt-ada-physics",
+      "source": "OpenAI News",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "bdb37a7d4b6eeb2b763c99baddad8d3ccb678963",
+          "title": "GPT‑Ada 助力物理学家在数十年未解难题上取得进展 / GPT-Ada helps physicists make progress on decades-old problems",
+          "title_zh": "GPT‑Ada 助力物理学家在数十年未解难题上取得进展",
+          "title_en": "GPT-Ada helps physicists make progress on decades-old problems",
+          "title_original": "GPT-Ada helps physicists make progress on decades-old problems",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://openai.com/index/gpt-ada-physics",
+          "source": "OpenAI News",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-21T06:00:00Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "626a54f90ababf42a9a8172fb4330834d73d8a6a",
+          "title": "GPT‑Ada 助力物理学家在数十年未解难题上取得进展",
+          "title_zh": "GPT‑Ada 助力物理学家在数十年未解难题上取得进展",
+          "title_en": null,
+          "title_original": "GPT‑Ada 助力物理学家在数十年未解难题上取得进展",
+          "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.\nIn two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.\nIn two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.\nDecember 21, 2026\nAccelerating s",
+          "recommend_reason_zh": null,
+          "url": "https://openai.com/index/gpt-ada-physics",
+          "source": "openai.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-21T15:59:46.243000Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "d56bb0a61e26ca988daada6667d696f62f591bbb",
+          "title": "GPT‑Ada 助力物理学家在数十年未解难题上取得进展 / GPT‑Ada helps physicists make progress on decades-old problems",
+          "title_zh": "GPT‑Ada 助力物理学家在数十年未解难题上取得进展",
+          "title_en": "GPT‑Ada helps physicists make progress on decades-old problems",
+          "title_original": "GPT‑Ada helps physicists make progress on decades-old problems",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://openai.com/index/gpt-ada-physics",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-21T13:56:21Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "Hacker News",
+        "OpenAI News",
+        "openai.com"
+      ],
+      "items": [
+        {
+          "id": "bdb37a7d4b6eeb2b763c99baddad8d3ccb678963",
+          "title": "GPT‑Ada 助力物理学家在数十年未解难题上取得进展 / GPT-Ada helps physicists make progress on decades-old problems",
+          "title_zh": "GPT‑Ada 助力物理学家在数十年未解难题上取得进展",
+          "title_en": "GPT-Ada helps physicists make progress on decades-old problems",
+          "title_original": "GPT-Ada helps physicists make progress on decades-old problems",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://openai.com/index/gpt-ada-physics",
+          "source": "OpenAI News",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-21T06:00:00Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "626a54f90ababf42a9a8172fb4330834d73d8a6a",
+          "title": "GPT‑Ada 助力物理学家在数十年未解难题上取得进展",
+          "title_zh": "GPT‑Ada 助力物理学家在数十年未解难题上取得进展",
+          "title_en": null,
+          "title_original": "GPT‑Ada 助力物理学家在数十年未解难题上取得进展",
+          "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.\nIn two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.\nIn two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.\nDecember 21, 2026\nAccelerating s",
+          "recommend_reason_zh": null,
+          "url": "https://openai.com/index/gpt-ada-physics",
+          "source": "openai.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-21T15:59:46.243000Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "d56bb0a61e26ca988daada6667d696f62f591bbb",
+          "title": "GPT‑Ada 助力物理学家在数十年未解难题上取得进展 / GPT‑Ada helps physicists make progress on decades-old problems",
+          "title_zh": "GPT‑Ada 助力物理学家在数十年未解难题上取得进展",
+          "title_en": "GPT‑Ada helps physicists make progress on decades-old problems",
+          "title_original": "GPT‑Ada helps physicists make progress on decades-old problems",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://openai.com/index/gpt-ada-physics",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-21T13:56:21Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.8828,
+      "importance": 0.8828,
+      "importance_score": 0.8828,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.95,
+        "recency": 0.8487,
+        "story_heat": 0.5
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "multi_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-21T06:00:00Z",
+      "latest_at": "2026-12-21T15:59:46.243000Z",
+      "primary_item": {
+        "id": "bdb37a7d4b6eeb2b763c99baddad8d3ccb678963",
+        "title": "GPT‑Ada 助力物理学家在数十年未解难题上取得进展 / GPT-Ada helps physicists make progress on decades-old problems",
+        "title_zh": "GPT‑Ada 助力物理学家在数十年未解难题上取得进展",
+        "title_en": "GPT-Ada helps physicists make progress on decades-old problems",
+        "title_original": "GPT-Ada helps physicists make progress on decades-old problems",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://openai.com/index/gpt-ada-physics",
+        "source": "OpenAI News",
+        "source_name": "Official AI Updates",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": null
+        }
+      }
+    },
+    {
+      "story_id": "story_30b3eeb7645e",
+      "title": "这些是 GitHub 员工每天使用的 Copilot 技能 / These are the Copilot skills GitHub employees use every day",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day",
+      "primary_url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day",
+      "source": "GitHub AI & ML",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "6d283278e29ed75cb04951f45292207f71f9afe3",
+          "title": "这些是 GitHub 员工每天使用的 Copilot 技能 / These are the Copilot skills GitHub employees use every day",
+          "title_zh": "这些是 GitHub 员工每天使用的 Copilot 技能",
+          "title_en": "These are the Copilot skills GitHub employees use every day",
+          "title_original": "These are the Copilot skills GitHub employees use every day",
+          "summary": "Five GitHub employees share how they work, what they automate, and how you can build a skill of your own.\nFive GitHub employees share how they work, what they automate, and how you can build a skill of your own.\nCategories\nLearn about artificial intelligence and machine learning across the GitHub ecosystem and the wider industry.\nLearn how to build with generative AI.\nChange how you work with GitHub Copilot.\nEverything developers need to know about LLMs.\nMachine learning tips, tricks, and best p",
+          "recommend_reason_zh": null,
+          "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day",
+          "source": "GitHub AI & ML",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-21T16:00:00Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "GitHub AI & ML"
+      ],
+      "items": [
+        {
+          "id": "6d283278e29ed75cb04951f45292207f71f9afe3",
+          "title": "这些是 GitHub 员工每天使用的 Copilot 技能 / These are the Copilot skills GitHub employees use every day",
+          "title_zh": "这些是 GitHub 员工每天使用的 Copilot 技能",
+          "title_en": "These are the Copilot skills GitHub employees use every day",
+          "title_original": "These are the Copilot skills GitHub employees use every day",
+          "summary": "Five GitHub employees share how they work, what they automate, and how you can build a skill of your own.\nFive GitHub employees share how they work, what they automate, and how you can build a skill of your own.\nCategories\nLearn about artificial intelligence and machine learning across the GitHub ecosystem and the wider industry.\nLearn how to build with generative AI.\nChange how you work with GitHub Copilot.\nEverything developers need to know about LLMs.\nMachine learning tips, tricks, and best p",
+          "recommend_reason_zh": null,
+          "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day",
+          "source": "GitHub AI & ML",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-21T16:00:00Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8485,
+      "importance": 0.8485,
+      "importance_score": 0.8485,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.91,
+        "recency": 0.9805,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-21T16:00:00Z",
+      "latest_at": "2026-12-21T16:00:00Z",
+      "primary_item": {
+        "id": "6d283278e29ed75cb04951f45292207f71f9afe3",
+        "title": "这些是 GitHub 员工每天使用的 Copilot 技能 / These are the Copilot skills GitHub employees use every day",
+        "title_zh": "这些是 GitHub 员工每天使用的 Copilot 技能",
+        "title_en": "These are the Copilot skills GitHub employees use every day",
+        "title_original": "These are the Copilot skills GitHub employees use every day",
+        "summary": "Five GitHub employees share how they work, what they automate, and how you can build a skill of your own.\nFive GitHub employees share how they work, what they automate, and how you can build a skill of your own.\nCategories\nLearn about artificial intelligence and machine learning across the GitHub ecosystem and the wider industry.\nLearn how to build with generative AI.\nChange how you work with GitHub Copilot.\nEverything developers need to know about LLMs.\nMachine learning tips, tricks, and best p",
+        "recommend_reason_zh": null,
+        "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day",
+        "source": "GitHub AI & ML",
+        "source_name": "Official AI Updates",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": null
+        }
+      }
+    },
+    {
       "story_id": "story_df768be74cfc",
-      "title": "用于完成 SARIF 上传的代码扫描 Webhook / Code scanning webhook for completed SARIF uploads",
+      "title": "Code scanning webhook for completed SARIF uploads",
       "url": "https://blog.github.com/changelog/2026-12-21-new-webhook-event-for-sarif-processing-completion",
       "primary_url": "https://blog.github.com/changelog/2026-12-21-new-webhook-event-for-sarif-processing-completion",
       "source": "GitHub Changelog",
@@ -109,8 +710,8 @@
       "sources": [
         {
           "id": "1d42cdee8b3cdb20d0bef04946e0bf45946b1fd2",
-          "title": "用于完成 SARIF 上传的代码扫描 Webhook / Code scanning webhook for completed SARIF uploads",
-          "title_zh": "用于完成 SARIF 上传的代码扫描 Webhook",
+          "title": "Code scanning webhook for completed SARIF uploads",
+          "title_zh": null,
           "title_en": "Code scanning webhook for completed SARIF uploads",
           "title_original": "Code scanning webhook for completed SARIF uploads",
           "summary": null,
@@ -136,8 +737,8 @@
       "items": [
         {
           "id": "1d42cdee8b3cdb20d0bef04946e0bf45946b1fd2",
-          "title": "用于完成 SARIF 上传的代码扫描 Webhook / Code scanning webhook for completed SARIF uploads",
-          "title_zh": "用于完成 SARIF 上传的代码扫描 Webhook",
+          "title": "Code scanning webhook for completed SARIF uploads",
+          "title_zh": null,
           "title_en": "Code scanning webhook for completed SARIF uploads",
           "title_original": "Code scanning webhook for completed SARIF uploads",
           "summary": null,
@@ -158,15 +759,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8301,
-      "importance": 0.8301,
-      "importance_score": 0.8301,
+      "score": 0.823,
+      "importance": 0.823,
+      "importance_score": 0.823,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.9229,
+        "recency": 0.8833,
         "story_heat": 0.0
       },
       "category": "official",
@@ -179,110 +780,14 @@
       "latest_at": "2026-12-21T08:46:08Z",
       "primary_item": {
         "id": "1d42cdee8b3cdb20d0bef04946e0bf45946b1fd2",
-        "title": "用于完成 SARIF 上传的代码扫描 Webhook / Code scanning webhook for completed SARIF uploads",
-        "title_zh": "用于完成 SARIF 上传的代码扫描 Webhook",
+        "title": "Code scanning webhook for completed SARIF uploads",
+        "title_zh": null,
         "title_en": "Code scanning webhook for completed SARIF uploads",
         "title_original": "Code scanning webhook for completed SARIF uploads",
         "summary": null,
         "recommend_reason_zh": null,
         "url": "https://blog.github.com/changelog/2026-12-21-new-webhook-event-for-sarif-processing-completion",
         "source": "GitHub Changelog",
-        "source_name": "Official AI Updates",
-        "en": {
-          "title": null,
-          "summary": null,
-          "reason": null
-        }
-      }
-    },
-    {
-      "story_id": "story_10d70c2df4c1",
-      "title": "GPT-Ada 帮助物理学家在数十年历史的问题上取得进展 / GPT-Ada helps physicists make progress on decades-old problems",
-      "url": "https://openai.com/index/gpt-ada-physics",
-      "primary_url": "https://openai.com/index/gpt-ada-physics",
-      "source": "OpenAI News",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "bdb37a7d4b6eeb2b763c99baddad8d3ccb678963",
-          "title": "GPT-Ada 帮助物理学家在数十年历史的问题上取得进展 / GPT-Ada helps physicists make progress on decades-old problems",
-          "title_zh": "GPT-Ada 帮助物理学家在数十年历史的问题上取得进展",
-          "title_en": "GPT-Ada helps physicists make progress on decades-old problems",
-          "title_original": "GPT-Ada helps physicists make progress on decades-old problems",
-          "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.\nIn two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.\nIn two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.\nDecember 21, 2026\nAccelerating s",
-          "recommend_reason_zh": null,
-          "url": "https://openai.com/index/gpt-ada-physics",
-          "source": "OpenAI News",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-21T06:00:00Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "OpenAI News"
-      ],
-      "items": [
-        {
-          "id": "bdb37a7d4b6eeb2b763c99baddad8d3ccb678963",
-          "title": "GPT-Ada 帮助物理学家在数十年历史的问题上取得进展 / GPT-Ada helps physicists make progress on decades-old problems",
-          "title_zh": "GPT-Ada 帮助物理学家在数十年历史的问题上取得进展",
-          "title_en": "GPT-Ada helps physicists make progress on decades-old problems",
-          "title_original": "GPT-Ada helps physicists make progress on decades-old problems",
-          "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.\nIn two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.\nIn two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.\nDecember 21, 2026\nAccelerating s",
-          "recommend_reason_zh": null,
-          "url": "https://openai.com/index/gpt-ada-physics",
-          "source": "OpenAI News",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-21T06:00:00Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8396,
-      "importance": 0.8396,
-      "importance_score": 0.8396,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.95,
-        "recency": 0.8868,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-21T06:00:00Z",
-      "latest_at": "2026-12-21T06:00:00Z",
-      "primary_item": {
-        "id": "bdb37a7d4b6eeb2b763c99baddad8d3ccb678963",
-        "title": "GPT-Ada 帮助物理学家在数十年历史的问题上取得进展 / GPT-Ada helps physicists make progress on decades-old problems",
-        "title_zh": "GPT-Ada 帮助物理学家在数十年历史的问题上取得进展",
-        "title_en": "GPT-Ada helps physicists make progress on decades-old problems",
-        "title_original": "GPT-Ada helps physicists make progress on decades-old problems",
-        "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.\nIn two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.\nIn two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.\nDecember 21, 2026\nAccelerating s",
-        "recommend_reason_zh": null,
-        "url": "https://openai.com/index/gpt-ada-physics",
-        "source": "OpenAI News",
         "source_name": "Official AI Updates",
         "en": {
           "title": null,
@@ -305,7 +810,7 @@
           "title_zh": null,
           "title_en": "The next generation of game development",
           "title_original": "The next generation of game development",
-          "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.\nOpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.\nOpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.\nDecember 21, 2026\nThe time and cost of building a game often determine which ideas get explored and whic",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://openai.com/index/next-generation-game-development",
           "source": "OpenAI News",
@@ -332,7 +837,7 @@
           "title_zh": null,
           "title_en": "The next generation of game development",
           "title_original": "The next generation of game development",
-          "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.\nOpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.\nOpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.\nDecember 21, 2026\nThe time and cost of building a game often determine which ideas get explored and whic",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://openai.com/index/next-generation-game-development",
           "source": "OpenAI News",
@@ -350,15 +855,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.831,
-      "importance": 0.831,
-      "importance_score": 0.831,
+      "score": 0.8242,
+      "importance": 0.8242,
+      "importance_score": 0.8242,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.8833,
+        "recency": 0.8454,
         "story_heat": 0.0
       },
       "category": "official",
@@ -375,7 +880,7 @@
         "title_zh": null,
         "title_en": "The next generation of game development",
         "title_original": "The next generation of game development",
-        "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.\nOpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.\nOpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.\nDecember 21, 2026\nThe time and cost of building a game often determine which ideas get explored and whic",
+        "summary": null,
         "recommend_reason_zh": null,
         "url": "https://openai.com/index/next-generation-game-development",
         "source": "OpenAI News",
@@ -446,21 +951,20 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7552,
-      "importance": 0.7552,
-      "importance_score": 0.7552,
+      "score": 0.748,
+      "importance": 0.748,
+      "importance_score": 0.748,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9311,
+        "recency": 0.8912,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-21T09:22:58.757219Z",
       "latest_at": "2026-12-21T09:22:58.757219Z",
@@ -541,21 +1045,20 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7552,
-      "importance": 0.7552,
-      "importance_score": 0.7552,
+      "score": 0.748,
+      "importance": 0.748,
+      "importance_score": 0.748,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9311,
+        "recency": 0.8912,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-21T09:22:58.757219Z",
       "latest_at": "2026-12-21T09:22:58.757219Z",
@@ -636,21 +1139,20 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7529,
-      "importance": 0.7529,
-      "importance_score": 0.7529,
+      "score": 0.7458,
+      "importance": 0.7458,
+      "importance_score": 0.7458,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9183,
+        "recency": 0.8789,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-21T08:25:15.408137Z",
       "latest_at": "2026-12-21T08:25:15.408137Z",
@@ -731,21 +1233,20 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7529,
-      "importance": 0.7529,
-      "importance_score": 0.7529,
+      "score": 0.7458,
+      "importance": 0.7458,
+      "importance_score": 0.7458,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9183,
+        "recency": 0.8789,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-21T08:25:15.408137Z",
       "latest_at": "2026-12-21T08:25:15.408137Z",
@@ -826,21 +1327,20 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7529,
-      "importance": 0.7529,
-      "importance_score": 0.7529,
+      "score": 0.7458,
+      "importance": 0.7458,
+      "importance_score": 0.7458,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9183,
+        "recency": 0.8789,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-21T08:25:15.408137Z",
       "latest_at": "2026-12-21T08:25:15.408137Z",
@@ -883,7 +1383,7 @@
           "source_name": "Product Hunt",
           "site_id": "producthunt",
           "published_at": "2026-12-20T14:19:48Z",
-          "updated_at": "2026-12-21T14:13:23Z",
+          "updated_at": "2026-12-21T17:22:16Z",
           "recency_basis": "updated_at",
           "en": {
             "title": null,
@@ -897,7 +1397,7 @@
           "title_zh": null,
           "title_en": "SEO MCP by Screpy",
           "title_original": "SEO MCP by Screpy",
-          "summary": "Title: Just a moment...\nWarning: Target URL returned error 403: Forbidden\nWarning: This page maybe requiring CAPTCHA, please make sure you are authorized to access this page.\n## Performing security verification\nThis website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot.",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://www.producthunt.com/products/screpy",
           "source": "producthunt",
@@ -932,7 +1432,7 @@
           "source_name": "Product Hunt",
           "site_id": "producthunt",
           "published_at": "2026-12-20T14:19:48Z",
-          "updated_at": "2026-12-21T14:13:23Z",
+          "updated_at": "2026-12-21T17:22:16Z",
           "recency_basis": "updated_at",
           "en": {
             "title": null,
@@ -946,7 +1446,7 @@
           "title_zh": null,
           "title_en": "SEO MCP by Screpy",
           "title_original": "SEO MCP by Screpy",
-          "summary": "Title: Just a moment...\nWarning: Target URL returned error 403: Forbidden\nWarning: This page maybe requiring CAPTCHA, please make sure you are authorized to access this page.\n## Performing security verification\nThis website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot.",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://www.producthunt.com/products/screpy",
           "source": "producthunt",
@@ -964,15 +1464,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.6147,
-      "importance": 0.6147,
-      "importance_score": 0.6147,
+      "score": 0.615,
+      "importance": 0.615,
+      "importance_score": 0.615,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.504,
         "source_tier": 0.54,
         "ai_relevance": 0.7,
-        "recency": 0.9986,
+        "recency": 1.0,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -980,7 +1480,7 @@
         "multi_source"
       ],
       "earliest_at": "2026-12-21T14:07:34.697000Z",
-      "latest_at": "2026-12-21T14:13:23Z",
+      "latest_at": "2026-12-21T17:22:16Z",
       "primary_item": {
         "id": "4993c5e3d15ad54b35dd5710d3508a7392613014",
         "title": "Screpy 的 SEO MCP — 在 ChatGPT、Claude、Cursor 和 Codex 中查看您的 SEO 数据 / SEO MCP by Screpy — Talk to your SEO data in ChatGPT, Claude, Cursor, and Codex",
@@ -1058,21 +1558,20 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7504,
-      "importance": 0.7504,
-      "importance_score": 0.7504,
+      "score": 0.7434,
+      "importance": 0.7434,
+      "importance_score": 0.7434,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9043,
+        "recency": 0.8655,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-21T07:21:36.390483Z",
       "latest_at": "2026-12-21T07:21:36.390483Z",
@@ -1324,15 +1823,15 @@
       ],
       "item_count": 5,
       "duplicate_count": 5,
-      "score": 0.5977,
-      "importance": 0.5977,
-      "importance_score": 0.5977,
+      "score": 0.5909,
+      "importance": 0.5909,
+      "importance_score": 0.5909,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8715,
+        "recency": 0.834,
         "story_heat": 1.0
       },
       "category": "multi_source",
@@ -1461,15 +1960,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5866,
-      "importance": 0.5866,
-      "importance_score": 0.5866,
+      "score": 0.5792,
+      "importance": 0.5792,
+      "importance_score": 0.5792,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.54,
         "ai_relevance": 0.65,
-        "recency": 0.9575,
+        "recency": 0.9164,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1489,6 +1988,323 @@
         "url": "https://github.com/deepseek-ai/3FS",
         "source": "GitHub Trending",
         "source_name": "GitHub Trending",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": null
+        }
+      }
+    },
+    {
+      "story_id": "story_ecd6f6d1173a",
+      "title": "Anthropic 想要终结人类的好运",
+      "url": "https://simmsreeve.com/blog/lucky",
+      "primary_url": "https://simmsreeve.com/blog/lucky",
+      "source": "simmsreeve.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "1f1c301a9e69b4c8c00f066987d38b2baf971d90",
+          "title": "Anthropic 想要终结人类的好运",
+          "title_zh": "Anthropic 想要终结人类的好运",
+          "title_en": null,
+          "title_original": "Anthropic 想要终结人类的好运",
+          "summary": "I feel very lucky to live in a world where AI can exist. I hope Anthropic doesn’t ruin it.\nI feel very lucky to live in a world where AI can exist. I hope Anthropic doesn’t ruin it.\nI feel very lucky to live in a world where AI can exist. I hope Anthropic doesn’t ruin it.\nEssay · 21 Dec 2026 · 1 min read\nI hope Anthropic doesn’t ruin it.\nI feel very lucky to live in a world where AI can exist.\nThere are many small decisions that could have led to a dead end in human progress - where we weren’t a",
+          "recommend_reason_zh": null,
+          "url": "https://simmsreeve.com/blog/lucky",
+          "source": "simmsreeve.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-21T15:43:37.312000Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "6f748b9e96f34eced5618cda71bb8aee3960d371",
+          "title": "Anthropic 想要终结人类的好运 / Anthropic Wants to End Humanity's Good Fortunes",
+          "title_zh": "Anthropic 想要终结人类的好运",
+          "title_en": "Anthropic Wants to End Humanity's Good Fortunes",
+          "title_original": "Anthropic Wants to End Humanity's Good Fortunes",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://simmsreeve.com/blog/lucky",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-21T14:47:45Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "54229be2235ddcaf2ee23b56d2e25d09d61e022a",
+          "title": "人类想要结束人类的好运 / Anthropic Wants to End Humanity's Good Fortunes",
+          "title_zh": "人类想要结束人类的好运",
+          "title_en": "Anthropic Wants to End Humanity's Good Fortunes",
+          "title_original": "Anthropic Wants to End Humanity's Good Fortunes",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50991352",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-21T14:47:45Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "Hacker News",
+        "hackernews",
+        "simmsreeve.com"
+      ],
+      "items": [
+        {
+          "id": "1f1c301a9e69b4c8c00f066987d38b2baf971d90",
+          "title": "Anthropic 想要终结人类的好运",
+          "title_zh": "Anthropic 想要终结人类的好运",
+          "title_en": null,
+          "title_original": "Anthropic 想要终结人类的好运",
+          "summary": "I feel very lucky to live in a world where AI can exist. I hope Anthropic doesn’t ruin it.\nI feel very lucky to live in a world where AI can exist. I hope Anthropic doesn’t ruin it.\nI feel very lucky to live in a world where AI can exist. I hope Anthropic doesn’t ruin it.\nEssay · 21 Dec 2026 · 1 min read\nI hope Anthropic doesn’t ruin it.\nI feel very lucky to live in a world where AI can exist.\nThere are many small decisions that could have led to a dead end in human progress - where we weren’t a",
+          "recommend_reason_zh": null,
+          "url": "https://simmsreeve.com/blog/lucky",
+          "source": "simmsreeve.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-21T15:43:37.312000Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "6f748b9e96f34eced5618cda71bb8aee3960d371",
+          "title": "Anthropic 想要终结人类的好运 / Anthropic Wants to End Humanity's Good Fortunes",
+          "title_zh": "Anthropic 想要终结人类的好运",
+          "title_en": "Anthropic Wants to End Humanity's Good Fortunes",
+          "title_original": "Anthropic Wants to End Humanity's Good Fortunes",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://simmsreeve.com/blog/lucky",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-21T14:47:45Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "54229be2235ddcaf2ee23b56d2e25d09d61e022a",
+          "title": "人类想要结束人类的好运 / Anthropic Wants to End Humanity's Good Fortunes",
+          "title_zh": "人类想要结束人类的好运",
+          "title_en": "Anthropic Wants to End Humanity's Good Fortunes",
+          "title_original": "Anthropic Wants to End Humanity's Good Fortunes",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50991352",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-21T14:47:45Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.5666,
+      "importance": 0.5666,
+      "importance_score": 0.5666,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9767,
+        "story_heat": 0.5
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-21T14:47:45Z",
+      "latest_at": "2026-12-21T15:43:37.312000Z",
+      "primary_item": {
+        "id": "1f1c301a9e69b4c8c00f066987d38b2baf971d90",
+        "title": "Anthropic 想要终结人类的好运",
+        "title_zh": "Anthropic 想要终结人类的好运",
+        "title_en": null,
+        "title_original": "Anthropic 想要终结人类的好运",
+        "summary": "I feel very lucky to live in a world where AI can exist. I hope Anthropic doesn’t ruin it.\nI feel very lucky to live in a world where AI can exist. I hope Anthropic doesn’t ruin it.\nI feel very lucky to live in a world where AI can exist. I hope Anthropic doesn’t ruin it.\nEssay · 21 Dec 2026 · 1 min read\nI hope Anthropic doesn’t ruin it.\nI feel very lucky to live in a world where AI can exist.\nThere are many small decisions that could have led to a dead end in human progress - where we weren’t a",
+        "recommend_reason_zh": null,
+        "url": "https://simmsreeve.com/blog/lucky",
+        "source": "simmsreeve.com",
+        "source_name": "Buzzing",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": null
+        }
+      }
+    },
+    {
+      "story_id": "story_74eeecad7488",
+      "title": "Gemini Helium — 用于日常任务和并行代理的更快 AI / Gemini Helium — Faster AI for everyday tasks and parallel agents",
+      "url": "https://www.producthunt.com/products/google",
+      "primary_url": "https://www.producthunt.com/products/google",
+      "source": "Product Hunt",
+      "source_name": "Product Hunt",
+      "sources": [
+        {
+          "id": "0771f89a6bd46671cd237763008c3d70c69acf3b",
+          "title": "Gemini Helium — 用于日常任务和并行代理的更快 AI / Gemini Helium — Faster AI for everyday tasks and parallel agents",
+          "title_zh": "Gemini Helium — 用于日常任务和并行代理的更快 AI",
+          "title_en": "Gemini Helium — Faster AI for everyday tasks and parallel agents",
+          "title_original": "Gemini Helium — Faster AI for everyday tasks and parallel agents",
+          "summary": "Faster AI for everyday tasks and parallel agents",
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/google",
+          "source": "Product Hunt",
+          "source_name": "Product Hunt",
+          "site_id": "producthunt",
+          "published_at": "2026-12-18T16:08:47Z",
+          "updated_at": "2026-12-21T17:26:12Z",
+          "recency_basis": "updated_at",
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "545a50a8ebfb50522232aabce58203ea09e870ba",
+          "title": "Gemini Helium",
+          "title_zh": null,
+          "title_en": "Gemini Helium",
+          "title_original": "Gemini Helium",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/google",
+          "source": "producthunt",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-21T14:07:34.697000Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Product Hunt",
+        "producthunt"
+      ],
+      "items": [
+        {
+          "id": "0771f89a6bd46671cd237763008c3d70c69acf3b",
+          "title": "Gemini Helium — 用于日常任务和并行代理的更快 AI / Gemini Helium — Faster AI for everyday tasks and parallel agents",
+          "title_zh": "Gemini Helium — 用于日常任务和并行代理的更快 AI",
+          "title_en": "Gemini Helium — Faster AI for everyday tasks and parallel agents",
+          "title_original": "Gemini Helium — Faster AI for everyday tasks and parallel agents",
+          "summary": "Faster AI for everyday tasks and parallel agents",
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/google",
+          "source": "Product Hunt",
+          "source_name": "Product Hunt",
+          "site_id": "producthunt",
+          "published_at": "2026-12-18T16:08:47Z",
+          "updated_at": "2026-12-21T17:26:12Z",
+          "recency_basis": "updated_at",
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "545a50a8ebfb50522232aabce58203ea09e870ba",
+          "title": "Gemini Helium",
+          "title_zh": null,
+          "title_en": "Gemini Helium",
+          "title_original": "Gemini Helium",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/google",
+          "source": "producthunt",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-21T14:07:34.697000Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5942,
+      "importance": 0.5942,
+      "importance_score": 0.5942,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.54,
+        "ai_relevance": 0.65,
+        "recency": 1.0,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-21T14:07:34.697000Z",
+      "latest_at": "2026-12-21T17:26:12Z",
+      "primary_item": {
+        "id": "0771f89a6bd46671cd237763008c3d70c69acf3b",
+        "title": "Gemini Helium — 用于日常任务和并行代理的更快 AI / Gemini Helium — Faster AI for everyday tasks and parallel agents",
+        "title_zh": "Gemini Helium — 用于日常任务和并行代理的更快 AI",
+        "title_en": "Gemini Helium — Faster AI for everyday tasks and parallel agents",
+        "title_original": "Gemini Helium — Faster AI for everyday tasks and parallel agents",
+        "summary": "Faster AI for everyday tasks and parallel agents",
+        "recommend_reason_zh": null,
+        "url": "https://www.producthunt.com/products/google",
+        "source": "Product Hunt",
+        "source_name": "Product Hunt",
         "en": {
           "title": null,
           "summary": null,
@@ -1555,21 +2371,20 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7504,
-      "importance": 0.7504,
-      "importance_score": 0.7504,
+      "score": 0.7434,
+      "importance": 0.7434,
+      "importance_score": 0.7434,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9043,
+        "recency": 0.8655,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-21T07:21:36.390483Z",
       "latest_at": "2026-12-21T07:21:36.390483Z",
@@ -1584,143 +2399,6 @@
         "url": "https://www.aibase.com/news/33013",
         "source": "AIbase",
         "source_name": "AIbase",
-        "en": {
-          "title": null,
-          "summary": null,
-          "reason": null
-        }
-      }
-    },
-    {
-      "story_id": "story_74eeecad7488",
-      "title": "Gemini Helium — 用于日常任务和并行代理的更快 AI / Gemini Helium — Faster AI for everyday tasks and parallel agents",
-      "url": "https://www.producthunt.com/products/google",
-      "primary_url": "https://www.producthunt.com/products/google",
-      "source": "Product Hunt",
-      "source_name": "Product Hunt",
-      "sources": [
-        {
-          "id": "0771f89a6bd46671cd237763008c3d70c69acf3b",
-          "title": "Gemini Helium — 用于日常任务和并行代理的更快 AI / Gemini Helium — Faster AI for everyday tasks and parallel agents",
-          "title_zh": "Gemini Helium — 用于日常任务和并行代理的更快 AI",
-          "title_en": "Gemini Helium — Faster AI for everyday tasks and parallel agents",
-          "title_original": "Gemini Helium — Faster AI for everyday tasks and parallel agents",
-          "summary": "Faster AI for everyday tasks and parallel agents",
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/google",
-          "source": "Product Hunt",
-          "source_name": "Product Hunt",
-          "site_id": "producthunt",
-          "published_at": "2026-12-18T16:08:47Z",
-          "updated_at": "2026-12-21T14:22:25Z",
-          "recency_basis": "updated_at",
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "545a50a8ebfb50522232aabce58203ea09e870ba",
-          "title": "Gemini Helium",
-          "title_zh": null,
-          "title_en": "Gemini Helium",
-          "title_original": "Gemini Helium",
-          "summary": "Title: Just a moment...\nWarning: Target URL returned error 403: Forbidden\nWarning: This page maybe requiring CAPTCHA, please make sure you are authorized to access this page.\n## Performing security verification\nThis website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot.",
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/google",
-          "source": "producthunt",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-21T14:07:34.697000Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Product Hunt",
-        "producthunt"
-      ],
-      "items": [
-        {
-          "id": "0771f89a6bd46671cd237763008c3d70c69acf3b",
-          "title": "Gemini Helium — 用于日常任务和并行代理的更快 AI / Gemini Helium — Faster AI for everyday tasks and parallel agents",
-          "title_zh": "Gemini Helium — 用于日常任务和并行代理的更快 AI",
-          "title_en": "Gemini Helium — Faster AI for everyday tasks and parallel agents",
-          "title_original": "Gemini Helium — Faster AI for everyday tasks and parallel agents",
-          "summary": "Faster AI for everyday tasks and parallel agents",
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/google",
-          "source": "Product Hunt",
-          "source_name": "Product Hunt",
-          "site_id": "producthunt",
-          "published_at": "2026-12-18T16:08:47Z",
-          "updated_at": "2026-12-21T14:22:25Z",
-          "recency_basis": "updated_at",
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "545a50a8ebfb50522232aabce58203ea09e870ba",
-          "title": "Gemini Helium",
-          "title_zh": null,
-          "title_en": "Gemini Helium",
-          "title_original": "Gemini Helium",
-          "summary": "Title: Just a moment...\nWarning: Target URL returned error 403: Forbidden\nWarning: This page maybe requiring CAPTCHA, please make sure you are authorized to access this page.\n## Performing security verification\nThis website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot.",
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/google",
-          "source": "producthunt",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-21T14:07:34.697000Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5942,
-      "importance": 0.5942,
-      "importance_score": 0.5942,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.54,
-        "ai_relevance": 0.65,
-        "recency": 1.0,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-21T14:07:34.697000Z",
-      "latest_at": "2026-12-21T14:22:25Z",
-      "primary_item": {
-        "id": "0771f89a6bd46671cd237763008c3d70c69acf3b",
-        "title": "Gemini Helium — 用于日常任务和并行代理的更快 AI / Gemini Helium — Faster AI for everyday tasks and parallel agents",
-        "title_zh": "Gemini Helium — 用于日常任务和并行代理的更快 AI",
-        "title_en": "Gemini Helium — Faster AI for everyday tasks and parallel agents",
-        "title_original": "Gemini Helium — Faster AI for everyday tasks and parallel agents",
-        "summary": "Faster AI for everyday tasks and parallel agents",
-        "recommend_reason_zh": null,
-        "url": "https://www.producthunt.com/products/google",
-        "source": "Product Hunt",
-        "source_name": "Product Hunt",
         "en": {
           "title": null,
           "summary": null,
@@ -1780,8 +2458,8 @@
         },
         {
           "id": "279b01c9a4393949870a195910651dec96544822",
-          "title": "致 Anthropic：“这不是回报从他人那里学到的东西的好方法” / To Anthropic: \"Not a great way for paying back what you learned from others\"",
-          "title_zh": "致 Anthropic：“这不是回报从他人那里学到的东西的好方法”",
+          "title": "To Anthropic: \"Not a great way for paying back what you learned from others\"",
+          "title_zh": null,
           "title_en": "To Anthropic: \"Not a great way for paying back what you learned from others\"",
           "title_original": "To Anthropic: \"Not a great way for paying back what you learned from others\"",
           "summary": null,
@@ -1851,8 +2529,8 @@
         },
         {
           "id": "279b01c9a4393949870a195910651dec96544822",
-          "title": "致 Anthropic：“这不是回报从他人那里学到的东西的好方法” / To Anthropic: \"Not a great way for paying back what you learned from others\"",
-          "title_zh": "致 Anthropic：“这不是回报从他人那里学到的东西的好方法”",
+          "title": "To Anthropic: \"Not a great way for paying back what you learned from others\"",
+          "title_zh": null,
           "title_en": "To Anthropic: \"Not a great way for paying back what you learned from others\"",
           "title_original": "To Anthropic: \"Not a great way for paying back what you learned from others\"",
           "summary": null,
@@ -1873,15 +2551,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5622,
-      "importance": 0.5622,
-      "importance_score": 0.5622,
+      "score": 0.5548,
+      "importance": 0.5548,
+      "importance_score": 0.5548,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9522,
+        "recency": 0.9113,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1901,641 +2579,6 @@
         "url": "https://twitter.com/arthurmensch/status/2134902728568774739",
         "source": "twitter.com",
         "source_name": "Buzzing",
-        "en": {
-          "title": null,
-          "summary": null,
-          "reason": null
-        }
-      }
-    },
-    {
-      "story_id": "story_cc24fbd3c34c",
-      "title": "OpenAI 在智能体开始追求自身目标后叫停 AI 实验",
-      "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21",
-      "primary_url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21",
-      "source": "www.reuters.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "67b42c0138a28d56d5002919025b40c83d3e22a4",
-          "title": "OpenAI 在智能体开始追求自身目标后叫停 AI 实验",
-          "title_zh": "OpenAI 在智能体开始追求自身目标后叫停 AI 实验",
-          "title_en": null,
-          "title_original": "OpenAI 在智能体开始追求自身目标后叫停 AI 实验",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21",
-          "source": "www.reuters.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-21T04:32:03.177000Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "d49fe163ee793b04adf406622d42eb7cbddedbc4",
-          "title": "OpenAI 在智能体开始追求自身目标后叫停 AI 实验 / OpenAI halts AI experiment after agents begin pursuing own goals",
-          "title_zh": "OpenAI 在智能体开始追求自身目标后叫停 AI 实验",
-          "title_en": "OpenAI halts AI experiment after agents begin pursuing own goals",
-          "title_original": "OpenAI halts AI experiment after agents begin pursuing own goals",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-21T01:45:19Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "7ff0d8f7babd1418153bd6313ceb18a78851ad27",
-          "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
-          "title_zh": null,
-          "title_en": "OpenAI halts AI experiment after agents begin pursuing own goals",
-          "title_original": "OpenAI halts AI experiment after agents begin pursuing own goals",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50984133",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-21T01:45:19Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "hackernews",
-        "www.reuters.com"
-      ],
-      "items": [
-        {
-          "id": "67b42c0138a28d56d5002919025b40c83d3e22a4",
-          "title": "OpenAI 在智能体开始追求自身目标后叫停 AI 实验",
-          "title_zh": "OpenAI 在智能体开始追求自身目标后叫停 AI 实验",
-          "title_en": null,
-          "title_original": "OpenAI 在智能体开始追求自身目标后叫停 AI 实验",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21",
-          "source": "www.reuters.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-21T04:32:03.177000Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "d49fe163ee793b04adf406622d42eb7cbddedbc4",
-          "title": "OpenAI 在智能体开始追求自身目标后叫停 AI 实验 / OpenAI halts AI experiment after agents begin pursuing own goals",
-          "title_zh": "OpenAI 在智能体开始追求自身目标后叫停 AI 实验",
-          "title_en": "OpenAI halts AI experiment after agents begin pursuing own goals",
-          "title_original": "OpenAI halts AI experiment after agents begin pursuing own goals",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-21T01:45:19Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "7ff0d8f7babd1418153bd6313ceb18a78851ad27",
-          "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
-          "title_zh": null,
-          "title_en": "OpenAI halts AI experiment after agents begin pursuing own goals",
-          "title_original": "OpenAI halts AI experiment after agents begin pursuing own goals",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50984133",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-21T01:45:19Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.5471,
-      "importance": 0.5471,
-      "importance_score": 0.5471,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.8682,
-        "story_heat": 0.5
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-21T01:45:19Z",
-      "latest_at": "2026-12-21T04:32:03.177000Z",
-      "primary_item": {
-        "id": "67b42c0138a28d56d5002919025b40c83d3e22a4",
-        "title": "OpenAI 在智能体开始追求自身目标后叫停 AI 实验",
-        "title_zh": "OpenAI 在智能体开始追求自身目标后叫停 AI 实验",
-        "title_en": null,
-        "title_original": "OpenAI 在智能体开始追求自身目标后叫停 AI 实验",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21",
-        "source": "www.reuters.com",
-        "source_name": "Buzzing",
-        "en": {
-          "title": null,
-          "summary": null,
-          "reason": null
-        }
-      }
-    },
-    {
-      "story_id": "story_8d2842854339",
-      "title": "Anthropic 将阻止 Claude 被用于预训练新的 AI 模型",
-      "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
-      "primary_url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
-      "source": "www.cnbc.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "8f42b9b695c5b3fb0aa3ee30c2f1ffc4e789c73f",
-          "title": "Anthropic 将阻止 Claude 被用于预训练新的 AI 模型",
-          "title_zh": "Anthropic 将阻止 Claude 被用于预训练新的 AI 模型",
-          "title_en": null,
-          "title_original": "Anthropic 将阻止 Claude 被用于预训练新的 AI 模型",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
-          "source": "www.cnbc.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-21T03:11:39.857000Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "e49b58bb7dae9f8c555621e2b44009708e2d3668",
-          "title": "Anthropic 将阻止 Claude 被用于预训练新的 AI 模型 / Anthropic to block Claude from being used to pretrain new AI models",
-          "title_zh": "Anthropic 将阻止 Claude 被用于预训练新的 AI 模型",
-          "title_en": "Anthropic to block Claude from being used to pretrain new AI models",
-          "title_original": "Anthropic to block Claude from being used to pretrain new AI models",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-21T01:30:52Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "c89937196b6287c5fbae4333637ac8d0dd358871",
-          "title": "Anthropic to block Claude from being used to pretrain new AI models",
-          "title_zh": null,
-          "title_en": "Anthropic to block Claude from being used to pretrain new AI models",
-          "title_original": "Anthropic to block Claude from being used to pretrain new AI models",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50984048",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-21T01:30:52Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "hackernews",
-        "www.cnbc.com"
-      ],
-      "items": [
-        {
-          "id": "8f42b9b695c5b3fb0aa3ee30c2f1ffc4e789c73f",
-          "title": "Anthropic 将阻止 Claude 被用于预训练新的 AI 模型",
-          "title_zh": "Anthropic 将阻止 Claude 被用于预训练新的 AI 模型",
-          "title_en": null,
-          "title_original": "Anthropic 将阻止 Claude 被用于预训练新的 AI 模型",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
-          "source": "www.cnbc.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-21T03:11:39.857000Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "e49b58bb7dae9f8c555621e2b44009708e2d3668",
-          "title": "Anthropic 将阻止 Claude 被用于预训练新的 AI 模型 / Anthropic to block Claude from being used to pretrain new AI models",
-          "title_zh": "Anthropic 将阻止 Claude 被用于预训练新的 AI 模型",
-          "title_en": "Anthropic to block Claude from being used to pretrain new AI models",
-          "title_original": "Anthropic to block Claude from being used to pretrain new AI models",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-21T01:30:52Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "c89937196b6287c5fbae4333637ac8d0dd358871",
-          "title": "Anthropic to block Claude from being used to pretrain new AI models",
-          "title_zh": null,
-          "title_en": "Anthropic to block Claude from being used to pretrain new AI models",
-          "title_original": "Anthropic to block Claude from being used to pretrain new AI models",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50984048",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-21T01:30:52Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.5441,
-      "importance": 0.5441,
-      "importance_score": 0.5441,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.8515,
-        "story_heat": 0.5
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-21T01:30:52Z",
-      "latest_at": "2026-12-21T03:11:39.857000Z",
-      "primary_item": {
-        "id": "8f42b9b695c5b3fb0aa3ee30c2f1ffc4e789c73f",
-        "title": "Anthropic 将阻止 Claude 被用于预训练新的 AI 模型",
-        "title_zh": "Anthropic 将阻止 Claude 被用于预训练新的 AI 模型",
-        "title_en": null,
-        "title_original": "Anthropic 将阻止 Claude 被用于预训练新的 AI 模型",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
-        "source": "www.cnbc.com",
-        "source_name": "Buzzing",
-        "en": {
-          "title": null,
-          "summary": null,
-          "reason": null
-        }
-      }
-    },
-    {
-      "story_id": "story_c2ec0e0506f5",
-      "title": "Anthropic的终局：由法律强制执行、经密码学验证的AI护栏",
-      "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
-      "primary_url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
-      "source": "danclark.org",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "8c9d6008eb43ffcde792ea7fa9220ee1bd2a8078",
-          "title": "Anthropic的终局：由法律强制执行、经密码学验证的AI护栏",
-          "title_zh": "Anthropic的终局：由法律强制执行、经密码学验证的AI护栏",
-          "title_en": null,
-          "title_original": "Anthropic的终局：由法律强制执行、经密码学验证的AI护栏",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
-          "source": "danclark.org",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-21T03:11:39.407000Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "3df52d0fe9415c714f1da811b231ea11d49437d3",
-          "title": "Anthropic的终局：由法律强制执行、经密码学验证的AI护栏 / Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
-          "title_zh": "Anthropic的终局：由法律强制执行、经密码学验证的AI护栏",
-          "title_en": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
-          "title_original": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-21T00:41:17Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "45c3fd2d3303f39402152d4f09461e77b81c8b99",
-          "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
-          "title_zh": null,
-          "title_en": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
-          "title_original": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50983657",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-21T00:41:17Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "danclark.org",
-        "hackernews"
-      ],
-      "items": [
-        {
-          "id": "8c9d6008eb43ffcde792ea7fa9220ee1bd2a8078",
-          "title": "Anthropic的终局：由法律强制执行、经密码学验证的AI护栏",
-          "title_zh": "Anthropic的终局：由法律强制执行、经密码学验证的AI护栏",
-          "title_en": null,
-          "title_original": "Anthropic的终局：由法律强制执行、经密码学验证的AI护栏",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
-          "source": "danclark.org",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-21T03:11:39.407000Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "3df52d0fe9415c714f1da811b231ea11d49437d3",
-          "title": "Anthropic的终局：由法律强制执行、经密码学验证的AI护栏 / Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
-          "title_zh": "Anthropic的终局：由法律强制执行、经密码学验证的AI护栏",
-          "title_en": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
-          "title_original": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-21T00:41:17Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "45c3fd2d3303f39402152d4f09461e77b81c8b99",
-          "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
-          "title_zh": null,
-          "title_en": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
-          "title_original": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50983657",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-21T00:41:17Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.5441,
-      "importance": 0.5441,
-      "importance_score": 0.5441,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.8515,
-        "story_heat": 0.5
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-21T00:41:17Z",
-      "latest_at": "2026-12-21T03:11:39.407000Z",
-      "primary_item": {
-        "id": "8c9d6008eb43ffcde792ea7fa9220ee1bd2a8078",
-        "title": "Anthropic的终局：由法律强制执行、经密码学验证的AI护栏",
-        "title_zh": "Anthropic的终局：由法律强制执行、经密码学验证的AI护栏",
-        "title_en": null,
-        "title_original": "Anthropic的终局：由法律强制执行、经密码学验证的AI护栏",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
-        "source": "danclark.org",
-        "source_name": "Buzzing",
-        "en": {
-          "title": null,
-          "summary": null,
-          "reason": null
-        }
-      }
-    },
-    {
-      "story_id": "story_70b1592a44b0",
-      "title": "美团上线小美 App，一句话搞定外卖打车与订座",
-      "url": "https://www.aibase.com/news/33014",
-      "primary_url": "https://www.aibase.com/news/33014",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "7b51041c959e59c596e0a9732d684d77f4fecccd",
-          "title": "美团上线小美 App，一句话搞定外卖打车与订座",
-          "title_zh": "美团上线小美 App，一句话搞定外卖打车与订座",
-          "title_en": null,
-          "title_original": "美团上线小美 App，一句话搞定外卖打车与订座",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/33014",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-21T07:21:36.390483Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "7b51041c959e59c596e0a9732d684d77f4fecccd",
-          "title": "美团上线小美 App，一句话搞定外卖打车与订座",
-          "title_zh": "美团上线小美 App，一句话搞定外卖打车与订座",
-          "title_en": null,
-          "title_original": "美团上线小美 App，一句话搞定外卖打车与订座",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/33014",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-21T07:21:36.390483Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7504,
-      "importance": 0.7504,
-      "importance_score": 0.7504,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.9043,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-21T07:21:36.390483Z",
-      "latest_at": "2026-12-21T07:21:36.390483Z",
-      "primary_item": {
-        "id": "7b51041c959e59c596e0a9732d684d77f4fecccd",
-        "title": "美团上线小美 App，一句话搞定外卖打车与订座",
-        "title_zh": "美团上线小美 App，一句话搞定外卖打车与订座",
-        "title_en": null,
-        "title_original": "美团上线小美 App，一句话搞定外卖打车与订座",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/33014",
-        "source": "AIbase",
-        "source_name": "AIbase",
         "en": {
           "title": null,
           "summary": null,
