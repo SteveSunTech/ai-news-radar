@@ -5,16 +5,13 @@
 <link>https://news.learnprompt.pro/en</link>
 <description>A curated 24-hour radar of AI news: official releases, new models and high-signal discussion.</description>
 <language>en</language>
-<lastBuildDate>Mon, 21 Dec 2026 09:22:58 +0000</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 11:19:04 +0000</lastBuildDate>
 <atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" type="application/rss+xml" href="https://news.learnprompt.pro/en/feed.xml"/>
 <item>
 <title>Code scanning webhook for completed SARIF uploads</title>
 <link>https://blog.github.com/changelog/2026-12-21-new-webhook-event-for-sarif-processing-completion</link>
 <guid isPermaLink="true">https://blog.github.com/changelog/2026-12-21-new-webhook-event-for-sarif-processing-completion</guid>
-<description>You can now tell when GitHub code scanning has finished processing a SARIF upload without polling the API. The code_scanning_analysis webhook sends a completed event when processing ends, whether it…
-You can now tell when GitHub code scanning has finished processing a SARIF upload without polling the API. The code_scanning_analysis webhook sends a completed event when processing ends, whether it…
-December 21, 2026 • 1 minute read
-You can now tell when GitHub code scanning has finished processing (GitHub Changelog)</description>
+<description>Code scanning webhook for completed SARIF uploads (GitHub Changelog)</description>
 <category>Official update</category>
 <pubDate>Mon, 21 Dec 2026 08:46:08 +0000</pubDate>
 </item>
@@ -22,10 +19,7 @@ You can now tell when GitHub code scanning has finished processing (GitHub Chang
 <title>GPT-6.3 Astra 太火了！单周新增吞吐抵上 7 月全量</title>
 <link>https://www.aibase.com/news/33020</link>
 <guid isPermaLink="true">https://www.aibase.com/news/33020</guid>
-<description>Title: AIbase - Your Gateway to AGI
-Warning: Target URL returned error 404: Not Found
-Warning: This is a cached snapshot of the original page, consider retry with caching opt-out.
-AIbase - Your Gateway to AGI (AIbase)</description>
+<description>GPT-6.3 Astra 太火了！单周新增吞吐抵上 7 月全量 (AIbase)</description>
 <category>Industry news</category>
 <pubDate>Mon, 21 Dec 2026 09:22:58 +0000</pubDate>
 </item>
@@ -33,10 +27,7 @@ AIbase - Your Gateway to AGI (AIbase)</description>
 <title>OpenAI开发ChatGPT忠诚度计划，Plus和Pro用户续订可获奖励积分</title>
 <link>https://www.aibase.com/news/33021</link>
 <guid isPermaLink="true">https://www.aibase.com/news/33021</guid>
-<description>Title: AIbase - Your Gateway to AGI
-Warning: Target URL returned error 404: Not Found
-Warning: This is a cached snapshot of the original page, consider retry with caching opt-out.
-AIbase - Your Gateway to AGI (AIbase)</description>
+<description>OpenAI开发ChatGPT忠诚度计划，Plus和Pro用户续订可获奖励积分 (AIbase)</description>
 <category>Industry news</category>
 <pubDate>Mon, 21 Dec 2026 09:22:58 +0000</pubDate>
 </item>
@@ -81,12 +72,20 @@ AIbase - Your Gateway to AGI (AIbase)</description>
 <pubDate>Mon, 21 Dec 2026 04:47:41 +0000</pubDate>
 </item>
 <item>
+<title>deepseek-ai/3FS — A high-performance distributed file system designed to address the challenges of AI training and inference workloads.</title>
+<link>https://github.com/deepseek-ai/3FS</link>
+<guid isPermaLink="true">https://github.com/deepseek-ai/3FS</guid>
+<description>A high-performance distributed file system designed to address the challenges of AI training and inference workloads. (GitHub Trending)</description>
+<category>Worth watching</category>
+<pubDate>Mon, 21 Dec 2026 11:22:34 +0000</pubDate>
+</item>
+<item>
 <title>Morgen MCP — Plan your day by asking Claude or ChatGPT</title>
 <link>https://www.producthunt.com/products/morgen</link>
 <guid isPermaLink="true">https://www.producthunt.com/products/morgen</guid>
 <description>Plan your day by asking Claude or ChatGPT (Product Hunt)</description>
 <category>Worth watching</category>
-<pubDate>Mon, 21 Dec 2026 09:22:25 +0000</pubDate>
+<pubDate>Mon, 21 Dec 2026 11:00:12 +0000</pubDate>
 </item>
 <item>
 <title>百度搜索资源平台上线“百度收录 Skill”，面向 Agent 创作 HTML 设每日主链5条配额</title>
@@ -97,12 +96,16 @@ AIbase - Your Gateway to AGI (AIbase)</description>
 <pubDate>Mon, 21 Dec 2026 07:21:36 +0000</pubDate>
 </item>
 <item>
-<title>Anthropic 设计了 Rattle，以防止机器学习研究</title>
-<link>https://twitter.com/macintogdev/status/2134722652149358923</link>
-<guid isPermaLink="true">https://twitter.com/macintogdev/status/2134722652149358923</guid>
-<description>Anthropic 设计了 Rattle，以防止机器学习研究 (twitter.com)</description>
+<title>致 Anthropic：“这可不是回报他人所教内容的好方式”</title>
+<link>https://twitter.com/arthurmensch/status/2134902728568774739</link>
+<guid isPermaLink="true">https://twitter.com/arthurmensch/status/2134902728568774739</guid>
+<description>Title: Arthur Mensch (@arthurmensch) on X
+Final URL: https://x.com/arthurmensch/status/2134902728568774739
+Published Time: 2026-12-21T06:44:09.000Z
+# Arthur Mensch on X: "Not a great way for paying back what you learned from others https://t.co/Y1jsWZ7Bm4 We'll breed cats against your god #lechat #DeClaude"
+*      [![Image 1: Arthur Mensch](https://pbs.twimg.com/profile_images/1887904839931248640/2_rjHToC_normal.jpg)](https://x.com/arthurmensch) [Arthur Mensch](https://x.com/arthurmensch) [@arth (twitter.com)</description>
 <category>Multi-source buzz</category>
-<pubDate>Mon, 21 Dec 2026 05:03:35 +0000</pubDate>
+<pubDate>Mon, 21 Dec 2026 10:55:39 +0000</pubDate>
 </item>
 <item>
 <title>OpenAI 在智能体开始追求自身目标后叫停 AI 实验</title>
@@ -137,12 +140,12 @@ AIbase - Your Gateway to AGI (AIbase)</description>
 <pubDate>Mon, 21 Dec 2026 07:21:36 +0000</pubDate>
 </item>
 <item>
-<title>SnailSploit/Claude-Red — claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.</title>
-<link>https://github.com/SnailSploit/Claude-Red</link>
-<guid isPermaLink="true">https://github.com/SnailSploit/Claude-Red</guid>
-<description>claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development. (GitHub Trending)</description>
+<title>Epic Games Prohibits AI Models to Train on Their Content</title>
+<link>https://legal.epicgames.com/epicgames/tos/preview</link>
+<guid isPermaLink="true">https://legal.epicgames.com/epicgames/tos/preview</guid>
+<description>Epic Games Prohibits AI Models to Train on Their Content (Hacker News)</description>
 <category>Worth watching</category>
-<pubDate>Sun, 20 Dec 2026 14:21:11 +0000</pubDate>
+<pubDate>Mon, 21 Dec 2026 09:38:13 +0000</pubDate>
 </item>
 <item>
 <title>我实时看到了所有人的 Gemini 聊天标题</title>
@@ -167,14 +170,6 @@ AIbase - Your Gateway to AGI (AIbase)</description>
 <description>Ask HN: AI的未来？ (news.ycombinator.com)</description>
 <category>Multi-source buzz</category>
 <pubDate>Sun, 20 Dec 2026 20:15:45 +0000</pubDate>
-</item>
-<item>
-<title>再见，Anthropic</title>
-<link>https://verne.sh/goodbye-anthropic</link>
-<guid isPermaLink="true">https://verne.sh/goodbye-anthropic</guid>
-<description>再见，Anthropic (verne.sh)</description>
-<category>Worth watching</category>
-<pubDate>Mon, 21 Dec 2026 02:39:34 +0000</pubDate>
 </item>
 </channel>
 </rss>
