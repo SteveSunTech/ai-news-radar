@@ -1,8 +1,578 @@
 {
-  "generated_at": "2026-12-20T23:18:47.509261Z",
+  "generated_at": "2026-12-21T01:24:36.507137Z",
   "window_hours": 24,
-  "total_items": 8,
+  "total_items": 18,
   "items": [
+    {
+      "story_id": "story_a4cee72de985",
+      "title": "AI 别再刷“简单题”了:马斯克揭秘 Grok Bot 靠失败案例进化",
+      "url": "https://www.aibase.com/news/32994",
+      "primary_url": "https://www.aibase.com/news/32994",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "31251e1f7a4fcf29b58bedf3abd5c2f221bc9119",
+          "title": "AI 别再刷“简单题”了:马斯克揭秘 Grok Bot 靠失败案例进化",
+          "title_zh": "AI 别再刷“简单题”了:马斯克揭秘 Grok Bot 靠失败案例进化",
+          "title_en": null,
+          "title_original": "AI 别再刷“简单题”了:马斯克揭秘 Grok Bot 靠失败案例进化",
+          "summary": "On December 20 local time, Elon Musk posted on X to explain the user data utilization logic of the AI agent Grok Bot, saying that the team's core need is not a\nOn December 20 local time, Elon Musk posted on X to explain the user data utilization logic of the AI agent Grok Bot, saying that the team's core need is not a\nOn December 20 local time, Elon Musk posted on X to explain the user data utilization logic of the AI agent Grok Bot, saying that the team's core need is not a\nExplore AI Frontiers",
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32994",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-21T01:24:36.507137Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "31251e1f7a4fcf29b58bedf3abd5c2f221bc9119",
+          "title": "AI 别再刷“简单题”了:马斯克揭秘 Grok Bot 靠失败案例进化",
+          "title_zh": "AI 别再刷“简单题”了:马斯克揭秘 Grok Bot 靠失败案例进化",
+          "title_en": null,
+          "title_original": "AI 别再刷“简单题”了:马斯克揭秘 Grok Bot 靠失败案例进化",
+          "summary": "On December 20 local time, Elon Musk posted on X to explain the user data utilization logic of the AI agent Grok Bot, saying that the team's core need is not a\nOn December 20 local time, Elon Musk posted on X to explain the user data utilization logic of the AI agent Grok Bot, saying that the team's core need is not a\nOn December 20 local time, Elon Musk posted on X to explain the user data utilization logic of the AI agent Grok Bot, saying that the team's core need is not a\nExplore AI Frontiers",
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32994",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-21T01:24:36.507137Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-21T01:24:36.507137Z",
+      "latest_at": "2026-12-21T01:24:36.507137Z",
+      "primary_item": {
+        "id": "31251e1f7a4fcf29b58bedf3abd5c2f221bc9119",
+        "title": "AI 别再刷“简单题”了:马斯克揭秘 Grok Bot 靠失败案例进化",
+        "title_zh": "AI 别再刷“简单题”了:马斯克揭秘 Grok Bot 靠失败案例进化",
+        "title_en": null,
+        "title_original": "AI 别再刷“简单题”了:马斯克揭秘 Grok Bot 靠失败案例进化",
+        "summary": "On December 20 local time, Elon Musk posted on X to explain the user data utilization logic of the AI agent Grok Bot, saying that the team's core need is not a\nOn December 20 local time, Elon Musk posted on X to explain the user data utilization logic of the AI agent Grok Bot, saying that the team's core need is not a\nOn December 20 local time, Elon Musk posted on X to explain the user data utilization logic of the AI agent Grok Bot, saying that the team's core need is not a\nExplore AI Frontiers",
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/32994",
+        "source": "AIbase",
+        "source_name": "AIbase",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": null
+        }
+      }
+    },
+    {
+      "story_id": "story_e14045aee130",
+      "title": "Epic 收紧游戏内容红线：禁拿《堡垒之夜》等素材训 AI",
+      "url": "https://www.aibase.com/news/32991",
+      "primary_url": "https://www.aibase.com/news/32991",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "60d2751db5f7b86e4c15ad3c5e161d16ec64d2e6",
+          "title": "Epic 收紧游戏内容红线：禁拿《堡垒之夜》等素材训 AI",
+          "title_zh": "Epic 收紧游戏内容红线：禁拿《堡垒之夜》等素材训 AI",
+          "title_en": null,
+          "title_original": "Epic 收紧游戏内容红线：禁拿《堡垒之夜》等素材训 AI",
+          "summary": "Epic Games recently updated its Terms of Use, and the new rules will officially take effect on January 21, 2027. At that point, users may not use code or conten\nEpic Games recently updated its Terms of Use, and the new rules will officially take effect on January 21, 2027. At that point, users may not use code or conten\nEpic Games recently updated its Terms of Use, and the new rules will officially take effect on January 21, 2027. At that point, users may not use code or conten\nExplore AI Fronti",
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32991",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-21T01:24:36.507137Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "60d2751db5f7b86e4c15ad3c5e161d16ec64d2e6",
+          "title": "Epic 收紧游戏内容红线：禁拿《堡垒之夜》等素材训 AI",
+          "title_zh": "Epic 收紧游戏内容红线：禁拿《堡垒之夜》等素材训 AI",
+          "title_en": null,
+          "title_original": "Epic 收紧游戏内容红线：禁拿《堡垒之夜》等素材训 AI",
+          "summary": "Epic Games recently updated its Terms of Use, and the new rules will officially take effect on January 21, 2027. At that point, users may not use code or conten\nEpic Games recently updated its Terms of Use, and the new rules will officially take effect on January 21, 2027. At that point, users may not use code or conten\nEpic Games recently updated its Terms of Use, and the new rules will officially take effect on January 21, 2027. At that point, users may not use code or conten\nExplore AI Fronti",
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32991",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-21T01:24:36.507137Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-21T01:24:36.507137Z",
+      "latest_at": "2026-12-21T01:24:36.507137Z",
+      "primary_item": {
+        "id": "60d2751db5f7b86e4c15ad3c5e161d16ec64d2e6",
+        "title": "Epic 收紧游戏内容红线：禁拿《堡垒之夜》等素材训 AI",
+        "title_zh": "Epic 收紧游戏内容红线：禁拿《堡垒之夜》等素材训 AI",
+        "title_en": null,
+        "title_original": "Epic 收紧游戏内容红线：禁拿《堡垒之夜》等素材训 AI",
+        "summary": "Epic Games recently updated its Terms of Use, and the new rules will officially take effect on January 21, 2027. At that point, users may not use code or conten\nEpic Games recently updated its Terms of Use, and the new rules will officially take effect on January 21, 2027. At that point, users may not use code or conten\nEpic Games recently updated its Terms of Use, and the new rules will officially take effect on January 21, 2027. At that point, users may not use code or conten\nExplore AI Fronti",
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/32991",
+        "source": "AIbase",
+        "source_name": "AIbase",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": null
+        }
+      }
+    },
+    {
+      "story_id": "story_4fb6fa10eb16",
+      "title": "Muse 聊天记录变广告画像，Meta 这项“可选”功能却默认生效",
+      "url": "https://www.aibase.com/news/32999",
+      "primary_url": "https://www.aibase.com/news/32999",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "3df345f8bd699ed55a4d17f77d50b0e14362f39e",
+          "title": "Muse 聊天记录变广告画像，Meta 这项“可选”功能却默认生效",
+          "title_zh": "Muse 聊天记录变广告画像，Meta 这项“可选”功能却默认生效",
+          "title_en": null,
+          "title_original": "Muse 聊天记录变广告画像，Meta 这项“可选”功能却默认生效",
+          "summary": "Meta is integrating its AI assistant Muse with Instagram and Facebook, using a new “Interests” feature to turn user conversation summaries into content recommen\nMeta is integrating its AI assistant Muse with Instagram and Facebook, using a new “Interests” feature to turn user conversation summaries into content recommen\nMeta is integrating its AI assistant Muse with Instagram and Facebook, using a new “Interests” feature to turn user conversation summaries into content recommen\nExplore AI Fronti",
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32999",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-21T01:24:36.507137Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "3df345f8bd699ed55a4d17f77d50b0e14362f39e",
+          "title": "Muse 聊天记录变广告画像，Meta 这项“可选”功能却默认生效",
+          "title_zh": "Muse 聊天记录变广告画像，Meta 这项“可选”功能却默认生效",
+          "title_en": null,
+          "title_original": "Muse 聊天记录变广告画像，Meta 这项“可选”功能却默认生效",
+          "summary": "Meta is integrating its AI assistant Muse with Instagram and Facebook, using a new “Interests” feature to turn user conversation summaries into content recommen\nMeta is integrating its AI assistant Muse with Instagram and Facebook, using a new “Interests” feature to turn user conversation summaries into content recommen\nMeta is integrating its AI assistant Muse with Instagram and Facebook, using a new “Interests” feature to turn user conversation summaries into content recommen\nExplore AI Fronti",
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32999",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-21T01:24:36.507137Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-21T01:24:36.507137Z",
+      "latest_at": "2026-12-21T01:24:36.507137Z",
+      "primary_item": {
+        "id": "3df345f8bd699ed55a4d17f77d50b0e14362f39e",
+        "title": "Muse 聊天记录变广告画像，Meta 这项“可选”功能却默认生效",
+        "title_zh": "Muse 聊天记录变广告画像，Meta 这项“可选”功能却默认生效",
+        "title_en": null,
+        "title_original": "Muse 聊天记录变广告画像，Meta 这项“可选”功能却默认生效",
+        "summary": "Meta is integrating its AI assistant Muse with Instagram and Facebook, using a new “Interests” feature to turn user conversation summaries into content recommen\nMeta is integrating its AI assistant Muse with Instagram and Facebook, using a new “Interests” feature to turn user conversation summaries into content recommen\nMeta is integrating its AI assistant Muse with Instagram and Facebook, using a new “Interests” feature to turn user conversation summaries into content recommen\nExplore AI Fronti",
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/32999",
+        "source": "AIbase",
+        "source_name": "AIbase",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": null
+        }
+      }
+    },
+    {
+      "story_id": "story_4e34ac2f4e7d",
+      "title": "OpenAI 发布全双工模型 GPT-Live-1.2，为 ChatGPT 新增实时视频与屏幕共享",
+      "url": "https://www.aibase.com/news/32993",
+      "primary_url": "https://www.aibase.com/news/32993",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "5a9af242ffd8f77b91a06bed48e0101d4432f60d",
+          "title": "OpenAI 发布全双工模型 GPT-Live-1.2，为 ChatGPT 新增实时视频与屏幕共享",
+          "title_zh": "OpenAI 发布全双工模型 GPT-Live-1.2，为 ChatGPT 新增实时视频与屏幕共享",
+          "title_en": null,
+          "title_original": "OpenAI 发布全双工模型 GPT-Live-1.2，为 ChatGPT 新增实时视频与屏幕共享",
+          "summary": "Recently, OpenAI released a new version of its full-duplex model, GPT-Live-1.2, officially bringing real-time video chat and screen sharing to ChatGPT. Users ca\nRecently, OpenAI released a new version of its full-duplex model, GPT-Live-1.2, officially bringing real-time video chat and screen sharing to ChatGPT. Users ca\nRecently, OpenAI released a new version of its full-duplex model, GPT-Live-1.2, officially bringing real-time video chat and screen sharing to ChatGPT. Users ca\nExplore AI Fronti",
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32993",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-21T01:24:36.507137Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "5a9af242ffd8f77b91a06bed48e0101d4432f60d",
+          "title": "OpenAI 发布全双工模型 GPT-Live-1.2，为 ChatGPT 新增实时视频与屏幕共享",
+          "title_zh": "OpenAI 发布全双工模型 GPT-Live-1.2，为 ChatGPT 新增实时视频与屏幕共享",
+          "title_en": null,
+          "title_original": "OpenAI 发布全双工模型 GPT-Live-1.2，为 ChatGPT 新增实时视频与屏幕共享",
+          "summary": "Recently, OpenAI released a new version of its full-duplex model, GPT-Live-1.2, officially bringing real-time video chat and screen sharing to ChatGPT. Users ca\nRecently, OpenAI released a new version of its full-duplex model, GPT-Live-1.2, officially bringing real-time video chat and screen sharing to ChatGPT. Users ca\nRecently, OpenAI released a new version of its full-duplex model, GPT-Live-1.2, officially bringing real-time video chat and screen sharing to ChatGPT. Users ca\nExplore AI Fronti",
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32993",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-21T01:24:36.507137Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-21T01:24:36.507137Z",
+      "latest_at": "2026-12-21T01:24:36.507137Z",
+      "primary_item": {
+        "id": "5a9af242ffd8f77b91a06bed48e0101d4432f60d",
+        "title": "OpenAI 发布全双工模型 GPT-Live-1.2，为 ChatGPT 新增实时视频与屏幕共享",
+        "title_zh": "OpenAI 发布全双工模型 GPT-Live-1.2，为 ChatGPT 新增实时视频与屏幕共享",
+        "title_en": null,
+        "title_original": "OpenAI 发布全双工模型 GPT-Live-1.2，为 ChatGPT 新增实时视频与屏幕共享",
+        "summary": "Recently, OpenAI released a new version of its full-duplex model, GPT-Live-1.2, officially bringing real-time video chat and screen sharing to ChatGPT. Users ca\nRecently, OpenAI released a new version of its full-duplex model, GPT-Live-1.2, officially bringing real-time video chat and screen sharing to ChatGPT. Users ca\nRecently, OpenAI released a new version of its full-duplex model, GPT-Live-1.2, officially bringing real-time video chat and screen sharing to ChatGPT. Users ca\nExplore AI Fronti",
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/32993",
+        "source": "AIbase",
+        "source_name": "AIbase",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": null
+        }
+      }
+    },
+    {
+      "story_id": "story_4fae4e4a1eaf",
+      "title": "告别被动听指令，苹果正把 Siri 改成端侧 AI 智能体",
+      "url": "https://www.aibase.com/news/32992",
+      "primary_url": "https://www.aibase.com/news/32992",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "b363a21b95e6ac61b1fed603faff19dbe2e57b9f",
+          "title": "告别被动听指令，苹果正把 Siri 改成端侧 AI 智能体",
+          "title_zh": "告别被动听指令，苹果正把 Siri 改成端侧 AI 智能体",
+          "title_en": null,
+          "title_original": "告别被动听指令，苹果正把 Siri 改成端侧 AI 智能体",
+          "summary": "Apple's Siri team is advancing on-device AI agent development for devices such as iPhone, trying to shift the voice assistant from passive responses to autonomo\nApple's Siri team is advancing on-device AI agent development for devices such as iPhone, trying to shift the voice assistant from passive responses to autonomo\nApple's Siri team is advancing on-device AI agent development for devices such as iPhone, trying to shift the voice assistant from passive responses to autonomo\nExplore AI Fronti",
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32992",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-21T01:24:36.507137Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "b363a21b95e6ac61b1fed603faff19dbe2e57b9f",
+          "title": "告别被动听指令，苹果正把 Siri 改成端侧 AI 智能体",
+          "title_zh": "告别被动听指令，苹果正把 Siri 改成端侧 AI 智能体",
+          "title_en": null,
+          "title_original": "告别被动听指令，苹果正把 Siri 改成端侧 AI 智能体",
+          "summary": "Apple's Siri team is advancing on-device AI agent development for devices such as iPhone, trying to shift the voice assistant from passive responses to autonomo\nApple's Siri team is advancing on-device AI agent development for devices such as iPhone, trying to shift the voice assistant from passive responses to autonomo\nApple's Siri team is advancing on-device AI agent development for devices such as iPhone, trying to shift the voice assistant from passive responses to autonomo\nExplore AI Fronti",
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32992",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-21T01:24:36.507137Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-21T01:24:36.507137Z",
+      "latest_at": "2026-12-21T01:24:36.507137Z",
+      "primary_item": {
+        "id": "b363a21b95e6ac61b1fed603faff19dbe2e57b9f",
+        "title": "告别被动听指令，苹果正把 Siri 改成端侧 AI 智能体",
+        "title_zh": "告别被动听指令，苹果正把 Siri 改成端侧 AI 智能体",
+        "title_en": null,
+        "title_original": "告别被动听指令，苹果正把 Siri 改成端侧 AI 智能体",
+        "summary": "Apple's Siri team is advancing on-device AI agent development for devices such as iPhone, trying to shift the voice assistant from passive responses to autonomo\nApple's Siri team is advancing on-device AI agent development for devices such as iPhone, trying to shift the voice assistant from passive responses to autonomo\nApple's Siri team is advancing on-device AI agent development for devices such as iPhone, trying to shift the voice assistant from passive responses to autonomo\nExplore AI Fronti",
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/32992",
+        "source": "AIbase",
+        "source_name": "AIbase",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": null
+        }
+      }
+    },
+    {
+      "story_id": "story_c564f1698729",
+      "title": "巨额烧钱引发信任考验，OpenAI 融资条件被迫收紧",
+      "url": "https://www.aibase.com/news/32995",
+      "primary_url": "https://www.aibase.com/news/32995",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "bd778b5f2699e265a70d9ad02a6adc26dc3b4171",
+          "title": "巨额烧钱引发信任考验，OpenAI 融资条件被迫收紧",
+          "title_zh": "巨额烧钱引发信任考验，OpenAI 融资条件被迫收紧",
+          "title_en": null,
+          "title_original": "巨额烧钱引发信任考验，OpenAI 融资条件被迫收紧",
+          "summary": "According to the Financial Times, OpenAI is facing tougher terms in its latest funding talks as losses and compute spending continue to balloon. Loan maturities\nAccording to the Financial Times, OpenAI is facing tougher terms in its latest funding talks as losses and compute spending continue to balloon. Loan maturities\nAccording to the Financial Times, OpenAI is facing tougher terms in its latest funding talks as losses and compute spending continue to balloon. Loan maturities\nExplore AI Fronti",
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32995",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-21T01:24:36.507137Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "bd778b5f2699e265a70d9ad02a6adc26dc3b4171",
+          "title": "巨额烧钱引发信任考验，OpenAI 融资条件被迫收紧",
+          "title_zh": "巨额烧钱引发信任考验，OpenAI 融资条件被迫收紧",
+          "title_en": null,
+          "title_original": "巨额烧钱引发信任考验，OpenAI 融资条件被迫收紧",
+          "summary": "According to the Financial Times, OpenAI is facing tougher terms in its latest funding talks as losses and compute spending continue to balloon. Loan maturities\nAccording to the Financial Times, OpenAI is facing tougher terms in its latest funding talks as losses and compute spending continue to balloon. Loan maturities\nAccording to the Financial Times, OpenAI is facing tougher terms in its latest funding talks as losses and compute spending continue to balloon. Loan maturities\nExplore AI Fronti",
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32995",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-21T01:24:36.507137Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-21T01:24:36.507137Z",
+      "latest_at": "2026-12-21T01:24:36.507137Z",
+      "primary_item": {
+        "id": "bd778b5f2699e265a70d9ad02a6adc26dc3b4171",
+        "title": "巨额烧钱引发信任考验，OpenAI 融资条件被迫收紧",
+        "title_zh": "巨额烧钱引发信任考验，OpenAI 融资条件被迫收紧",
+        "title_en": null,
+        "title_original": "巨额烧钱引发信任考验，OpenAI 融资条件被迫收紧",
+        "summary": "According to the Financial Times, OpenAI is facing tougher terms in its latest funding talks as losses and compute spending continue to balloon. Loan maturities\nAccording to the Financial Times, OpenAI is facing tougher terms in its latest funding talks as losses and compute spending continue to balloon. Loan maturities\nAccording to the Financial Times, OpenAI is facing tougher terms in its latest funding talks as losses and compute spending continue to balloon. Loan maturities\nExplore AI Fronti",
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/32995",
+        "source": "AIbase",
+        "source_name": "AIbase",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": null
+        }
+      }
+    },
     {
       "story_id": "story_f47a7648848f",
       "title": "Morgen MCP — 通过询问 Claude 或 ChatGPT 来计划您的一天 / Morgen MCP — Plan your day by asking Claude or ChatGPT",
@@ -24,7 +594,7 @@
           "source_name": "Product Hunt",
           "site_id": "producthunt",
           "published_at": "2026-12-10T09:50:29Z",
-          "updated_at": "2026-12-20T23:07:22Z",
+          "updated_at": "2026-12-21T01:24:05Z",
           "recency_basis": "updated_at",
           "en": {
             "title": null,
@@ -73,7 +643,7 @@
           "source_name": "Product Hunt",
           "site_id": "producthunt",
           "published_at": "2026-12-10T09:50:29Z",
-          "updated_at": "2026-12-20T23:07:22Z",
+          "updated_at": "2026-12-21T01:24:05Z",
           "recency_basis": "updated_at",
           "en": {
             "title": null,
@@ -105,15 +675,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5937,
-      "importance": 0.5937,
-      "importance_score": 0.5937,
+      "score": 0.5942,
+      "importance": 0.5942,
+      "importance_score": 0.5942,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.54,
         "ai_relevance": 0.65,
-        "recency": 0.9973,
+        "recency": 0.9999,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -121,7 +691,7 @@
         "multi_source"
       ],
       "earliest_at": "2026-12-20T14:07:09.976000Z",
-      "latest_at": "2026-12-20T23:07:22Z",
+      "latest_at": "2026-12-21T01:24:05Z",
       "primary_item": {
         "id": "8fccad9076ffc1c4dd33005af91a35fbddcbf0d5",
         "title": "Morgen MCP — 通过询问 Claude 或 ChatGPT 来计划您的一天 / Morgen MCP — Plan your day by asking Claude or ChatGPT",
@@ -133,6 +703,101 @@
         "url": "https://www.producthunt.com/products/morgen",
         "source": "Product Hunt",
         "source_name": "Product Hunt",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": null
+        }
+      }
+    },
+    {
+      "story_id": "story_ffdb91635719",
+      "title": "斯坦福研究显示:1538份现行服务条款限制独立AI测试",
+      "url": "https://www.aibase.com/news/33001",
+      "primary_url": "https://www.aibase.com/news/33001",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "1b437b42f8b0dc12e0ec6d3c3abcd549cccfceea",
+          "title": "斯坦福研究显示:1538份现行服务条款限制独立AI测试",
+          "title_zh": "斯坦福研究显示:1538份现行服务条款限制独立AI测试",
+          "title_en": null,
+          "title_original": "斯坦福研究显示:1538份现行服务条款限制独立AI测试",
+          "summary": "Researchers at Stanford University have released a new analysis report pointing out that the terms of service of technology and software companies have become a\nResearchers at Stanford University have released a new analysis report pointing out that the terms of service of technology and software companies have become a\nResearchers at Stanford University have released a new analysis report pointing out that the terms of service of technology and software companies have become a\nExplore AI Fronti",
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/33001",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-21T01:24:36.507137Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "1b437b42f8b0dc12e0ec6d3c3abcd549cccfceea",
+          "title": "斯坦福研究显示:1538份现行服务条款限制独立AI测试",
+          "title_zh": "斯坦福研究显示:1538份现行服务条款限制独立AI测试",
+          "title_en": null,
+          "title_original": "斯坦福研究显示:1538份现行服务条款限制独立AI测试",
+          "summary": "Researchers at Stanford University have released a new analysis report pointing out that the terms of service of technology and software companies have become a\nResearchers at Stanford University have released a new analysis report pointing out that the terms of service of technology and software companies have become a\nResearchers at Stanford University have released a new analysis report pointing out that the terms of service of technology and software companies have become a\nExplore AI Fronti",
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/33001",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-21T01:24:36.507137Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-21T01:24:36.507137Z",
+      "latest_at": "2026-12-21T01:24:36.507137Z",
+      "primary_item": {
+        "id": "1b437b42f8b0dc12e0ec6d3c3abcd549cccfceea",
+        "title": "斯坦福研究显示:1538份现行服务条款限制独立AI测试",
+        "title_zh": "斯坦福研究显示:1538份现行服务条款限制独立AI测试",
+        "title_en": null,
+        "title_original": "斯坦福研究显示:1538份现行服务条款限制独立AI测试",
+        "summary": "Researchers at Stanford University have released a new analysis report pointing out that the terms of service of technology and software companies have become a\nResearchers at Stanford University have released a new analysis report pointing out that the terms of service of technology and software companies have become a\nResearchers at Stanford University have released a new analysis report pointing out that the terms of service of technology and software companies have become a\nExplore AI Fronti",
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/33001",
+        "source": "AIbase",
+        "source_name": "AIbase",
         "en": {
           "title": null,
           "summary": null,
@@ -242,15 +907,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5724,
-      "importance": 0.5724,
-      "importance_score": 0.5724,
+      "score": 0.5676,
+      "importance": 0.5676,
+      "importance_score": 0.5676,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.54,
         "ai_relevance": 0.65,
-        "recency": 0.8786,
+        "recency": 0.8524,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -291,7 +956,7 @@
           "title_zh": "我实时看到了所有人的 Gemini 聊天标题",
           "title_en": null,
           "title_original": "我实时看到了所有人的 Gemini 聊天标题",
-          "summary": "If Gemini sent a title update for your chat over this feed, it could show up in my browser. I didn’t need your user ID, a link to your chat, or even a Google account.\nIf Gemini sent a title update for your chat over this feed, it could show up in my browser. I didn’t need your user ID, a link to your chat, or even a Google account.\nIf Gemini sent a title update for your chat over this feed, it could show up in my browser. I didn’t need your user ID, a link to your chat, or even a Google account.",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
           "source": "paul.koeck.dev",
@@ -333,7 +998,7 @@
           "title_zh": "我收到了每个人的Gemini聊天标题的实时动态",
           "title_en": "I got a live feed of everyone's Gemini chat titles",
           "title_original": "I got a live feed of everyone's Gemini chat titles",
-          "summary": "I know why this number was selected, obviously, but can we just pause for a moment and consider why these numbers are not adjusted for the times? I mean this seems relatively low for a very consequential issue that could have been a PR nightmare for Google. They could easily reward their bounties like $31,337 + $10,000 or something to keep the fun numbers, but appropriately scaled up. It has been a long time for this to be one of their highest awards.\nreply\nIt's not complete chats. How much can ",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://news.ycombinator.com/item?id=50980867",
           "source": "hackernews",
@@ -362,7 +1027,7 @@
           "title_zh": "我实时看到了所有人的 Gemini 聊天标题",
           "title_en": null,
           "title_original": "我实时看到了所有人的 Gemini 聊天标题",
-          "summary": "If Gemini sent a title update for your chat over this feed, it could show up in my browser. I didn’t need your user ID, a link to your chat, or even a Google account.\nIf Gemini sent a title update for your chat over this feed, it could show up in my browser. I didn’t need your user ID, a link to your chat, or even a Google account.\nIf Gemini sent a title update for your chat over this feed, it could show up in my browser. I didn’t need your user ID, a link to your chat, or even a Google account.",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
           "source": "paul.koeck.dev",
@@ -404,7 +1069,7 @@
           "title_zh": "我收到了每个人的Gemini聊天标题的实时动态",
           "title_en": "I got a live feed of everyone's Gemini chat titles",
           "title_original": "I got a live feed of everyone's Gemini chat titles",
-          "summary": "I know why this number was selected, obviously, but can we just pause for a moment and consider why these numbers are not adjusted for the times? I mean this seems relatively low for a very consequential issue that could have been a PR nightmare for Google. They could easily reward their bounties like $31,337 + $10,000 or something to keep the fun numbers, but appropriately scaled up. It has been a long time for this to be one of their highest awards.\nreply\nIt's not complete chats. How much can ",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://news.ycombinator.com/item?id=50980867",
           "source": "hackernews",
@@ -422,15 +1087,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5671,
-      "importance": 0.5671,
-      "importance_score": 0.5671,
+      "score": 0.5618,
+      "importance": 0.5618,
+      "importance_score": 0.5618,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9793,
+        "recency": 0.9501,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -445,7 +1110,7 @@
         "title_zh": "我实时看到了所有人的 Gemini 聊天标题",
         "title_en": null,
         "title_original": "我实时看到了所有人的 Gemini 聊天标题",
-        "summary": "If Gemini sent a title update for your chat over this feed, it could show up in my browser. I didn’t need your user ID, a link to your chat, or even a Google account.\nIf Gemini sent a title update for your chat over this feed, it could show up in my browser. I didn’t need your user ID, a link to your chat, or even a Google account.\nIf Gemini sent a title update for your chat over this feed, it could show up in my browser. I didn’t need your user ID, a link to your chat, or even a Google account.",
+        "summary": null,
         "recommend_reason_zh": null,
         "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
         "source": "paul.koeck.dev",
@@ -602,15 +1267,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.563,
-      "importance": 0.563,
-      "importance_score": 0.563,
+      "score": 0.5579,
+      "importance": 0.5579,
+      "importance_score": 0.5579,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9569,
+        "recency": 0.9284,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -630,6 +1295,101 @@
         "url": "https://news.ycombinator.com/item?id=50977135",
         "source": "news.ycombinator.com",
         "source_name": "Buzzing",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": null
+        }
+      }
+    },
+    {
+      "story_id": "story_ab75c6bd998c",
+      "title": "美国家庭 AI 付费率年内翻倍，ChatGPT 拿下超三分之二",
+      "url": "https://www.aibase.com/news/32996",
+      "primary_url": "https://www.aibase.com/news/32996",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "603039128467a5a32c297564b9fa4579352544ba",
+          "title": "美国家庭 AI 付费率年内翻倍，ChatGPT 拿下超三分之二",
+          "title_zh": "美国家庭 AI 付费率年内翻倍，ChatGPT 拿下超三分之二",
+          "title_en": null,
+          "title_original": "美国家庭 AI 付费率年内翻倍，ChatGPT 拿下超三分之二",
+          "summary": "a16z’s latest report shows that, as of the end of November, 6.1% of U.S. households were paying for AI services—more than double the share at the start of the y\na16z’s latest report shows that, as of the end of November, 6.1% of U.S. households were paying for AI services—more than double the share at the start of the y\na16z’s latest report shows that, as of the end of November, 6.1% of U.S. households were paying for AI services—more than double the share at the start of the y\nExplore AI Fronti",
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32996",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-21T01:24:36.507137Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "603039128467a5a32c297564b9fa4579352544ba",
+          "title": "美国家庭 AI 付费率年内翻倍，ChatGPT 拿下超三分之二",
+          "title_zh": "美国家庭 AI 付费率年内翻倍，ChatGPT 拿下超三分之二",
+          "title_en": null,
+          "title_original": "美国家庭 AI 付费率年内翻倍，ChatGPT 拿下超三分之二",
+          "summary": "a16z’s latest report shows that, as of the end of November, 6.1% of U.S. households were paying for AI services—more than double the share at the start of the y\na16z’s latest report shows that, as of the end of November, 6.1% of U.S. households were paying for AI services—more than double the share at the start of the y\na16z’s latest report shows that, as of the end of November, 6.1% of U.S. households were paying for AI services—more than double the share at the start of the y\nExplore AI Fronti",
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32996",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-21T01:24:36.507137Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-21T01:24:36.507137Z",
+      "latest_at": "2026-12-21T01:24:36.507137Z",
+      "primary_item": {
+        "id": "603039128467a5a32c297564b9fa4579352544ba",
+        "title": "美国家庭 AI 付费率年内翻倍，ChatGPT 拿下超三分之二",
+        "title_zh": "美国家庭 AI 付费率年内翻倍，ChatGPT 拿下超三分之二",
+        "title_en": null,
+        "title_original": "美国家庭 AI 付费率年内翻倍，ChatGPT 拿下超三分之二",
+        "summary": "a16z’s latest report shows that, as of the end of November, 6.1% of U.S. households were paying for AI services—more than double the share at the start of the y\na16z’s latest report shows that, as of the end of November, 6.1% of U.S. households were paying for AI services—more than double the share at the start of the y\na16z’s latest report shows that, as of the end of November, 6.1% of U.S. households were paying for AI services—more than double the share at the start of the y\nExplore AI Fronti",
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/32996",
+        "source": "AIbase",
+        "source_name": "AIbase",
         "en": {
           "title": null,
           "summary": null,
@@ -667,7 +1427,7 @@
           }
         },
         {
-          "id": "56509f5605699de5b6d82048a120e497fd44974e",
+          "id": "678e57678dc1f2f73548c7e6db1ff6ef82cda019",
           "title": "阻止 Anthropic 访问你的网站 / Block Anthropic traffic from your websites",
           "title_zh": "阻止 Anthropic 访问你的网站",
           "title_en": "Block Anthropic traffic from your websites",
@@ -675,9 +1435,9 @@
           "summary": null,
           "recommend_reason_zh": null,
           "url": "https://github.com/LEXUGE/robotic",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
           "published_at": "2026-12-20T12:37:23Z",
           "updated_at": null,
           "recency_basis": null,
@@ -689,8 +1449,8 @@
         },
         {
           "id": "00013746f20d8f65659ddda15d3a6d384a57c8a2",
-          "title": "阻止来自您网站的人为流量 / Block Anthropic traffic from your websites",
-          "title_zh": "阻止来自您网站的人为流量",
+          "title": "Block Anthropic traffic from your websites",
+          "title_zh": null,
           "title_en": "Block Anthropic traffic from your websites",
           "title_original": "Block Anthropic traffic from your websites",
           "summary": null,
@@ -711,7 +1471,7 @@
       ],
       "source_count": 3,
       "source_names": [
-        "Hacker News",
+        "Hacker News · 24h最热",
         "github.com",
         "hackernews"
       ],
@@ -738,7 +1498,7 @@
           }
         },
         {
-          "id": "56509f5605699de5b6d82048a120e497fd44974e",
+          "id": "678e57678dc1f2f73548c7e6db1ff6ef82cda019",
           "title": "阻止 Anthropic 访问你的网站 / Block Anthropic traffic from your websites",
           "title_zh": "阻止 Anthropic 访问你的网站",
           "title_en": "Block Anthropic traffic from your websites",
@@ -746,9 +1506,9 @@
           "summary": null,
           "recommend_reason_zh": null,
           "url": "https://github.com/LEXUGE/robotic",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
           "published_at": "2026-12-20T12:37:23Z",
           "updated_at": null,
           "recency_basis": null,
@@ -760,8 +1520,8 @@
         },
         {
           "id": "00013746f20d8f65659ddda15d3a6d384a57c8a2",
-          "title": "阻止来自您网站的人为流量 / Block Anthropic traffic from your websites",
-          "title_zh": "阻止来自您网站的人为流量",
+          "title": "Block Anthropic traffic from your websites",
+          "title_zh": null,
           "title_en": "Block Anthropic traffic from your websites",
           "title_original": "Block Anthropic traffic from your websites",
           "summary": null,
@@ -782,15 +1542,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5466,
-      "importance": 0.5466,
-      "importance_score": 0.5466,
+      "score": 0.542,
+      "importance": 0.542,
+      "importance_score": 0.542,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8657,
+        "recency": 0.8399,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -810,6 +1570,101 @@
         "url": "https://github.com/LEXUGE/robotic",
         "source": "github.com",
         "source_name": "Buzzing",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": null
+        }
+      }
+    },
+    {
+      "story_id": "story_63a6318160ad",
+      "title": "股价刚冲上 2 万亿美元，Anthropic 禁外部用 Claude 研训 AI 引众怒",
+      "url": "https://www.aibase.com/news/32998",
+      "primary_url": "https://www.aibase.com/news/32998",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "7fa9eaa64f0c67edc88ae0dfd709af95957e5271",
+          "title": "股价刚冲上 2 万亿美元，Anthropic 禁外部用 Claude 研训 AI 引众怒",
+          "title_zh": "股价刚冲上 2 万亿美元，Anthropic 禁外部用 Claude 研训 AI 引众怒",
+          "title_en": null,
+          "title_original": "股价刚冲上 2 万亿美元，Anthropic 禁外部用 Claude 研训 AI 引众怒",
+          "summary": "On Friday local time, Anthropic's stock surged 12.78% to close at $155.07, and just one month after going public, its market capitalization approached $2 trilli\nOn Friday local time, Anthropic's stock surged 12.78% to close at $155.07, and just one month after going public, its market capitalization approached $2 trilli\nOn Friday local time, Anthropic's stock surged 12.78% to close at $155.07, and just one month after going public, its market capitalization approached $2 trilli\nExplore AI Fronti",
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32998",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-21T01:24:36.507137Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "7fa9eaa64f0c67edc88ae0dfd709af95957e5271",
+          "title": "股价刚冲上 2 万亿美元，Anthropic 禁外部用 Claude 研训 AI 引众怒",
+          "title_zh": "股价刚冲上 2 万亿美元，Anthropic 禁外部用 Claude 研训 AI 引众怒",
+          "title_en": null,
+          "title_original": "股价刚冲上 2 万亿美元，Anthropic 禁外部用 Claude 研训 AI 引众怒",
+          "summary": "On Friday local time, Anthropic's stock surged 12.78% to close at $155.07, and just one month after going public, its market capitalization approached $2 trilli\nOn Friday local time, Anthropic's stock surged 12.78% to close at $155.07, and just one month after going public, its market capitalization approached $2 trilli\nOn Friday local time, Anthropic's stock surged 12.78% to close at $155.07, and just one month after going public, its market capitalization approached $2 trilli\nExplore AI Fronti",
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32998",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-21T01:24:36.507137Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-21T01:24:36.507137Z",
+      "latest_at": "2026-12-21T01:24:36.507137Z",
+      "primary_item": {
+        "id": "7fa9eaa64f0c67edc88ae0dfd709af95957e5271",
+        "title": "股价刚冲上 2 万亿美元，Anthropic 禁外部用 Claude 研训 AI 引众怒",
+        "title_zh": "股价刚冲上 2 万亿美元，Anthropic 禁外部用 Claude 研训 AI 引众怒",
+        "title_en": null,
+        "title_original": "股价刚冲上 2 万亿美元，Anthropic 禁外部用 Claude 研训 AI 引众怒",
+        "summary": "On Friday local time, Anthropic's stock surged 12.78% to close at $155.07, and just one month after going public, its market capitalization approached $2 trilli\nOn Friday local time, Anthropic's stock surged 12.78% to close at $155.07, and just one month after going public, its market capitalization approached $2 trilli\nOn Friday local time, Anthropic's stock surged 12.78% to close at $155.07, and just one month after going public, its market capitalization approached $2 trilli\nExplore AI Fronti",
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/32998",
+        "source": "AIbase",
+        "source_name": "AIbase",
         "en": {
           "title": null,
           "summary": null,
@@ -919,15 +1774,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5098,
-      "importance": 0.5098,
-      "importance_score": 0.5098,
+      "score": 0.5055,
+      "importance": 0.5055,
+      "importance_score": 0.5055,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8,
+        "recency": 0.7762,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1056,15 +1911,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5041,
-      "importance": 0.5041,
-      "importance_score": 0.5041,
+      "score": 0.5,
+      "importance": 0.5,
+      "importance_score": 0.5,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.7683,
+        "recency": 0.7454,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1092,47 +1947,26 @@
       }
     },
     {
-      "story_id": "story_017f8004e225",
-      "title": "OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ",
-      "url": "https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026",
-      "primary_url": "https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026",
-      "source": "Hacker News · 24h最热",
-      "source_name": "Zeli",
+      "story_id": "story_4a8962d75a6a",
+      "title": "让 AI 帮炒股，Robinhood 接入 ChatGPT 与 Grok Bot",
+      "url": "https://www.aibase.com/news/32997",
+      "primary_url": "https://www.aibase.com/news/32997",
+      "source": "AIbase",
+      "source_name": "AIbase",
       "sources": [
         {
-          "id": "25d1e68fe6524e4a271156430d6899ea26a0f457",
-          "title": "OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ",
-          "title_zh": null,
-          "title_en": "OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ",
-          "title_original": "OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ",
-          "summary": null,
+          "id": "be0bfd871a9441c22c4177fb5484d9bcfc9543ae",
+          "title": "让 AI 帮炒股，Robinhood 接入 ChatGPT 与 Grok Bot",
+          "title_zh": "让 AI 帮炒股，Robinhood 接入 ChatGPT 与 Grok Bot",
+          "title_en": null,
+          "title_original": "让 AI 帮炒股，Robinhood 接入 ChatGPT 与 Grok Bot",
+          "summary": "U.S. online brokerage Robinhood announced on December 17 that it has launched agentic trading features in Muse, ChatGPT, and Grok Bot. Users can connect to Robi\nU.S. online brokerage Robinhood announced on December 17 that it has launched agentic trading features in Muse, ChatGPT, and Grok Bot. Users can connect to Robi\nU.S. online brokerage Robinhood announced on December 17 that it has launched agentic trading features in Muse, ChatGPT, and Grok Bot. Users can connect to Robi\nExplore AI Fronti",
           "recommend_reason_zh": null,
-          "url": "https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-20T01:22:26Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "c05475e5a68f7ef06e98255fbdebd3ab8af1c320",
-          "title": "OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ",
-          "title_zh": null,
-          "title_en": "OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ",
-          "title_original": "OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50972351",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-20T01:22:26Z",
+          "url": "https://www.aibase.com/news/32997",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-21T01:24:36.507137Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
@@ -1142,46 +1976,24 @@
           }
         }
       ],
-      "source_count": 2,
+      "source_count": 1,
       "source_names": [
-        "Hacker News · 24h最热",
-        "hackernews"
+        "AIbase"
       ],
       "items": [
         {
-          "id": "25d1e68fe6524e4a271156430d6899ea26a0f457",
-          "title": "OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ",
-          "title_zh": null,
-          "title_en": "OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ",
-          "title_original": "OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ",
-          "summary": null,
+          "id": "be0bfd871a9441c22c4177fb5484d9bcfc9543ae",
+          "title": "让 AI 帮炒股，Robinhood 接入 ChatGPT 与 Grok Bot",
+          "title_zh": "让 AI 帮炒股，Robinhood 接入 ChatGPT 与 Grok Bot",
+          "title_en": null,
+          "title_original": "让 AI 帮炒股，Robinhood 接入 ChatGPT 与 Grok Bot",
+          "summary": "U.S. online brokerage Robinhood announced on December 17 that it has launched agentic trading features in Muse, ChatGPT, and Grok Bot. Users can connect to Robi\nU.S. online brokerage Robinhood announced on December 17 that it has launched agentic trading features in Muse, ChatGPT, and Grok Bot. Users can connect to Robi\nU.S. online brokerage Robinhood announced on December 17 that it has launched agentic trading features in Muse, ChatGPT, and Grok Bot. Users can connect to Robi\nExplore AI Fronti",
           "recommend_reason_zh": null,
-          "url": "https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-20T01:22:26Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "c05475e5a68f7ef06e98255fbdebd3ab8af1c320",
-          "title": "OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ",
-          "title_zh": null,
-          "title_en": "OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ",
-          "title_original": "OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50972351",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-20T01:22:26Z",
+          "url": "https://www.aibase.com/news/32997",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-21T01:24:36.507137Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
@@ -1191,36 +2003,132 @@
           }
         }
       ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.4969,
-      "importance": 0.4969,
-      "importance_score": 0.4969,
-      "importance_label": "值得关注",
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
       "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.7285,
-        "story_heat": 0.25
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
       },
-      "category": "watch",
+      "category": "industry",
       "reasons": [
-        "multi_source"
+        "high_ai_relevance",
+        "high_importance"
       ],
-      "earliest_at": "2026-12-20T01:22:26Z",
-      "latest_at": "2026-12-20T01:22:26Z",
+      "earliest_at": "2026-12-21T01:24:36.507137Z",
+      "latest_at": "2026-12-21T01:24:36.507137Z",
       "primary_item": {
-        "id": "25d1e68fe6524e4a271156430d6899ea26a0f457",
-        "title": "OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ",
-        "title_zh": null,
-        "title_en": "OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ",
-        "title_original": "OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ",
-        "summary": null,
+        "id": "be0bfd871a9441c22c4177fb5484d9bcfc9543ae",
+        "title": "让 AI 帮炒股，Robinhood 接入 ChatGPT 与 Grok Bot",
+        "title_zh": "让 AI 帮炒股，Robinhood 接入 ChatGPT 与 Grok Bot",
+        "title_en": null,
+        "title_original": "让 AI 帮炒股，Robinhood 接入 ChatGPT 与 Grok Bot",
+        "summary": "U.S. online brokerage Robinhood announced on December 17 that it has launched agentic trading features in Muse, ChatGPT, and Grok Bot. Users can connect to Robi\nU.S. online brokerage Robinhood announced on December 17 that it has launched agentic trading features in Muse, ChatGPT, and Grok Bot. Users can connect to Robi\nU.S. online brokerage Robinhood announced on December 17 that it has launched agentic trading features in Muse, ChatGPT, and Grok Bot. Users can connect to Robi\nExplore AI Fronti",
         "recommend_reason_zh": null,
-        "url": "https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026",
-        "source": "Hacker News · 24h最热",
-        "source_name": "Zeli",
+        "url": "https://www.aibase.com/news/32997",
+        "source": "AIbase",
+        "source_name": "AIbase",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": null
+        }
+      }
+    },
+    {
+      "story_id": "story_79dc5ad9bd5f",
+      "title": "马斯克谈 Grok Bot 限额：不回本就拿数据训 AI",
+      "url": "https://www.aibase.com/news/33000",
+      "primary_url": "https://www.aibase.com/news/33000",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "0be66953ff16a37099b02c3717dc2882f37e3f24",
+          "title": "马斯克谈 Grok Bot 限额：不回本就拿数据训 AI",
+          "title_zh": "马斯克谈 Grok Bot 限额：不回本就拿数据训 AI",
+          "title_en": null,
+          "title_original": "马斯克谈 Grok Bot 限额：不回本就拿数据训 AI",
+          "summary": "On December 19 local time, Musk posted on X to explain the logic behind Grok Bot’s quota limits, saying bluntly that either revenue must cover costs, or data mu\nOn December 19 local time, Musk posted on X to explain the logic behind Grok Bot’s quota limits, saying bluntly that either revenue must cover costs, or data mu\nOn December 19 local time, Musk posted on X to explain the logic behind Grok Bot’s quota limits, saying bluntly that either revenue must cover costs, or data mu\nExplore AI Fronti",
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/33000",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-21T01:24:36.507137Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "0be66953ff16a37099b02c3717dc2882f37e3f24",
+          "title": "马斯克谈 Grok Bot 限额：不回本就拿数据训 AI",
+          "title_zh": "马斯克谈 Grok Bot 限额：不回本就拿数据训 AI",
+          "title_en": null,
+          "title_original": "马斯克谈 Grok Bot 限额：不回本就拿数据训 AI",
+          "summary": "On December 19 local time, Musk posted on X to explain the logic behind Grok Bot’s quota limits, saying bluntly that either revenue must cover costs, or data mu\nOn December 19 local time, Musk posted on X to explain the logic behind Grok Bot’s quota limits, saying bluntly that either revenue must cover costs, or data mu\nOn December 19 local time, Musk posted on X to explain the logic behind Grok Bot’s quota limits, saying bluntly that either revenue must cover costs, or data mu\nExplore AI Fronti",
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/33000",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-21T01:24:36.507137Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-21T01:24:36.507137Z",
+      "latest_at": "2026-12-21T01:24:36.507137Z",
+      "primary_item": {
+        "id": "0be66953ff16a37099b02c3717dc2882f37e3f24",
+        "title": "马斯克谈 Grok Bot 限额：不回本就拿数据训 AI",
+        "title_zh": "马斯克谈 Grok Bot 限额：不回本就拿数据训 AI",
+        "title_en": null,
+        "title_original": "马斯克谈 Grok Bot 限额：不回本就拿数据训 AI",
+        "summary": "On December 19 local time, Musk posted on X to explain the logic behind Grok Bot’s quota limits, saying bluntly that either revenue must cover costs, or data mu\nOn December 19 local time, Musk posted on X to explain the logic behind Grok Bot’s quota limits, saying bluntly that either revenue must cover costs, or data mu\nOn December 19 local time, Musk posted on X to explain the logic behind Grok Bot’s quota limits, saying bluntly that either revenue must cover costs, or data mu\nExplore AI Fronti",
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/33000",
+        "source": "AIbase",
+        "source_name": "AIbase",
         "en": {
           "title": null,
           "summary": null,
