@@ -187,6 +187,10 @@
     "at": "2026-12-10T06:53:29.950694Z",
     "text": "You've written the article—now how do you turn it into a video where the visuals keep pace with the voiceover? Chengfeng breaks his AI editing workflow into seven steps: storyboarding, choosing a style, voiceover, generating visuals, then music, sound effects, and review—each with ready-to-reuse prompts and open-source tools. Give it a try!"
   },
+  "en1|summary|1ac00ca4385cffbeb3250fe7cacbac985735b6a9": {
+    "at": "2026-12-21T02:23:45.503304Z",
+    "text": ""
+  },
   "en1|summary|1af3a2f2c0147b36cf431b38b03aed2c07de90f7": {
     "at": "2026-12-11T16:28:43.145900Z",
     "text": "DoorDash decouples retrieval from reasoning to cut LLM search costs by 98%\n\nWord count: 1,333 | Reading time: ~4 minutes\n\nDoorDash used its Decoupled Search Grounding (DSG) gateway to cut search costs for its LLM query understanding system by more than 98% while maintaining production accuracy; the MCP-compatible gateway provides a unified abstraction over multiple retrieval services, separating evidence acquisition from model reasoning.\n\nIt supports heterogeneous search providers and native model search; emits a standardized evidence structure (title/URL/snippet), separating retrieval results from generated answers; and turns retrieval into a reusable, observable platform capability.\n\nGeared toward search architects, LLM application engineers, and AI platform infrastructure leads.\n\nDoorDash cut search service costs for its LLM query understanding system by more than 98% while maintaining comparable accuracy on production workloads. To do so, DoorDash introduced an MCP-compatible gateway, Decoupled Search Grounding (DSG), which separates evidence retrieval from model reasoning and lets applications switch search providers without changing the underlying model.\n\nNative LLM search ties retrieval into the model provider's API, limiting provider choice."
@@ -1221,6 +1225,10 @@
   },
   "en1|summary|c51bc1204e2c7668fa8182720560f281283c882b": {
     "at": "2026-12-17T03:19:00.052459Z",
+    "text": ""
+  },
+  "en1|summary|c577c4532ff811c5d6bd15a50fd230aa7389a82d": {
+    "at": "2026-12-21T02:23:45.503304Z",
     "text": ""
   },
   "en1|summary|c6700628db68a224313ccea3a5ee046fa520c141": {
@@ -2688,7 +2696,7 @@
     "text": "AI adoption is an organizational design problem"
   },
   "en1|title|33f6cba7bfae749cd75485e566a21909a176d2d4": {
-    "at": "2026-12-20T02:23:09.257295Z",
+    "at": "2026-12-21T02:23:45.503304Z",
     "text": ""
   },
   "en1|title|3401ff614a269019ce4cac5c6e571b7c9258e9f0": {
@@ -2951,6 +2959,10 @@
     "at": "2026-12-04T10:40:04.942108Z",
     "text": "Unlimited-SVG: Baidu open-sources an image-to-SVG model, an 11 GB portable package that's ready to use once unzipped"
   },
+  "en1|title|463551bf230d9183c820597e11f92f6dd3b5b4cf": {
+    "at": "2026-12-21T02:23:45.503304Z",
+    "text": ""
+  },
   "en1|title|46a15e00acacce0ff2367112db725a6773af7f8f": {
     "at": "2026-12-04T02:01:55.439151Z",
     "text": "Anthropic to join the Nasdaq-100 on December 21"
@@ -3132,7 +3144,7 @@
     "text": ""
   },
   "en1|title|4e93122c3a5bc046239bee172d7477ce3c38d87c": {
-    "at": "2026-12-20T02:23:09.257295Z",
+    "at": "2026-12-21T02:23:45.503304Z",
     "text": ""
   },
   "en1|title|4eceff9a2adcacadefcff4b202bfcd576dcdb455": {
@@ -3766,6 +3778,10 @@
   "en1|title|7207fd6a2d0a854147d0561ea639b47b2c5648c0": {
     "at": "2026-12-03T18:49:45.036664Z",
     "text": "The hottest AI projects of 2027 are here — and there's a new No. 1!"
+  },
+  "en1|title|72a2698159bdd5398e87480bdf23810cdaf8be91": {
+    "at": "2026-12-21T02:23:45.503304Z",
+    "text": ""
   },
   "en1|title|72d84edd006cfe265ea72959c104c6c3b134195b": {
     "at": "2026-12-02T22:47:21.981181Z",
@@ -4858,6 +4874,10 @@
   "en1|title|acf4732fbb8c506f1bb0970c34cf62d5007bc644": {
     "at": "2026-12-03T18:49:45.036664Z",
     "text": "Holy crap—newest student loophole: a free year of Google AI Pro. Hurry, this one's about to close https://one.google.com/ai-student?"
+  },
+  "en1|title|ad5ae19301060d8460ebec18df51b3601d2a57c6": {
+    "at": "2026-12-21T02:23:45.503304Z",
+    "text": ""
   },
   "en1|title|ad5cd54ceb2577a48ecbca821a1e3ac2274c4b81": {
     "at": "2026-12-10T01:29:53.694975Z",
@@ -6293,6 +6313,10 @@
   },
   "en1|title|fdedff681baac5f700edf09390fcf7f7f0a715d9": {
     "at": "2026-12-17T03:19:00.052459Z",
+    "text": ""
+  },
+  "en1|title|fe6f3655fb9c7a6ed406b1028f79bbbab2177119": {
+    "at": "2026-12-21T02:23:45.503304Z",
     "text": ""
   },
   "en1|title|fe9d2bdb55c6cd6f397983ef8863cf69b1e67fd5": {
