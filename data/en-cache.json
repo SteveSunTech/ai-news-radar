@@ -7,6 +7,10 @@
     "at": "2026-12-04T13:42:50.025669Z",
     "text": "Google launches Agent Compute Engine, a managed service that runs AI agents in isolated microVMs with checkpointing to suspend and resume execution environments.\nGoogle launches Agent Compute Engine, a managed service that runs AI agents in isolated microVMs with checkpointing to suspend and resume execution environments.\nWord count: 1,452 words\nReading time: about 5 minutes\nGoogle has launched Agent Compute Engine, a managed microVM-based environment that supports isolated agent execution, checkpoint-based suspend/resume, and secure decoupling of credentials. At its core, copy-on-write memory sharing and an external Agent Gateway enable high-density deployment and zero-trust credential management.\nThe microVM sandbox stores no long-lived credentials; authentication and key injection are handled on demand by an external gateway. Checkpointing significantly reduces the resource overhead of idle agents and cuts recovery latency, while a unified OS template plus CoW technology supports scheduling at the scale of millions of agents.\nAimed at AI infrastructure engineers, cloud platform architects, and security and compliance engineers.\nGoogle recently released Agent Compute Engine, a managed service that runs AI agents in isolated microVMs with checkpointing that can suspend and resume execution environments. The architecture keeps credentials, API keys, and OAuth refresh tokens outside the agent sandbox..."
   },
+  "en1|summary|0247a10eff2d6b2514963a215f64242120fa0113": {
+    "at": "2026-12-21T08:25:15.408137Z",
+    "text": ""
+  },
   "en1|summary|026c1178208a8c55a07db1a6821d20f833abd508": {
     "at": "2026-12-06T03:56:50.333372Z",
     "text": ""
@@ -133,6 +137,10 @@
   },
   "en1|summary|1373c6e5628444d2cf90f844ca87e05be606cc9e": {
     "at": "2026-12-19T05:18:32.577688Z",
+    "text": ""
+  },
+  "en1|summary|138c0dd12c6f088945132899d54f5c3f07a3d101": {
+    "at": "2026-12-21T08:25:15.408137Z",
     "text": ""
   },
   "en1|summary|13cb28c406f9d34befc7e9623c4a7182ddfdafa6": {
@@ -3219,6 +3227,10 @@
     "at": "2026-12-04T11:32:32.576990Z",
     "text": "From Fixed Orchestration to Self-Evolving Swarms: How EvoMap Lets Agents Inherit Experience"
   },
+  "en1|title|5402b88b7552b194cfcd23b7328ba5fbe7670194": {
+    "at": "2026-12-21T08:25:15.408137Z",
+    "text": ""
+  },
   "en1|title|54385ad7327a89ac3b6f25190873e8c7493a6d43": {
     "at": "2026-12-10T01:29:53.694975Z",
     "text": "ChatGPT tops Apple's 2026 annual list for the second straight year as the battle for the AI gateway heats up"
@@ -3919,6 +3931,10 @@
     "at": "2026-12-06T23:24:22.893531Z",
     "text": "LLM UI anti-patterns and how to avoid them"
   },
+  "en1|title|785a361c2a7e791372dbc9f39ca096edd7cd0f74": {
+    "at": "2026-12-21T08:25:15.408137Z",
+    "text": ""
+  },
   "en1|title|78b2971a1ae040bd07f1a8f0ee51f6c07ae1b46b": {
     "at": "2026-12-11T08:32:39.011849Z",
     "text": "Meta's AI Agent Muse Connects Adobe and Airtable, Doubling Down on Enterprise Software"
@@ -4058,6 +4074,10 @@
   "en1|title|7fa0d131f3f3975e70385fae77506ea452dbd90a": {
     "at": "2026-12-11T12:01:53.842037Z",
     "text": "Like Sabine Hossenfelder, I’m also being paid to tell you AI will destroy us"
+  },
+  "en1|title|7fc7d0fb9b2df7fe193768cdeb331e19a329a16e": {
+    "at": "2026-12-21T08:25:15.408137Z",
+    "text": ""
   },
   "en1|title|7fe223816fe29eb4ec5c88a171ef7d9af93f9d27": {
     "at": "2026-12-16T02:20:45.609789Z",
@@ -5491,6 +5511,10 @@
     "at": "2026-12-09T02:38:40.748138Z",
     "text": "Our Usage Policy Update and Cybersecurity Protections Against Cryptanalysis"
   },
+  "en1|title|c9cf3ecee4f12846dde26beec1126f64051a264c": {
+    "at": "2026-12-21T08:25:15.408137Z",
+    "text": ""
+  },
   "en1|title|cab7757e478eb9a5166dd0e08e14724dd0970fbb": {
     "at": "2026-12-13T15:57:21.969913Z",
     "text": "The next competitive moat in AI video is taste: 13 top visual styles, with full prompts"
@@ -5795,6 +5819,10 @@
     "at": "2026-12-01T11:51:30.788794Z",
     "text": "CrowdGPT: an AI built through collaborative training"
   },
+  "en1|title|d9f3e663c9ddffec2030b6f4b00f8f28a6666114": {
+    "at": "2026-12-21T08:25:15.408137Z",
+    "text": ""
+  },
   "en1|title|da1f050f054239a50bfdf18df803eb568f8ef352": {
     "at": "2026-12-02T12:27:04.934937Z",
     "text": "Google takes on AI summary traffic drain with \"Collections\" for Search and AI Mode, plus open click data"
@@ -6009,6 +6037,10 @@
   },
   "en1|title|e7a94fb98a40b21a2708547eb2314c8d09102506": {
     "at": "2026-12-21T01:24:36.507137Z",
+    "text": ""
+  },
+  "en1|title|e7be134670d0f24f3e08e9c5705925af5e77130b": {
+    "at": "2026-12-21T08:25:15.408137Z",
     "text": ""
   },
   "en1|title|e7c1279e8c83b20814dbd99a5c91df86ef2f346b": {
