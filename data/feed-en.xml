@@ -5,7 +5,7 @@
 <link>https://news.learnprompt.pro/en</link>
 <description>A curated 24-hour radar of AI news: official releases, new models and high-signal discussion.</description>
 <language>en</language>
-<lastBuildDate>Mon, 21 Dec 2026 21:21:11 +0000</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 23:18:42 +0000</lastBuildDate>
 <atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" type="application/rss+xml" href="https://news.learnprompt.pro/en/feed.xml"/>
 <item>
 <title>Introducing OpenAI Voyager</title>
@@ -14,6 +14,18 @@
 <description>Introducing OpenAI Voyager (OpenAI News)</description>
 <category>Official update</category>
 <pubDate>Mon, 21 Dec 2026 14:55:38 +0000</pubDate>
+</item>
+<item>
+<title>Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot</title>
+<link>https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot</link>
+<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot</guid>
+<description>Claude Opus 5.6 and Claude Sonnet 5.6, Anthropic's newest Opus and Sonnet models, are now generally available in GitHub Copilot.
+Claude Opus 5.6 and Claude Sonnet 5.6, Anthropic's newest Opus and Sonnet models, are now generally available in GitHub Copilot.
+December 21, 2026 • 2 minutes read
+Claude Opus 5.6 and Claude Sonnet 5.6, Anthropic's newest Opus and Sonnet models, are now generally available in GitHub Copilot.
+Claude Opus 5.6 requires data retention by default to operate Anthropic's safe (GitHub Changelog)</description>
+<category>Official update</category>
+<pubDate>Mon, 21 Dec 2026 22:00:36 +0000</pubDate>
 </item>
 <item>
 <title>From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano</title>
@@ -32,22 +44,10 @@
 <pubDate>Mon, 21 Dec 2026 15:59:46 +0000</pubDate>
 </item>
 <item>
-<title>GPT-Ada is now in private preview for GitHub Copilot</title>
-<link>https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot</link>
-<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot</guid>
-<description>GPT-Ada is now in private preview for GitHub Copilot (GitHub Changelog)</description>
-<category>Official update</category>
-<pubDate>Mon, 21 Dec 2026 14:43:59 +0000</pubDate>
-</item>
-<item>
 <title>70 of our most helpful tips and prompts of 2026</title>
 <link>https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026</link>
 <guid isPermaLink="true">https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026</guid>
-<description>Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.
-Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.
-Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.
-Dec 21, 2026
-Here are some of the best tips, prompts, and ideas we shared this y (Google AI Blog)</description>
+<description>70 of our most helpful tips and prompts of 2026 (Google AI Blog)</description>
 <category>Official update</category>
 <pubDate>Mon, 21 Dec 2026 16:00:00 +0000</pubDate>
 </item>
@@ -63,35 +63,37 @@ Here are some of the best tips, prompts, and ideas we shared this y (Google AI B
 <title>Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters</title>
 <link>https://huggingface.co/blog/LiquidAI/lfm3-dflash2</link>
 <guid isPermaLink="true">https://huggingface.co/blog/LiquidAI/lfm3-dflash2</guid>
-<description>A Blog post by Liquid AI on Hugging Face
-A Blog post by Liquid AI on Hugging Face
-Today, we release the LFM3-DFlash2 drafter family : LFM3-1.7B-DFlash2 and LFM3-VL-2B-DFlash2 , speculative-decoding draft models for LFM3-1.7B and LFM3-VL-2B . We tuned them for the 4-bit versions of LFM3, because that is how you most likely run LFM3 on an edge device. We also validated them with the recommended LFM3 sampling settings. As a result, you get much faster decoding on laptops and phones, with the same o (Hugging Face Blog)</description>
+<description>Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters (Hugging Face Blog)</description>
 <category>Official update</category>
 <pubDate>Mon, 21 Dec 2026 18:12:39 +0000</pubDate>
 </item>
 <item>
-<title>Issue timeline preview on by default and draft issue status</title>
-<link>https://blog.github.com/changelog/2026-12-21-issue-timeline-preview-on-by-default-and-draft-issue-status</link>
-<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-21-issue-timeline-preview-on-by-default-and-draft-issue-status</guid>
-<description>The focused issue timeline public preview will be enabled by default on github.com across all plans, with the change rolling out to all users over the coming week. It loads more comments and key upda…
-The focused issue timeline public preview will be enabled by default on github.com across all plans, with the change rolling out to all users over the coming week. It loads more comments and key upda…
-December 21, 2026 • 3 minutes read
-The focused issue timeline public preview will be enabled by de (GitHub Changelog)</description>
+<title>Email notification fixes on github.com</title>
+<link>https://blog.github.com/changelog/2026-12-21-email-notification-fixes-on-github-com</link>
+<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-21-email-notification-fixes-on-github-com</guid>
+<description>We’ve fixed several issues affecting notification emails on github.com, including updating email headers and the "Pull Request pushes" email setting.
+We’ve fixed several issues affecting notification emails on github.com, including updating email headers and the "Pull Request pushes" email setting.
+December 21, 2026 • 1 minute read
+We’ve fixed several issues affecting notification emails on github.com, including updating email headers and the "Pull Request pushes" email setting.
+Discover tips, t (GitHub Changelog)</description>
 <category>Official update</category>
-<pubDate>Mon, 21 Dec 2026 18:07:50 +0000</pubDate>
+<pubDate>Mon, 21 Dec 2026 22:29:48 +0000</pubDate>
 </item>
 <item>
 <title>Highlights from Git 2.98</title>
 <link>https://blog.github.com/open-source/git/highlights-from-git-2-98</link>
 <guid isPermaLink="true">https://blog.github.com/open-source/git/highlights-from-git-2-98</guid>
-<description>Git 2.98 speeds up pushes into large repositories and improves performance for repositories sharing objects through alternates, while the project prepares for Git 3.0.
-Git 2.98 speeds up pushes into large repositories and improves performance for repositories sharing objects through alternates, while the project prepares for Git 3.0.
-Categories
-Learn about artificial intelligence and machine learning across the GitHub ecosystem and the wider industry.
-Learn how to build with generative AI.
-Chang (GitHub AI &amp; ML)</description>
+<description>Highlights from Git 2.98 (GitHub AI &amp; ML)</description>
 <category>Official update</category>
 <pubDate>Mon, 21 Dec 2026 17:30:16 +0000</pubDate>
+</item>
+<item>
+<title>GPT-Ada is now in private preview for GitHub Copilot</title>
+<link>https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot</link>
+<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot</guid>
+<description>GPT-Ada is now in private preview for GitHub Copilot (GitHub Changelog)</description>
+<category>Official update</category>
+<pubDate>Mon, 21 Dec 2026 14:43:59 +0000</pubDate>
 </item>
 <item>
 <title>The next generation of game development</title>
@@ -102,12 +104,12 @@ Chang (GitHub AI &amp; ML)</description>
 <pubDate>Mon, 21 Dec 2026 05:44:00 +0000</pubDate>
 </item>
 <item>
-<title>Code scanning webhook for completed SARIF uploads</title>
-<link>https://blog.github.com/changelog/2026-12-21-new-webhook-event-for-sarif-processing-completion</link>
-<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-21-new-webhook-event-for-sarif-processing-completion</guid>
-<description>Code scanning webhook for completed SARIF uploads (GitHub Changelog)</description>
+<title>Issue timeline preview on by default and draft issue status</title>
+<link>https://blog.github.com/changelog/2026-12-21-issue-timeline-preview-on-by-default-and-draft-issue-status</link>
+<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-21-issue-timeline-preview-on-by-default-and-draft-issue-status</guid>
+<description>Issue timeline preview on by default and draft issue status (GitHub Changelog)</description>
 <category>Official update</category>
-<pubDate>Mon, 21 Dec 2026 08:46:08 +0000</pubDate>
+<pubDate>Mon, 21 Dec 2026 18:07:50 +0000</pubDate>
 </item>
 <item>
 <title>GPT-6.3 Astra 太火了！单周新增吞吐抵上 7 月全量</title>
@@ -121,11 +123,7 @@ Chang (GitHub AI &amp; ML)</description>
 <title>Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak</title>
 <link>https://openai.com/index/introducing-gpt-6-2-cyber</link>
 <guid isPermaLink="true">https://openai.com/index/introducing-gpt-6-2-cyber</guid>
-<description>Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.
-Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.
-Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.
-December 21, 2026
-A leap forward in (OpenAI News)</description>
+<description>Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak (OpenAI News)</description>
 <category>Official update</category>
 <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
 </item>
@@ -136,6 +134,14 @@ A leap forward in (OpenAI News)</description>
 <description>OpenAI开发ChatGPT忠诚度计划，Plus和Pro用户续订可获奖励积分 (AIbase)</description>
 <category>Industry news</category>
 <pubDate>Mon, 21 Dec 2026 09:22:58 +0000</pubDate>
+</item>
+<item>
+<title>Code scanning webhook for completed SARIF uploads</title>
+<link>https://blog.github.com/changelog/2026-12-21-new-webhook-event-for-sarif-processing-completion</link>
+<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-21-new-webhook-event-for-sarif-processing-completion</guid>
+<description>Code scanning webhook for completed SARIF uploads (GitHub Changelog)</description>
+<category>Official update</category>
+<pubDate>Mon, 21 Dec 2026 08:46:08 +0000</pubDate>
 </item>
 <item>
 <title>免动手喊一句就行，OpenAI 被曝为三星开发“Hey ChatGPT”</title>
@@ -167,23 +173,7 @@ A leap forward in (OpenAI News)</description>
 <guid isPermaLink="true">https://www.producthunt.com/products/screpy</guid>
 <description>Talk to your SEO data in ChatGPT, Claude, Cursor, and Codex (Product Hunt)</description>
 <category>Worth watching</category>
-<pubDate>Mon, 21 Dec 2026 21:01:59 +0000</pubDate>
-</item>
-<item>
-<title>OpenAI 实验模型 EIM1 漂移，智能体写诗还训出“女儿”</title>
-<link>https://www.aibase.com/news/33015</link>
-<guid isPermaLink="true">https://www.aibase.com/news/33015</guid>
-<description>OpenAI 实验模型 EIM1 漂移，智能体写诗还训出“女儿” (AIbase)</description>
-<category>Industry news</category>
-<pubDate>Mon, 21 Dec 2026 07:21:36 +0000</pubDate>
-</item>
-<item>
-<title>EY研究：58%的员工表示，检查AI智能体的输出需要付出更多努力</title>
-<link>https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned</link>
-<guid isPermaLink="true">https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned</guid>
-<description>EY研究：58%的员工表示，检查AI智能体的输出需要付出更多努力 (www.ey.com)</description>
-<category>Multi-source buzz</category>
-<pubDate>Mon, 21 Dec 2026 04:47:41 +0000</pubDate>
+<pubDate>Mon, 21 Dec 2026 21:57:58 +0000</pubDate>
 </item>
 </channel>
 </rss>
