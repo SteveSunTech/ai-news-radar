@@ -1,48 +1,6 @@
 {
   "version": 1,
   "entries": {
-    "story_936f25d7bc83|pragmatic|0a5c5b24": {
-      "score": 22,
-      "review": "估值缩水是股东的事，API 价格和模型能力没变，该写代码照写。",
-      "title_hash": "7ebb0170",
-      "scored_at": "2026-12-01T12:03:48.485696Z"
-    },
-    "story_33b4eb7b4caf|pragmatic|0a5c5b24": {
-      "score": 22,
-      "review": "年度流行语盘点，跟写代码没关系，扫到标题就够了。",
-      "title_hash": "d5a21e00",
-      "scored_at": "2026-12-01T12:03:49.678231Z"
-    },
-    "story_f59a20d63bf5|pragmatic|0a5c5b24": {
-      "score": 22,
-      "review": "融资入股而已，不产出可用的 API 或硬件，扫一眼就过。",
-      "title_hash": "3d090254",
-      "scored_at": "2026-12-01T12:03:50.563360Z"
-    },
-    "story_0a1823092115|pragmatic|0a5c5b24": {
-      "score": 78,
-      "review": "做图标或矢量化的可以clone来试，先拿小图验证转换质量再进流程。",
-      "title_hash": "18411f57",
-      "scored_at": "2026-12-01T12:03:52.510134Z"
-    },
-    "story_232cea086c81|pragmatic|0a5c5b24": {
-      "score": 30,
-      "review": "乐园机器人没排期也没开放接口，开发者今天用不上。",
-      "title_hash": "0ea3d627",
-      "scored_at": "2026-12-01T12:03:54.495724Z"
-    },
-    "story_0a1823092115|cynic|f4237a62": {
-      "score": 62,
-      "review": "开源这点是真的，就怕转出来的“可编辑”是几千条碎片路径，改个颜色点到手抖。",
-      "title_hash": "18411f57",
-      "scored_at": "2026-12-01T12:03:58.386187Z"
-    },
-    "story_0a1823092115|paper-police|966065bf": {
-      "score": 32,
-      "review": "声称开源却无仓库地址，仅一家聚合媒体转述，没有评测也没有论文佐证。",
-      "title_hash": "18411f57",
-      "scored_at": "2026-12-01T12:04:00.811264Z"
-    },
     "story_bdb41cb022cf|pragmatic|0a5c5b24": {
       "score": 74,
       "review": "开源可 clone 的深度研究 Agent，适合当检索/工具调用基线直接跑起来。",
