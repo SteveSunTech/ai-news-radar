@@ -5,35 +5,31 @@
 <link>https://news.learnprompt.pro</link>
 <description>24 小时 AI 更新雷达的策展精选：官方发布、模型上新、高信号讨论。</description>
 <language>zh-cn</language>
-<lastBuildDate>Tue, 22 Dec 2026 17:21:18 +0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 23:18:30 +0000</lastBuildDate>
 <atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" type="application/rss+xml" href="https://news.learnprompt.pro/data/feed.xml"/>
 <item>
-<title>秘密扫描增加了 Confluence 检测器 / Secret scanning adds a detector for Confluent</title>
+<title>The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra</title>
+<link>https://openai.com/index/chatgpt-financial-services-updates</link>
+<guid isPermaLink="true">https://openai.com/index/chatgpt-financial-services-updates</guid>
+<description>Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.
+Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.
+Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening to（OpenAI News）</description>
+<category>官方更新</category>
+<pubDate>Tue, 22 Dec 2026 19:00:00 +0000</pubDate>
+</item>
+<item>
+<title>Secret scanning adds a detector for Confluent</title>
 <link>https://blog.github.com/changelog/2026-12-22-secret-scanning-adds-a-detector-for-confluent</link>
 <guid isPermaLink="true">https://blog.github.com/changelog/2026-12-22-secret-scanning-adds-a-detector-for-confluent</guid>
-<description>This update expands secret scanning's detection coverage:
-This update expands secret scanning's detection coverage:
-December 22, 2026 • 1 minute read
-This update expands secret scanning's detection coverage:
-Partner alerts notify the secret issuer when a secret is found in a public repository through the secret scanning partnership program . User alerts notify you when a secret is found in your repository.
-The following detector is now included in push protection by default. Repositories with se（GitHub Changelog）</description>
+<description>GitHub Changelog</description>
 <category>官方更新</category>
 <pubDate>Tue, 22 Dec 2026 17:07:53 +0000</pubDate>
 </item>
 <item>
-<title>如果您的数据分析代理可以在请求之间学习怎么办？ / What if your data analytics agent can learn in between requests?</title>
+<title>What if your data analytics agent can learn in between requests?</title>
 <link>https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream</link>
 <guid isPermaLink="true">https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream</guid>
-<description>This is a first step toward a self-improving analytics agent.
-This is a first step toward a self-improving analytics agent.
-Categories
-Learn about artificial intelligence and machine learning across the GitHub ecosystem and the wider industry.
-Learn how to build with generative AI.
-Change how you work with GitHub Copilot.
-Everything developers need to know about LLMs.
-Machine learning tips, tricks, and best practices.
-Resources for developers to grow in their skills and careers.
-Insights and bes（GitHub AI &amp; ML）</description>
+<description>GitHub AI &amp; ML</description>
 <category>官方更新</category>
 <pubDate>Tue, 22 Dec 2026 16:00:00 +0000</pubDate>
 </item>
@@ -46,51 +42,32 @@ Insights and bes（GitHub AI &amp; ML）</description>
 <pubDate>Tue, 22 Dec 2026 14:02:46 +0000</pubDate>
 </item>
 <item>
-<title>公共监控增加了针对通用模式的警报 / Public monitoring adds alerts for generic patterns</title>
+<title>Public monitoring adds alerts for generic patterns</title>
 <link>https://blog.github.com/changelog/2026-12-22-public-monitoring-adds-alerts-for-generic-patterns</link>
 <guid isPermaLink="true">https://blog.github.com/changelog/2026-12-22-public-monitoring-adds-alerts-for-generic-patterns</guid>
-<description>In your enterprise’s "Public monitoring" view, you can now see alerts for secrets that aren’t tied to a specific provider, such as private keys and database connection strings.
-In your enterprise’s "Public monitoring" view, you can now see alerts for secrets that aren’t tied to a specific provider, such as private keys and database connection strings.
-December 22, 2026 • 1 minute read
-In your enterprise’s "Public monitoring" view, you can now see alerts for secrets that aren’t tied to a specific（GitHub Changelog）</description>
+<description>GitHub Changelog</description>
 <category>官方更新</category>
 <pubDate>Tue, 22 Dec 2026 17:03:34 +0000</pubDate>
 </item>
 <item>
-<title>Opening an OpenAI Office in Canada</title>
+<title>OpenAI 安全案例方法的更新 / An update on OpenAI’s approach to safety cases</title>
+<link>https://openai.com/index/openai-safety-cases-update</link>
+<guid isPermaLink="true">https://openai.com/index/openai-safety-cases-update</guid>
+<description>OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.
+OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.
+OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.
+December 22, 2026
+Since the Hugging Face incident , we have started requir（OpenAI News）</description>
+<category>官方更新</category>
+<pubDate>Tue, 22 Dec 2026 12:00:00 +0000</pubDate>
+</item>
+<item>
+<title>在加拿大开设 OpenAI 办事处 / Opening an OpenAI Office in Canada</title>
 <link>https://openai.com/index/opening-an-openai-office-in-canada</link>
 <guid isPermaLink="true">https://openai.com/index/opening-an-openai-office-in-canada</guid>
-<description>OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.
-OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.
-OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.
-December 22, 2026
-We’re excited to announce a new office in Toron（OpenAI News）</description>
+<description>OpenAI News</description>
 <category>官方更新</category>
 <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-<item>
-<title>Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters</title>
-<link>https://huggingface.co/blog/LiquidAI/lfm3-dflash2</link>
-<guid isPermaLink="true">https://huggingface.co/blog/LiquidAI/lfm3-dflash2</guid>
-<description>Hugging Face Blog</description>
-<category>官方更新</category>
-<pubDate>Mon, 21 Dec 2026 18:12:39 +0000</pubDate>
-</item>
-<item>
-<title>Highlights from Git 2.98</title>
-<link>https://blog.github.com/open-source/git/highlights-from-git-2-98</link>
-<guid isPermaLink="true">https://blog.github.com/open-source/git/highlights-from-git-2-98</guid>
-<description>GitHub AI &amp; ML</description>
-<category>官方更新</category>
-<pubDate>Mon, 21 Dec 2026 17:30:16 +0000</pubDate>
-</item>
-<item>
-<title>Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot</title>
-<link>https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot</link>
-<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot</guid>
-<description>GitHub Changelog</description>
-<category>官方更新</category>
-<pubDate>Mon, 21 Dec 2026 22:00:36 +0000</pubDate>
 </item>
 <item>
 <title>郑钦文投资具身智能赛道 中科第五纪连融两轮</title>
@@ -109,14 +86,6 @@ We’re excited to announce a new office in Toron（OpenAI News）</description>
 <pubDate>Tue, 22 Dec 2026 09:20:36 +0000</pubDate>
 </item>
 <item>
-<title>Email notification fixes on github.com</title>
-<link>https://blog.github.com/changelog/2026-12-21-email-notification-fixes-on-github-com</link>
-<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-21-email-notification-fixes-on-github-com</guid>
-<description>GitHub Changelog</description>
-<category>官方更新</category>
-<pubDate>Mon, 21 Dec 2026 22:29:48 +0000</pubDate>
-</item>
-<item>
 <title>AI 助攻黑客翻倍！欧洲央行喊话备点现金防断网</title>
 <link>https://www.aibase.com/news/33045</link>
 <guid isPermaLink="true">https://www.aibase.com/news/33045</guid>
@@ -125,12 +94,12 @@ We’re excited to announce a new office in Toron（OpenAI News）</description>
 <pubDate>Tue, 22 Dec 2026 08:22:42 +0000</pubDate>
 </item>
 <item>
-<title>Issue timeline preview on by default and draft issue status</title>
-<link>https://blog.github.com/changelog/2026-12-21-issue-timeline-preview-on-by-default-and-draft-issue-status</link>
-<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-21-issue-timeline-preview-on-by-default-and-draft-issue-status</guid>
-<description>GitHub Changelog</description>
-<category>官方更新</category>
-<pubDate>Mon, 21 Dec 2026 18:07:50 +0000</pubDate>
+<title>Claude Opus 5.6 — Anthropic's new model for coding, design and 3D builds</title>
+<link>https://www.producthunt.com/products/claude</link>
+<guid isPermaLink="true">https://www.producthunt.com/products/claude</guid>
+<description>Anthropic's new model for coding, design and 3D builds（Product Hunt）</description>
+<category>多源热议</category>
+<pubDate>Tue, 22 Dec 2026 23:17:43 +0000</pubDate>
 </item>
 <item>
 <title>Gamehaus披露Anamana运营数据:AI短剧发行超240部，11月流水破180万美元</title>
@@ -157,12 +126,16 @@ We’re excited to announce a new office in Toron（OpenAI News）</description>
 <pubDate>Tue, 22 Dec 2026 02:39:42 +0000</pubDate>
 </item>
 <item>
-<title>Claude Opus 5.6 和 Sonnet 5.6 — Anthropic 的新 Opus 和 Sonnet，在代码、设计和 3D 方面更加清晰 / Claude Opus 5.6 and Sonnet 5.6 — Anthropic's new Opus &amp; Sonnet, sharper at code, design &amp; 3D</title>
-<link>https://www.producthunt.com/products/claude</link>
-<guid isPermaLink="true">https://www.producthunt.com/products/claude</guid>
-<description>Anthropic's new Opus &amp; Sonnet, sharper at code, design &amp; 3D（Product Hunt）</description>
+<title>AI对气候的影响比此前所知的更糟</title>
+<link>https://skepticalscience.com/ai-worse-for-climate.html</link>
+<guid isPermaLink="true">https://skepticalscience.com/ai-worse-for-climate.html</guid>
+<description>This article first appeared on Yale Climate Connections and is republished here under a Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License.
+Enter a term in the search box to find its definition.
+Use the controls in the far right panel to increase or decrease the number of terms automatically displayed (or to completely turn that feature off).
+Archives
+This article first appeared on Yale Climate Connections and is republished here under a Creative Commons Attributi（skepticalscience.com）</description>
 <category>多源热议</category>
-<pubDate>Tue, 22 Dec 2026 14:21:13 +0000</pubDate>
+<pubDate>Tue, 22 Dec 2026 22:08:01 +0000</pubDate>
 </item>
 <item>
 <title>不到 20 分钟练成弹琴片段？GPT-Ada 机器人演示揭秘</title>
@@ -173,28 +146,50 @@ We’re excited to announce a new office in Toron（OpenAI News）</description>
 <pubDate>Tue, 22 Dec 2026 07:19:32 +0000</pubDate>
 </item>
 <item>
+<title>我不同意由人工智能公司统治</title>
+<link>https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations</link>
+<guid isPermaLink="true">https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations</guid>
+<description>...just in case there was any doubt. 
+
+Warning - it's Christmas break and this will be a slightly rambling post. Also, these views are my own, and do not in...
+...just in case there was any doubt. 
+
+Warning - it's Christmas break and this will be a slightly rambling post. Also, these views are my own, and do not in...
+...just in case there was any doubt. 
+
+Warning - it's Christmas break and this will be a slightly rambling post. Also, these views are my own, and do not in...
+22 Dec, 2026
+...j（humanparadox.org）</description>
+<category>多源热议</category>
+<pubDate>Tue, 22 Dec 2026 22:39:37 +0000</pubDate>
+</item>
+<item>
+<title>Google让Gemini重回前沿</title>
+<link>https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson</link>
+<guid isPermaLink="true">https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson</guid>
+<description>Melvin Johnson shares how his team rebuilt Gemini post-training, builds safe agents, and tests daily with 100,000 Google engineers.
+Melvin Johnson shares how his team rebuilt Gemini post-training, builds safe agents, and tests daily with 100,000 Google engineers.
+Melvin Johnson shares how his team rebuilt Gemini post-training, builds safe agents, and tests daily with 100,000 Google engineers.
+Dec 22, 2026
+Google DeepMind VP Melvin Johnson goes behind the scenes of building our newest models, Gem（blog.google）</description>
+<category>多源热议</category>
+<pubDate>Tue, 22 Dec 2026 22:23:46 +0000</pubDate>
+</item>
+<item>
+<title>GPT-Ada — OpenAI's new frontier model for chips, code and robots</title>
+<link>https://www.producthunt.com/products/openai</link>
+<guid isPermaLink="true">https://www.producthunt.com/products/openai</guid>
+<description>OpenAI's new frontier model for chips, code and robots（Product Hunt）</description>
+<category>值得关注</category>
+<pubDate>Tue, 22 Dec 2026 22:55:41 +0000</pubDate>
+</item>
+<item>
 <title>没有“Defense Access”，Claude 就无法完成对我自己网站的 XSS 审计</title>
 <link>https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27</link>
 <guid isPermaLink="true">https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27</guid>
 <description>www.comentr.com</description>
 <category>多源热议</category>
 <pubDate>Tue, 22 Dec 2026 07:11:52 +0000</pubDate>
-</item>
-<item>
-<title>Mistral Discovery：科学家手中的前沿 AI</title>
-<link>https://mistral.ai/news/mistral-discovery</link>
-<guid isPermaLink="true">https://mistral.ai/news/mistral-discovery</guid>
-<description>Mistral Discovery is our new research team for science. Open models, datasets and tools built with scientists in physics, chemistry and mathematics.
-Mistral Discovery is our new research team for science. Open models, datasets and tools built with scientists in physics, chemistry and mathematics.
-Mistral Discovery is our new research team for science. Open models, datasets and tools built with scientists in physics, chemistry and mathematics.
-Research
-Sovereign AI
-Cloud
-Customers
-Company
-Get in （mistral.ai）</description>
-<category>多源热议</category>
-<pubDate>Tue, 22 Dec 2026 17:03:43 +0000</pubDate>
 </item>
 </channel>
 </rss>
