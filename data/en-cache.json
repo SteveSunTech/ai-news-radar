@@ -695,6 +695,10 @@
     "at": "2026-12-10T06:53:29.950694Z",
     "text": "Google AI Ultra 20x includes 2,500 Colab compute units per month, making it a low-cost tool for small teams producing short videos for overseas markets. The author tested scheduling GPUs with command-line tools, paired with an auto-stop mechanism to avoid phantom charges, choosing cost-effective instance types like T4 and L4 by time slot, and got voice cloning, digital humans, and MiniMax H3 product videos running at just over 0.1 yuan per shot. The setup sharply lowers the cost of batch content experimentation and suits TikTok commerce and model debugging, with the write-up also covering pitfalls like GPU contention and VRAM overflow."
   },
+  "en1|summary|68f16bf97d7f0a0a1081bde95b5e68e732f58d9d": {
+    "at": "2026-12-22T07:19:32.271148Z",
+    "text": ""
+  },
   "en1|summary|69c6221bb7891e38e34303e7f22b0dfe816ec4b6": {
     "at": "2026-12-16T06:25:10.543523Z",
     "text": ""
@@ -2295,6 +2299,10 @@
     "at": "2026-12-17T02:21:58.485038Z",
     "text": ""
   },
+  "en1|title|1b464a9d1e2e2b090e76fea1e703e6b0db47de1b": {
+    "at": "2026-12-22T07:19:32.271148Z",
+    "text": ""
+  },
   "en1|title|1bb9c7fa7676a583f11adc43b2485bf743952b40": {
     "at": "2026-12-22T06:26:45.616364Z",
     "text": ""
@@ -3415,6 +3423,10 @@
     "at": "2026-12-06T23:24:22.893531Z",
     "text": "Here you go, everyone. For the last time: this is not AI!"
   },
+  "en1|title|5698c15d8f456ed31899907b86be9999eb194662": {
+    "at": "2026-12-22T07:19:32.271148Z",
+    "text": ""
+  },
   "en1|title|56af84acd9652ef120e7e3930ba2925066259240": {
     "at": "2026-12-16T09:20:02.799782Z",
     "text": ""
@@ -3830,6 +3842,10 @@
   "en1|title|6b929d58f90435387e6e73db42cf2808336b6c44": {
     "at": "2026-12-11T08:32:39.011849Z",
     "text": "SDDAutopilot: An Engineering Paradigm for End-to-End Agent Delivery of Acceptance-Ready Software | AICon Beijing"
+  },
+  "en1|title|6bac382313d9f68e134c49e161b60b4f9400bd0b": {
+    "at": "2026-12-22T07:19:32.271148Z",
+    "text": ""
   },
   "en1|title|6bc4c723a456b40bd68bb9071b5ea35206382d0c": {
     "at": "2026-12-08T05:41:10.697754Z",
@@ -6529,6 +6545,10 @@
   },
   "en1|title|fb9a47c2ffab5556a742d69878d8ed9d0cbbe03b": {
     "at": "2026-12-15T17:23:56.609464Z",
+    "text": ""
+  },
+  "en1|title|fbd51ae71879668cab6e4959490d7e020f1bebf0": {
+    "at": "2026-12-22T07:19:32.271148Z",
     "text": ""
   },
   "en1|title|fbfdc5e030bd085d5fc3ca7c1df1bef7e4c61bcf": {
