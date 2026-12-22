@@ -163,6 +163,10 @@
     "at": "2026-12-05T14:22:02.470780Z",
     "text": "No good tool for the job? Build one! In the AI era, I casually built a single-file Mermaid ER viewer\n\nRecently, while writing a project proposal, I had AI help put together a version of the database table structure and output it as Mermaid `erDiagram` code. The text was clear enough, but when I actually wanted to see the overall relationships at a glance or export a high-res image to paste into a document, I hit a wall.\n\nI tried several tools on the market — ProcessOn, the Mermaid online editor, dbdiagram, and others — and none of them felt right:\n* Some force you to register and log in, limit the number of tables on the free tier, and add watermarks or ads to exports;\n* Some have half the page taken up by the code editor, and once there are a few more tables, the connecting lines and Chinese comments get crammed into a mess;\n* Many products want to be \"online database modeling platforms\" with piles of buttons, but I don't need to create tables or edit fields in the browser at all — I just want to drop in existing Markdown or `erDiagram` code, view it comfortably, export it cleanly, and be done.\n\nIn the past, this kind of small pain point would have followed the usual routine: search Google for a while, dig through GitHub for open-source projects, download..."
   },
+  "en1|summary|153753bd8244aef471e68cb47cb9fe45ff03b7ae": {
+    "at": "2026-12-22T09:20:36.817110Z",
+    "text": ""
+  },
   "en1|summary|155e1ff91a6b21a32be9c26c2c763ceb89a84107": {
     "at": "2026-12-13T15:57:21.969913Z",
     "text": "🚨 Sen. Elizabeth Warren calls for a new federal agency to regulate AI, saying \"executives who set loose AI that puts people at risk\" could even face jail time\nSee the latest updates and join the conversation"
@@ -955,6 +959,10 @@
     "at": "2026-12-18T05:18:27.263624Z",
     "text": ""
   },
+  "en1|summary|873b87b35470593b2fc28a878a627019938e76f5": {
+    "at": "2026-12-22T09:20:36.817110Z",
+    "text": ""
+  },
   "en1|summary|87fdc6754f9d48ff40cbd119d20130ac27a8c109": {
     "at": "2026-12-21T06:33:20.241418Z",
     "text": ""
@@ -1181,6 +1189,10 @@
   },
   "en1|summary|aceadb8d1eeb8abb627401721f3c308fa583ae24": {
     "at": "2026-12-17T02:21:58.485038Z",
+    "text": ""
+  },
+  "en1|summary|ad587a895b7088a88fd45831d6e380d9d5ee8249": {
+    "at": "2026-12-22T09:20:36.817110Z",
     "text": ""
   },
   "en1|summary|aef0b86e83f271370f8fbbbcac76b0ef32d4b7cc": {
@@ -1935,9 +1947,17 @@
     "at": "2026-12-16T23:18:30.303655Z",
     "text": ""
   },
+  "en1|title|0ac44587e62794617df6816f7ec5d0aafba104ce": {
+    "at": "2026-12-22T09:20:36.817110Z",
+    "text": ""
+  },
   "en1|title|0b16841313c89ad049ee81b538f027d636274a9b": {
     "at": "2026-12-02T12:27:04.934937Z",
     "text": "ByteDance's CapCut unit undergoes leadership change: Zhang Nan steps back into an advisory role as Zhi Ying takes over all business lines"
+  },
+  "en1|title|0b38fe09ab51f0dd0ec000a816b8387151e1abd9": {
+    "at": "2026-12-22T09:20:36.817110Z",
+    "text": ""
   },
   "en1|title|0b6e831a2d50c0dd0dd31c0240a254600dcfa316": {
     "at": "2026-12-05T23:16:12.992806Z",
@@ -3259,6 +3279,10 @@
     "at": "2026-12-15T17:23:56.609464Z",
     "text": ""
   },
+  "en1|title|4d475eb037596db893508e25ac8f3729a29b033c": {
+    "at": "2026-12-22T09:20:36.817110Z",
+    "text": ""
+  },
   "en1|title|4d9e3fab0d477c114d28986e9d3c8806f279e5d1": {
     "at": "2026-12-04T02:01:55.439151Z",
     "text": "China's first criminal case against an AI developer over pornographic content concludes on appeal, with the charge revised to \"producing and disseminating\" while the sentence stays the same"
@@ -3493,6 +3517,10 @@
   },
   "en1|title|5ca75e0d9adefd8f850c35c8945683d0f49cf085": {
     "at": "2026-12-21T03:22:41.139247Z",
+    "text": ""
+  },
+  "en1|title|5cbb76ebef5f87767dfee29f7a9e95ce7cf43d8b": {
+    "at": "2026-12-22T09:20:36.817110Z",
     "text": ""
   },
   "en1|title|5cc03a6a69a1df9dd87af98bd488fdf25895c78c": {
@@ -4335,6 +4363,10 @@
     "at": "2026-12-04T02:01:55.439151Z",
     "text": "Flux 3.1 image"
   },
+  "en1|title|876915a72251130907b92182523ac194a73cd5ab": {
+    "at": "2026-12-22T09:20:36.817110Z",
+    "text": ""
+  },
   "en1|title|888b73b430358cc853640fe70413ddeb68be8407": {
     "at": "2026-12-19T17:20:46.542898Z",
     "text": ""
@@ -4650,6 +4682,10 @@
   "en1|title|99a94627c52829e65a41123bae91ab481b9d4f09": {
     "at": "2026-12-13T02:54:46.539488Z",
     "text": "Definitely not kid-friendly. Damn, it's all AI mosaic removal https://t.co/VBSslUEbaW Jasna-LTX resource library #NSFW"
+  },
+  "en1|title|99afe568b3808e09318ac92bf24712cc37260b9b": {
+    "at": "2026-12-22T09:20:36.817110Z",
+    "text": ""
   },
   "en1|title|99df5d31fd34aae7958c72a4a06023801e2cee4a": {
     "at": "2026-12-07T09:53:42.242501Z",
@@ -6026,6 +6062,10 @@
   "en1|title|dee6998088641319a4c5ee0a8105ec6f7e06a744": {
     "at": "2026-12-07T04:16:38.785146Z",
     "text": "When enterprises build their own AI application development platforms, what engineering issues are unavoidable?"
+  },
+  "en1|title|df8597e894f4183de330223d42107b46483c4be2": {
+    "at": "2026-12-22T09:20:36.817110Z",
+    "text": ""
   },
   "en1|title|df9e8ee90e8b84470302557a4a077070fe7677c6": {
     "at": "2026-12-14T17:24:26.649216Z",
