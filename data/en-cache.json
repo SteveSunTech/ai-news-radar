@@ -1303,6 +1303,10 @@
     "at": "2026-12-21T07:21:36.390483Z",
     "text": ""
   },
+  "en1|summary|bf615cdd70af516b4b135197945aaa89a1bc17c2": {
+    "at": "2026-12-22T11:18:41.677870Z",
+    "text": ""
+  },
   "en1|summary|bf9be760571af88414c8b9786578622da8976981": {
     "at": "2026-12-12T16:53:07.750094Z",
     "text": "Your AI tool site is live and you want your first users to find you—but you're stuck sorting through directories, filling out the same forms again and again, and then checking each submission one by one? The author compares the pitfalls of manual submissions, outsourcing, and using general-purpose AI to fill out forms—a useful reference for indie developers just taking their product overseas."
@@ -1363,6 +1367,10 @@
     "at": "2026-12-14T14:25:59.262334Z",
     "text": ""
   },
+  "en1|summary|c988ab54f36cf88af4467d8e5bdb7fead47b8773": {
+    "at": "2026-12-22T11:18:41.677870Z",
+    "text": ""
+  },
   "en1|summary|c9ad4ce99809663660ec44c67db20b61706e47b0": {
     "at": "2026-12-04T02:01:55.439151Z",
     "text": "Architecture analysis of always-on Agent systems: a deep dive into Anthropic's \"Building always-on agents\"\n\nThis article looks at a class of Agent that is making a comeback: instead of waiting for the user to speak, they're woken by webhooks, scheduled tasks, and background jobs, and keep working across many sessions. The core argument: the Agent loop of an always-on Agent — the model calls tools, reads results, and decides again — is exactly the same as that of an ordinary Agent; all the difference lies in the surrounding architecture. That periphery consists of five primitives: event inbox, timers, memory, permissions, and outbox. The diagram below maps these five primitives, the main path of a single wake-up, and where they sit within a hosted solution."
@@ -1394,6 +1402,10 @@
   "en1|summary|ccf40b34b69b0448f1ccf249d32666f3e6074472": {
     "at": "2026-12-12T07:04:16.971074Z",
     "text": "View the latest updates and join the conversation."
+  },
+  "en1|summary|ceb38c36e24b2fddaf4fce04e5762ae745a563ec": {
+    "at": "2026-12-22T11:18:41.677870Z",
+    "text": ""
   },
   "en1|summary|cebde03361c7cc2b78edc5f49bb900451c155c51": {
     "at": "2026-12-08T05:41:10.697754Z",
@@ -3503,6 +3515,10 @@
     "at": "2026-12-10T01:29:53.694975Z",
     "text": "ChatGPT tops the US free iPhone app chart for a second straight year, with Gemini jumping to second"
   },
+  "en1|title|5b4743423a821270f553a076feb2ac2e5b7ed6b2": {
+    "at": "2026-12-22T11:18:41.677870Z",
+    "text": ""
+  },
   "en1|title|5bc8576e1ff0513baf0b395e67f1d697665f8c61": {
     "at": "2026-12-07T09:53:42.242501Z",
     "text": "OpenAI opens pop-up store in Seoul's Seongsu-dong as AI agent Dots taps into everyday K-culture shopping"
@@ -3567,6 +3583,10 @@
     "at": "2026-12-08T05:41:10.697754Z",
     "text": "Lingguang now connects directly with Alipay mini programs, initially integrating 16 merchant services including Luckin Coffee, KFC, Starbucks, and Mixue."
   },
+  "en1|title|5efa7119cc183c5ece2259197deaea4f9e64f87a": {
+    "at": "2026-12-22T11:18:41.677870Z",
+    "text": ""
+  },
   "en1|title|5f0c00f8706b02d97af415a367671b767262c881": {
     "at": "2026-12-08T05:41:10.697754Z",
     "text": "150+ papers make a splash at top conference! NVIDIA wins NeurIPS Best Paper with open-source reasoning model"
@@ -3578,6 +3598,10 @@
   "en1|title|5f9a077474939f4722849a37d4b8c7bda51524e9": {
     "at": "2026-12-13T15:57:21.969913Z",
     "text": "The Complete Guide to Keeping Claude Code From Losing Its Memory: Turn Off Sneaky 400K Compaction + Weed Out MCPs With Fake Connections (Step-by-Step Tutorial)"
+  },
+  "en1|title|5fecee1bf779c627acc5183772539a17ce5eadc0": {
+    "at": "2026-12-22T11:18:41.677870Z",
+    "text": ""
   },
   "en1|title|5ff831007bd27b61b4014b00ecaa90e9eaf8d477": {
     "at": "2026-12-06T10:20:30.742489Z",
@@ -4419,6 +4443,10 @@
     "at": "2026-12-22T06:26:45.616364Z",
     "text": ""
   },
+  "en1|title|8d65880c02b1f27c5061c27c9ae123800a731cd4": {
+    "at": "2026-12-22T11:18:41.677870Z",
+    "text": ""
+  },
   "en1|title|8d682bf740dcd25654afab2c5abf3b873f6729e6": {
     "at": "2026-12-14T07:34:31.014852Z",
     "text": ""
@@ -4777,6 +4805,10 @@
   },
   "en1|title|9fdc94666f5ff9e644edf533ee2a958e6b11c20d": {
     "at": "2026-12-22T01:19:56.805072Z",
+    "text": ""
+  },
+  "en1|title|a00c32e4a03689ff492818aca5ae1b8624d6a2d0": {
+    "at": "2026-12-22T11:18:41.677870Z",
     "text": ""
   },
   "en1|title|a02015619c76df1734d842dd7a7d4b33e6287b5e": {
@@ -6411,6 +6443,10 @@
     "at": "2026-12-01T11:51:30.788794Z",
     "text": "AgiBot closes new funding round with China's national AI fund among investors"
   },
+  "en1|title|f610ac19b7c7b239c4a8de3617965b87e179eeac": {
+    "at": "2026-12-22T11:18:41.677870Z",
+    "text": ""
+  },
   "en1|title|f6346f6d38801db836f29bb7aca44221f1b3c1f3": {
     "at": "2026-12-09T02:38:40.748138Z",
     "text": "A voice from cryptography: restricting LLM use in cryptography research is a mistake"
@@ -7226,6 +7262,10 @@
   "en2|reason|1f7d81c47c92522559706a75f86bc9359a09625c": {
     "at": "2026-12-07T16:59:57.054160Z",
     "text": "DreamWorks’ 10-second Shrek 5 teaser shows Dragon’s legs misaligning frame by frame as she climbs from an onion-shaped carriage, prompting generative-AI suspicions and illustrating how Hollywood’s opaque AI use fuels audience paranoia."
+  },
+  "en2|reason|20027edc66bb3aa380e96def67de3452668f6351": {
+    "at": "2026-12-22T11:18:41.677870Z",
+    "text": ""
   },
   "en2|reason|2062bedc13a932c774d36c5ab95b44c2c9670e05": {
     "at": "2026-12-03T16:34:32.678944Z",
@@ -9110,6 +9150,10 @@
   "en2|reason|7c419f66682bbf3a306efb5440f90fe06c084427": {
     "at": "2026-12-08T11:54:01.288835Z",
     "text": "Agents need the right data 100X more than people do to be productive, and this piece argues that knowledge management—long one of enterprise work's most thankless categories—is what determines whether companies get real leverage from AI."
+  },
+  "en2|reason|7c4e809f83a4c7cda73a0384dafc5a6579c50cac": {
+    "at": "2026-12-22T11:18:41.677870Z",
+    "text": ""
   },
   "en2|reason|7c7a08aaac2bba1ce7ed25b6f4ecf7eb0700207c": {
     "at": "2026-12-08T22:24:21.315752Z",
