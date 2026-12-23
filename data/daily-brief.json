@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T03:20:30.563582Z",
+  "generated_at": "2026-12-23T05:18:45.049198Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
@@ -62,15 +62,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8575,
-      "importance": 0.8575,
-      "importance_score": 0.8575,
+      "score": 0.8527,
+      "importance": 0.8527,
+      "importance_score": 0.8527,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.98,
-        "recency": 0.9529,
+        "recency": 0.9262,
         "story_heat": 0.0
       },
       "category": "official",
@@ -201,15 +201,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.8412,
-      "importance": 0.8412,
-      "importance_score": 0.8412,
+      "score": 0.8372,
+      "importance": 0.8372,
+      "importance_score": 0.8372,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.8013,
+        "recency": 0.7788,
         "story_heat": 0.25
       },
       "category": "official",
@@ -298,15 +298,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8193,
-      "importance": 0.8193,
-      "importance_score": 0.8193,
+      "score": 0.815,
+      "importance": 0.815,
+      "importance_score": 0.815,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.8629,
+        "recency": 0.8387,
         "story_heat": 0.0
       },
       "category": "official",
@@ -337,7 +337,7 @@
     },
     {
       "story_id": "story_1e5478972e05",
-      "title": "如果您的数据分析代理可以在请求之间学习怎么办？ / What if your data analytics agent can learn in between requests?",
+      "title": "What if your data analytics agent can learn in between requests?",
       "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream",
       "primary_url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream",
       "source": "GitHub AI & ML",
@@ -345,8 +345,8 @@
       "sources": [
         {
           "id": "0730f4c08ce3881c7bbdf0ec5ebd19f0689607c5",
-          "title": "如果您的数据分析代理可以在请求之间学习怎么办？ / What if your data analytics agent can learn in between requests?",
-          "title_zh": "如果您的数据分析代理可以在请求之间学习怎么办？",
+          "title": "What if your data analytics agent can learn in between requests?",
+          "title_zh": null,
           "title_en": "What if your data analytics agent can learn in between requests?",
           "title_original": "What if your data analytics agent can learn in between requests?",
           "summary": null,
@@ -372,8 +372,8 @@
       "items": [
         {
           "id": "0730f4c08ce3881c7bbdf0ec5ebd19f0689607c5",
-          "title": "如果您的数据分析代理可以在请求之间学习怎么办？ / What if your data analytics agent can learn in between requests?",
-          "title_zh": "如果您的数据分析代理可以在请求之间学习怎么办？",
+          "title": "What if your data analytics agent can learn in between requests?",
+          "title_zh": null,
           "title_en": "What if your data analytics agent can learn in between requests?",
           "title_original": "What if your data analytics agent can learn in between requests?",
           "summary": null,
@@ -394,15 +394,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8168,
-      "importance": 0.8168,
-      "importance_score": 0.8168,
+      "score": 0.8125,
+      "importance": 0.8125,
+      "importance_score": 0.8125,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.8489,
+        "recency": 0.8251,
         "story_heat": 0.0
       },
       "category": "official",
@@ -415,8 +415,8 @@
       "latest_at": "2026-12-22T16:00:00Z",
       "primary_item": {
         "id": "0730f4c08ce3881c7bbdf0ec5ebd19f0689607c5",
-        "title": "如果您的数据分析代理可以在请求之间学习怎么办？ / What if your data analytics agent can learn in between requests?",
-        "title_zh": "如果您的数据分析代理可以在请求之间学习怎么办？",
+        "title": "What if your data analytics agent can learn in between requests?",
+        "title_zh": null,
         "title_en": "What if your data analytics agent can learn in between requests?",
         "title_original": "What if your data analytics agent can learn in between requests?",
         "summary": null,
@@ -490,15 +490,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8126,
-      "importance": 0.8126,
-      "importance_score": 0.8126,
+      "score": 0.8084,
+      "importance": 0.8084,
+      "importance_score": 0.8084,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.8253,
+        "recency": 0.8022,
         "story_heat": 0.0
       },
       "category": "official",
@@ -529,7 +529,7 @@
     },
     {
       "story_id": "story_b04e3d65ab19",
-      "title": "借助 GPT-6.3 Astra，新的金融服务 ChatGPT 变得更加智能 / The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "title": "新的金融服务 ChatGPT 通过 GPT-6.3 Astra 变得更加智能 / The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
       "url": "https://openai.com/index/chatgpt-financial-services-updates",
       "primary_url": "https://openai.com/index/chatgpt-financial-services-updates",
       "source": "OpenAI News",
@@ -537,8 +537,8 @@
       "sources": [
         {
           "id": "8b0dc8253468a5c87de48667624451b7851db458",
-          "title": "借助 GPT-6.3 Astra，新的金融服务 ChatGPT 变得更加智能 / The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-          "title_zh": "借助 GPT-6.3 Astra，新的金融服务 ChatGPT 变得更加智能",
+          "title": "新的金融服务 ChatGPT 通过 GPT-6.3 Astra 变得更加智能 / The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+          "title_zh": "新的金融服务 ChatGPT 通过 GPT-6.3 Astra 变得更加智能",
           "title_en": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
           "title_original": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
           "summary": null,
@@ -564,8 +564,8 @@
       "items": [
         {
           "id": "8b0dc8253468a5c87de48667624451b7851db458",
-          "title": "借助 GPT-6.3 Astra，新的金融服务 ChatGPT 变得更加智能 / The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-          "title_zh": "借助 GPT-6.3 Astra，新的金融服务 ChatGPT 变得更加智能",
+          "title": "新的金融服务 ChatGPT 通过 GPT-6.3 Astra 变得更加智能 / The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+          "title_zh": "新的金融服务 ChatGPT 通过 GPT-6.3 Astra 变得更加智能",
           "title_en": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
           "title_original": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
           "summary": null,
@@ -586,15 +586,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8396,
-      "importance": 0.8396,
-      "importance_score": 0.8396,
+      "score": 0.8351,
+      "importance": 0.8351,
+      "importance_score": 0.8351,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.95,
-        "recency": 0.8865,
+        "recency": 0.8616,
         "story_heat": 0.0
       },
       "category": "official",
@@ -607,8 +607,8 @@
       "latest_at": "2026-12-22T19:00:00Z",
       "primary_item": {
         "id": "8b0dc8253468a5c87de48667624451b7851db458",
-        "title": "借助 GPT-6.3 Astra，新的金融服务 ChatGPT 变得更加智能 / The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-        "title_zh": "借助 GPT-6.3 Astra，新的金融服务 ChatGPT 变得更加智能",
+        "title": "新的金融服务 ChatGPT 通过 GPT-6.3 Astra 变得更加智能 / The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+        "title_zh": "新的金融服务 ChatGPT 通过 GPT-6.3 Astra 变得更加智能",
         "title_en": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
         "title_original": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
         "summary": null,
@@ -625,7 +625,7 @@
     },
     {
       "story_id": "story_98b72ab5bebf",
-      "title": "公共监控增加了针对通用模式的警报 / Public monitoring adds alerts for generic patterns",
+      "title": "公共监控添加了针对通用模式的警报 / Public monitoring adds alerts for generic patterns",
       "url": "https://blog.github.com/changelog/2026-12-22-public-monitoring-adds-alerts-for-generic-patterns",
       "primary_url": "https://blog.github.com/changelog/2026-12-22-public-monitoring-adds-alerts-for-generic-patterns",
       "source": "GitHub Changelog",
@@ -633,8 +633,8 @@
       "sources": [
         {
           "id": "007b703168f18081473512740aeb2e83cf1676a0",
-          "title": "公共监控增加了针对通用模式的警报 / Public monitoring adds alerts for generic patterns",
-          "title_zh": "公共监控增加了针对通用模式的警报",
+          "title": "公共监控添加了针对通用模式的警报 / Public monitoring adds alerts for generic patterns",
+          "title_zh": "公共监控添加了针对通用模式的警报",
           "title_en": "Public monitoring adds alerts for generic patterns",
           "title_original": "Public monitoring adds alerts for generic patterns",
           "summary": null,
@@ -660,8 +660,8 @@
       "items": [
         {
           "id": "007b703168f18081473512740aeb2e83cf1676a0",
-          "title": "公共监控增加了针对通用模式的警报 / Public monitoring adds alerts for generic patterns",
-          "title_zh": "公共监控增加了针对通用模式的警报",
+          "title": "公共监控添加了针对通用模式的警报 / Public monitoring adds alerts for generic patterns",
+          "title_zh": "公共监控添加了针对通用模式的警报",
           "title_en": "Public monitoring adds alerts for generic patterns",
           "title_original": "Public monitoring adds alerts for generic patterns",
           "summary": null,
@@ -682,15 +682,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8192,
-      "importance": 0.8192,
-      "importance_score": 0.8192,
+      "score": 0.8148,
+      "importance": 0.8148,
+      "importance_score": 0.8148,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.862,
+        "recency": 0.8378,
         "story_heat": 0.0
       },
       "category": "official",
@@ -703,8 +703,8 @@
       "latest_at": "2026-12-22T17:03:34Z",
       "primary_item": {
         "id": "007b703168f18081473512740aeb2e83cf1676a0",
-        "title": "公共监控增加了针对通用模式的警报 / Public monitoring adds alerts for generic patterns",
-        "title_zh": "公共监控增加了针对通用模式的警报",
+        "title": "公共监控添加了针对通用模式的警报 / Public monitoring adds alerts for generic patterns",
+        "title_zh": "公共监控添加了针对通用模式的警报",
         "title_en": "Public monitoring adds alerts for generic patterns",
         "title_original": "Public monitoring adds alerts for generic patterns",
         "summary": null,
@@ -720,26 +720,26 @@
       }
     },
     {
-      "story_id": "story_81bee497220e",
-      "title": "AI 替人干活利润外流，英国未来十年或年亏 1100 亿英镑税",
-      "url": "https://www.aibase.com/news/33060",
-      "primary_url": "https://www.aibase.com/news/33060",
+      "story_id": "story_a503f5b95dc4",
+      "title": "Anthropic更新Claude5.6文档:取消JSON输出保证，失败及隐藏文本均计费",
+      "url": "https://www.aibase.com/news/33062",
+      "primary_url": "https://www.aibase.com/news/33062",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "2d267593cd8848317e511907defc51709ae69b2a",
-          "title": "AI 替人干活利润外流，英国未来十年或年亏 1100 亿英镑税",
-          "title_zh": "AI 替人干活利润外流，英国未来十年或年亏 1100 亿英镑税",
+          "id": "3566399a06a4be0156b9581c320505f08182902c",
+          "title": "Anthropic更新Claude5.6文档:取消JSON输出保证，失败及隐藏文本均计费",
+          "title_zh": "Anthropic更新Claude5.6文档:取消JSON输出保证，失败及隐藏文本均计费",
           "title_en": null,
-          "title_original": "AI 替人干活利润外流，英国未来十年或年亏 1100 亿英镑税",
-          "summary": "The latest modelling from the UK's Institute for Public Policy Research (IPPR) shows that if companies replace workers with AI and profits flow overseas, the UK\nThe latest modelling from the UK's Institute for Public Policy Research (IPPR) shows that if companies replace workers with AI and profits flow overseas, the UK\nThe latest modelling from the UK's Institute for Public Policy Research (IPPR) shows that if companies replace workers with AI and profits flow overseas, the UK\nExplore AI Fronti",
+          "title_original": "Anthropic更新Claude5.6文档:取消JSON输出保证，失败及隐藏文本均计费",
+          "summary": "According to Claude platform documentation, Anthropic updated the structured output specification around December 22, 2026. Claude5.6 and models after Claude5.5\nAccording to Claude platform documentation, Anthropic updated the structured output specification around December 22, 2026. Claude5.6 and models after Claude5.5\nAccording to Claude platform documentation, Anthropic updated the structured output specification around December 22, 2026. Claude5.6 and models after Claude5.5\nExplore AI Fronti",
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/33060",
+          "url": "https://www.aibase.com/news/33062",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-23T03:20:30.563582Z",
+          "published_at": "2026-12-23T05:18:45.049198Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
@@ -755,18 +755,18 @@
       ],
       "items": [
         {
-          "id": "2d267593cd8848317e511907defc51709ae69b2a",
-          "title": "AI 替人干活利润外流，英国未来十年或年亏 1100 亿英镑税",
-          "title_zh": "AI 替人干活利润外流，英国未来十年或年亏 1100 亿英镑税",
+          "id": "3566399a06a4be0156b9581c320505f08182902c",
+          "title": "Anthropic更新Claude5.6文档:取消JSON输出保证，失败及隐藏文本均计费",
+          "title_zh": "Anthropic更新Claude5.6文档:取消JSON输出保证，失败及隐藏文本均计费",
           "title_en": null,
-          "title_original": "AI 替人干活利润外流，英国未来十年或年亏 1100 亿英镑税",
-          "summary": "The latest modelling from the UK's Institute for Public Policy Research (IPPR) shows that if companies replace workers with AI and profits flow overseas, the UK\nThe latest modelling from the UK's Institute for Public Policy Research (IPPR) shows that if companies replace workers with AI and profits flow overseas, the UK\nThe latest modelling from the UK's Institute for Public Policy Research (IPPR) shows that if companies replace workers with AI and profits flow overseas, the UK\nExplore AI Fronti",
+          "title_original": "Anthropic更新Claude5.6文档:取消JSON输出保证，失败及隐藏文本均计费",
+          "summary": "According to Claude platform documentation, Anthropic updated the structured output specification around December 22, 2026. Claude5.6 and models after Claude5.5\nAccording to Claude platform documentation, Anthropic updated the structured output specification around December 22, 2026. Claude5.6 and models after Claude5.5\nAccording to Claude platform documentation, Anthropic updated the structured output specification around December 22, 2026. Claude5.6 and models after Claude5.5\nExplore AI Fronti",
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/33060",
+          "url": "https://www.aibase.com/news/33062",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-23T03:20:30.563582Z",
+          "published_at": "2026-12-23T05:18:45.049198Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
@@ -794,6 +794,101 @@
         "high_ai_relevance",
         "high_importance"
       ],
+      "earliest_at": "2026-12-23T05:18:45.049198Z",
+      "latest_at": "2026-12-23T05:18:45.049198Z",
+      "primary_item": {
+        "id": "3566399a06a4be0156b9581c320505f08182902c",
+        "title": "Anthropic更新Claude5.6文档:取消JSON输出保证，失败及隐藏文本均计费",
+        "title_zh": "Anthropic更新Claude5.6文档:取消JSON输出保证，失败及隐藏文本均计费",
+        "title_en": null,
+        "title_original": "Anthropic更新Claude5.6文档:取消JSON输出保证，失败及隐藏文本均计费",
+        "summary": "According to Claude platform documentation, Anthropic updated the structured output specification around December 22, 2026. Claude5.6 and models after Claude5.5\nAccording to Claude platform documentation, Anthropic updated the structured output specification around December 22, 2026. Claude5.6 and models after Claude5.5\nAccording to Claude platform documentation, Anthropic updated the structured output specification around December 22, 2026. Claude5.6 and models after Claude5.5\nExplore AI Fronti",
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/33062",
+        "source": "AIbase",
+        "source_name": "AIbase",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": null
+        }
+      }
+    },
+    {
+      "story_id": "story_81bee497220e",
+      "title": "AI 替人干活利润外流，英国未来十年或年亏 1100 亿英镑税",
+      "url": "https://www.aibase.com/news/33060",
+      "primary_url": "https://www.aibase.com/news/33060",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "2d267593cd8848317e511907defc51709ae69b2a",
+          "title": "AI 替人干活利润外流，英国未来十年或年亏 1100 亿英镑税",
+          "title_zh": "AI 替人干活利润外流，英国未来十年或年亏 1100 亿英镑税",
+          "title_en": null,
+          "title_original": "AI 替人干活利润外流，英国未来十年或年亏 1100 亿英镑税",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/33060",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-23T03:20:30.563582Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "2d267593cd8848317e511907defc51709ae69b2a",
+          "title": "AI 替人干活利润外流，英国未来十年或年亏 1100 亿英镑税",
+          "title_zh": "AI 替人干活利润外流，英国未来十年或年亏 1100 亿英镑税",
+          "title_en": null,
+          "title_original": "AI 替人干活利润外流，英国未来十年或年亏 1100 亿英镑税",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/33060",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-23T03:20:30.563582Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7625,
+      "importance": 0.7625,
+      "importance_score": 0.7625,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.9719,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
       "earliest_at": "2026-12-23T03:20:30.563582Z",
       "latest_at": "2026-12-23T03:20:30.563582Z",
       "primary_item": {
@@ -802,7 +897,7 @@
         "title_zh": "AI 替人干活利润外流，英国未来十年或年亏 1100 亿英镑税",
         "title_en": null,
         "title_original": "AI 替人干活利润外流，英国未来十年或年亏 1100 亿英镑税",
-        "summary": "The latest modelling from the UK's Institute for Public Policy Research (IPPR) shows that if companies replace workers with AI and profits flow overseas, the UK\nThe latest modelling from the UK's Institute for Public Policy Research (IPPR) shows that if companies replace workers with AI and profits flow overseas, the UK\nThe latest modelling from the UK's Institute for Public Policy Research (IPPR) shows that if companies replace workers with AI and profits flow overseas, the UK\nExplore AI Fronti",
+        "summary": null,
         "recommend_reason_zh": null,
         "url": "https://www.aibase.com/news/33060",
         "source": "AIbase",
@@ -828,7 +923,7 @@
           "title_zh": "谷歌开源 GNM 数字人生态，单图直出可商用 3D 头部与全身预览",
           "title_en": null,
           "title_original": "谷歌开源 GNM 数字人生态，单图直出可商用 3D 头部与全身预览",
-          "summary": "Google recently open-sourced GNM (pronounced like genome), a parametric human model and visual perception ecosystem, on GitHub. The repository has reached 8.3K\nGoogle recently open-sourced GNM (pronounced like genome), a parametric human model and visual perception ecosystem, on GitHub. The repository has reached 8.3K\nGoogle recently open-sourced GNM (pronounced like genome), a parametric human model and visual perception ecosystem, on GitHub. The repository has reached 8.3K\nExplore AI Frontiers",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://www.aibase.com/news/33061",
           "source": "AIbase",
@@ -855,7 +950,7 @@
           "title_zh": "谷歌开源 GNM 数字人生态，单图直出可商用 3D 头部与全身预览",
           "title_en": null,
           "title_original": "谷歌开源 GNM 数字人生态，单图直出可商用 3D 头部与全身预览",
-          "summary": "Google recently open-sourced GNM (pronounced like genome), a parametric human model and visual perception ecosystem, on GitHub. The repository has reached 8.3K\nGoogle recently open-sourced GNM (pronounced like genome), a parametric human model and visual perception ecosystem, on GitHub. The repository has reached 8.3K\nGoogle recently open-sourced GNM (pronounced like genome), a parametric human model and visual perception ecosystem, on GitHub. The repository has reached 8.3K\nExplore AI Frontiers",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://www.aibase.com/news/33061",
           "source": "AIbase",
@@ -873,15 +968,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
+      "score": 0.7625,
+      "importance": 0.7625,
+      "importance_score": 0.7625,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 1.0,
+        "recency": 0.9719,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -897,7 +992,7 @@
         "title_zh": "谷歌开源 GNM 数字人生态，单图直出可商用 3D 头部与全身预览",
         "title_en": null,
         "title_original": "谷歌开源 GNM 数字人生态，单图直出可商用 3D 头部与全身预览",
-        "summary": "Google recently open-sourced GNM (pronounced like genome), a parametric human model and visual perception ecosystem, on GitHub. The repository has reached 8.3K\nGoogle recently open-sourced GNM (pronounced like genome), a parametric human model and visual perception ecosystem, on GitHub. The repository has reached 8.3K\nGoogle recently open-sourced GNM (pronounced like genome), a parametric human model and visual perception ecosystem, on GitHub. The repository has reached 8.3K\nExplore AI Frontiers",
+        "summary": null,
         "recommend_reason_zh": null,
         "url": "https://www.aibase.com/news/33061",
         "source": "AIbase",
@@ -968,15 +1063,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7651,
-      "importance": 0.7651,
-      "importance_score": 0.7651,
+      "score": 0.7601,
+      "importance": 0.7601,
+      "importance_score": 0.7601,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9861,
+        "recency": 0.9584,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -997,6 +1092,227 @@
         "url": "https://www.aibase.com/news/33057",
         "source": "AIbase",
         "source_name": "AIbase",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": null
+        }
+      }
+    },
+    {
+      "story_id": "story_9d0c7d581254",
+      "title": "Claude Opus 5.6 — Anthropic 用于编码、设计和 3D 构建的新模型 / Claude Opus 5.6 — Anthropic's new model for coding, design and 3D builds",
+      "url": "https://www.producthunt.com/products/claude",
+      "primary_url": "https://www.producthunt.com/products/claude",
+      "source": "Product Hunt",
+      "source_name": "Product Hunt",
+      "sources": [
+        {
+          "id": "d2cdea5aa2ae5b3ec854ed95f473744b1602b3d5",
+          "title": "Claude Opus 5.6 — Anthropic 用于编码、设计和 3D 构建的新模型 / Claude Opus 5.6 — Anthropic's new model for coding, design and 3D builds",
+          "title_zh": "Claude Opus 5.6 — Anthropic 用于编码、设计和 3D 构建的新模型",
+          "title_en": "Claude Opus 5.6 — Anthropic's new model for coding, design and 3D builds",
+          "title_original": "Claude Opus 5.6 — Anthropic's new model for coding, design and 3D builds",
+          "summary": "Anthropic's new model for coding, design and 3D builds",
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/claude",
+          "source": "Product Hunt",
+          "source_name": "Product Hunt",
+          "site_id": "producthunt",
+          "published_at": "2026-12-21T20:08:49Z",
+          "updated_at": "2026-12-23T05:04:54Z",
+          "recency_basis": "updated_at",
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "4bbe5f18648495394a7301f710201ec6a9ab771b",
+          "title": "Claude Opus 5.6 and Sonnet 5.6 — Anthropic's new Opus & Sonnet, sharper at code, design & 3D",
+          "title_zh": null,
+          "title_en": "Claude Opus 5.6 and Sonnet 5.6 — Anthropic's new Opus & Sonnet, sharper at code, design & 3D",
+          "title_original": "Claude Opus 5.6 and Sonnet 5.6 — Anthropic's new Opus & Sonnet, sharper at code, design & 3D",
+          "summary": "Anthropic's new Opus & Sonnet, sharper at code, design & 3D",
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/claude",
+          "source": "Product Hunt",
+          "source_name": "Product Hunt",
+          "site_id": "producthunt",
+          "published_at": "2026-12-21T19:39:42Z",
+          "updated_at": "2026-12-22T14:21:13Z",
+          "recency_basis": "updated_at",
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "03cb751ef787e6cb2b71b09aac818a95b6564289",
+          "title": "Claude 3D Builds — Describe an object and get a 3D model you can print",
+          "title_zh": null,
+          "title_en": "Claude 3D Builds — Describe an object and get a 3D model you can print",
+          "title_original": "Claude 3D Builds — Describe an object and get a 3D model you can print",
+          "summary": "Describe an object and get a 3D model you can print",
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/claude",
+          "source": "Product Hunt",
+          "source_name": "Product Hunt",
+          "site_id": "producthunt",
+          "published_at": "2026-12-22T06:55:12Z",
+          "updated_at": "2026-12-22T09:20:50Z",
+          "recency_basis": "updated_at",
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "823f6c3f7b2bc803b91617b21180fae1714420a7",
+          "title": "Claude Opus 5.6 and Sonnet 5.6",
+          "title_zh": null,
+          "title_en": "Claude Opus 5.6 and Sonnet 5.6",
+          "title_original": "Claude Opus 5.6 and Sonnet 5.6",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/claude",
+          "source": "producthunt",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-22T09:12:20.051000Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "source_count": 4,
+      "source_names": [
+        "Product Hunt",
+        "producthunt"
+      ],
+      "items": [
+        {
+          "id": "d2cdea5aa2ae5b3ec854ed95f473744b1602b3d5",
+          "title": "Claude Opus 5.6 — Anthropic 用于编码、设计和 3D 构建的新模型 / Claude Opus 5.6 — Anthropic's new model for coding, design and 3D builds",
+          "title_zh": "Claude Opus 5.6 — Anthropic 用于编码、设计和 3D 构建的新模型",
+          "title_en": "Claude Opus 5.6 — Anthropic's new model for coding, design and 3D builds",
+          "title_original": "Claude Opus 5.6 — Anthropic's new model for coding, design and 3D builds",
+          "summary": "Anthropic's new model for coding, design and 3D builds",
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/claude",
+          "source": "Product Hunt",
+          "source_name": "Product Hunt",
+          "site_id": "producthunt",
+          "published_at": "2026-12-21T20:08:49Z",
+          "updated_at": "2026-12-23T05:04:54Z",
+          "recency_basis": "updated_at",
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "4bbe5f18648495394a7301f710201ec6a9ab771b",
+          "title": "Claude Opus 5.6 and Sonnet 5.6 — Anthropic's new Opus & Sonnet, sharper at code, design & 3D",
+          "title_zh": null,
+          "title_en": "Claude Opus 5.6 and Sonnet 5.6 — Anthropic's new Opus & Sonnet, sharper at code, design & 3D",
+          "title_original": "Claude Opus 5.6 and Sonnet 5.6 — Anthropic's new Opus & Sonnet, sharper at code, design & 3D",
+          "summary": "Anthropic's new Opus & Sonnet, sharper at code, design & 3D",
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/claude",
+          "source": "Product Hunt",
+          "source_name": "Product Hunt",
+          "site_id": "producthunt",
+          "published_at": "2026-12-21T19:39:42Z",
+          "updated_at": "2026-12-22T14:21:13Z",
+          "recency_basis": "updated_at",
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "03cb751ef787e6cb2b71b09aac818a95b6564289",
+          "title": "Claude 3D Builds — Describe an object and get a 3D model you can print",
+          "title_zh": null,
+          "title_en": "Claude 3D Builds — Describe an object and get a 3D model you can print",
+          "title_original": "Claude 3D Builds — Describe an object and get a 3D model you can print",
+          "summary": "Describe an object and get a 3D model you can print",
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/claude",
+          "source": "Product Hunt",
+          "source_name": "Product Hunt",
+          "site_id": "producthunt",
+          "published_at": "2026-12-22T06:55:12Z",
+          "updated_at": "2026-12-22T09:20:50Z",
+          "recency_basis": "updated_at",
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "823f6c3f7b2bc803b91617b21180fae1714420a7",
+          "title": "Claude Opus 5.6 and Sonnet 5.6",
+          "title_zh": null,
+          "title_en": "Claude Opus 5.6 and Sonnet 5.6",
+          "title_original": "Claude Opus 5.6 and Sonnet 5.6",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/claude",
+          "source": "producthunt",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-22T09:12:20.051000Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "item_count": 4,
+      "duplicate_count": 4,
+      "score": 0.6436,
+      "importance": 0.6436,
+      "importance_score": 0.6436,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.54,
+        "ai_relevance": 0.65,
+        "recency": 0.9967,
+        "story_heat": 0.75
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-22T09:12:20.051000Z",
+      "latest_at": "2026-12-23T05:04:54Z",
+      "primary_item": {
+        "id": "d2cdea5aa2ae5b3ec854ed95f473744b1602b3d5",
+        "title": "Claude Opus 5.6 — Anthropic 用于编码、设计和 3D 构建的新模型 / Claude Opus 5.6 — Anthropic's new model for coding, design and 3D builds",
+        "title_zh": "Claude Opus 5.6 — Anthropic 用于编码、设计和 3D 构建的新模型",
+        "title_en": "Claude Opus 5.6 — Anthropic's new model for coding, design and 3D builds",
+        "title_original": "Claude Opus 5.6 — Anthropic's new model for coding, design and 3D builds",
+        "summary": "Anthropic's new model for coding, design and 3D builds",
+        "recommend_reason_zh": null,
+        "url": "https://www.producthunt.com/products/claude",
+        "source": "Product Hunt",
+        "source_name": "Product Hunt",
         "en": {
           "title": null,
           "summary": null,
@@ -1063,15 +1379,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7651,
-      "importance": 0.7651,
-      "importance_score": 0.7651,
+      "score": 0.7601,
+      "importance": 0.7601,
+      "importance_score": 0.7601,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9861,
+        "recency": 0.9584,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1158,15 +1474,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7651,
-      "importance": 0.7651,
-      "importance_score": 0.7651,
+      "score": 0.7601,
+      "importance": 0.7601,
+      "importance_score": 0.7601,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9861,
+        "recency": 0.9584,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1187,227 +1503,6 @@
         "url": "https://www.aibase.com/news/33052",
         "source": "AIbase",
         "source_name": "AIbase",
-        "en": {
-          "title": null,
-          "summary": null,
-          "reason": null
-        }
-      }
-    },
-    {
-      "story_id": "story_9d0c7d581254",
-      "title": "Claude Opus 5.6 — Anthropic's new model for coding, design and 3D builds",
-      "url": "https://www.producthunt.com/products/claude",
-      "primary_url": "https://www.producthunt.com/products/claude",
-      "source": "Product Hunt",
-      "source_name": "Product Hunt",
-      "sources": [
-        {
-          "id": "d2cdea5aa2ae5b3ec854ed95f473744b1602b3d5",
-          "title": "Claude Opus 5.6 — Anthropic's new model for coding, design and 3D builds",
-          "title_zh": null,
-          "title_en": "Claude Opus 5.6 — Anthropic's new model for coding, design and 3D builds",
-          "title_original": "Claude Opus 5.6 — Anthropic's new model for coding, design and 3D builds",
-          "summary": "Anthropic's new model for coding, design and 3D builds",
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/claude",
-          "source": "Product Hunt",
-          "source_name": "Product Hunt",
-          "site_id": "producthunt",
-          "published_at": "2026-12-21T20:08:49Z",
-          "updated_at": "2026-12-23T03:14:51Z",
-          "recency_basis": "updated_at",
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "4bbe5f18648495394a7301f710201ec6a9ab771b",
-          "title": "Claude Opus 5.6 和 Sonnet 5.6 — Anthropic 的新 Opus 和 Sonnet，在代码、设计和 3D 方面更加清晰 / Claude Opus 5.6 and Sonnet 5.6 — Anthropic's new Opus & Sonnet, sharper at code, design & 3D",
-          "title_zh": "Claude Opus 5.6 和 Sonnet 5.6 — Anthropic 的新 Opus 和 Sonnet，在代码、设计和 3D 方面更加清晰",
-          "title_en": "Claude Opus 5.6 and Sonnet 5.6 — Anthropic's new Opus & Sonnet, sharper at code, design & 3D",
-          "title_original": "Claude Opus 5.6 and Sonnet 5.6 — Anthropic's new Opus & Sonnet, sharper at code, design & 3D",
-          "summary": "Anthropic's new Opus & Sonnet, sharper at code, design & 3D",
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/claude",
-          "source": "Product Hunt",
-          "source_name": "Product Hunt",
-          "site_id": "producthunt",
-          "published_at": "2026-12-21T19:39:42Z",
-          "updated_at": "2026-12-22T14:21:13Z",
-          "recency_basis": "updated_at",
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "03cb751ef787e6cb2b71b09aac818a95b6564289",
-          "title": "Claude 3D Builds — Describe an object and get a 3D model you can print",
-          "title_zh": null,
-          "title_en": "Claude 3D Builds — Describe an object and get a 3D model you can print",
-          "title_original": "Claude 3D Builds — Describe an object and get a 3D model you can print",
-          "summary": "Describe an object and get a 3D model you can print",
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/claude",
-          "source": "Product Hunt",
-          "source_name": "Product Hunt",
-          "site_id": "producthunt",
-          "published_at": "2026-12-22T06:55:12Z",
-          "updated_at": "2026-12-22T09:20:50Z",
-          "recency_basis": "updated_at",
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "823f6c3f7b2bc803b91617b21180fae1714420a7",
-          "title": "Claude Opus 5.6 and Sonnet 5.6",
-          "title_zh": null,
-          "title_en": "Claude Opus 5.6 and Sonnet 5.6",
-          "title_original": "Claude Opus 5.6 and Sonnet 5.6",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/claude",
-          "source": "producthunt",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-22T09:12:20.051000Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "source_count": 4,
-      "source_names": [
-        "Product Hunt",
-        "producthunt"
-      ],
-      "items": [
-        {
-          "id": "d2cdea5aa2ae5b3ec854ed95f473744b1602b3d5",
-          "title": "Claude Opus 5.6 — Anthropic's new model for coding, design and 3D builds",
-          "title_zh": null,
-          "title_en": "Claude Opus 5.6 — Anthropic's new model for coding, design and 3D builds",
-          "title_original": "Claude Opus 5.6 — Anthropic's new model for coding, design and 3D builds",
-          "summary": "Anthropic's new model for coding, design and 3D builds",
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/claude",
-          "source": "Product Hunt",
-          "source_name": "Product Hunt",
-          "site_id": "producthunt",
-          "published_at": "2026-12-21T20:08:49Z",
-          "updated_at": "2026-12-23T03:14:51Z",
-          "recency_basis": "updated_at",
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "4bbe5f18648495394a7301f710201ec6a9ab771b",
-          "title": "Claude Opus 5.6 和 Sonnet 5.6 — Anthropic 的新 Opus 和 Sonnet，在代码、设计和 3D 方面更加清晰 / Claude Opus 5.6 and Sonnet 5.6 — Anthropic's new Opus & Sonnet, sharper at code, design & 3D",
-          "title_zh": "Claude Opus 5.6 和 Sonnet 5.6 — Anthropic 的新 Opus 和 Sonnet，在代码、设计和 3D 方面更加清晰",
-          "title_en": "Claude Opus 5.6 and Sonnet 5.6 — Anthropic's new Opus & Sonnet, sharper at code, design & 3D",
-          "title_original": "Claude Opus 5.6 and Sonnet 5.6 — Anthropic's new Opus & Sonnet, sharper at code, design & 3D",
-          "summary": "Anthropic's new Opus & Sonnet, sharper at code, design & 3D",
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/claude",
-          "source": "Product Hunt",
-          "source_name": "Product Hunt",
-          "site_id": "producthunt",
-          "published_at": "2026-12-21T19:39:42Z",
-          "updated_at": "2026-12-22T14:21:13Z",
-          "recency_basis": "updated_at",
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "03cb751ef787e6cb2b71b09aac818a95b6564289",
-          "title": "Claude 3D Builds — Describe an object and get a 3D model you can print",
-          "title_zh": null,
-          "title_en": "Claude 3D Builds — Describe an object and get a 3D model you can print",
-          "title_original": "Claude 3D Builds — Describe an object and get a 3D model you can print",
-          "summary": "Describe an object and get a 3D model you can print",
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/claude",
-          "source": "Product Hunt",
-          "source_name": "Product Hunt",
-          "site_id": "producthunt",
-          "published_at": "2026-12-22T06:55:12Z",
-          "updated_at": "2026-12-22T09:20:50Z",
-          "recency_basis": "updated_at",
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "823f6c3f7b2bc803b91617b21180fae1714420a7",
-          "title": "Claude Opus 5.6 and Sonnet 5.6",
-          "title_zh": null,
-          "title_en": "Claude Opus 5.6 and Sonnet 5.6",
-          "title_original": "Claude Opus 5.6 and Sonnet 5.6",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/claude",
-          "source": "producthunt",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-22T09:12:20.051000Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "item_count": 4,
-      "duplicate_count": 4,
-      "score": 0.644,
-      "importance": 0.644,
-      "importance_score": 0.644,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.54,
-        "ai_relevance": 0.65,
-        "recency": 0.9986,
-        "story_heat": 0.75
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-22T09:12:20.051000Z",
-      "latest_at": "2026-12-23T03:14:51Z",
-      "primary_item": {
-        "id": "d2cdea5aa2ae5b3ec854ed95f473744b1602b3d5",
-        "title": "Claude Opus 5.6 — Anthropic's new model for coding, design and 3D builds",
-        "title_zh": null,
-        "title_en": "Claude Opus 5.6 — Anthropic's new model for coding, design and 3D builds",
-        "title_original": "Claude Opus 5.6 — Anthropic's new model for coding, design and 3D builds",
-        "summary": "Anthropic's new model for coding, design and 3D builds",
-        "recommend_reason_zh": null,
-        "url": "https://www.producthunt.com/products/claude",
-        "source": "Product Hunt",
-        "source_name": "Product Hunt",
         "en": {
           "title": null,
           "summary": null,
@@ -1474,15 +1569,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7651,
-      "importance": 0.7651,
-      "importance_score": 0.7651,
+      "score": 0.7601,
+      "importance": 0.7601,
+      "importance_score": 0.7601,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9861,
+        "recency": 0.9584,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1503,6 +1598,726 @@
         "url": "https://www.aibase.com/news/33055",
         "source": "AIbase",
         "source_name": "AIbase",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": null
+        }
+      }
+    },
+    {
+      "story_id": "story_653e781f9002",
+      "title": "AI对气候的影响比此前所知的更糟",
+      "url": "https://skepticalscience.com/ai-worse-for-climate.html",
+      "primary_url": "https://skepticalscience.com/ai-worse-for-climate.html",
+      "source": "skepticalscience.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "45298f1d4d5a4fb8eb7cba41f7e3149f658af2da",
+          "title": "AI对气候的影响比此前所知的更糟",
+          "title_zh": "AI对气候的影响比此前所知的更糟",
+          "title_en": null,
+          "title_original": "AI对气候的影响比此前所知的更糟",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://skepticalscience.com/ai-worse-for-climate.html",
+          "source": "skepticalscience.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-22T22:08:01.258000Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "ddd272ad4d95fc48f5e516800cddff3badfbd45d",
+          "title": "AI对气候的影响比此前所知的更糟 / AI is worse for the climate than previously known",
+          "title_zh": "AI对气候的影响比此前所知的更糟",
+          "title_en": "AI is worse for the climate than previously known",
+          "title_original": "AI is worse for the climate than previously known",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://skepticalscience.com/ai-worse-for-climate.html",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-22T21:02:33Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "dfd8f40d06b6c3ee5328b83539a94abb65b6b6bb",
+          "title": "人工智能对气候的影响比之前已知的更严重 / AI is worse for the climate than previously known",
+          "title_zh": "人工智能对气候的影响比之前已知的更严重",
+          "title_en": "AI is worse for the climate than previously known",
+          "title_original": "AI is worse for the climate than previously known",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51013474",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-22T21:02:33Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "fb0f3be1df5b8031000ed0fae9ceecbd925d7351",
+          "title": "AI对气候的影响比此前所知的更糟 / AI is worse for the climate than previously known, studies find",
+          "title_zh": "AI对气候的影响比此前所知的更糟",
+          "title_en": "AI is worse for the climate than previously known, studies find",
+          "title_original": "AI is worse for the climate than previously known, studies find",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://skepticalscience.com/ai-worse-for-climate.html",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-22T21:02:33Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "source_count": 4,
+      "source_names": [
+        "Hacker News",
+        "Hacker News · 24h最热",
+        "hackernews",
+        "skepticalscience.com"
+      ],
+      "items": [
+        {
+          "id": "45298f1d4d5a4fb8eb7cba41f7e3149f658af2da",
+          "title": "AI对气候的影响比此前所知的更糟",
+          "title_zh": "AI对气候的影响比此前所知的更糟",
+          "title_en": null,
+          "title_original": "AI对气候的影响比此前所知的更糟",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://skepticalscience.com/ai-worse-for-climate.html",
+          "source": "skepticalscience.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-22T22:08:01.258000Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "ddd272ad4d95fc48f5e516800cddff3badfbd45d",
+          "title": "AI对气候的影响比此前所知的更糟 / AI is worse for the climate than previously known",
+          "title_zh": "AI对气候的影响比此前所知的更糟",
+          "title_en": "AI is worse for the climate than previously known",
+          "title_original": "AI is worse for the climate than previously known",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://skepticalscience.com/ai-worse-for-climate.html",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-22T21:02:33Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "dfd8f40d06b6c3ee5328b83539a94abb65b6b6bb",
+          "title": "人工智能对气候的影响比之前已知的更严重 / AI is worse for the climate than previously known",
+          "title_zh": "人工智能对气候的影响比之前已知的更严重",
+          "title_en": "AI is worse for the climate than previously known",
+          "title_original": "AI is worse for the climate than previously known",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51013474",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-22T21:02:33Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "fb0f3be1df5b8031000ed0fae9ceecbd925d7351",
+          "title": "AI对气候的影响比此前所知的更糟 / AI is worse for the climate than previously known, studies find",
+          "title_zh": "AI对气候的影响比此前所知的更糟",
+          "title_en": "AI is worse for the climate than previously known, studies find",
+          "title_original": "AI is worse for the climate than previously known, studies find",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://skepticalscience.com/ai-worse-for-climate.html",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-22T21:02:33Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "item_count": 4,
+      "duplicate_count": 4,
+      "score": 0.5781,
+      "importance": 0.5781,
+      "importance_score": 0.5781,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9015,
+        "story_heat": 0.75
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-22T21:02:33Z",
+      "latest_at": "2026-12-22T22:08:01.258000Z",
+      "primary_item": {
+        "id": "45298f1d4d5a4fb8eb7cba41f7e3149f658af2da",
+        "title": "AI对气候的影响比此前所知的更糟",
+        "title_zh": "AI对气候的影响比此前所知的更糟",
+        "title_en": null,
+        "title_original": "AI对气候的影响比此前所知的更糟",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://skepticalscience.com/ai-worse-for-climate.html",
+        "source": "skepticalscience.com",
+        "source_name": "Buzzing",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": null
+        }
+      }
+    },
+    {
+      "story_id": "story_246c675bea48",
+      "title": "GPT-Ada — OpenAI 芯片、代码和机器人的新前沿模型 / GPT-Ada — OpenAI's new frontier model for chips, code and robots",
+      "url": "https://www.producthunt.com/products/openai",
+      "primary_url": "https://www.producthunt.com/products/openai",
+      "source": "Product Hunt",
+      "source_name": "Product Hunt",
+      "sources": [
+        {
+          "id": "d8dbbdba323a84d880717883d035ba2a9c9ed5f0",
+          "title": "GPT-Ada — OpenAI 芯片、代码和机器人的新前沿模型 / GPT-Ada — OpenAI's new frontier model for chips, code and robots",
+          "title_zh": "GPT-Ada — OpenAI 芯片、代码和机器人的新前沿模型",
+          "title_en": "GPT-Ada — OpenAI's new frontier model for chips, code and robots",
+          "title_original": "GPT-Ada — OpenAI's new frontier model for chips, code and robots",
+          "summary": "OpenAI's new frontier model for chips, code and robots",
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/openai",
+          "source": "Product Hunt",
+          "source_name": "Product Hunt",
+          "site_id": "producthunt",
+          "published_at": "2026-12-21T14:55:25Z",
+          "updated_at": "2026-12-23T04:48:11Z",
+          "recency_basis": "updated_at",
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "5d3e6f1b8f2d173aaa035405c9a11aa84a23ac5a",
+          "title": "GPT-Ada",
+          "title_zh": null,
+          "title_en": "GPT-Ada",
+          "title_original": "GPT-Ada",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/openai",
+          "source": "producthunt",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-22T17:07:25.935000Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Product Hunt",
+        "producthunt"
+      ],
+      "items": [
+        {
+          "id": "d8dbbdba323a84d880717883d035ba2a9c9ed5f0",
+          "title": "GPT-Ada — OpenAI 芯片、代码和机器人的新前沿模型 / GPT-Ada — OpenAI's new frontier model for chips, code and robots",
+          "title_zh": "GPT-Ada — OpenAI 芯片、代码和机器人的新前沿模型",
+          "title_en": "GPT-Ada — OpenAI's new frontier model for chips, code and robots",
+          "title_original": "GPT-Ada — OpenAI's new frontier model for chips, code and robots",
+          "summary": "OpenAI's new frontier model for chips, code and robots",
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/openai",
+          "source": "Product Hunt",
+          "source_name": "Product Hunt",
+          "site_id": "producthunt",
+          "published_at": "2026-12-21T14:55:25Z",
+          "updated_at": "2026-12-23T04:48:11Z",
+          "recency_basis": "updated_at",
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "5d3e6f1b8f2d173aaa035405c9a11aa84a23ac5a",
+          "title": "GPT-Ada",
+          "title_zh": null,
+          "title_en": "GPT-Ada",
+          "title_original": "GPT-Ada",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/openai",
+          "source": "producthunt",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-22T17:07:25.935000Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.597,
+      "importance": 0.597,
+      "importance_score": 0.597,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.4752,
+        "source_tier": 0.54,
+        "ai_relevance": 0.66,
+        "recency": 0.9927,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-22T17:07:25.935000Z",
+      "latest_at": "2026-12-23T04:48:11Z",
+      "primary_item": {
+        "id": "d8dbbdba323a84d880717883d035ba2a9c9ed5f0",
+        "title": "GPT-Ada — OpenAI 芯片、代码和机器人的新前沿模型 / GPT-Ada — OpenAI's new frontier model for chips, code and robots",
+        "title_zh": "GPT-Ada — OpenAI 芯片、代码和机器人的新前沿模型",
+        "title_en": "GPT-Ada — OpenAI's new frontier model for chips, code and robots",
+        "title_original": "GPT-Ada — OpenAI's new frontier model for chips, code and robots",
+        "summary": "OpenAI's new frontier model for chips, code and robots",
+        "recommend_reason_zh": null,
+        "url": "https://www.producthunt.com/products/openai",
+        "source": "Product Hunt",
+        "source_name": "Product Hunt",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": null
+        }
+      }
+    },
+    {
+      "story_id": "story_95e24e24b4f0",
+      "title": "我不同意由人工智能公司统治",
+      "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations",
+      "primary_url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations",
+      "source": "humanparadox.org",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "027d67a124d476652157bbea200e1ffaf264cbed",
+          "title": "我不同意由人工智能公司统治",
+          "title_zh": "我不同意由人工智能公司统治",
+          "title_en": null,
+          "title_original": "我不同意由人工智能公司统治",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations",
+          "source": "humanparadox.org",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-22T22:39:37.398000Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "0ca6a7f408bf02e402f71acd895be1698850d78b",
+          "title": "我不同意由人工智能公司统治 / I do not consent to be governed by AI corporations",
+          "title_zh": "我不同意由人工智能公司统治",
+          "title_en": "I do not consent to be governed by AI corporations",
+          "title_original": "I do not consent to be governed by AI corporations",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-22T19:28:08Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "0532c8f76c310cb5a43278ec07d633572581145e",
+          "title": "我不同意接受人工智能公司的管辖 / I do not consent to be governed by AI corporations",
+          "title_zh": "我不同意接受人工智能公司的管辖",
+          "title_en": "I do not consent to be governed by AI corporations",
+          "title_original": "I do not consent to be governed by AI corporations",
+          "summary": "The US result was heavy regulation of railroads and the beginnings of antitrust law. Some countries just nationalized them.\nreply\nreply\nIn order for upland farming to work in the lower altitudes (half the rainfall) of the Tigris and Euphrates valleys, a government monopolized the digging of canals, wells, and the allocation of water. This is Sumer, Uruk, Babylon. Digging was a slave-labor job as the government captured all of the value, while an elite got their state-apportioned city land watere",
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51011848",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-22T19:28:08Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "Hacker News · 24h最热",
+        "hackernews",
+        "humanparadox.org"
+      ],
+      "items": [
+        {
+          "id": "027d67a124d476652157bbea200e1ffaf264cbed",
+          "title": "我不同意由人工智能公司统治",
+          "title_zh": "我不同意由人工智能公司统治",
+          "title_en": null,
+          "title_original": "我不同意由人工智能公司统治",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations",
+          "source": "humanparadox.org",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-22T22:39:37.398000Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "0ca6a7f408bf02e402f71acd895be1698850d78b",
+          "title": "我不同意由人工智能公司统治 / I do not consent to be governed by AI corporations",
+          "title_zh": "我不同意由人工智能公司统治",
+          "title_en": "I do not consent to be governed by AI corporations",
+          "title_original": "I do not consent to be governed by AI corporations",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-22T19:28:08Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "0532c8f76c310cb5a43278ec07d633572581145e",
+          "title": "我不同意接受人工智能公司的管辖 / I do not consent to be governed by AI corporations",
+          "title_zh": "我不同意接受人工智能公司的管辖",
+          "title_en": "I do not consent to be governed by AI corporations",
+          "title_original": "I do not consent to be governed by AI corporations",
+          "summary": "The US result was heavy regulation of railroads and the beginnings of antitrust law. Some countries just nationalized them.\nreply\nreply\nIn order for upland farming to work in the lower altitudes (half the rainfall) of the Tigris and Euphrates valleys, a government monopolized the digging of canals, wells, and the allocation of water. This is Sumer, Uruk, Babylon. Digging was a slave-labor job as the government captured all of the value, while an elite got their state-apportioned city land watere",
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51011848",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-22T19:28:08Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.5543,
+      "importance": 0.5543,
+      "importance_score": 0.5543,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9084,
+        "story_heat": 0.5
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-22T19:28:08Z",
+      "latest_at": "2026-12-22T22:39:37.398000Z",
+      "primary_item": {
+        "id": "027d67a124d476652157bbea200e1ffaf264cbed",
+        "title": "我不同意由人工智能公司统治",
+        "title_zh": "我不同意由人工智能公司统治",
+        "title_en": null,
+        "title_original": "我不同意由人工智能公司统治",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations",
+        "source": "humanparadox.org",
+        "source_name": "Buzzing",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": null
+        }
+      }
+    },
+    {
+      "story_id": "story_eadcd179e931",
+      "title": "Google让Gemini重回前沿",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson",
+      "primary_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson",
+      "source": "blog.google",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "047bdc50a8d26f4f81a741cf098f191f122efc57",
+          "title": "Google让Gemini重回前沿",
+          "title_zh": "Google让Gemini重回前沿",
+          "title_en": null,
+          "title_original": "Google让Gemini重回前沿",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson",
+          "source": "blog.google",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-22T22:23:46.399000Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "98ff5e84754d4f7b40b74685548248e002d12baf",
+          "title": "Google让Gemini重回前沿 / Google got Gemini back to the frontier",
+          "title_zh": "Google让Gemini重回前沿",
+          "title_en": "Google got Gemini back to the frontier",
+          "title_original": "Google got Gemini back to the frontier",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-22T19:47:35Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "e250af9d268ded33144b0ece9472f0c0399b42b7",
+          "title": "谷歌让 Gemini 重返前沿 / Google got Gemini back to the frontier",
+          "title_zh": "谷歌让 Gemini 重返前沿",
+          "title_en": "Google got Gemini back to the frontier",
+          "title_original": "Google got Gemini back to the frontier",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51012173",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-22T19:47:35Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "Hacker News · 24h最热",
+        "blog.google",
+        "hackernews"
+      ],
+      "items": [
+        {
+          "id": "047bdc50a8d26f4f81a741cf098f191f122efc57",
+          "title": "Google让Gemini重回前沿",
+          "title_zh": "Google让Gemini重回前沿",
+          "title_en": null,
+          "title_original": "Google让Gemini重回前沿",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson",
+          "source": "blog.google",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-22T22:23:46.399000Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "98ff5e84754d4f7b40b74685548248e002d12baf",
+          "title": "Google让Gemini重回前沿 / Google got Gemini back to the frontier",
+          "title_zh": "Google让Gemini重回前沿",
+          "title_en": "Google got Gemini back to the frontier",
+          "title_original": "Google got Gemini back to the frontier",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-22T19:47:35Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "e250af9d268ded33144b0ece9472f0c0399b42b7",
+          "title": "谷歌让 Gemini 重返前沿 / Google got Gemini back to the frontier",
+          "title_zh": "谷歌让 Gemini 重返前沿",
+          "title_en": "Google got Gemini back to the frontier",
+          "title_original": "Google got Gemini back to the frontier",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51012173",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-22T19:47:35Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.5537,
+      "importance": 0.5537,
+      "importance_score": 0.5537,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.905,
+        "story_heat": 0.5
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-22T19:47:35Z",
+      "latest_at": "2026-12-22T22:23:46.399000Z",
+      "primary_item": {
+        "id": "047bdc50a8d26f4f81a741cf098f191f122efc57",
+        "title": "Google让Gemini重回前沿",
+        "title_zh": "Google让Gemini重回前沿",
+        "title_en": null,
+        "title_original": "Google让Gemini重回前沿",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson",
+        "source": "blog.google",
+        "source_name": "Buzzing",
         "en": {
           "title": null,
           "summary": null,
@@ -1569,15 +2384,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7651,
-      "importance": 0.7651,
-      "importance_score": 0.7651,
+      "score": 0.7601,
+      "importance": 0.7601,
+      "importance_score": 0.7601,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9861,
+        "recency": 0.9584,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1596,821 +2411,6 @@
         "summary": null,
         "recommend_reason_zh": null,
         "url": "https://www.aibase.com/news/33053",
-        "source": "AIbase",
-        "source_name": "AIbase",
-        "en": {
-          "title": null,
-          "summary": null,
-          "reason": null
-        }
-      }
-    },
-    {
-      "story_id": "story_653e781f9002",
-      "title": "AI对气候的影响比此前所知的更糟",
-      "url": "https://skepticalscience.com/ai-worse-for-climate.html",
-      "primary_url": "https://skepticalscience.com/ai-worse-for-climate.html",
-      "source": "skepticalscience.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "45298f1d4d5a4fb8eb7cba41f7e3149f658af2da",
-          "title": "AI对气候的影响比此前所知的更糟",
-          "title_zh": "AI对气候的影响比此前所知的更糟",
-          "title_en": null,
-          "title_original": "AI对气候的影响比此前所知的更糟",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://skepticalscience.com/ai-worse-for-climate.html",
-          "source": "skepticalscience.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-22T22:08:01.258000Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "ddd272ad4d95fc48f5e516800cddff3badfbd45d",
-          "title": "AI对气候的影响比此前所知的更糟 / AI is worse for the climate than previously known",
-          "title_zh": "AI对气候的影响比此前所知的更糟",
-          "title_en": "AI is worse for the climate than previously known",
-          "title_original": "AI is worse for the climate than previously known",
-          "summary": "This article first appeared on Yale Climate Connections and is republished here under a Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License.\nEnter a term in the search box to find its definition.\nUse the controls in the far right panel to increase or decrease the number of terms automatically displayed (or to completely turn that feature off).\nArchives\nThis article first appeared on Yale Climate Connections and is republished here under a Creative Commons Attributi",
-          "recommend_reason_zh": null,
-          "url": "https://skepticalscience.com/ai-worse-for-climate.html",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-22T21:02:33Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "dfd8f40d06b6c3ee5328b83539a94abb65b6b6bb",
-          "title": "人工智能对气候的影响比之前已知的更严重 / AI is worse for the climate than previously known",
-          "title_zh": "人工智能对气候的影响比之前已知的更严重",
-          "title_en": "AI is worse for the climate than previously known",
-          "title_original": "AI is worse for the climate than previously known",
-          "summary": "The title \"AI is worse for the climate than previously known, studies find\" is terrible. This is discussing a potential worst-case scenario over the next 15 years. The word \"is\" implies this is happening today, and doesn't consider that this is the worst-case condition found by a single study. The headline amount is in a \"Climate-misaligned\" AI case, in a \"climate-aligned\" AI case pollution actually drops in the same time frame.\nThe headline amount is in a \"Climate-misaligned\" AI case, in a \"cli",
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51013474",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-22T21:02:33Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "fb0f3be1df5b8031000ed0fae9ceecbd925d7351",
-          "title": "AI对气候的影响比此前所知的更糟 / AI is worse for the climate than previously known, studies find",
-          "title_zh": "AI对气候的影响比此前所知的更糟",
-          "title_en": "AI is worse for the climate than previously known, studies find",
-          "title_original": "AI is worse for the climate than previously known, studies find",
-          "summary": "This article first appeared on Yale Climate Connections and is republished here under a Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License.\nEnter a term in the search box to find its definition.\nUse the controls in the far right panel to increase or decrease the number of terms automatically displayed (or to completely turn that feature off).\nArchives\nThis article first appeared on Yale Climate Connections and is republished here under a Creative Commons Attributi",
-          "recommend_reason_zh": null,
-          "url": "https://skepticalscience.com/ai-worse-for-climate.html",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-22T21:02:33Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "source_count": 4,
-      "source_names": [
-        "Hacker News",
-        "Hacker News · 24h最热",
-        "hackernews",
-        "skepticalscience.com"
-      ],
-      "items": [
-        {
-          "id": "45298f1d4d5a4fb8eb7cba41f7e3149f658af2da",
-          "title": "AI对气候的影响比此前所知的更糟",
-          "title_zh": "AI对气候的影响比此前所知的更糟",
-          "title_en": null,
-          "title_original": "AI对气候的影响比此前所知的更糟",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://skepticalscience.com/ai-worse-for-climate.html",
-          "source": "skepticalscience.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-22T22:08:01.258000Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "ddd272ad4d95fc48f5e516800cddff3badfbd45d",
-          "title": "AI对气候的影响比此前所知的更糟 / AI is worse for the climate than previously known",
-          "title_zh": "AI对气候的影响比此前所知的更糟",
-          "title_en": "AI is worse for the climate than previously known",
-          "title_original": "AI is worse for the climate than previously known",
-          "summary": "This article first appeared on Yale Climate Connections and is republished here under a Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License.\nEnter a term in the search box to find its definition.\nUse the controls in the far right panel to increase or decrease the number of terms automatically displayed (or to completely turn that feature off).\nArchives\nThis article first appeared on Yale Climate Connections and is republished here under a Creative Commons Attributi",
-          "recommend_reason_zh": null,
-          "url": "https://skepticalscience.com/ai-worse-for-climate.html",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-22T21:02:33Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "dfd8f40d06b6c3ee5328b83539a94abb65b6b6bb",
-          "title": "人工智能对气候的影响比之前已知的更严重 / AI is worse for the climate than previously known",
-          "title_zh": "人工智能对气候的影响比之前已知的更严重",
-          "title_en": "AI is worse for the climate than previously known",
-          "title_original": "AI is worse for the climate than previously known",
-          "summary": "The title \"AI is worse for the climate than previously known, studies find\" is terrible. This is discussing a potential worst-case scenario over the next 15 years. The word \"is\" implies this is happening today, and doesn't consider that this is the worst-case condition found by a single study. The headline amount is in a \"Climate-misaligned\" AI case, in a \"climate-aligned\" AI case pollution actually drops in the same time frame.\nThe headline amount is in a \"Climate-misaligned\" AI case, in a \"cli",
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51013474",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-22T21:02:33Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "fb0f3be1df5b8031000ed0fae9ceecbd925d7351",
-          "title": "AI对气候的影响比此前所知的更糟 / AI is worse for the climate than previously known, studies find",
-          "title_zh": "AI对气候的影响比此前所知的更糟",
-          "title_en": "AI is worse for the climate than previously known, studies find",
-          "title_original": "AI is worse for the climate than previously known, studies find",
-          "summary": "This article first appeared on Yale Climate Connections and is republished here under a Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License.\nEnter a term in the search box to find its definition.\nUse the controls in the far right panel to increase or decrease the number of terms automatically displayed (or to completely turn that feature off).\nArchives\nThis article first appeared on Yale Climate Connections and is republished here under a Creative Commons Attributi",
-          "recommend_reason_zh": null,
-          "url": "https://skepticalscience.com/ai-worse-for-climate.html",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-22T21:02:33Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "item_count": 4,
-      "duplicate_count": 4,
-      "score": 0.5828,
-      "importance": 0.5828,
-      "importance_score": 0.5828,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.9276,
-        "story_heat": 0.75
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-22T21:02:33Z",
-      "latest_at": "2026-12-22T22:08:01.258000Z",
-      "primary_item": {
-        "id": "45298f1d4d5a4fb8eb7cba41f7e3149f658af2da",
-        "title": "AI对气候的影响比此前所知的更糟",
-        "title_zh": "AI对气候的影响比此前所知的更糟",
-        "title_en": null,
-        "title_original": "AI对气候的影响比此前所知的更糟",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://skepticalscience.com/ai-worse-for-climate.html",
-        "source": "skepticalscience.com",
-        "source_name": "Buzzing",
-        "en": {
-          "title": null,
-          "summary": null,
-          "reason": null
-        }
-      }
-    },
-    {
-      "story_id": "story_246c675bea48",
-      "title": "GPT-Ada — OpenAI's new frontier model for chips, code and robots",
-      "url": "https://www.producthunt.com/products/openai",
-      "primary_url": "https://www.producthunt.com/products/openai",
-      "source": "Product Hunt",
-      "source_name": "Product Hunt",
-      "sources": [
-        {
-          "id": "d8dbbdba323a84d880717883d035ba2a9c9ed5f0",
-          "title": "GPT-Ada — OpenAI's new frontier model for chips, code and robots",
-          "title_zh": null,
-          "title_en": "GPT-Ada — OpenAI's new frontier model for chips, code and robots",
-          "title_original": "GPT-Ada — OpenAI's new frontier model for chips, code and robots",
-          "summary": "OpenAI's new frontier model for chips, code and robots",
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/openai",
-          "source": "Product Hunt",
-          "source_name": "Product Hunt",
-          "site_id": "producthunt",
-          "published_at": "2026-12-21T14:55:25Z",
-          "updated_at": "2026-12-23T03:15:24Z",
-          "recency_basis": "updated_at",
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "5d3e6f1b8f2d173aaa035405c9a11aa84a23ac5a",
-          "title": "GPT-Ada",
-          "title_zh": null,
-          "title_en": "GPT-Ada",
-          "title_original": "GPT-Ada",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/openai",
-          "source": "producthunt",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-22T17:07:25.935000Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Product Hunt",
-        "producthunt"
-      ],
-      "items": [
-        {
-          "id": "d8dbbdba323a84d880717883d035ba2a9c9ed5f0",
-          "title": "GPT-Ada — OpenAI's new frontier model for chips, code and robots",
-          "title_zh": null,
-          "title_en": "GPT-Ada — OpenAI's new frontier model for chips, code and robots",
-          "title_original": "GPT-Ada — OpenAI's new frontier model for chips, code and robots",
-          "summary": "OpenAI's new frontier model for chips, code and robots",
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/openai",
-          "source": "Product Hunt",
-          "source_name": "Product Hunt",
-          "site_id": "producthunt",
-          "published_at": "2026-12-21T14:55:25Z",
-          "updated_at": "2026-12-23T03:15:24Z",
-          "recency_basis": "updated_at",
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "5d3e6f1b8f2d173aaa035405c9a11aa84a23ac5a",
-          "title": "GPT-Ada",
-          "title_zh": null,
-          "title_en": "GPT-Ada",
-          "title_original": "GPT-Ada",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/openai",
-          "source": "producthunt",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-22T17:07:25.935000Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5981,
-      "importance": 0.5981,
-      "importance_score": 0.5981,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.4752,
-        "source_tier": 0.54,
-        "ai_relevance": 0.66,
-        "recency": 0.9988,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-22T17:07:25.935000Z",
-      "latest_at": "2026-12-23T03:15:24Z",
-      "primary_item": {
-        "id": "d8dbbdba323a84d880717883d035ba2a9c9ed5f0",
-        "title": "GPT-Ada — OpenAI's new frontier model for chips, code and robots",
-        "title_zh": null,
-        "title_en": "GPT-Ada — OpenAI's new frontier model for chips, code and robots",
-        "title_original": "GPT-Ada — OpenAI's new frontier model for chips, code and robots",
-        "summary": "OpenAI's new frontier model for chips, code and robots",
-        "recommend_reason_zh": null,
-        "url": "https://www.producthunt.com/products/openai",
-        "source": "Product Hunt",
-        "source_name": "Product Hunt",
-        "en": {
-          "title": null,
-          "summary": null,
-          "reason": null
-        }
-      }
-    },
-    {
-      "story_id": "story_95e24e24b4f0",
-      "title": "我不同意由人工智能公司统治",
-      "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations",
-      "primary_url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations",
-      "source": "humanparadox.org",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "027d67a124d476652157bbea200e1ffaf264cbed",
-          "title": "我不同意由人工智能公司统治",
-          "title_zh": "我不同意由人工智能公司统治",
-          "title_en": null,
-          "title_original": "我不同意由人工智能公司统治",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations",
-          "source": "humanparadox.org",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-22T22:39:37.398000Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "0ca6a7f408bf02e402f71acd895be1698850d78b",
-          "title": "我不同意由人工智能公司统治 / I do not consent to be governed by AI corporations",
-          "title_zh": "我不同意由人工智能公司统治",
-          "title_en": "I do not consent to be governed by AI corporations",
-          "title_original": "I do not consent to be governed by AI corporations",
-          "summary": "...just in case there was any doubt. \r\n\nWarning - it's Christmas break and this will be a slightly rambling post. Also, these views are my own, and do not in...\n...just in case there was any doubt. \r\n\nWarning - it's Christmas break and this will be a slightly rambling post. Also, these views are my own, and do not in...\n...just in case there was any doubt. \r\n\nWarning - it's Christmas break and this will be a slightly rambling post. Also, these views are my own, and do not in...\n22 Dec, 2026\n...j",
-          "recommend_reason_zh": null,
-          "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-22T19:28:08Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "0532c8f76c310cb5a43278ec07d633572581145e",
-          "title": "我不同意接受人工智能公司的管辖 / I do not consent to be governed by AI corporations",
-          "title_zh": "我不同意接受人工智能公司的管辖",
-          "title_en": "I do not consent to be governed by AI corporations",
-          "title_original": "I do not consent to be governed by AI corporations",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51011848",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-22T19:28:08Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "hackernews",
-        "humanparadox.org"
-      ],
-      "items": [
-        {
-          "id": "027d67a124d476652157bbea200e1ffaf264cbed",
-          "title": "我不同意由人工智能公司统治",
-          "title_zh": "我不同意由人工智能公司统治",
-          "title_en": null,
-          "title_original": "我不同意由人工智能公司统治",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations",
-          "source": "humanparadox.org",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-22T22:39:37.398000Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "0ca6a7f408bf02e402f71acd895be1698850d78b",
-          "title": "我不同意由人工智能公司统治 / I do not consent to be governed by AI corporations",
-          "title_zh": "我不同意由人工智能公司统治",
-          "title_en": "I do not consent to be governed by AI corporations",
-          "title_original": "I do not consent to be governed by AI corporations",
-          "summary": "...just in case there was any doubt. \r\n\nWarning - it's Christmas break and this will be a slightly rambling post. Also, these views are my own, and do not in...\n...just in case there was any doubt. \r\n\nWarning - it's Christmas break and this will be a slightly rambling post. Also, these views are my own, and do not in...\n...just in case there was any doubt. \r\n\nWarning - it's Christmas break and this will be a slightly rambling post. Also, these views are my own, and do not in...\n22 Dec, 2026\n...j",
-          "recommend_reason_zh": null,
-          "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-22T19:28:08Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "0532c8f76c310cb5a43278ec07d633572581145e",
-          "title": "我不同意接受人工智能公司的管辖 / I do not consent to be governed by AI corporations",
-          "title_zh": "我不同意接受人工智能公司的管辖",
-          "title_en": "I do not consent to be governed by AI corporations",
-          "title_original": "I do not consent to be governed by AI corporations",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51011848",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-22T19:28:08Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.559,
-      "importance": 0.559,
-      "importance_score": 0.559,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.9346,
-        "story_heat": 0.5
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-22T19:28:08Z",
-      "latest_at": "2026-12-22T22:39:37.398000Z",
-      "primary_item": {
-        "id": "027d67a124d476652157bbea200e1ffaf264cbed",
-        "title": "我不同意由人工智能公司统治",
-        "title_zh": "我不同意由人工智能公司统治",
-        "title_en": null,
-        "title_original": "我不同意由人工智能公司统治",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations",
-        "source": "humanparadox.org",
-        "source_name": "Buzzing",
-        "en": {
-          "title": null,
-          "summary": null,
-          "reason": null
-        }
-      }
-    },
-    {
-      "story_id": "story_eadcd179e931",
-      "title": "Google让Gemini重回前沿",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson",
-      "primary_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson",
-      "source": "blog.google",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "047bdc50a8d26f4f81a741cf098f191f122efc57",
-          "title": "Google让Gemini重回前沿",
-          "title_zh": "Google让Gemini重回前沿",
-          "title_en": null,
-          "title_original": "Google让Gemini重回前沿",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson",
-          "source": "blog.google",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-22T22:23:46.399000Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "98ff5e84754d4f7b40b74685548248e002d12baf",
-          "title": "Google让Gemini重回前沿 / Google got Gemini back to the frontier",
-          "title_zh": "Google让Gemini重回前沿",
-          "title_en": "Google got Gemini back to the frontier",
-          "title_original": "Google got Gemini back to the frontier",
-          "summary": "Melvin Johnson shares how his team rebuilt Gemini post-training, builds safe agents, and tests daily with 100,000 Google engineers.\nMelvin Johnson shares how his team rebuilt Gemini post-training, builds safe agents, and tests daily with 100,000 Google engineers.\nMelvin Johnson shares how his team rebuilt Gemini post-training, builds safe agents, and tests daily with 100,000 Google engineers.\nDec 22, 2026\nGoogle DeepMind VP Melvin Johnson goes behind the scenes of building our newest models, Gem",
-          "recommend_reason_zh": null,
-          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-22T19:47:35Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "e250af9d268ded33144b0ece9472f0c0399b42b7",
-          "title": "谷歌让 Gemini 重返前沿 / Google got Gemini back to the frontier",
-          "title_zh": "谷歌让 Gemini 重返前沿",
-          "title_en": "Google got Gemini back to the frontier",
-          "title_original": "Google got Gemini back to the frontier",
-          "summary": "I caught some turns of phrase that suggested such is why I put it through there.\nreply\nreply\nIf their LLM is so advanced, why can't it write a fake interview that's less obviously written by an LLM?\nreply\nreply\nreply\nreply\nThis entire AI backlash has repeatedly confused me. First it was em dashes; next the rule of threes; then sentence length variation; now this. There's this constant stream of alleged AI tells, and it's always just how educated people speak and write. The only one I've ever see",
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51012173",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-22T19:47:35Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "blog.google",
-        "hackernews"
-      ],
-      "items": [
-        {
-          "id": "047bdc50a8d26f4f81a741cf098f191f122efc57",
-          "title": "Google让Gemini重回前沿",
-          "title_zh": "Google让Gemini重回前沿",
-          "title_en": null,
-          "title_original": "Google让Gemini重回前沿",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson",
-          "source": "blog.google",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-22T22:23:46.399000Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "98ff5e84754d4f7b40b74685548248e002d12baf",
-          "title": "Google让Gemini重回前沿 / Google got Gemini back to the frontier",
-          "title_zh": "Google让Gemini重回前沿",
-          "title_en": "Google got Gemini back to the frontier",
-          "title_original": "Google got Gemini back to the frontier",
-          "summary": "Melvin Johnson shares how his team rebuilt Gemini post-training, builds safe agents, and tests daily with 100,000 Google engineers.\nMelvin Johnson shares how his team rebuilt Gemini post-training, builds safe agents, and tests daily with 100,000 Google engineers.\nMelvin Johnson shares how his team rebuilt Gemini post-training, builds safe agents, and tests daily with 100,000 Google engineers.\nDec 22, 2026\nGoogle DeepMind VP Melvin Johnson goes behind the scenes of building our newest models, Gem",
-          "recommend_reason_zh": null,
-          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-22T19:47:35Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "e250af9d268ded33144b0ece9472f0c0399b42b7",
-          "title": "谷歌让 Gemini 重返前沿 / Google got Gemini back to the frontier",
-          "title_zh": "谷歌让 Gemini 重返前沿",
-          "title_en": "Google got Gemini back to the frontier",
-          "title_original": "Google got Gemini back to the frontier",
-          "summary": "I caught some turns of phrase that suggested such is why I put it through there.\nreply\nreply\nIf their LLM is so advanced, why can't it write a fake interview that's less obviously written by an LLM?\nreply\nreply\nreply\nreply\nThis entire AI backlash has repeatedly confused me. First it was em dashes; next the rule of threes; then sentence length variation; now this. There's this constant stream of alleged AI tells, and it's always just how educated people speak and write. The only one I've ever see",
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51012173",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-22T19:47:35Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.5584,
-      "importance": 0.5584,
-      "importance_score": 0.5584,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.9311,
-        "story_heat": 0.5
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-22T19:47:35Z",
-      "latest_at": "2026-12-22T22:23:46.399000Z",
-      "primary_item": {
-        "id": "047bdc50a8d26f4f81a741cf098f191f122efc57",
-        "title": "Google让Gemini重回前沿",
-        "title_zh": "Google让Gemini重回前沿",
-        "title_en": null,
-        "title_original": "Google让Gemini重回前沿",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson",
-        "source": "blog.google",
-        "source_name": "Buzzing",
-        "en": {
-          "title": null,
-          "summary": null,
-          "reason": null
-        }
-      }
-    },
-    {
-      "story_id": "story_2ca08fbd69e7",
-      "title": "谷歌测试安卓版 Gemini 单聊内搜索与长回复折叠功能",
-      "url": "https://www.aibase.com/news/33059",
-      "primary_url": "https://www.aibase.com/news/33059",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "108ccd9e2d0037a20b15f7f986eceb465890e4e4",
-          "title": "谷歌测试安卓版 Gemini 单聊内搜索与长回复折叠功能",
-          "title_zh": "谷歌测试安卓版 Gemini 单聊内搜索与长回复折叠功能",
-          "title_en": null,
-          "title_original": "谷歌测试安卓版 Gemini 单聊内搜索与长回复折叠功能",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/33059",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-23T02:22:24.914699Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "108ccd9e2d0037a20b15f7f986eceb465890e4e4",
-          "title": "谷歌测试安卓版 Gemini 单聊内搜索与长回复折叠功能",
-          "title_zh": "谷歌测试安卓版 Gemini 单聊内搜索与长回复折叠功能",
-          "title_en": null,
-          "title_original": "谷歌测试安卓版 Gemini 单聊内搜索与长回复折叠功能",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/33059",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-23T02:22:24.914699Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7651,
-      "importance": 0.7651,
-      "importance_score": 0.7651,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.9861,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-23T02:22:24.914699Z",
-      "latest_at": "2026-12-23T02:22:24.914699Z",
-      "primary_item": {
-        "id": "108ccd9e2d0037a20b15f7f986eceb465890e4e4",
-        "title": "谷歌测试安卓版 Gemini 单聊内搜索与长回复折叠功能",
-        "title_zh": "谷歌测试安卓版 Gemini 单聊内搜索与长回复折叠功能",
-        "title_en": null,
-        "title_original": "谷歌测试安卓版 Gemini 单聊内搜索与长回复折叠功能",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/33059",
         "source": "AIbase",
         "source_name": "AIbase",
         "en": {
