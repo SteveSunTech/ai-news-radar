@@ -1,30 +1,6 @@
 {
   "version": 1,
   "entries": {
-    "story_2bee3ae39c79|pragmatic|0a5c5b24": {
-      "score": 80,
-      "review": "公开仓库用 pull_request_target 的，今天就该查 workflows，别等 12 月 2 日流水线突然",
-      "title_hash": "81875191",
-      "scored_at": "2026-12-02T14:40:52.237807Z"
-    },
-    "story_6393ceb2b4c1|pragmatic|0a5c5b24": {
-      "score": 42,
-      "review": "纯观点文，读完能少押注手工管线，但今天没有一行代码要改。",
-      "title_hash": "0ebec506",
-      "scored_at": "2026-12-02T14:40:55.798767Z"
-    },
-    "story_2bee3ae39c79|cynic|f4237a62": {
-      "score": 70,
-      "review": "这个容易误伤的安全隐患存在了五年，现在才设默认保险，至于哪些仓库算“受影响”，依然没说清。",
-      "title_hash": "81875191",
-      "scored_at": "2026-12-02T14:41:00.376958Z"
-    },
-    "story_2bee3ae39c79|paper-police|966065bf": {
-      "score": 62,
-      "review": "官方 changelog 有日期和影响范围，但单一来源、无技术细则与迁移指引，难核实具体行为。",
-      "title_hash": "81875191",
-      "scored_at": "2026-12-02T14:41:03.281137Z"
-    },
     "story_d45fc061eee4|pragmatic|0a5c5b24": {
       "score": 22,
       "review": "官方长文谈需求，没模型没价格没接口，看完不能改一行代码。",
