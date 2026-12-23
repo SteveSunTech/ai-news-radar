@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T05:18:45.049198Z",
+  "generated_at": "2026-12-23T06:27:11.797212Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
@@ -62,15 +62,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8527,
-      "importance": 0.8527,
-      "importance_score": 0.8527,
+      "score": 0.85,
+      "importance": 0.85,
+      "importance_score": 0.85,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.98,
-        "recency": 0.9262,
+        "recency": 0.911,
         "story_heat": 0.0
       },
       "category": "official",
@@ -201,15 +201,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.8372,
-      "importance": 0.8372,
-      "importance_score": 0.8372,
+      "score": 0.8349,
+      "importance": 0.8349,
+      "importance_score": 0.8349,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.7788,
+        "recency": 0.7661,
         "story_heat": 0.25
       },
       "category": "official",
@@ -241,7 +241,7 @@
     },
     {
       "story_id": "story_2ba9ebd4ffac",
-      "title": "秘密扫描增加了 Confluence 检测器 / Secret scanning adds a detector for Confluent",
+      "title": "Secret scanning adds a detector for Confluent",
       "url": "https://blog.github.com/changelog/2026-12-22-secret-scanning-adds-a-detector-for-confluent",
       "primary_url": "https://blog.github.com/changelog/2026-12-22-secret-scanning-adds-a-detector-for-confluent",
       "source": "GitHub Changelog",
@@ -249,8 +249,8 @@
       "sources": [
         {
           "id": "ca3ff4ebc6457ffc2e04baa3c58d22906a1143c9",
-          "title": "秘密扫描增加了 Confluence 检测器 / Secret scanning adds a detector for Confluent",
-          "title_zh": "秘密扫描增加了 Confluence 检测器",
+          "title": "Secret scanning adds a detector for Confluent",
+          "title_zh": null,
           "title_en": "Secret scanning adds a detector for Confluent",
           "title_original": "Secret scanning adds a detector for Confluent",
           "summary": null,
@@ -276,8 +276,8 @@
       "items": [
         {
           "id": "ca3ff4ebc6457ffc2e04baa3c58d22906a1143c9",
-          "title": "秘密扫描增加了 Confluence 检测器 / Secret scanning adds a detector for Confluent",
-          "title_zh": "秘密扫描增加了 Confluence 检测器",
+          "title": "Secret scanning adds a detector for Confluent",
+          "title_zh": null,
           "title_en": "Secret scanning adds a detector for Confluent",
           "title_original": "Secret scanning adds a detector for Confluent",
           "summary": null,
@@ -298,15 +298,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.815,
-      "importance": 0.815,
-      "importance_score": 0.815,
+      "score": 0.8125,
+      "importance": 0.8125,
+      "importance_score": 0.8125,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.8387,
+        "recency": 0.825,
         "story_heat": 0.0
       },
       "category": "official",
@@ -319,8 +319,8 @@
       "latest_at": "2026-12-22T17:07:53Z",
       "primary_item": {
         "id": "ca3ff4ebc6457ffc2e04baa3c58d22906a1143c9",
-        "title": "秘密扫描增加了 Confluence 检测器 / Secret scanning adds a detector for Confluent",
-        "title_zh": "秘密扫描增加了 Confluence 检测器",
+        "title": "Secret scanning adds a detector for Confluent",
+        "title_zh": null,
         "title_en": "Secret scanning adds a detector for Confluent",
         "title_original": "Secret scanning adds a detector for Confluent",
         "summary": null,
@@ -394,15 +394,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8125,
-      "importance": 0.8125,
-      "importance_score": 0.8125,
+      "score": 0.8101,
+      "importance": 0.8101,
+      "importance_score": 0.8101,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.8251,
+        "recency": 0.8116,
         "story_heat": 0.0
       },
       "category": "official",
@@ -490,15 +490,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8084,
-      "importance": 0.8084,
-      "importance_score": 0.8084,
+      "score": 0.806,
+      "importance": 0.806,
+      "importance_score": 0.806,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.8022,
+        "recency": 0.789,
         "story_heat": 0.0
       },
       "category": "official",
@@ -529,7 +529,7 @@
     },
     {
       "story_id": "story_b04e3d65ab19",
-      "title": "新的金融服务 ChatGPT 通过 GPT-6.3 Astra 变得更加智能 / The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "title": "借助 GPT-6.3 Astra，新的金融服务 ChatGPT 变得更加智能 / The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
       "url": "https://openai.com/index/chatgpt-financial-services-updates",
       "primary_url": "https://openai.com/index/chatgpt-financial-services-updates",
       "source": "OpenAI News",
@@ -537,8 +537,8 @@
       "sources": [
         {
           "id": "8b0dc8253468a5c87de48667624451b7851db458",
-          "title": "新的金融服务 ChatGPT 通过 GPT-6.3 Astra 变得更加智能 / The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-          "title_zh": "新的金融服务 ChatGPT 通过 GPT-6.3 Astra 变得更加智能",
+          "title": "借助 GPT-6.3 Astra，新的金融服务 ChatGPT 变得更加智能 / The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+          "title_zh": "借助 GPT-6.3 Astra，新的金融服务 ChatGPT 变得更加智能",
           "title_en": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
           "title_original": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
           "summary": null,
@@ -564,8 +564,8 @@
       "items": [
         {
           "id": "8b0dc8253468a5c87de48667624451b7851db458",
-          "title": "新的金融服务 ChatGPT 通过 GPT-6.3 Astra 变得更加智能 / The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-          "title_zh": "新的金融服务 ChatGPT 通过 GPT-6.3 Astra 变得更加智能",
+          "title": "借助 GPT-6.3 Astra，新的金融服务 ChatGPT 变得更加智能 / The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+          "title_zh": "借助 GPT-6.3 Astra，新的金融服务 ChatGPT 变得更加智能",
           "title_en": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
           "title_original": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
           "summary": null,
@@ -586,15 +586,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8351,
-      "importance": 0.8351,
-      "importance_score": 0.8351,
+      "score": 0.8326,
+      "importance": 0.8326,
+      "importance_score": 0.8326,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.95,
-        "recency": 0.8616,
+        "recency": 0.8476,
         "story_heat": 0.0
       },
       "category": "official",
@@ -607,8 +607,8 @@
       "latest_at": "2026-12-22T19:00:00Z",
       "primary_item": {
         "id": "8b0dc8253468a5c87de48667624451b7851db458",
-        "title": "新的金融服务 ChatGPT 通过 GPT-6.3 Astra 变得更加智能 / The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-        "title_zh": "新的金融服务 ChatGPT 通过 GPT-6.3 Astra 变得更加智能",
+        "title": "借助 GPT-6.3 Astra，新的金融服务 ChatGPT 变得更加智能 / The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+        "title_zh": "借助 GPT-6.3 Astra，新的金融服务 ChatGPT 变得更加智能",
         "title_en": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
         "title_original": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
         "summary": null,
@@ -625,7 +625,7 @@
     },
     {
       "story_id": "story_98b72ab5bebf",
-      "title": "公共监控添加了针对通用模式的警报 / Public monitoring adds alerts for generic patterns",
+      "title": "Public monitoring adds alerts for generic patterns",
       "url": "https://blog.github.com/changelog/2026-12-22-public-monitoring-adds-alerts-for-generic-patterns",
       "primary_url": "https://blog.github.com/changelog/2026-12-22-public-monitoring-adds-alerts-for-generic-patterns",
       "source": "GitHub Changelog",
@@ -633,8 +633,8 @@
       "sources": [
         {
           "id": "007b703168f18081473512740aeb2e83cf1676a0",
-          "title": "公共监控添加了针对通用模式的警报 / Public monitoring adds alerts for generic patterns",
-          "title_zh": "公共监控添加了针对通用模式的警报",
+          "title": "Public monitoring adds alerts for generic patterns",
+          "title_zh": null,
           "title_en": "Public monitoring adds alerts for generic patterns",
           "title_original": "Public monitoring adds alerts for generic patterns",
           "summary": null,
@@ -660,8 +660,8 @@
       "items": [
         {
           "id": "007b703168f18081473512740aeb2e83cf1676a0",
-          "title": "公共监控添加了针对通用模式的警报 / Public monitoring adds alerts for generic patterns",
-          "title_zh": "公共监控添加了针对通用模式的警报",
+          "title": "Public monitoring adds alerts for generic patterns",
+          "title_zh": null,
           "title_en": "Public monitoring adds alerts for generic patterns",
           "title_original": "Public monitoring adds alerts for generic patterns",
           "summary": null,
@@ -682,15 +682,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8148,
-      "importance": 0.8148,
-      "importance_score": 0.8148,
+      "score": 0.8123,
+      "importance": 0.8123,
+      "importance_score": 0.8123,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.8378,
+        "recency": 0.8241,
         "story_heat": 0.0
       },
       "category": "official",
@@ -703,8 +703,8 @@
       "latest_at": "2026-12-22T17:03:34Z",
       "primary_item": {
         "id": "007b703168f18081473512740aeb2e83cf1676a0",
-        "title": "公共监控添加了针对通用模式的警报 / Public monitoring adds alerts for generic patterns",
-        "title_zh": "公共监控添加了针对通用模式的警报",
+        "title": "Public monitoring adds alerts for generic patterns",
+        "title_zh": null,
         "title_en": "Public monitoring adds alerts for generic patterns",
         "title_original": "Public monitoring adds alerts for generic patterns",
         "summary": null,
@@ -720,26 +720,26 @@
       }
     },
     {
-      "story_id": "story_a503f5b95dc4",
-      "title": "Anthropic更新Claude5.6文档:取消JSON输出保证，失败及隐藏文本均计费",
-      "url": "https://www.aibase.com/news/33062",
-      "primary_url": "https://www.aibase.com/news/33062",
+      "story_id": "story_f4e9c5647393",
+      "title": "从拉群定餐到订小木屋，Grok Bot把协同能力带进iMessage",
+      "url": "https://www.aibase.com/news/33065",
+      "primary_url": "https://www.aibase.com/news/33065",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "3566399a06a4be0156b9581c320505f08182902c",
-          "title": "Anthropic更新Claude5.6文档:取消JSON输出保证，失败及隐藏文本均计费",
-          "title_zh": "Anthropic更新Claude5.6文档:取消JSON输出保证，失败及隐藏文本均计费",
+          "id": "99dc2cf2e62e18fe3cab8873b93719e5405c0da4",
+          "title": "从拉群定餐到订小木屋，Grok Bot把协同能力带进iMessage",
+          "title_zh": "从拉群定餐到订小木屋，Grok Bot把协同能力带进iMessage",
           "title_en": null,
-          "title_original": "Anthropic更新Claude5.6文档:取消JSON输出保证，失败及隐藏文本均计费",
-          "summary": "According to Claude platform documentation, Anthropic updated the structured output specification around December 22, 2026. Claude5.6 and models after Claude5.5\nAccording to Claude platform documentation, Anthropic updated the structured output specification around December 22, 2026. Claude5.6 and models after Claude5.5\nAccording to Claude platform documentation, Anthropic updated the structured output specification around December 22, 2026. Claude5.6 and models after Claude5.5\nExplore AI Fronti",
+          "title_original": "从拉群定餐到订小木屋，Grok Bot把协同能力带进iMessage",
+          "summary": "On December 23, Elon Musk's AI agent Grok Bot announced that it is officially integrated with Apple iMessage. Users can either have one-on-one conversations wit\nOn December 23, Elon Musk's AI agent Grok Bot announced that it is officially integrated with Apple iMessage. Users can either have one-on-one conversations wit\nOn December 23, Elon Musk's AI agent Grok Bot announced that it is officially integrated with Apple iMessage. Users can either have one-on-one conversations wit\nExplore AI Fronti",
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/33062",
+          "url": "https://www.aibase.com/news/33065",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-23T05:18:45.049198Z",
+          "published_at": "2026-12-23T06:27:11.797212Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
@@ -755,18 +755,18 @@
       ],
       "items": [
         {
-          "id": "3566399a06a4be0156b9581c320505f08182902c",
-          "title": "Anthropic更新Claude5.6文档:取消JSON输出保证，失败及隐藏文本均计费",
-          "title_zh": "Anthropic更新Claude5.6文档:取消JSON输出保证，失败及隐藏文本均计费",
+          "id": "99dc2cf2e62e18fe3cab8873b93719e5405c0da4",
+          "title": "从拉群定餐到订小木屋，Grok Bot把协同能力带进iMessage",
+          "title_zh": "从拉群定餐到订小木屋，Grok Bot把协同能力带进iMessage",
           "title_en": null,
-          "title_original": "Anthropic更新Claude5.6文档:取消JSON输出保证，失败及隐藏文本均计费",
-          "summary": "According to Claude platform documentation, Anthropic updated the structured output specification around December 22, 2026. Claude5.6 and models after Claude5.5\nAccording to Claude platform documentation, Anthropic updated the structured output specification around December 22, 2026. Claude5.6 and models after Claude5.5\nAccording to Claude platform documentation, Anthropic updated the structured output specification around December 22, 2026. Claude5.6 and models after Claude5.5\nExplore AI Fronti",
+          "title_original": "从拉群定餐到订小木屋，Grok Bot把协同能力带进iMessage",
+          "summary": "On December 23, Elon Musk's AI agent Grok Bot announced that it is officially integrated with Apple iMessage. Users can either have one-on-one conversations wit\nOn December 23, Elon Musk's AI agent Grok Bot announced that it is officially integrated with Apple iMessage. Users can either have one-on-one conversations wit\nOn December 23, Elon Musk's AI agent Grok Bot announced that it is officially integrated with Apple iMessage. Users can either have one-on-one conversations wit\nExplore AI Fronti",
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/33062",
+          "url": "https://www.aibase.com/news/33065",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-23T05:18:45.049198Z",
+          "published_at": "2026-12-23T06:27:11.797212Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
@@ -794,6 +794,291 @@
         "high_ai_relevance",
         "high_importance"
       ],
+      "earliest_at": "2026-12-23T06:27:11.797212Z",
+      "latest_at": "2026-12-23T06:27:11.797212Z",
+      "primary_item": {
+        "id": "99dc2cf2e62e18fe3cab8873b93719e5405c0da4",
+        "title": "从拉群定餐到订小木屋，Grok Bot把协同能力带进iMessage",
+        "title_zh": "从拉群定餐到订小木屋，Grok Bot把协同能力带进iMessage",
+        "title_en": null,
+        "title_original": "从拉群定餐到订小木屋，Grok Bot把协同能力带进iMessage",
+        "summary": "On December 23, Elon Musk's AI agent Grok Bot announced that it is officially integrated with Apple iMessage. Users can either have one-on-one conversations wit\nOn December 23, Elon Musk's AI agent Grok Bot announced that it is officially integrated with Apple iMessage. Users can either have one-on-one conversations wit\nOn December 23, Elon Musk's AI agent Grok Bot announced that it is officially integrated with Apple iMessage. Users can either have one-on-one conversations wit\nExplore AI Fronti",
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/33065",
+        "source": "AIbase",
+        "source_name": "AIbase",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": null
+        }
+      }
+    },
+    {
+      "story_id": "story_80acdbfe06e4",
+      "title": "李飞飞团队发布生成式 3D 世界模型 Martel，一分钟造出可编辑 3D 世界",
+      "url": "https://www.aibase.com/news/33063",
+      "primary_url": "https://www.aibase.com/news/33063",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "fbe38d2488774b88a6041fbc4efd91039620e6cd",
+          "title": "李飞飞团队发布生成式 3D 世界模型 Martel，一分钟造出可编辑 3D 世界",
+          "title_zh": "李飞飞团队发布生成式 3D 世界模型 Martel，一分钟造出可编辑 3D 世界",
+          "title_en": null,
+          "title_original": "李飞飞团队发布生成式 3D 世界模型 Martel，一分钟造出可编辑 3D 世界",
+          "summary": "On the same day that GPT-Ada and Claude Opus 5.6 arrived in quick succession, World Labs, led by Fei-Fei Li’s team, launched Martel, a generative 3D world model\nOn the same day that GPT-Ada and Claude Opus 5.6 arrived in quick succession, World Labs, led by Fei-Fei Li’s team, launched Martel, a generative 3D world model\nOn the same day that GPT-Ada and Claude Opus 5.6 arrived in quick succession, World Labs, led by Fei-Fei Li’s team, launched Martel, a generative 3D world model\nExplore AI Fronti",
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/33063",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-23T06:27:11.797212Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "fbe38d2488774b88a6041fbc4efd91039620e6cd",
+          "title": "李飞飞团队发布生成式 3D 世界模型 Martel，一分钟造出可编辑 3D 世界",
+          "title_zh": "李飞飞团队发布生成式 3D 世界模型 Martel，一分钟造出可编辑 3D 世界",
+          "title_en": null,
+          "title_original": "李飞飞团队发布生成式 3D 世界模型 Martel，一分钟造出可编辑 3D 世界",
+          "summary": "On the same day that GPT-Ada and Claude Opus 5.6 arrived in quick succession, World Labs, led by Fei-Fei Li’s team, launched Martel, a generative 3D world model\nOn the same day that GPT-Ada and Claude Opus 5.6 arrived in quick succession, World Labs, led by Fei-Fei Li’s team, launched Martel, a generative 3D world model\nOn the same day that GPT-Ada and Claude Opus 5.6 arrived in quick succession, World Labs, led by Fei-Fei Li’s team, launched Martel, a generative 3D world model\nExplore AI Fronti",
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/33063",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-23T06:27:11.797212Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-23T06:27:11.797212Z",
+      "latest_at": "2026-12-23T06:27:11.797212Z",
+      "primary_item": {
+        "id": "fbe38d2488774b88a6041fbc4efd91039620e6cd",
+        "title": "李飞飞团队发布生成式 3D 世界模型 Martel，一分钟造出可编辑 3D 世界",
+        "title_zh": "李飞飞团队发布生成式 3D 世界模型 Martel，一分钟造出可编辑 3D 世界",
+        "title_en": null,
+        "title_original": "李飞飞团队发布生成式 3D 世界模型 Martel，一分钟造出可编辑 3D 世界",
+        "summary": "On the same day that GPT-Ada and Claude Opus 5.6 arrived in quick succession, World Labs, led by Fei-Fei Li’s team, launched Martel, a generative 3D world model\nOn the same day that GPT-Ada and Claude Opus 5.6 arrived in quick succession, World Labs, led by Fei-Fei Li’s team, launched Martel, a generative 3D world model\nOn the same day that GPT-Ada and Claude Opus 5.6 arrived in quick succession, World Labs, led by Fei-Fei Li’s team, launched Martel, a generative 3D world model\nExplore AI Fronti",
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/33063",
+        "source": "AIbase",
+        "source_name": "AIbase",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": null
+        }
+      }
+    },
+    {
+      "story_id": "story_ef3a559b6587",
+      "title": "预测400亿种变化后，AI设计的帕金森干细胞疗法获批人体试验",
+      "url": "https://www.aibase.com/news/33064",
+      "primary_url": "https://www.aibase.com/news/33064",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "1238958ba75832552d4d69202321b0759ddad352",
+          "title": "预测400亿种变化后，AI设计的帕金森干细胞疗法获批人体试验",
+          "title_zh": "预测400亿种变化后，AI设计的帕金森干细胞疗法获批人体试验",
+          "title_en": null,
+          "title_original": "预测400亿种变化后，AI设计的帕金森干细胞疗法获批人体试验",
+          "summary": "On December 23, Liu Xiaodong's team at Westlake University announced that ALC01, a new stem cell drug for Parkinson's disease developed based on a virtual stem\nOn December 23, Liu Xiaodong's team at Westlake University announced that ALC01, a new stem cell drug for Parkinson's disease developed based on a virtual stem\nOn December 23, Liu Xiaodong's team at Westlake University announced that ALC01, a new stem cell drug for Parkinson's disease developed based on a virtual stem\nExplore AI Frontiers",
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/33064",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-23T06:27:11.797212Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "1238958ba75832552d4d69202321b0759ddad352",
+          "title": "预测400亿种变化后，AI设计的帕金森干细胞疗法获批人体试验",
+          "title_zh": "预测400亿种变化后，AI设计的帕金森干细胞疗法获批人体试验",
+          "title_en": null,
+          "title_original": "预测400亿种变化后，AI设计的帕金森干细胞疗法获批人体试验",
+          "summary": "On December 23, Liu Xiaodong's team at Westlake University announced that ALC01, a new stem cell drug for Parkinson's disease developed based on a virtual stem\nOn December 23, Liu Xiaodong's team at Westlake University announced that ALC01, a new stem cell drug for Parkinson's disease developed based on a virtual stem\nOn December 23, Liu Xiaodong's team at Westlake University announced that ALC01, a new stem cell drug for Parkinson's disease developed based on a virtual stem\nExplore AI Frontiers",
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/33064",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-23T06:27:11.797212Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-23T06:27:11.797212Z",
+      "latest_at": "2026-12-23T06:27:11.797212Z",
+      "primary_item": {
+        "id": "1238958ba75832552d4d69202321b0759ddad352",
+        "title": "预测400亿种变化后，AI设计的帕金森干细胞疗法获批人体试验",
+        "title_zh": "预测400亿种变化后，AI设计的帕金森干细胞疗法获批人体试验",
+        "title_en": null,
+        "title_original": "预测400亿种变化后，AI设计的帕金森干细胞疗法获批人体试验",
+        "summary": "On December 23, Liu Xiaodong's team at Westlake University announced that ALC01, a new stem cell drug for Parkinson's disease developed based on a virtual stem\nOn December 23, Liu Xiaodong's team at Westlake University announced that ALC01, a new stem cell drug for Parkinson's disease developed based on a virtual stem\nOn December 23, Liu Xiaodong's team at Westlake University announced that ALC01, a new stem cell drug for Parkinson's disease developed based on a virtual stem\nExplore AI Frontiers",
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/33064",
+        "source": "AIbase",
+        "source_name": "AIbase",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": null
+        }
+      }
+    },
+    {
+      "story_id": "story_a503f5b95dc4",
+      "title": "Anthropic更新Claude5.6文档:取消JSON输出保证，失败及隐藏文本均计费",
+      "url": "https://www.aibase.com/news/33062",
+      "primary_url": "https://www.aibase.com/news/33062",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "3566399a06a4be0156b9581c320505f08182902c",
+          "title": "Anthropic更新Claude5.6文档:取消JSON输出保证，失败及隐藏文本均计费",
+          "title_zh": "Anthropic更新Claude5.6文档:取消JSON输出保证，失败及隐藏文本均计费",
+          "title_en": null,
+          "title_original": "Anthropic更新Claude5.6文档:取消JSON输出保证，失败及隐藏文本均计费",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/33062",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-23T05:18:45.049198Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "3566399a06a4be0156b9581c320505f08182902c",
+          "title": "Anthropic更新Claude5.6文档:取消JSON输出保证，失败及隐藏文本均计费",
+          "title_zh": "Anthropic更新Claude5.6文档:取消JSON输出保证，失败及隐藏文本均计费",
+          "title_en": null,
+          "title_original": "Anthropic更新Claude5.6文档:取消JSON输出保证，失败及隐藏文本均计费",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/33062",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-23T05:18:45.049198Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7647,
+      "importance": 0.7647,
+      "importance_score": 0.7647,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.9837,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
       "earliest_at": "2026-12-23T05:18:45.049198Z",
       "latest_at": "2026-12-23T05:18:45.049198Z",
       "primary_item": {
@@ -802,294 +1087,9 @@
         "title_zh": "Anthropic更新Claude5.6文档:取消JSON输出保证，失败及隐藏文本均计费",
         "title_en": null,
         "title_original": "Anthropic更新Claude5.6文档:取消JSON输出保证，失败及隐藏文本均计费",
-        "summary": "According to Claude platform documentation, Anthropic updated the structured output specification around December 22, 2026. Claude5.6 and models after Claude5.5\nAccording to Claude platform documentation, Anthropic updated the structured output specification around December 22, 2026. Claude5.6 and models after Claude5.5\nAccording to Claude platform documentation, Anthropic updated the structured output specification around December 22, 2026. Claude5.6 and models after Claude5.5\nExplore AI Fronti",
+        "summary": null,
         "recommend_reason_zh": null,
         "url": "https://www.aibase.com/news/33062",
-        "source": "AIbase",
-        "source_name": "AIbase",
-        "en": {
-          "title": null,
-          "summary": null,
-          "reason": null
-        }
-      }
-    },
-    {
-      "story_id": "story_81bee497220e",
-      "title": "AI 替人干活利润外流，英国未来十年或年亏 1100 亿英镑税",
-      "url": "https://www.aibase.com/news/33060",
-      "primary_url": "https://www.aibase.com/news/33060",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "2d267593cd8848317e511907defc51709ae69b2a",
-          "title": "AI 替人干活利润外流，英国未来十年或年亏 1100 亿英镑税",
-          "title_zh": "AI 替人干活利润外流，英国未来十年或年亏 1100 亿英镑税",
-          "title_en": null,
-          "title_original": "AI 替人干活利润外流，英国未来十年或年亏 1100 亿英镑税",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/33060",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-23T03:20:30.563582Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "2d267593cd8848317e511907defc51709ae69b2a",
-          "title": "AI 替人干活利润外流，英国未来十年或年亏 1100 亿英镑税",
-          "title_zh": "AI 替人干活利润外流，英国未来十年或年亏 1100 亿英镑税",
-          "title_en": null,
-          "title_original": "AI 替人干活利润外流，英国未来十年或年亏 1100 亿英镑税",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/33060",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-23T03:20:30.563582Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7625,
-      "importance": 0.7625,
-      "importance_score": 0.7625,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.9719,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-23T03:20:30.563582Z",
-      "latest_at": "2026-12-23T03:20:30.563582Z",
-      "primary_item": {
-        "id": "2d267593cd8848317e511907defc51709ae69b2a",
-        "title": "AI 替人干活利润外流，英国未来十年或年亏 1100 亿英镑税",
-        "title_zh": "AI 替人干活利润外流，英国未来十年或年亏 1100 亿英镑税",
-        "title_en": null,
-        "title_original": "AI 替人干活利润外流，英国未来十年或年亏 1100 亿英镑税",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/33060",
-        "source": "AIbase",
-        "source_name": "AIbase",
-        "en": {
-          "title": null,
-          "summary": null,
-          "reason": null
-        }
-      }
-    },
-    {
-      "story_id": "story_610b4d703149",
-      "title": "谷歌开源 GNM 数字人生态，单图直出可商用 3D 头部与全身预览",
-      "url": "https://www.aibase.com/news/33061",
-      "primary_url": "https://www.aibase.com/news/33061",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "11ecd331b8a2181d9e346366b005e03dbf251883",
-          "title": "谷歌开源 GNM 数字人生态，单图直出可商用 3D 头部与全身预览",
-          "title_zh": "谷歌开源 GNM 数字人生态，单图直出可商用 3D 头部与全身预览",
-          "title_en": null,
-          "title_original": "谷歌开源 GNM 数字人生态，单图直出可商用 3D 头部与全身预览",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/33061",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-23T03:20:30.563582Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "11ecd331b8a2181d9e346366b005e03dbf251883",
-          "title": "谷歌开源 GNM 数字人生态，单图直出可商用 3D 头部与全身预览",
-          "title_zh": "谷歌开源 GNM 数字人生态，单图直出可商用 3D 头部与全身预览",
-          "title_en": null,
-          "title_original": "谷歌开源 GNM 数字人生态，单图直出可商用 3D 头部与全身预览",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/33061",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-23T03:20:30.563582Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7625,
-      "importance": 0.7625,
-      "importance_score": 0.7625,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.9719,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-23T03:20:30.563582Z",
-      "latest_at": "2026-12-23T03:20:30.563582Z",
-      "primary_item": {
-        "id": "11ecd331b8a2181d9e346366b005e03dbf251883",
-        "title": "谷歌开源 GNM 数字人生态，单图直出可商用 3D 头部与全身预览",
-        "title_zh": "谷歌开源 GNM 数字人生态，单图直出可商用 3D 头部与全身预览",
-        "title_en": null,
-        "title_original": "谷歌开源 GNM 数字人生态，单图直出可商用 3D 头部与全身预览",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/33061",
-        "source": "AIbase",
-        "source_name": "AIbase",
-        "en": {
-          "title": null,
-          "summary": null,
-          "reason": null
-        }
-      }
-    },
-    {
-      "story_id": "story_efcfb8e10af3",
-      "title": "ChatGPT 打通微软 Office 聊天记录，手机聊完电脑接着改",
-      "url": "https://www.aibase.com/news/33057",
-      "primary_url": "https://www.aibase.com/news/33057",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "92098ef4a93c22bd75ee830741e4433bb5085242",
-          "title": "ChatGPT 打通微软 Office 聊天记录，手机聊完电脑接着改",
-          "title_zh": "ChatGPT 打通微软 Office 聊天记录，手机聊完电脑接着改",
-          "title_en": null,
-          "title_original": "ChatGPT 打通微软 Office 聊天记录，手机聊完电脑接着改",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/33057",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-23T02:22:24.914699Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "92098ef4a93c22bd75ee830741e4433bb5085242",
-          "title": "ChatGPT 打通微软 Office 聊天记录，手机聊完电脑接着改",
-          "title_zh": "ChatGPT 打通微软 Office 聊天记录，手机聊完电脑接着改",
-          "title_en": null,
-          "title_original": "ChatGPT 打通微软 Office 聊天记录，手机聊完电脑接着改",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/33057",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-23T02:22:24.914699Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7601,
-      "importance": 0.7601,
-      "importance_score": 0.7601,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.9584,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-23T02:22:24.914699Z",
-      "latest_at": "2026-12-23T02:22:24.914699Z",
-      "primary_item": {
-        "id": "92098ef4a93c22bd75ee830741e4433bb5085242",
-        "title": "ChatGPT 打通微软 Office 聊天记录，手机聊完电脑接着改",
-        "title_zh": "ChatGPT 打通微软 Office 聊天记录，手机聊完电脑接着改",
-        "title_en": null,
-        "title_original": "ChatGPT 打通微软 Office 聊天记录，手机聊完电脑接着改",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/33057",
         "source": "AIbase",
         "source_name": "AIbase",
         "en": {
@@ -1120,7 +1120,7 @@
           "source_name": "Product Hunt",
           "site_id": "producthunt",
           "published_at": "2026-12-21T20:08:49Z",
-          "updated_at": "2026-12-23T05:04:54Z",
+          "updated_at": "2026-12-23T06:29:42Z",
           "recency_basis": "updated_at",
           "en": {
             "title": null,
@@ -1211,7 +1211,7 @@
           "source_name": "Product Hunt",
           "site_id": "producthunt",
           "published_at": "2026-12-21T20:08:49Z",
-          "updated_at": "2026-12-23T05:04:54Z",
+          "updated_at": "2026-12-23T06:29:42Z",
           "recency_basis": "updated_at",
           "en": {
             "title": null,
@@ -1285,15 +1285,15 @@
       ],
       "item_count": 4,
       "duplicate_count": 4,
-      "score": 0.6436,
-      "importance": 0.6436,
-      "importance_score": 0.6436,
+      "score": 0.6442,
+      "importance": 0.6442,
+      "importance_score": 0.6442,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.54,
         "ai_relevance": 0.65,
-        "recency": 0.9967,
+        "recency": 1.0,
         "story_heat": 0.75
       },
       "category": "multi_source",
@@ -1301,7 +1301,7 @@
         "multi_source"
       ],
       "earliest_at": "2026-12-22T09:12:20.051000Z",
-      "latest_at": "2026-12-23T05:04:54Z",
+      "latest_at": "2026-12-23T06:29:42Z",
       "primary_item": {
         "id": "d2cdea5aa2ae5b3ec854ed95f473744b1602b3d5",
         "title": "Claude Opus 5.6 — Anthropic 用于编码、设计和 3D 构建的新模型 / Claude Opus 5.6 — Anthropic's new model for coding, design and 3D builds",
@@ -1321,26 +1321,26 @@
       }
     },
     {
-      "story_id": "story_ff892fb51e9e",
-      "title": "Claude 苹果端能自己填密码了，Passkey 逐次把关",
-      "url": "https://www.aibase.com/news/33054",
-      "primary_url": "https://www.aibase.com/news/33054",
+      "story_id": "story_81bee497220e",
+      "title": "AI 替人干活利润外流，英国未来十年或年亏 1100 亿英镑税",
+      "url": "https://www.aibase.com/news/33060",
+      "primary_url": "https://www.aibase.com/news/33060",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "09b9880f0bff68f4c0ee83194032cfff9202b8a1",
-          "title": "Claude 苹果端能自己填密码了，Passkey 逐次把关",
-          "title_zh": "Claude 苹果端能自己填密码了，Passkey 逐次把关",
+          "id": "2d267593cd8848317e511907defc51709ae69b2a",
+          "title": "AI 替人干活利润外流，英国未来十年或年亏 1100 亿英镑税",
+          "title_zh": "AI 替人干活利润外流，英国未来十年或年亏 1100 亿英镑税",
           "title_en": null,
-          "title_original": "Claude 苹果端能自己填密码了，Passkey 逐次把关",
+          "title_original": "AI 替人干活利润外流，英国未来十年或年亏 1100 亿英镑税",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/33054",
+          "url": "https://www.aibase.com/news/33060",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-23T02:22:24.914699Z",
+          "published_at": "2026-12-23T03:20:30.563582Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
@@ -1356,18 +1356,18 @@
       ],
       "items": [
         {
-          "id": "09b9880f0bff68f4c0ee83194032cfff9202b8a1",
-          "title": "Claude 苹果端能自己填密码了，Passkey 逐次把关",
-          "title_zh": "Claude 苹果端能自己填密码了，Passkey 逐次把关",
+          "id": "2d267593cd8848317e511907defc51709ae69b2a",
+          "title": "AI 替人干活利润外流，英国未来十年或年亏 1100 亿英镑税",
+          "title_zh": "AI 替人干活利润外流，英国未来十年或年亏 1100 亿英镑税",
           "title_en": null,
-          "title_original": "Claude 苹果端能自己填密码了，Passkey 逐次把关",
+          "title_original": "AI 替人干活利润外流，英国未来十年或年亏 1100 亿英镑税",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/33054",
+          "url": "https://www.aibase.com/news/33060",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-23T02:22:24.914699Z",
+          "published_at": "2026-12-23T03:20:30.563582Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
@@ -1379,15 +1379,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7601,
-      "importance": 0.7601,
-      "importance_score": 0.7601,
+      "score": 0.7597,
+      "importance": 0.7597,
+      "importance_score": 0.7597,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9584,
+        "recency": 0.9561,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1395,17 +1395,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-23T02:22:24.914699Z",
-      "latest_at": "2026-12-23T02:22:24.914699Z",
+      "earliest_at": "2026-12-23T03:20:30.563582Z",
+      "latest_at": "2026-12-23T03:20:30.563582Z",
       "primary_item": {
-        "id": "09b9880f0bff68f4c0ee83194032cfff9202b8a1",
-        "title": "Claude 苹果端能自己填密码了，Passkey 逐次把关",
-        "title_zh": "Claude 苹果端能自己填密码了，Passkey 逐次把关",
+        "id": "2d267593cd8848317e511907defc51709ae69b2a",
+        "title": "AI 替人干活利润外流，英国未来十年或年亏 1100 亿英镑税",
+        "title_zh": "AI 替人干活利润外流，英国未来十年或年亏 1100 亿英镑税",
         "title_en": null,
-        "title_original": "Claude 苹果端能自己填密码了，Passkey 逐次把关",
+        "title_original": "AI 替人干活利润外流，英国未来十年或年亏 1100 亿英镑税",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/33054",
+        "url": "https://www.aibase.com/news/33060",
         "source": "AIbase",
         "source_name": "AIbase",
         "en": {
@@ -1416,26 +1416,26 @@
       }
     },
     {
-      "story_id": "story_bc192f32c9ae",
-      "title": "Meta推出Muse Network，支持多用户AI代理后台协同与任务执行",
-      "url": "https://www.aibase.com/news/33052",
-      "primary_url": "https://www.aibase.com/news/33052",
+      "story_id": "story_610b4d703149",
+      "title": "谷歌开源 GNM 数字人生态，单图直出可商用 3D 头部与全身预览",
+      "url": "https://www.aibase.com/news/33061",
+      "primary_url": "https://www.aibase.com/news/33061",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "5cf3be3d7db03341a28afcfae5ac0e753e41d4a4",
-          "title": "Meta推出Muse Network，支持多用户AI代理后台协同与任务执行",
-          "title_zh": "Meta推出Muse Network，支持多用户AI代理后台协同与任务执行",
+          "id": "11ecd331b8a2181d9e346366b005e03dbf251883",
+          "title": "谷歌开源 GNM 数字人生态，单图直出可商用 3D 头部与全身预览",
+          "title_zh": "谷歌开源 GNM 数字人生态，单图直出可商用 3D 头部与全身预览",
           "title_en": null,
-          "title_original": "Meta推出Muse Network，支持多用户AI代理后台协同与任务执行",
+          "title_original": "谷歌开源 GNM 数字人生态，单图直出可商用 3D 头部与全身预览",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/33052",
+          "url": "https://www.aibase.com/news/33061",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-23T02:22:24.914699Z",
+          "published_at": "2026-12-23T03:20:30.563582Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
@@ -1451,18 +1451,18 @@
       ],
       "items": [
         {
-          "id": "5cf3be3d7db03341a28afcfae5ac0e753e41d4a4",
-          "title": "Meta推出Muse Network，支持多用户AI代理后台协同与任务执行",
-          "title_zh": "Meta推出Muse Network，支持多用户AI代理后台协同与任务执行",
+          "id": "11ecd331b8a2181d9e346366b005e03dbf251883",
+          "title": "谷歌开源 GNM 数字人生态，单图直出可商用 3D 头部与全身预览",
+          "title_zh": "谷歌开源 GNM 数字人生态，单图直出可商用 3D 头部与全身预览",
           "title_en": null,
-          "title_original": "Meta推出Muse Network，支持多用户AI代理后台协同与任务执行",
+          "title_original": "谷歌开源 GNM 数字人生态，单图直出可商用 3D 头部与全身预览",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/33052",
+          "url": "https://www.aibase.com/news/33061",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-23T02:22:24.914699Z",
+          "published_at": "2026-12-23T03:20:30.563582Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
@@ -1474,15 +1474,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7601,
-      "importance": 0.7601,
-      "importance_score": 0.7601,
+      "score": 0.7597,
+      "importance": 0.7597,
+      "importance_score": 0.7597,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9584,
+        "recency": 0.9561,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1490,17 +1490,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-23T02:22:24.914699Z",
-      "latest_at": "2026-12-23T02:22:24.914699Z",
+      "earliest_at": "2026-12-23T03:20:30.563582Z",
+      "latest_at": "2026-12-23T03:20:30.563582Z",
       "primary_item": {
-        "id": "5cf3be3d7db03341a28afcfae5ac0e753e41d4a4",
-        "title": "Meta推出Muse Network，支持多用户AI代理后台协同与任务执行",
-        "title_zh": "Meta推出Muse Network，支持多用户AI代理后台协同与任务执行",
+        "id": "11ecd331b8a2181d9e346366b005e03dbf251883",
+        "title": "谷歌开源 GNM 数字人生态，单图直出可商用 3D 头部与全身预览",
+        "title_zh": "谷歌开源 GNM 数字人生态，单图直出可商用 3D 头部与全身预览",
         "title_en": null,
-        "title_original": "Meta推出Muse Network，支持多用户AI代理后台协同与任务执行",
+        "title_original": "谷歌开源 GNM 数字人生态，单图直出可商用 3D 头部与全身预览",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/33052",
+        "url": "https://www.aibase.com/news/33061",
         "source": "AIbase",
         "source_name": "AIbase",
         "en": {
@@ -1511,22 +1511,22 @@
       }
     },
     {
-      "story_id": "story_0ba1c54d069a",
-      "title": "OpenAI 为 Mac 版 ChatGPT Skydive 上线 /festive 圣诞彩灯彩蛋",
-      "url": "https://www.aibase.com/news/33055",
-      "primary_url": "https://www.aibase.com/news/33055",
+      "story_id": "story_efcfb8e10af3",
+      "title": "ChatGPT 打通微软 Office 聊天记录，手机聊完电脑接着改",
+      "url": "https://www.aibase.com/news/33057",
+      "primary_url": "https://www.aibase.com/news/33057",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "5bbcbd14381434955557c9418fa86b27e850e424",
-          "title": "OpenAI 为 Mac 版 ChatGPT Skydive 上线 /festive 圣诞彩灯彩蛋",
-          "title_zh": "OpenAI 为 Mac 版 ChatGPT Skydive 上线 /festive 圣诞彩灯彩蛋",
+          "id": "92098ef4a93c22bd75ee830741e4433bb5085242",
+          "title": "ChatGPT 打通微软 Office 聊天记录，手机聊完电脑接着改",
+          "title_zh": "ChatGPT 打通微软 Office 聊天记录，手机聊完电脑接着改",
           "title_en": null,
-          "title_original": "OpenAI 为 Mac 版 ChatGPT Skydive 上线 /festive 圣诞彩灯彩蛋",
+          "title_original": "ChatGPT 打通微软 Office 聊天记录，手机聊完电脑接着改",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/33055",
+          "url": "https://www.aibase.com/news/33057",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
@@ -1546,14 +1546,14 @@
       ],
       "items": [
         {
-          "id": "5bbcbd14381434955557c9418fa86b27e850e424",
-          "title": "OpenAI 为 Mac 版 ChatGPT Skydive 上线 /festive 圣诞彩灯彩蛋",
-          "title_zh": "OpenAI 为 Mac 版 ChatGPT Skydive 上线 /festive 圣诞彩灯彩蛋",
+          "id": "92098ef4a93c22bd75ee830741e4433bb5085242",
+          "title": "ChatGPT 打通微软 Office 聊天记录，手机聊完电脑接着改",
+          "title_zh": "ChatGPT 打通微软 Office 聊天记录，手机聊完电脑接着改",
           "title_en": null,
-          "title_original": "OpenAI 为 Mac 版 ChatGPT Skydive 上线 /festive 圣诞彩灯彩蛋",
+          "title_original": "ChatGPT 打通微软 Office 聊天记录，手机聊完电脑接着改",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/33055",
+          "url": "https://www.aibase.com/news/33057",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
@@ -1569,15 +1569,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7601,
-      "importance": 0.7601,
-      "importance_score": 0.7601,
+      "score": 0.7573,
+      "importance": 0.7573,
+      "importance_score": 0.7573,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9584,
+        "recency": 0.9428,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1588,14 +1588,14 @@
       "earliest_at": "2026-12-23T02:22:24.914699Z",
       "latest_at": "2026-12-23T02:22:24.914699Z",
       "primary_item": {
-        "id": "5bbcbd14381434955557c9418fa86b27e850e424",
-        "title": "OpenAI 为 Mac 版 ChatGPT Skydive 上线 /festive 圣诞彩灯彩蛋",
-        "title_zh": "OpenAI 为 Mac 版 ChatGPT Skydive 上线 /festive 圣诞彩灯彩蛋",
+        "id": "92098ef4a93c22bd75ee830741e4433bb5085242",
+        "title": "ChatGPT 打通微软 Office 聊天记录，手机聊完电脑接着改",
+        "title_zh": "ChatGPT 打通微软 Office 聊天记录，手机聊完电脑接着改",
         "title_en": null,
-        "title_original": "OpenAI 为 Mac 版 ChatGPT Skydive 上线 /festive 圣诞彩灯彩蛋",
+        "title_original": "ChatGPT 打通微软 Office 聊天记录，手机聊完电脑接着改",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/33055",
+        "url": "https://www.aibase.com/news/33057",
         "source": "AIbase",
         "source_name": "AIbase",
         "en": {
@@ -1793,15 +1793,15 @@
       ],
       "item_count": 4,
       "duplicate_count": 4,
-      "score": 0.5781,
-      "importance": 0.5781,
-      "importance_score": 0.5781,
+      "score": 0.5754,
+      "importance": 0.5754,
+      "importance_score": 0.5754,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9015,
+        "recency": 0.8868,
         "story_heat": 0.75
       },
       "category": "multi_source",
@@ -1849,7 +1849,7 @@
           "source_name": "Product Hunt",
           "site_id": "producthunt",
           "published_at": "2026-12-21T14:55:25Z",
-          "updated_at": "2026-12-23T04:48:11Z",
+          "updated_at": "2026-12-23T06:13:57Z",
           "recency_basis": "updated_at",
           "en": {
             "title": null,
@@ -1898,7 +1898,7 @@
           "source_name": "Product Hunt",
           "site_id": "producthunt",
           "published_at": "2026-12-21T14:55:25Z",
-          "updated_at": "2026-12-23T04:48:11Z",
+          "updated_at": "2026-12-23T06:13:57Z",
           "recency_basis": "updated_at",
           "en": {
             "title": null,
@@ -1930,15 +1930,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.597,
-      "importance": 0.597,
-      "importance_score": 0.597,
+      "score": 0.5978,
+      "importance": 0.5978,
+      "importance_score": 0.5978,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.4752,
         "source_tier": 0.54,
         "ai_relevance": 0.66,
-        "recency": 0.9927,
+        "recency": 0.9968,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1946,7 +1946,7 @@
         "multi_source"
       ],
       "earliest_at": "2026-12-22T17:07:25.935000Z",
-      "latest_at": "2026-12-23T04:48:11Z",
+      "latest_at": "2026-12-23T06:13:57Z",
       "primary_item": {
         "id": "d8dbbdba323a84d880717883d035ba2a9c9ed5f0",
         "title": "GPT-Ada — OpenAI 芯片、代码和机器人的新前沿模型 / GPT-Ada — OpenAI's new frontier model for chips, code and robots",
@@ -2021,7 +2021,7 @@
           "title_zh": "我不同意接受人工智能公司的管辖",
           "title_en": "I do not consent to be governed by AI corporations",
           "title_original": "I do not consent to be governed by AI corporations",
-          "summary": "The US result was heavy regulation of railroads and the beginnings of antitrust law. Some countries just nationalized them.\nreply\nreply\nIn order for upland farming to work in the lower altitudes (half the rainfall) of the Tigris and Euphrates valleys, a government monopolized the digging of canals, wells, and the allocation of water. This is Sumer, Uruk, Babylon. Digging was a slave-labor job as the government captured all of the value, while an elite got their state-apportioned city land watere",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://news.ycombinator.com/item?id=51011848",
           "source": "hackernews",
@@ -2092,7 +2092,7 @@
           "title_zh": "我不同意接受人工智能公司的管辖",
           "title_en": "I do not consent to be governed by AI corporations",
           "title_original": "I do not consent to be governed by AI corporations",
-          "summary": "The US result was heavy regulation of railroads and the beginnings of antitrust law. Some countries just nationalized them.\nreply\nreply\nIn order for upland farming to work in the lower altitudes (half the rainfall) of the Tigris and Euphrates valleys, a government monopolized the digging of canals, wells, and the allocation of water. This is Sumer, Uruk, Babylon. Digging was a slave-labor job as the government captured all of the value, while an elite got their state-apportioned city land watere",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://news.ycombinator.com/item?id=51011848",
           "source": "hackernews",
@@ -2110,15 +2110,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5543,
-      "importance": 0.5543,
-      "importance_score": 0.5543,
+      "score": 0.5516,
+      "importance": 0.5516,
+      "importance_score": 0.5516,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9084,
+        "recency": 0.8936,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -2290,15 +2290,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5537,
-      "importance": 0.5537,
-      "importance_score": 0.5537,
+      "score": 0.551,
+      "importance": 0.551,
+      "importance_score": 0.551,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.905,
+        "recency": 0.8902,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -2326,22 +2326,22 @@
       }
     },
     {
-      "story_id": "story_359548653136",
-      "title": "谷歌在 AI 概览与 AI 模式测试新广告格式及对话式赞助板块",
-      "url": "https://www.aibase.com/news/33053",
-      "primary_url": "https://www.aibase.com/news/33053",
+      "story_id": "story_ff892fb51e9e",
+      "title": "Claude 苹果端能自己填密码了，Passkey 逐次把关",
+      "url": "https://www.aibase.com/news/33054",
+      "primary_url": "https://www.aibase.com/news/33054",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "56ee3fa6d36988bcb6b56715b5bec6207718db28",
-          "title": "谷歌在 AI 概览与 AI 模式测试新广告格式及对话式赞助板块",
-          "title_zh": "谷歌在 AI 概览与 AI 模式测试新广告格式及对话式赞助板块",
+          "id": "09b9880f0bff68f4c0ee83194032cfff9202b8a1",
+          "title": "Claude 苹果端能自己填密码了，Passkey 逐次把关",
+          "title_zh": "Claude 苹果端能自己填密码了，Passkey 逐次把关",
           "title_en": null,
-          "title_original": "谷歌在 AI 概览与 AI 模式测试新广告格式及对话式赞助板块",
+          "title_original": "Claude 苹果端能自己填密码了，Passkey 逐次把关",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/33053",
+          "url": "https://www.aibase.com/news/33054",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
@@ -2361,14 +2361,14 @@
       ],
       "items": [
         {
-          "id": "56ee3fa6d36988bcb6b56715b5bec6207718db28",
-          "title": "谷歌在 AI 概览与 AI 模式测试新广告格式及对话式赞助板块",
-          "title_zh": "谷歌在 AI 概览与 AI 模式测试新广告格式及对话式赞助板块",
+          "id": "09b9880f0bff68f4c0ee83194032cfff9202b8a1",
+          "title": "Claude 苹果端能自己填密码了，Passkey 逐次把关",
+          "title_zh": "Claude 苹果端能自己填密码了，Passkey 逐次把关",
           "title_en": null,
-          "title_original": "谷歌在 AI 概览与 AI 模式测试新广告格式及对话式赞助板块",
+          "title_original": "Claude 苹果端能自己填密码了，Passkey 逐次把关",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/33053",
+          "url": "https://www.aibase.com/news/33054",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
@@ -2384,15 +2384,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7601,
-      "importance": 0.7601,
-      "importance_score": 0.7601,
+      "score": 0.7573,
+      "importance": 0.7573,
+      "importance_score": 0.7573,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9584,
+        "recency": 0.9428,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -2403,14 +2403,14 @@
       "earliest_at": "2026-12-23T02:22:24.914699Z",
       "latest_at": "2026-12-23T02:22:24.914699Z",
       "primary_item": {
-        "id": "56ee3fa6d36988bcb6b56715b5bec6207718db28",
-        "title": "谷歌在 AI 概览与 AI 模式测试新广告格式及对话式赞助板块",
-        "title_zh": "谷歌在 AI 概览与 AI 模式测试新广告格式及对话式赞助板块",
+        "id": "09b9880f0bff68f4c0ee83194032cfff9202b8a1",
+        "title": "Claude 苹果端能自己填密码了，Passkey 逐次把关",
+        "title_zh": "Claude 苹果端能自己填密码了，Passkey 逐次把关",
         "title_en": null,
-        "title_original": "谷歌在 AI 概览与 AI 模式测试新广告格式及对话式赞助板块",
+        "title_original": "Claude 苹果端能自己填密码了，Passkey 逐次把关",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/33053",
+        "url": "https://www.aibase.com/news/33054",
         "source": "AIbase",
         "source_name": "AIbase",
         "en": {

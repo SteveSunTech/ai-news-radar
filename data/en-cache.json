@@ -527,6 +527,10 @@
     "at": "2026-12-18T11:18:39.503359Z",
     "text": ""
   },
+  "en1|summary|488e796da877106d467f2b22f97794cf7561beda": {
+    "at": "2026-12-23T06:27:11.797212Z",
+    "text": ""
+  },
   "en1|summary|48abe95d05c73c196ad52c2de778e797740541d9": {
     "at": "2026-12-05T04:22:04.592326Z",
     "text": "On the evening of December 3, MiniMax released the M4 model: 2.74 trillion parameters, 66 billion activated per token, support for a one-million-token context, and the strongest model in MiniMax's lineup.\n\nIt is the only open-source model at this size (the ~3T class) with a high ceiling that can support large-scale RL.\n\nM4's release matters enormously for Chinese models right now, and it has given everyone a confidence boost.\n\nIt signals that even under the dual constraints of restricted high-end imported compute chips and HBM memory, Chinese teams can still build ~3T-class base models at the frontier — without distilling from overseas closed-source models, and without gutting model performance to accommodate domestic chips.\n\nLooking at the technical report (titled Scaling Intelligence under Compute Constraints), M4's underlying logic runs like this: on one hand, in-house sparse attention MSA2 plus hardware-software co-optimization delivers deep adaptation to domestic chips from Huawei, Alibaba and others; with HBM capacity and bandwidth only half that of Nvidia's GB300..."
@@ -1053,6 +1057,10 @@
   },
   "en1|summary|94ee4d9f4f9b7c22252514b816f2ce47caec1e7a": {
     "at": "2026-12-20T11:18:42.867872Z",
+    "text": ""
+  },
+  "en1|summary|950a10f943da7da3c905ed4f61bacd7f175642fb": {
+    "at": "2026-12-23T06:27:11.797212Z",
     "text": ""
   },
   "en1|summary|954754fcc12afddf2db577d0adcdf6fd121181eb": {
@@ -3127,6 +3135,10 @@
     "at": "2026-12-16T08:24:00.147838Z",
     "text": ""
   },
+  "en1|title|473b4022eafee6a5de512d197891bf70b62a70fd": {
+    "at": "2026-12-23T06:27:11.797212Z",
+    "text": ""
+  },
   "en1|title|4748c5a010646515eda12547937e37bf9deee84e": {
     "at": "2026-12-16T21:20:59.029737Z",
     "text": ""
@@ -3695,6 +3707,10 @@
     "at": "2026-12-18T07:20:11.186725Z",
     "text": ""
   },
+  "en1|title|6526e069c6954e6fe2eb3aeb407cf0f47cbef77f": {
+    "at": "2026-12-23T06:27:11.797212Z",
+    "text": ""
+  },
   "en1|title|653b40c6f36721601b1ca4d7d36c4b91c9adee35": {
     "at": "2026-12-02T12:27:04.934937Z",
     "text": "Amazon unveils Trainium3SR system: a dedicated SRAM chip paired with Trainium3 boosts inference output by 450%"
@@ -3891,6 +3907,10 @@
     "at": "2026-12-10T06:53:29.950694Z",
     "text": "Evolution and governance of AI-native architectures: building a production-grade agent foundation with gateways, sandboxes, and heterogeneous scheduling | AICon Beijing"
   },
+  "en1|title|6f2fed70563553a1985c9dd651442e5df4eb2576": {
+    "at": "2026-12-23T06:27:11.797212Z",
+    "text": ""
+  },
   "en1|title|6f6d8e0c33ec3d3e600c8971070114e96cc35630": {
     "at": "2026-12-22T05:19:23.536384Z",
     "text": ""
@@ -3986,6 +4006,10 @@
   "en1|title|73b0e4fe0db049d7f9897b7c956e936965b4c30c": {
     "at": "2026-12-08T22:24:21.315752Z",
     "text": "Designing an Agent Sandbox from Scratch: How Do You Stop Child Processes from Escaping?"
+  },
+  "en1|title|73c00669bfd179e9b5bfddabd84905e9b3b4bb6c": {
+    "at": "2026-12-23T06:27:11.797212Z",
+    "text": ""
   },
   "en1|title|73ee208e40a363fc48459bd66129ff59d261eb93": {
     "at": "2026-12-16T08:24:00.147838Z",
@@ -5818,6 +5842,10 @@
   "en1|title|d29bd9454eeb0fbfb9b207c0cd2847c7706a61af": {
     "at": "2026-12-10T06:53:29.950694Z",
     "text": "Opus5.5 and Gemini4 + Open-Source AI Editing: A Step-by-Step Tutorial! Sharing an Open-Source Workflow for Videos That Hit 1,000 Likes"
+  },
+  "en1|title|d2d1c8611921a39a22a9375499c1b3f0968c1926": {
+    "at": "2026-12-23T06:27:11.797212Z",
+    "text": ""
   },
   "en1|title|d2e0761b26a9aa486e145f1e36230db976fec3c8": {
     "at": "2026-12-10T15:25:38.334150Z",
