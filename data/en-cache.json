@@ -575,6 +575,10 @@
     "at": "2026-12-13T19:56:03.610828Z",
     "text": "So how good is GPT-6.3-Astra, really?\n\nOpenAI released GPT-6.3-Astra last night, and a lot of you have been asking me in my DMs whether it's really as strong as the online hype suggests.\n\nThe fact that so many of you are asking means you still trust my reviews. As a tech product blogger, I'll just give it to you straight.\n\nThe previous version, GPT-6.2-Astra, was genuinely weak. It was supposed to take on Opus 5.5 and Fable 5.2, and it couldn't beat them—then out of nowhere came Google Gemini 4 Neon.\n\nBasically, it was originally aimed only at Anthropic, but then Gemini came back swinging. Right after my late-night review I told you all that Neon was extremely strong across the board, and the near-unanimous online verdict afterward bore that out.\n\nSo with pressure on two fronts, GPT-6.3-Astra has finally delivered a model that can actually compete. From that angle, Codex users have already been poached—if it weren't strong, they simply couldn't have released it.\n\nGPT's frontend design has long been criticized, and internally they knew it. They previously acquired NextSlide, a team with product taste, essentially to make a real commitment to improving this. I'd been puzzled, since they'd already been making moves..."
   },
+  "en1|summary|530dcd5bff78472694a34cf64a429982ac89a421": {
+    "at": "2026-12-23T02:22:24.914699Z",
+    "text": ""
+  },
   "en1|summary|5315abbfb5fa2cc23195c6b9f37bd6581d962cdb": {
     "at": "2026-12-14T09:29:27.623626Z",
     "text": ""
@@ -1767,6 +1771,10 @@
     "at": "2026-12-03T16:34:32.678944Z",
     "text": "How do multi-agent systems scale into enterprise production? Breaking down the evolution of openJiuwen's high-availability, multi-replica architecture"
   },
+  "en1|title|033b08a834ea7284be059c504b46f7286ead70bd": {
+    "at": "2026-12-23T02:22:24.914699Z",
+    "text": ""
+  },
   "en1|title|03763de98f6c18e65d922ba5adb01e49836c9bf9": {
     "at": "2026-12-21T09:22:58.757219Z",
     "text": ""
@@ -2311,6 +2319,10 @@
     "at": "2026-12-04T02:01:55.439151Z",
     "text": "Architecture analysis of always-on Agent systems: an in-depth look at Anthropic's \"Building always-on agents"
   },
+  "en1|title|1d2a5c5da981b0d6b52ff3202386fab32cb8a269": {
+    "at": "2026-12-23T02:22:24.914699Z",
+    "text": ""
+  },
   "en1|title|1d2aeff64b51b16b70d0ccf037d676b680d22b91": {
     "at": "2026-12-06T23:24:22.893531Z",
     "text": "StudyBolt – All your AI learning tools in one platform"
@@ -2627,6 +2639,10 @@
     "at": "2026-12-09T07:41:07.937461Z",
     "text": "Amazon Bedrock AgentCore Identity launches: delivering identity security for AI Agent applications at scale"
   },
+  "en1|title|2b0e02b00d7b62166007964a952b79c56d4354de": {
+    "at": "2026-12-23T02:22:24.914699Z",
+    "text": ""
+  },
   "en1|title|2b2a534c0c3a3a9d9d3e58ff537a21e25fc2cd87": {
     "at": "2026-12-21T01:24:36.507137Z",
     "text": ""
@@ -2803,6 +2819,10 @@
     "at": "2026-12-08T11:54:01.288835Z",
     "text": "A 7-million-line engine rewritten 5 times in a few weeks with AI, performance up 900x: the agent only improved 1% — the soul of the game is still hand-written"
   },
+  "en1|title|3595b7eda40189030b3010f41d5291d3a150666b": {
+    "at": "2026-12-23T02:22:24.914699Z",
+    "text": ""
+  },
   "en1|title|35b82e27d892f2fe85cc5a3f63c8467172cb0fef": {
     "at": "2026-12-05T04:22:04.592326Z",
     "text": "It's blowing up — the Codex of the film and TV world has arrived!"
@@ -2889,6 +2909,10 @@
   },
   "en1|title|3b74cc8e9e043edbf0fc3e8d28efe74141215b72": {
     "at": "2026-12-21T05:20:27.031036Z",
+    "text": ""
+  },
+  "en1|title|3bbc40215819afadb35098370cf8a34f4ad1bcd0": {
+    "at": "2026-12-23T02:22:24.914699Z",
     "text": ""
   },
   "en1|title|3bd1bddd7382474f6820b5f69204694af0df8161": {
@@ -3149,6 +3173,10 @@
   },
   "en1|title|49f9416b762179f841df12d0cd8ce01891bd8ca4": {
     "at": "2026-12-14T07:34:31.014852Z",
+    "text": ""
+  },
+  "en1|title|4a4bdc01a09efd082b6f083ceadfab755175c5e6": {
+    "at": "2026-12-23T02:22:24.914699Z",
     "text": ""
   },
   "en1|title|4a6f1b670ef50f1ad90fb3bdbb37e76e427da0c5": {
@@ -3687,6 +3715,10 @@
     "at": "2026-12-21T06:33:20.241418Z",
     "text": ""
   },
+  "en1|title|67646d2b45dcb26fd1d59e8ab1ab4767fc4cde7c": {
+    "at": "2026-12-23T02:22:24.914699Z",
+    "text": ""
+  },
   "en1|title|6777a608d038318dee6059588ad6a461baec9b8d": {
     "at": "2026-12-07T09:53:42.242501Z",
     "text": "Putting AI coding agents into one workbench: an open-source multi-Agent orchestration platform, Milletcode in practice"
@@ -3786,6 +3818,10 @@
   "en1|title|6bc6f24bf63bdc749c540136a0232850a2fe9763": {
     "at": "2026-12-11T16:28:43.145900Z",
     "text": "After 20 years in ERP, I built an AI mistake-tracking tool for my high school senior"
+  },
+  "en1|title|6c7b444b0ed02b18409b8be52c2c51202c4299b3": {
+    "at": "2026-12-23T02:22:24.914699Z",
+    "text": ""
   },
   "en1|title|6cbf7d6de2ac4969652653b4b30392b79bf676fc": {
     "at": "2026-12-18T17:21:01.661549Z",
@@ -5131,6 +5167,10 @@
     "at": "2026-12-04T13:42:50.025669Z",
     "text": "Using Claude Code, Codex, and Hermes at the same time: how to divide the work so nothing overlaps and the results are trustworthy"
   },
+  "en1|title|b3ad99ccd70e47092f21f668c263d300235dfd51": {
+    "at": "2026-12-23T02:22:24.914699Z",
+    "text": ""
+  },
   "en1|title|b4029d881834aee95757d7fe22d7ac72ef74042f": {
     "at": "2026-12-20T11:18:42.867872Z",
     "text": ""
@@ -5935,6 +5975,10 @@
     "at": "2026-12-10T15:25:38.334150Z",
     "text": "Google AI Ultra opens pilot access for OpenClaw and others, with four models available that don’t count against existing quotas"
   },
+  "en1|title|dd1ba5f2115298760b7b740451067218af2c159a": {
+    "at": "2026-12-23T02:22:24.914699Z",
+    "text": ""
+  },
   "en1|title|dd76f7278ec119d9779037de8b02588fff59f675": {
     "at": "2026-12-17T21:21:10.644780Z",
     "text": ""
@@ -6083,6 +6127,10 @@
     "at": "2026-12-21T06:33:20.241418Z",
     "text": ""
   },
+  "en1|title|e7a2cb4f0f82d5a55c7665a6d64bd67ff12293b9": {
+    "at": "2026-12-23T02:22:24.914699Z",
+    "text": ""
+  },
   "en1|title|e7a94fb98a40b21a2708547eb2314c8d09102506": {
     "at": "2026-12-21T01:24:36.507137Z",
     "text": ""
@@ -6205,6 +6253,10 @@
   },
   "en1|title|ef5a512d9f195e2756ddfe86b8e6675e156265e7": {
     "at": "2026-12-16T23:18:30.303655Z",
+    "text": ""
+  },
+  "en1|title|efb2b84a20981aced99ddc93e679133239575c9c": {
+    "at": "2026-12-23T02:22:24.914699Z",
     "text": ""
   },
   "en1|title|f078262942f29ccf40bd14924cc4ae791f678a1f": {
