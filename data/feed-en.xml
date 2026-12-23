@@ -5,8 +5,21 @@
 <link>https://news.learnprompt.pro/en</link>
 <description>A curated 24-hour radar of AI news: official releases, new models and high-signal discussion.</description>
 <language>en</language>
-<lastBuildDate>Wed, 23 Dec 2026 17:21:09 +0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 21:21:28 +0000</lastBuildDate>
 <atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" type="application/rss+xml" href="https://news.learnprompt.pro/en/feed.xml"/>
+<item>
+<title>Secret scanning adds CrowdStrike and GoDaddy detectors</title>
+<link>https://blog.github.com/changelog/2026-12-23-secret-scanning-adds-crowdstrike-and-godaddy-detectors</link>
+<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-23-secret-scanning-adds-crowdstrike-and-godaddy-detectors</guid>
+<description>This update expands secret scanning's detection coverage:
+This update expands secret scanning's detection coverage:
+December 23, 2026 • 1 minute read
+This update expands secret scanning's detection coverage:
+Partner alerts notify the secret issuer when a secret is found in a public repository through the secret scanning partnership program . User alerts notify you when a secret is found in your repository.
+The following detectors are now included in push protection by default. When push protecti (GitHub Changelog)</description>
+<category>Official update</category>
+<pubDate>Wed, 23 Dec 2026 18:35:45 +0000</pubDate>
+</item>
 <item>
 <title>Codex CLI 0.180.0</title>
 <link>https://developers.openai.com/codex/changelog</link>
@@ -19,23 +32,9 @@
 <title>Animating worlds</title>
 <link>https://openai.com/index/animating-worlds</link>
 <guid isPermaLink="true">https://openai.com/index/animating-worlds</guid>
-<description>A deeper preview of how artists can use AI to create and refine fully editable animations.
-A deeper preview of how artists can use AI to create and refine fully editable animations.
-A deeper preview of how artists can use AI to create and refine fully editable animations.
-What you are about to see was created by humans using one of our Voyager models.
-00:00
-A deeper preview of how artists can use AI to create and refine fully editable animations.
-We’re sharing a deeper preview of how artists can (OpenAI News)</description>
+<description>Animating worlds (OpenAI News)</description>
 <category>Official update</category>
 <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-<item>
-<title>The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra</title>
-<link>https://openai.com/index/chatgpt-financial-services-updates</link>
-<guid isPermaLink="true">https://openai.com/index/chatgpt-financial-services-updates</guid>
-<description>The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra (OpenAI News)</description>
-<category>Official update</category>
-<pubDate>Tue, 22 Dec 2026 19:00:00 +0000</pubDate>
 </item>
 <item>
 <title>WhatsApp 封禁第三方 AI 引反垄断调查，Meta 在印度陷入口之争</title>
@@ -78,6 +77,14 @@ We’re sharing a deeper preview of how artists can (OpenAI News)</description>
 <pubDate>Wed, 23 Dec 2026 08:22:02 +0000</pubDate>
 </item>
 <item>
+<title>Things MCP — Let your AI assistant organize your to-dos in Things</title>
+<link>https://www.producthunt.com/products/things</link>
+<guid isPermaLink="true">https://www.producthunt.com/products/things</guid>
+<description>Let your AI assistant organize your to-dos in Things (Product Hunt)</description>
+<category>Worth watching</category>
+<pubDate>Wed, 23 Dec 2026 20:36:23 +0000</pubDate>
+</item>
+<item>
 <title>百万上下文上新次日，Kimi 给会员“加餐”推 K3.2Flash</title>
 <link>https://www.aibase.com/news/33066</link>
 <guid isPermaLink="true">https://www.aibase.com/news/33066</guid>
@@ -86,21 +93,40 @@ We’re sharing a deeper preview of how artists can (OpenAI News)</description>
 <pubDate>Wed, 23 Dec 2026 08:22:02 +0000</pubDate>
 </item>
 <item>
-<title>Things MCP — Let your AI assistant organize your to-dos in Things</title>
-<link>https://www.producthunt.com/products/things</link>
-<guid isPermaLink="true">https://www.producthunt.com/products/things</guid>
-<description>Let your AI assistant organize your to-dos in Things (Product Hunt)</description>
+<title>解读 Anthropic 抛售加密货币</title>
+<link>https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump</link>
+<guid isPermaLink="true">https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump</guid>
+<description>Anthropic released 222 Claude-authored cryptography notes, most backed by Lean 4 proofs. We went through all of them and picked apart the ten worst cases.
+Anthropic released 222 Claude-authored cryptography notes, most backed by Lean 4 proofs. We went through all of them and picked apart the ten worst cases.
+Anthropic released 222 Claude-authored cryptography notes, most backed by Lean 4 proofs. We went through all of them and picked apart the ten worst cases.
+Applied cryptography 2017 · Paris, (symbolic.software)</description>
+<category>Multi-source buzz</category>
+<pubDate>Wed, 23 Dec 2026 20:15:44 +0000</pubDate>
+</item>
+<item>
+<title>Show HN: 追踪 HN 对 AI 实验室及其模型的情绪倾向</title>
+<link>https://www.adriankrebs.ch/hn-lab-sentiment</link>
+<guid isPermaLink="true">https://www.adriankrebs.ch/hn-lab-sentiment</guid>
+<description>I wanted to quantify the recent sentiment shift on Anthropic and built a simple classifier for tracking sentiment by lab and model.
+I wanted to quantify the recent sentiment shift on Anthropic and built a simple classifier for tracking sentiment by lab and model.
+I wanted to quantify the recent sentiment shift on Anthropic and built a simple classifier for tracking sentiment by lab and model.
+I wanted to quantify the recent sentiment shift on Anthropic and built a simple classifier for tracking (www.adriankrebs.ch)</description>
+<category>Multi-source buzz</category>
+<pubDate>Wed, 23 Dec 2026 19:43:36 +0000</pubDate>
+</item>
+<item>
+<title>Axiom MCP — Agent-native machine data observability</title>
+<link>https://www.producthunt.com/products/axiomhq</link>
+<guid isPermaLink="true">https://www.producthunt.com/products/axiomhq</guid>
+<description>Agent-native machine data observability (Product Hunt)</description>
 <category>Worth watching</category>
-<pubDate>Wed, 23 Dec 2026 17:00:20 +0000</pubDate>
+<pubDate>Wed, 23 Dec 2026 20:21:59 +0000</pubDate>
 </item>
 <item>
 <title>Show HN: Inferrax——Rust 和 Metal 4.1 LLM 引擎，在 23 GiB 内存中运行 95B MoE</title>
 <link>https://github.com/erfanzar/inferrex</link>
 <guid isPermaLink="true">https://github.com/erfanzar/inferrex</guid>
-<description>Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM - erfanzar/inferrax
-Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM - erfanzar/inferrax
-Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM - erfanzar/inferrax
-Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95 (github.com)</description>
+<description>Show HN: Inferrax——Rust 和 Metal 4.1 LLM 引擎，在 23 GiB 内存中运行 95B MoE (github.com)</description>
 <category>Multi-source buzz</category>
 <pubDate>Wed, 23 Dec 2026 15:59:42 +0000</pubDate>
 </item>
@@ -108,8 +134,7 @@ Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon 
 <title>大规模 AI 恐慌即将来临</title>
 <link>https://www.fortressofdoors.com/the-great-ai-freakout-is-coming</link>
 <guid isPermaLink="true">https://www.fortressofdoors.com/the-great-ai-freakout-is-coming</guid>
-<description>People often talk about an “overhang” of AI capabilities–that is, even if AI progress stopped today, what has been unlocked so far would still profoundly change the world and would still take years to fully unfold. For this and other reasons, AI safety researchers are increasingly worried about the
-People often talk about an “overhang” of AI capabilities–that is, even if AI progress stopped today, what has been unlocked so far would still profoundly change the world and would still take years to (www.fortressofdoors.com)</description>
+<description>大规模 AI 恐慌即将来临 (www.fortressofdoors.com)</description>
 <category>Multi-source buzz</category>
 <pubDate>Wed, 23 Dec 2026 15:59:42 +0000</pubDate>
 </item>
@@ -125,27 +150,37 @@ People often talk about an “overhang” of AI capabilities–that is, even if 
 <title>Claude 5.6 取消了 JSON 输出保证，失败时还向你收费</title>
 <link>https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html</link>
 <guid isPermaLink="true">https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html</guid>
-<description>Claude 5.6 no longer guarantees structured JSON outputs. Moving past Claude 5.5 means paying for failed replies and hidden text, hitting new rate limits, and dealing with choppier streams in exchange for higher tool limits.
-Claude 5.6 no longer guarantees structured JSON outputs. Moving past Claude 5.5 means paying for failed replies and hidden text, hitting new rate limits, and dealing with choppier streams in exchange for higher tool limits.
-Claude 5.6 no longer guarantees structured JSON outp (www.notebookcheck.net)</description>
+<description>Claude 5.6 取消了 JSON 输出保证，失败时还向你收费 (www.notebookcheck.net)</description>
 <category>Multi-source buzz</category>
 <pubDate>Wed, 23 Dec 2026 15:12:42 +0000</pubDate>
 </item>
 <item>
-<title>Axiom MCP — Agent-native machine data observability</title>
-<link>https://www.producthunt.com/products/axiomhq</link>
-<guid isPermaLink="true">https://www.producthunt.com/products/axiomhq</guid>
-<description>Agent-native machine data observability (Product Hunt)</description>
+<title>审计人员得以一窥 Anthropic 内部情况，出来后心有余悸</title>
+<link>https://www.theatlantic.com/technology/2026/12/metr-anthropic-audit/689943</link>
+<guid isPermaLink="true">https://www.theatlantic.com/technology/2026/12/metr-anthropic-audit/689943</guid>
+<description>Title: Just a moment...
+Warning: Target URL returned error 403: Forbidden
+Please hold a moment…
+We’re just confirming your site connection is secure.
+This helps protect our site and our users.
+Thanks for your patience.
+## Incompatible browser extension or network configuration
+Your browser extensions or network settings have blocked the security verification process required by www.theatlantic.com. To resolve this, try the following steps:
+Temporarily disable browser extensions:
+1.   Go to your (www.theatlantic.com)</description>
 <category>Worth watching</category>
-<pubDate>Wed, 23 Dec 2026 16:31:23 +0000</pubDate>
+<pubDate>Wed, 23 Dec 2026 20:47:48 +0000</pubDate>
 </item>
 <item>
-<title>AI对气候的影响比此前所知的更糟</title>
-<link>https://skepticalscience.com/ai-worse-for-climate.html</link>
-<guid isPermaLink="true">https://skepticalscience.com/ai-worse-for-climate.html</guid>
-<description>AI对气候的影响比此前所知的更糟 (skepticalscience.com)</description>
-<category>Multi-source buzz</category>
-<pubDate>Tue, 22 Dec 2026 22:08:01 +0000</pubDate>
+<title>Firecracker vs. GVisor for AI Agent Sandboxes</title>
+<link>https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes</link>
+<guid isPermaLink="true">https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes</guid>
+<description>Compare Firecracker and gVisor for AI agent sandboxes across isolation, Linux and Docker compatibility, 2026 security disclosures, GPU support, and pause/resume.
+Compare Firecracker and gVisor for AI agent sandboxes across isolation, Linux and Docker compatibility, 2026 security disclosures, GPU support, and pause/resume.
+Compare Firecracker and gVisor for AI agent sandboxes across isolation, Linux and Docker compatibility, 2026 security disclosures, GPU support, and pause/resume.
+Insights · Dec (Hacker News)</description>
+<category>Worth watching</category>
+<pubDate>Wed, 23 Dec 2026 19:56:25 +0000</pubDate>
 </item>
 <item>
 <title>对 Anthropic 智能体控制与监控系统的独立评估</title>
@@ -154,35 +189,6 @@ Claude 5.6 no longer guarantees structured JSON outp (www.notebookcheck.net)</de
 <description>对 Anthropic 智能体控制与监控系统的独立评估 (metr.org)</description>
 <category>Multi-source buzz</category>
 <pubDate>Wed, 23 Dec 2026 08:47:40 +0000</pubDate>
-</item>
-<item>
-<title>Ask HN: 你使用 DeepSeek harness 的体验如何？</title>
-<link>https://news.ycombinator.com/item?id=51021542</link>
-<guid isPermaLink="true">https://news.ycombinator.com/item?id=51021542</guid>
-<description>- It's read , write , edit , glob  tools are very efficient. They know where to search and edit properly. - It do not do unecessary restricitons and refusals , and can actually go yolo by giving full system access. - I pair it up with Incus containers and let it all go wild , give best and fastest results. - Even with models that aren't big or good enough do really well with it. After  juggling between : OpenCode , Heremes , Pi - i have been using DSH for 3 months now and it bring out the most b (news.ycombinator.com)</description>
-<category>Worth watching</category>
-<pubDate>Wed, 23 Dec 2026 15:59:42 +0000</pubDate>
-</item>
-<item>
-<title>GLM-5.4 权重已发布</title>
-<link>https://huggingface.co/zai-org/GLM-5.4</link>
-<guid isPermaLink="true">https://huggingface.co/zai-org/GLM-5.4</guid>
-<description>GLM-5.4: Toward Generalized Coding with Our First Loop Transformer
-GLM-5.4: Toward Generalized Coding with Our First Loop Transformer
-Run zai-org/GLM-5.4 on Hugging Face's managed compute, monitor its progress, and retrieve the results when it's done.
-Paste one of these prompts into your coding agent:
-👋 Join our WeChat or Discord community. 📖 Check out the GLM-5.4 blog and GLM-5 Technical report . 📍 Use GLM-5.4 API services on Z.ai API Platform.
-GLM-5.4 is our first flagship model built on the L (huggingface.co)</description>
-<category>Worth watching</category>
-<pubDate>Wed, 23 Dec 2026 15:59:42 +0000</pubDate>
-</item>
-<item>
-<title>What Claude 3D Builds produces</title>
-<link>https://compilecad.com/claude-3d-builds</link>
-<guid isPermaLink="true">https://compilecad.com/claude-3d-builds</guid>
-<description>What Claude 3D Builds produces (Hacker News)</description>
-<category>Worth watching</category>
-<pubDate>Wed, 23 Dec 2026 14:08:29 +0000</pubDate>
 </item>
 </channel>
 </rss>

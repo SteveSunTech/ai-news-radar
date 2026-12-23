@@ -1,8 +1,104 @@
 {
-  "generated_at": "2026-12-23T17:21:09.511995Z",
+  "generated_at": "2026-12-23T21:21:28.454595Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
+    {
+      "story_id": "story_f84a9492d805",
+      "title": "秘密扫描添加了 CrowdStrike 和 GoDaddy 探测器 / Secret scanning adds CrowdStrike and GoDaddy detectors",
+      "url": "https://blog.github.com/changelog/2026-12-23-secret-scanning-adds-crowdstrike-and-godaddy-detectors",
+      "primary_url": "https://blog.github.com/changelog/2026-12-23-secret-scanning-adds-crowdstrike-and-godaddy-detectors",
+      "source": "GitHub Changelog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "1388d64325efa2acaf1f3951d7ea668636f8567f",
+          "title": "秘密扫描添加了 CrowdStrike 和 GoDaddy 探测器 / Secret scanning adds CrowdStrike and GoDaddy detectors",
+          "title_zh": "秘密扫描添加了 CrowdStrike 和 GoDaddy 探测器",
+          "title_en": "Secret scanning adds CrowdStrike and GoDaddy detectors",
+          "title_original": "Secret scanning adds CrowdStrike and GoDaddy detectors",
+          "summary": "This update expands secret scanning's detection coverage:\nThis update expands secret scanning's detection coverage:\nDecember 23, 2026 • 1 minute read\nThis update expands secret scanning's detection coverage:\nPartner alerts notify the secret issuer when a secret is found in a public repository through the secret scanning partnership program . User alerts notify you when a secret is found in your repository.\nThe following detectors are now included in push protection by default. When push protecti",
+          "recommend_reason_zh": null,
+          "url": "https://blog.github.com/changelog/2026-12-23-secret-scanning-adds-crowdstrike-and-godaddy-detectors",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-23T18:35:45Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "GitHub Changelog"
+      ],
+      "items": [
+        {
+          "id": "1388d64325efa2acaf1f3951d7ea668636f8567f",
+          "title": "秘密扫描添加了 CrowdStrike 和 GoDaddy 探测器 / Secret scanning adds CrowdStrike and GoDaddy detectors",
+          "title_zh": "秘密扫描添加了 CrowdStrike 和 GoDaddy 探测器",
+          "title_en": "Secret scanning adds CrowdStrike and GoDaddy detectors",
+          "title_original": "Secret scanning adds CrowdStrike and GoDaddy detectors",
+          "summary": "This update expands secret scanning's detection coverage:\nThis update expands secret scanning's detection coverage:\nDecember 23, 2026 • 1 minute read\nThis update expands secret scanning's detection coverage:\nPartner alerts notify the secret issuer when a secret is found in a public repository through the secret scanning partnership program . User alerts notify you when a secret is found in your repository.\nThe following detectors are now included in push protection by default. When push protecti",
+          "recommend_reason_zh": null,
+          "url": "https://blog.github.com/changelog/2026-12-23-secret-scanning-adds-crowdstrike-and-godaddy-detectors",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-23T18:35:45Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.837,
+      "importance": 0.837,
+      "importance_score": 0.837,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.87,
+        "recency": 0.9609,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-23T18:35:45Z",
+      "latest_at": "2026-12-23T18:35:45Z",
+      "primary_item": {
+        "id": "1388d64325efa2acaf1f3951d7ea668636f8567f",
+        "title": "秘密扫描添加了 CrowdStrike 和 GoDaddy 探测器 / Secret scanning adds CrowdStrike and GoDaddy detectors",
+        "title_zh": "秘密扫描添加了 CrowdStrike 和 GoDaddy 探测器",
+        "title_en": "Secret scanning adds CrowdStrike and GoDaddy detectors",
+        "title_original": "Secret scanning adds CrowdStrike and GoDaddy detectors",
+        "summary": "This update expands secret scanning's detection coverage:\nThis update expands secret scanning's detection coverage:\nDecember 23, 2026 • 1 minute read\nThis update expands secret scanning's detection coverage:\nPartner alerts notify the secret issuer when a secret is found in a public repository through the secret scanning partnership program . User alerts notify you when a secret is found in your repository.\nThe following detectors are now included in push protection by default. When push protecti",
+        "recommend_reason_zh": null,
+        "url": "https://blog.github.com/changelog/2026-12-23-secret-scanning-adds-crowdstrike-and-godaddy-detectors",
+        "source": "GitHub Changelog",
+        "source_name": "Official AI Updates",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": null
+        }
+      }
+    },
     {
       "story_id": "story_728e9c1540e3",
       "title": "Codex CLI 0.180.0",
@@ -62,15 +158,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8261,
-      "importance": 0.8261,
-      "importance_score": 0.8261,
+      "score": 0.8182,
+      "importance": 0.8182,
+      "importance_score": 0.8182,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.98,
-        "recency": 0.7783,
+        "recency": 0.7346,
         "story_heat": 0.0
       },
       "category": "official",
@@ -113,7 +209,7 @@
           "title_zh": null,
           "title_en": "Animating worlds",
           "title_original": "Animating worlds",
-          "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.\nA deeper preview of how artists can use AI to create and refine fully editable animations.\nA deeper preview of how artists can use AI to create and refine fully editable animations.\nWhat you are about to see was created by humans using one of our Voyager models.\n00:00\nA deeper preview of how artists can use AI to create and refine fully editable animations.\nWe’re sharing a deeper preview of how artists can",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://openai.com/index/animating-worlds",
           "source": "OpenAI News",
@@ -140,7 +236,7 @@
           "title_zh": null,
           "title_en": "Animating worlds",
           "title_original": "Animating worlds",
-          "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.\nA deeper preview of how artists can use AI to create and refine fully editable animations.\nA deeper preview of how artists can use AI to create and refine fully editable animations.\nWhat you are about to see was created by humans using one of our Voyager models.\n00:00\nA deeper preview of how artists can use AI to create and refine fully editable animations.\nWe’re sharing a deeper preview of how artists can",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://openai.com/index/animating-worlds",
           "source": "OpenAI News",
@@ -158,15 +254,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8121,
-      "importance": 0.8121,
-      "importance_score": 0.8121,
+      "score": 0.8042,
+      "importance": 0.8042,
+      "importance_score": 0.8042,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.7783,
+        "recency": 0.7346,
         "story_heat": 0.0
       },
       "category": "official",
@@ -183,105 +279,9 @@
         "title_zh": null,
         "title_en": "Animating worlds",
         "title_original": "Animating worlds",
-        "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.\nA deeper preview of how artists can use AI to create and refine fully editable animations.\nA deeper preview of how artists can use AI to create and refine fully editable animations.\nWhat you are about to see was created by humans using one of our Voyager models.\n00:00\nA deeper preview of how artists can use AI to create and refine fully editable animations.\nWe’re sharing a deeper preview of how artists can",
-        "recommend_reason_zh": null,
-        "url": "https://openai.com/index/animating-worlds",
-        "source": "OpenAI News",
-        "source_name": "Official AI Updates",
-        "en": {
-          "title": null,
-          "summary": null,
-          "reason": null
-        }
-      }
-    },
-    {
-      "story_id": "story_b04e3d65ab19",
-      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-      "url": "https://openai.com/index/chatgpt-financial-services-updates",
-      "primary_url": "https://openai.com/index/chatgpt-financial-services-updates",
-      "source": "OpenAI News",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "8b0dc8253468a5c87de48667624451b7851db458",
-          "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-          "title_zh": null,
-          "title_en": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-          "title_original": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://openai.com/index/chatgpt-financial-services-updates",
-          "source": "OpenAI News",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-22T19:00:00Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "OpenAI News"
-      ],
-      "items": [
-        {
-          "id": "8b0dc8253468a5c87de48667624451b7851db458",
-          "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-          "title_zh": null,
-          "title_en": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-          "title_original": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://openai.com/index/chatgpt-financial-services-updates",
-          "source": "OpenAI News",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-22T19:00:00Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8103,
-      "importance": 0.8103,
-      "importance_score": 0.8103,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.95,
-        "recency": 0.7241,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-22T19:00:00Z",
-      "latest_at": "2026-12-22T19:00:00Z",
-      "primary_item": {
-        "id": "8b0dc8253468a5c87de48667624451b7851db458",
-        "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-        "title_zh": null,
-        "title_en": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-        "title_original": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://openai.com/index/chatgpt-financial-services-updates",
+        "url": "https://openai.com/index/animating-worlds",
         "source": "OpenAI News",
         "source_name": "Official AI Updates",
         "en": {
@@ -350,21 +350,20 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7526,
-      "importance": 0.7526,
-      "importance_score": 0.7526,
+      "score": 0.7433,
+      "importance": 0.7433,
+      "importance_score": 0.7433,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9165,
+        "recency": 0.865,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-23T11:18:44.431901Z",
       "latest_at": "2026-12-23T11:18:44.431901Z",
@@ -445,15 +444,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7457,
-      "importance": 0.7457,
-      "importance_score": 0.7457,
+      "score": 0.7368,
+      "importance": 0.7368,
+      "importance_score": 0.7368,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8783,
+        "recency": 0.829,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -539,15 +538,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7457,
-      "importance": 0.7457,
-      "importance_score": 0.7457,
+      "score": 0.7368,
+      "importance": 0.7368,
+      "importance_score": 0.7368,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8783,
+        "recency": 0.829,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -633,15 +632,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7457,
-      "importance": 0.7457,
-      "importance_score": 0.7457,
+      "score": 0.7368,
+      "importance": 0.7368,
+      "importance_score": 0.7368,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8783,
+        "recency": 0.829,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -727,15 +726,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7457,
-      "importance": 0.7457,
-      "importance_score": 0.7457,
+      "score": 0.7368,
+      "importance": 0.7368,
+      "importance_score": 0.7368,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8783,
+        "recency": 0.829,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -755,6 +754,143 @@
         "url": "https://www.aibase.com/news/33069",
         "source": "AIbase",
         "source_name": "AIbase",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": null
+        }
+      }
+    },
+    {
+      "story_id": "story_12545c3c95f0",
+      "title": "Things MCP — 让您的 AI 助手在 Things 中组织您的待办事项 / Things MCP — Let your AI assistant organize your to-dos in Things",
+      "url": "https://www.producthunt.com/products/things",
+      "primary_url": "https://www.producthunt.com/products/things",
+      "source": "Product Hunt",
+      "source_name": "Product Hunt",
+      "sources": [
+        {
+          "id": "e4fa2b1aecc76041bbb07131a2bf303dc0af03d5",
+          "title": "Things MCP — 让您的 AI 助手在 Things 中组织您的待办事项 / Things MCP — Let your AI assistant organize your to-dos in Things",
+          "title_zh": "Things MCP — 让您的 AI 助手在 Things 中组织您的待办事项",
+          "title_en": "Things MCP — Let your AI assistant organize your to-dos in Things",
+          "title_original": "Things MCP — Let your AI assistant organize your to-dos in Things",
+          "summary": "Let your AI assistant organize your to-dos in Things",
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/things",
+          "source": "Product Hunt",
+          "source_name": "Product Hunt",
+          "site_id": "producthunt",
+          "published_at": "2026-12-22T18:59:34Z",
+          "updated_at": "2026-12-23T20:36:23Z",
+          "recency_basis": "updated_at",
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "d5bfe892d37b98acc3fd282fae09a3e78a9663af",
+          "title": "Things MCP",
+          "title_zh": null,
+          "title_en": "Things MCP",
+          "title_original": "Things MCP",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/things",
+          "source": "producthunt",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-23T14:22:45.749000Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Product Hunt",
+        "producthunt"
+      ],
+      "items": [
+        {
+          "id": "e4fa2b1aecc76041bbb07131a2bf303dc0af03d5",
+          "title": "Things MCP — 让您的 AI 助手在 Things 中组织您的待办事项 / Things MCP — Let your AI assistant organize your to-dos in Things",
+          "title_zh": "Things MCP — 让您的 AI 助手在 Things 中组织您的待办事项",
+          "title_en": "Things MCP — Let your AI assistant organize your to-dos in Things",
+          "title_original": "Things MCP — Let your AI assistant organize your to-dos in Things",
+          "summary": "Let your AI assistant organize your to-dos in Things",
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/things",
+          "source": "Product Hunt",
+          "source_name": "Product Hunt",
+          "site_id": "producthunt",
+          "published_at": "2026-12-22T18:59:34Z",
+          "updated_at": "2026-12-23T20:36:23Z",
+          "recency_basis": "updated_at",
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "d5bfe892d37b98acc3fd282fae09a3e78a9663af",
+          "title": "Things MCP",
+          "title_zh": null,
+          "title_en": "Things MCP",
+          "title_original": "Things MCP",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/things",
+          "source": "producthunt",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-23T14:22:45.749000Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5923,
+      "importance": 0.5923,
+      "importance_score": 0.5923,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.54,
+        "ai_relevance": 0.65,
+        "recency": 0.9892,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-23T14:22:45.749000Z",
+      "latest_at": "2026-12-23T20:36:23Z",
+      "primary_item": {
+        "id": "e4fa2b1aecc76041bbb07131a2bf303dc0af03d5",
+        "title": "Things MCP — 让您的 AI 助手在 Things 中组织您的待办事项 / Things MCP — Let your AI assistant organize your to-dos in Things",
+        "title_zh": "Things MCP — 让您的 AI 助手在 Things 中组织您的待办事项",
+        "title_en": "Things MCP — Let your AI assistant organize your to-dos in Things",
+        "title_original": "Things MCP — Let your AI assistant organize your to-dos in Things",
+        "summary": "Let your AI assistant organize your to-dos in Things",
+        "recommend_reason_zh": null,
+        "url": "https://www.producthunt.com/products/things",
+        "source": "Product Hunt",
+        "source_name": "Product Hunt",
         "en": {
           "title": null,
           "summary": null,
@@ -821,15 +957,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7457,
-      "importance": 0.7457,
-      "importance_score": 0.7457,
+      "score": 0.7368,
+      "importance": 0.7368,
+      "importance_score": 0.7368,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8783,
+        "recency": 0.829,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -857,27 +993,387 @@
       }
     },
     {
-      "story_id": "story_12545c3c95f0",
-      "title": "Things MCP — 让您的 AI 助手在 Things 中组织您的待办事项 / Things MCP — Let your AI assistant organize your to-dos in Things",
-      "url": "https://www.producthunt.com/products/things",
-      "primary_url": "https://www.producthunt.com/products/things",
+      "story_id": "story_230c67a0a343",
+      "title": "解读 Anthropic 抛售加密货币",
+      "url": "https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump",
+      "primary_url": "https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump",
+      "source": "symbolic.software",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "f20d419725c00ef16593b189756dec1b03ec4c98",
+          "title": "解读 Anthropic 抛售加密货币",
+          "title_zh": "解读 Anthropic 抛售加密货币",
+          "title_en": null,
+          "title_original": "解读 Anthropic 抛售加密货币",
+          "summary": "Anthropic released 222 Claude-authored cryptography notes, most backed by Lean 4 proofs. We went through all of them and picked apart the ten worst cases.\nAnthropic released 222 Claude-authored cryptography notes, most backed by Lean 4 proofs. We went through all of them and picked apart the ten worst cases.\nAnthropic released 222 Claude-authored cryptography notes, most backed by Lean 4 proofs. We went through all of them and picked apart the ten worst cases.\nApplied cryptography 2017 · Paris, ",
+          "recommend_reason_zh": null,
+          "url": "https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump",
+          "source": "symbolic.software",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-23T20:15:44.395000Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "dd3c2c1687b545ded3507316f53b283a55231f9c",
+          "title": "解读 Anthropic 抛售加密货币 / Making sense of Anthropic's crypto dump",
+          "title_zh": "解读 Anthropic 抛售加密货币",
+          "title_en": "Making sense of Anthropic's crypto dump",
+          "title_original": "Making sense of Anthropic's crypto dump",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-23T12:58:14Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "0815779c11075777f22c75ae38843e9c9e03fdf4",
+          "title": "Making sense of Anthropic's crypto dump",
+          "title_zh": null,
+          "title_en": "Making sense of Anthropic's crypto dump",
+          "title_original": "Making sense of Anthropic's crypto dump",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51022452",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-23T12:58:14Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "Hacker News",
+        "hackernews",
+        "symbolic.software"
+      ],
+      "items": [
+        {
+          "id": "f20d419725c00ef16593b189756dec1b03ec4c98",
+          "title": "解读 Anthropic 抛售加密货币",
+          "title_zh": "解读 Anthropic 抛售加密货币",
+          "title_en": null,
+          "title_original": "解读 Anthropic 抛售加密货币",
+          "summary": "Anthropic released 222 Claude-authored cryptography notes, most backed by Lean 4 proofs. We went through all of them and picked apart the ten worst cases.\nAnthropic released 222 Claude-authored cryptography notes, most backed by Lean 4 proofs. We went through all of them and picked apart the ten worst cases.\nAnthropic released 222 Claude-authored cryptography notes, most backed by Lean 4 proofs. We went through all of them and picked apart the ten worst cases.\nApplied cryptography 2017 · Paris, ",
+          "recommend_reason_zh": null,
+          "url": "https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump",
+          "source": "symbolic.software",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-23T20:15:44.395000Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "dd3c2c1687b545ded3507316f53b283a55231f9c",
+          "title": "解读 Anthropic 抛售加密货币 / Making sense of Anthropic's crypto dump",
+          "title_zh": "解读 Anthropic 抛售加密货币",
+          "title_en": "Making sense of Anthropic's crypto dump",
+          "title_original": "Making sense of Anthropic's crypto dump",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-23T12:58:14Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "0815779c11075777f22c75ae38843e9c9e03fdf4",
+          "title": "Making sense of Anthropic's crypto dump",
+          "title_zh": null,
+          "title_en": "Making sense of Anthropic's crypto dump",
+          "title_original": "Making sense of Anthropic's crypto dump",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51022452",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-23T12:58:14Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.568,
+      "importance": 0.568,
+      "importance_score": 0.568,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9843,
+        "story_heat": 0.5
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-23T12:58:14Z",
+      "latest_at": "2026-12-23T20:15:44.395000Z",
+      "primary_item": {
+        "id": "f20d419725c00ef16593b189756dec1b03ec4c98",
+        "title": "解读 Anthropic 抛售加密货币",
+        "title_zh": "解读 Anthropic 抛售加密货币",
+        "title_en": null,
+        "title_original": "解读 Anthropic 抛售加密货币",
+        "summary": "Anthropic released 222 Claude-authored cryptography notes, most backed by Lean 4 proofs. We went through all of them and picked apart the ten worst cases.\nAnthropic released 222 Claude-authored cryptography notes, most backed by Lean 4 proofs. We went through all of them and picked apart the ten worst cases.\nAnthropic released 222 Claude-authored cryptography notes, most backed by Lean 4 proofs. We went through all of them and picked apart the ten worst cases.\nApplied cryptography 2017 · Paris, ",
+        "recommend_reason_zh": null,
+        "url": "https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump",
+        "source": "symbolic.software",
+        "source_name": "Buzzing",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": null
+        }
+      }
+    },
+    {
+      "story_id": "story_dc30203c82e1",
+      "title": "Show HN: 追踪 HN 对 AI 实验室及其模型的情绪倾向",
+      "url": "https://www.adriankrebs.ch/hn-lab-sentiment",
+      "primary_url": "https://www.adriankrebs.ch/hn-lab-sentiment",
+      "source": "www.adriankrebs.ch",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "e32bc9a63c5cd578f3992fcc647e3ced1086e1c1",
+          "title": "Show HN: 追踪 HN 对 AI 实验室及其模型的情绪倾向",
+          "title_zh": "Show HN: 追踪 HN 对 AI 实验室及其模型的情绪倾向",
+          "title_en": null,
+          "title_original": "Show HN: 追踪 HN 对 AI 实验室及其模型的情绪倾向",
+          "summary": "I wanted to quantify the recent sentiment shift on Anthropic and built a simple classifier for tracking sentiment by lab and model.\nI wanted to quantify the recent sentiment shift on Anthropic and built a simple classifier for tracking sentiment by lab and model.\nI wanted to quantify the recent sentiment shift on Anthropic and built a simple classifier for tracking sentiment by lab and model.\nI wanted to quantify the recent sentiment shift on Anthropic and built a simple classifier for tracking ",
+          "recommend_reason_zh": null,
+          "url": "https://www.adriankrebs.ch/hn-lab-sentiment",
+          "source": "www.adriankrebs.ch",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-23T19:43:36.653000Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "9db84e2215d954d126ba7be48ea2fb19092937f2",
+          "title": "Show HN: 追踪 HN 对 AI 实验室及其模型的情绪倾向 / Show HN: Tracking HN sentiment on AI labs and their models",
+          "title_zh": "Show HN: 追踪 HN 对 AI 实验室及其模型的情绪倾向",
+          "title_en": "Show HN: Tracking HN sentiment on AI labs and their models",
+          "title_original": "Show HN: Tracking HN sentiment on AI labs and their models",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.adriankrebs.ch/hn-lab-sentiment",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-23T17:46:50Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "ea084cde9f2ddb1fd0cb989a9c385058b6a920c8",
+          "title": "Show HN：跟踪 HN 对 AI 实验室及其模型的情绪 / Show HN: Tracking HN sentiment on AI labs and their models",
+          "title_zh": "Show HN：跟踪 HN 对 AI 实验室及其模型的情绪",
+          "title_en": "Show HN: Tracking HN sentiment on AI labs and their models",
+          "title_original": "Show HN: Tracking HN sentiment on AI labs and their models",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51026332",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-23T17:46:50Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "Hacker News",
+        "hackernews",
+        "www.adriankrebs.ch"
+      ],
+      "items": [
+        {
+          "id": "e32bc9a63c5cd578f3992fcc647e3ced1086e1c1",
+          "title": "Show HN: 追踪 HN 对 AI 实验室及其模型的情绪倾向",
+          "title_zh": "Show HN: 追踪 HN 对 AI 实验室及其模型的情绪倾向",
+          "title_en": null,
+          "title_original": "Show HN: 追踪 HN 对 AI 实验室及其模型的情绪倾向",
+          "summary": "I wanted to quantify the recent sentiment shift on Anthropic and built a simple classifier for tracking sentiment by lab and model.\nI wanted to quantify the recent sentiment shift on Anthropic and built a simple classifier for tracking sentiment by lab and model.\nI wanted to quantify the recent sentiment shift on Anthropic and built a simple classifier for tracking sentiment by lab and model.\nI wanted to quantify the recent sentiment shift on Anthropic and built a simple classifier for tracking ",
+          "recommend_reason_zh": null,
+          "url": "https://www.adriankrebs.ch/hn-lab-sentiment",
+          "source": "www.adriankrebs.ch",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-23T19:43:36.653000Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "9db84e2215d954d126ba7be48ea2fb19092937f2",
+          "title": "Show HN: 追踪 HN 对 AI 实验室及其模型的情绪倾向 / Show HN: Tracking HN sentiment on AI labs and their models",
+          "title_zh": "Show HN: 追踪 HN 对 AI 实验室及其模型的情绪倾向",
+          "title_en": "Show HN: Tracking HN sentiment on AI labs and their models",
+          "title_original": "Show HN: Tracking HN sentiment on AI labs and their models",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.adriankrebs.ch/hn-lab-sentiment",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-23T17:46:50Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "ea084cde9f2ddb1fd0cb989a9c385058b6a920c8",
+          "title": "Show HN：跟踪 HN 对 AI 实验室及其模型的情绪 / Show HN: Tracking HN sentiment on AI labs and their models",
+          "title_zh": "Show HN：跟踪 HN 对 AI 实验室及其模型的情绪",
+          "title_en": "Show HN: Tracking HN sentiment on AI labs and their models",
+          "title_original": "Show HN: Tracking HN sentiment on AI labs and their models",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51026332",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-23T17:46:50Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.5666,
+      "importance": 0.5666,
+      "importance_score": 0.5666,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9767,
+        "story_heat": 0.5
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-23T17:46:50Z",
+      "latest_at": "2026-12-23T19:43:36.653000Z",
+      "primary_item": {
+        "id": "e32bc9a63c5cd578f3992fcc647e3ced1086e1c1",
+        "title": "Show HN: 追踪 HN 对 AI 实验室及其模型的情绪倾向",
+        "title_zh": "Show HN: 追踪 HN 对 AI 实验室及其模型的情绪倾向",
+        "title_en": null,
+        "title_original": "Show HN: 追踪 HN 对 AI 实验室及其模型的情绪倾向",
+        "summary": "I wanted to quantify the recent sentiment shift on Anthropic and built a simple classifier for tracking sentiment by lab and model.\nI wanted to quantify the recent sentiment shift on Anthropic and built a simple classifier for tracking sentiment by lab and model.\nI wanted to quantify the recent sentiment shift on Anthropic and built a simple classifier for tracking sentiment by lab and model.\nI wanted to quantify the recent sentiment shift on Anthropic and built a simple classifier for tracking ",
+        "recommend_reason_zh": null,
+        "url": "https://www.adriankrebs.ch/hn-lab-sentiment",
+        "source": "www.adriankrebs.ch",
+        "source_name": "Buzzing",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": null
+        }
+      }
+    },
+    {
+      "story_id": "story_49619850ba80",
+      "title": "Axiom MCP — 代理原生机器数据可观测性 / Axiom MCP — Agent-native machine data observability",
+      "url": "https://www.producthunt.com/products/axiomhq",
+      "primary_url": "https://www.producthunt.com/products/axiomhq",
       "source": "Product Hunt",
       "source_name": "Product Hunt",
       "sources": [
         {
-          "id": "e4fa2b1aecc76041bbb07131a2bf303dc0af03d5",
-          "title": "Things MCP — 让您的 AI 助手在 Things 中组织您的待办事项 / Things MCP — Let your AI assistant organize your to-dos in Things",
-          "title_zh": "Things MCP — 让您的 AI 助手在 Things 中组织您的待办事项",
-          "title_en": "Things MCP — Let your AI assistant organize your to-dos in Things",
-          "title_original": "Things MCP — Let your AI assistant organize your to-dos in Things",
-          "summary": "Let your AI assistant organize your to-dos in Things",
+          "id": "43360800a0d052a09f34d516ff21117a3f502012",
+          "title": "Axiom MCP — 代理原生机器数据可观测性 / Axiom MCP — Agent-native machine data observability",
+          "title_zh": "Axiom MCP — 代理原生机器数据可观测性",
+          "title_en": "Axiom MCP — Agent-native machine data observability",
+          "title_original": "Axiom MCP — Agent-native machine data observability",
+          "summary": "Agent-native machine data observability",
           "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/things",
+          "url": "https://www.producthunt.com/products/axiomhq",
           "source": "Product Hunt",
           "source_name": "Product Hunt",
           "site_id": "producthunt",
-          "published_at": "2026-12-22T18:59:34Z",
-          "updated_at": "2026-12-23T17:00:20Z",
+          "published_at": "2026-12-15T22:21:44Z",
+          "updated_at": "2026-12-23T20:21:59Z",
           "recency_basis": "updated_at",
           "en": {
             "title": null,
@@ -886,14 +1382,14 @@
           }
         },
         {
-          "id": "d5bfe892d37b98acc3fd282fae09a3e78a9663af",
-          "title": "Things MCP",
+          "id": "1f5ace8416b17291a6ea0c7e370a060838bfdc9d",
+          "title": "Axiom MCP",
           "title_zh": null,
-          "title_en": "Things MCP",
-          "title_original": "Things MCP",
+          "title_en": "Axiom MCP",
+          "title_original": "Axiom MCP",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/things",
+          "url": "https://www.producthunt.com/products/axiomhq",
           "source": "producthunt",
           "source_name": "NewsNow",
           "site_id": "newsnow",
@@ -914,19 +1410,19 @@
       ],
       "items": [
         {
-          "id": "e4fa2b1aecc76041bbb07131a2bf303dc0af03d5",
-          "title": "Things MCP — 让您的 AI 助手在 Things 中组织您的待办事项 / Things MCP — Let your AI assistant organize your to-dos in Things",
-          "title_zh": "Things MCP — 让您的 AI 助手在 Things 中组织您的待办事项",
-          "title_en": "Things MCP — Let your AI assistant organize your to-dos in Things",
-          "title_original": "Things MCP — Let your AI assistant organize your to-dos in Things",
-          "summary": "Let your AI assistant organize your to-dos in Things",
+          "id": "43360800a0d052a09f34d516ff21117a3f502012",
+          "title": "Axiom MCP — 代理原生机器数据可观测性 / Axiom MCP — Agent-native machine data observability",
+          "title_zh": "Axiom MCP — 代理原生机器数据可观测性",
+          "title_en": "Axiom MCP — Agent-native machine data observability",
+          "title_original": "Axiom MCP — Agent-native machine data observability",
+          "summary": "Agent-native machine data observability",
           "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/things",
+          "url": "https://www.producthunt.com/products/axiomhq",
           "source": "Product Hunt",
           "source_name": "Product Hunt",
           "site_id": "producthunt",
-          "published_at": "2026-12-22T18:59:34Z",
-          "updated_at": "2026-12-23T17:00:20Z",
+          "published_at": "2026-12-15T22:21:44Z",
+          "updated_at": "2026-12-23T20:21:59Z",
           "recency_basis": "updated_at",
           "en": {
             "title": null,
@@ -935,14 +1431,14 @@
           }
         },
         {
-          "id": "d5bfe892d37b98acc3fd282fae09a3e78a9663af",
-          "title": "Things MCP",
+          "id": "1f5ace8416b17291a6ea0c7e370a060838bfdc9d",
+          "title": "Axiom MCP",
           "title_zh": null,
-          "title_en": "Things MCP",
-          "title_original": "Things MCP",
+          "title_en": "Axiom MCP",
+          "title_original": "Axiom MCP",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/things",
+          "url": "https://www.producthunt.com/products/axiomhq",
           "source": "producthunt",
           "source_name": "NewsNow",
           "site_id": "newsnow",
@@ -958,15 +1454,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5933,
-      "importance": 0.5933,
-      "importance_score": 0.5933,
+      "score": 0.5916,
+      "importance": 0.5916,
+      "importance_score": 0.5916,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.54,
         "ai_relevance": 0.65,
-        "recency": 0.995,
+        "recency": 0.9858,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -974,16 +1470,16 @@
         "multi_source"
       ],
       "earliest_at": "2026-12-23T14:22:45.749000Z",
-      "latest_at": "2026-12-23T17:00:20Z",
+      "latest_at": "2026-12-23T20:21:59Z",
       "primary_item": {
-        "id": "e4fa2b1aecc76041bbb07131a2bf303dc0af03d5",
-        "title": "Things MCP — 让您的 AI 助手在 Things 中组织您的待办事项 / Things MCP — Let your AI assistant organize your to-dos in Things",
-        "title_zh": "Things MCP — 让您的 AI 助手在 Things 中组织您的待办事项",
-        "title_en": "Things MCP — Let your AI assistant organize your to-dos in Things",
-        "title_original": "Things MCP — Let your AI assistant organize your to-dos in Things",
-        "summary": "Let your AI assistant organize your to-dos in Things",
+        "id": "43360800a0d052a09f34d516ff21117a3f502012",
+        "title": "Axiom MCP — 代理原生机器数据可观测性 / Axiom MCP — Agent-native machine data observability",
+        "title_zh": "Axiom MCP — 代理原生机器数据可观测性",
+        "title_en": "Axiom MCP — Agent-native machine data observability",
+        "title_original": "Axiom MCP — Agent-native machine data observability",
+        "summary": "Agent-native machine data observability",
         "recommend_reason_zh": null,
-        "url": "https://www.producthunt.com/products/things",
+        "url": "https://www.producthunt.com/products/axiomhq",
         "source": "Product Hunt",
         "source_name": "Product Hunt",
         "en": {
@@ -1007,7 +1503,7 @@
           "title_zh": "Show HN: Inferrax——Rust 和 Metal 4.1 LLM 引擎，在 23 GiB 内存中运行 95B MoE",
           "title_en": null,
           "title_original": "Show HN: Inferrax——Rust 和 Metal 4.1 LLM 引擎，在 23 GiB 内存中运行 95B MoE",
-          "summary": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM - erfanzar/inferrax\nIndependent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM - erfanzar/inferrax\nIndependent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM - erfanzar/inferrax\nIndependent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://github.com/erfanzar/inferrex",
           "source": "github.com",
@@ -1024,8 +1520,8 @@
         },
         {
           "id": "1f913b304f1bcb23320349b7761cf2f3ba8d88ed",
-          "title": "显示 HN：Inferrax – Rust and Metal 4.1 LLM 引擎，在 23 GiB 中运行 95B MoE / Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
-          "title_zh": "显示 HN：Inferrax – Rust and Metal 4.1 LLM 引擎，在 23 GiB 中运行 95B MoE",
+          "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+          "title_zh": null,
           "title_en": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
           "title_original": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
           "summary": null,
@@ -1078,7 +1574,7 @@
           "title_zh": "Show HN: Inferrax——Rust 和 Metal 4.1 LLM 引擎，在 23 GiB 内存中运行 95B MoE",
           "title_en": null,
           "title_original": "Show HN: Inferrax——Rust 和 Metal 4.1 LLM 引擎，在 23 GiB 内存中运行 95B MoE",
-          "summary": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM - erfanzar/inferrax\nIndependent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM - erfanzar/inferrax\nIndependent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM - erfanzar/inferrax\nIndependent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://github.com/erfanzar/inferrex",
           "source": "github.com",
@@ -1095,8 +1591,8 @@
         },
         {
           "id": "1f913b304f1bcb23320349b7761cf2f3ba8d88ed",
-          "title": "显示 HN：Inferrax – Rust and Metal 4.1 LLM 引擎，在 23 GiB 中运行 95B MoE / Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
-          "title_zh": "显示 HN：Inferrax – Rust and Metal 4.1 LLM 引擎，在 23 GiB 中运行 95B MoE",
+          "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+          "title_zh": null,
           "title_en": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
           "title_original": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
           "summary": null,
@@ -1138,15 +1634,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5673,
-      "importance": 0.5673,
-      "importance_score": 0.5673,
+      "score": 0.5574,
+      "importance": 0.5574,
+      "importance_score": 0.5574,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9806,
+        "recency": 0.9255,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1161,7 +1657,7 @@
         "title_zh": "Show HN: Inferrax——Rust 和 Metal 4.1 LLM 引擎，在 23 GiB 内存中运行 95B MoE",
         "title_en": null,
         "title_original": "Show HN: Inferrax——Rust 和 Metal 4.1 LLM 引擎，在 23 GiB 内存中运行 95B MoE",
-        "summary": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM - erfanzar/inferrax\nIndependent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM - erfanzar/inferrax\nIndependent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM - erfanzar/inferrax\nIndependent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95",
+        "summary": null,
         "recommend_reason_zh": null,
         "url": "https://github.com/erfanzar/inferrex",
         "source": "github.com",
@@ -1174,7 +1670,7 @@
       }
     },
     {
-      "story_id": "story_c17447e0217d",
+      "story_id": "story_008e2b6876af",
       "title": "大规模 AI 恐慌即将来临",
       "url": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming",
       "primary_url": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming",
@@ -1187,34 +1683,13 @@
           "title_zh": "大规模 AI 恐慌即将来临",
           "title_en": null,
           "title_original": "大规模 AI 恐慌即将来临",
-          "summary": "People often talk about an “overhang” of AI capabilities–that is, even if AI progress stopped today, what has been unlocked so far would still profoundly change the world and would still take years to fully unfold. For this and other reasons, AI safety researchers are increasingly worried about the\nPeople often talk about an “overhang” of AI capabilities–that is, even if AI progress stopped today, what has been unlocked so far would still profoundly change the world and would still take years to",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming",
           "source": "www.fortressofdoors.com",
           "source_name": "Buzzing",
           "site_id": "buzzing",
           "published_at": "2026-12-23T15:59:42.472000Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "e8e7f9c166557492685f7e7802f10cbc0a6491ee",
-          "title": "人工智能大爆发即将到来 / The Great AI Freakout Is Coming",
-          "title_zh": "人工智能大爆发即将到来",
-          "title_en": "The Great AI Freakout Is Coming",
-          "title_original": "The Great AI Freakout Is Coming",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51022760",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-23T13:24:42Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
@@ -1235,6 +1710,27 @@
           "source": "Hacker News",
           "source_name": "TechURLs",
           "site_id": "techurls",
+          "published_at": "2026-12-23T13:24:42Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "e8e7f9c166557492685f7e7802f10cbc0a6491ee",
+          "title": "The Great AI Freakout Is Coming",
+          "title_zh": null,
+          "title_en": "The Great AI Freakout Is Coming",
+          "title_original": "The Great AI Freakout Is Coming",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51022760",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
           "published_at": "2026-12-23T13:24:42Z",
           "updated_at": null,
           "recency_basis": null,
@@ -1258,34 +1754,13 @@
           "title_zh": "大规模 AI 恐慌即将来临",
           "title_en": null,
           "title_original": "大规模 AI 恐慌即将来临",
-          "summary": "People often talk about an “overhang” of AI capabilities–that is, even if AI progress stopped today, what has been unlocked so far would still profoundly change the world and would still take years to fully unfold. For this and other reasons, AI safety researchers are increasingly worried about the\nPeople often talk about an “overhang” of AI capabilities–that is, even if AI progress stopped today, what has been unlocked so far would still profoundly change the world and would still take years to",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming",
           "source": "www.fortressofdoors.com",
           "source_name": "Buzzing",
           "site_id": "buzzing",
           "published_at": "2026-12-23T15:59:42.472000Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "e8e7f9c166557492685f7e7802f10cbc0a6491ee",
-          "title": "人工智能大爆发即将到来 / The Great AI Freakout Is Coming",
-          "title_zh": "人工智能大爆发即将到来",
-          "title_en": "The Great AI Freakout Is Coming",
-          "title_original": "The Great AI Freakout Is Coming",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51022760",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-23T13:24:42Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
@@ -1314,19 +1789,40 @@
             "summary": null,
             "reason": null
           }
+        },
+        {
+          "id": "e8e7f9c166557492685f7e7802f10cbc0a6491ee",
+          "title": "The Great AI Freakout Is Coming",
+          "title_zh": null,
+          "title_en": "The Great AI Freakout Is Coming",
+          "title_original": "The Great AI Freakout Is Coming",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51022760",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-23T13:24:42Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
         }
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5673,
-      "importance": 0.5673,
-      "importance_score": 0.5673,
+      "score": 0.5574,
+      "importance": 0.5574,
+      "importance_score": 0.5574,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9806,
+        "recency": 0.9255,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1341,7 +1837,7 @@
         "title_zh": "大规模 AI 恐慌即将来临",
         "title_en": null,
         "title_original": "大规模 AI 恐慌即将来临",
-        "summary": "People often talk about an “overhang” of AI capabilities–that is, even if AI progress stopped today, what has been unlocked so far would still profoundly change the world and would still take years to fully unfold. For this and other reasons, AI safety researchers are increasingly worried about the\nPeople often talk about an “overhang” of AI capabilities–that is, even if AI progress stopped today, what has been unlocked so far would still profoundly change the world and would still take years to",
+        "summary": null,
         "recommend_reason_zh": null,
         "url": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming",
         "source": "www.fortressofdoors.com",
@@ -1412,15 +1908,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7457,
-      "importance": 0.7457,
-      "importance_score": 0.7457,
+      "score": 0.7368,
+      "importance": 0.7368,
+      "importance_score": 0.7368,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8783,
+        "recency": 0.829,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1461,7 +1957,7 @@
           "title_zh": "Claude 5.6 取消了 JSON 输出保证，失败时还向你收费",
           "title_en": null,
           "title_original": "Claude 5.6 取消了 JSON 输出保证，失败时还向你收费",
-          "summary": "Claude 5.6 no longer guarantees structured JSON outputs. Moving past Claude 5.5 means paying for failed replies and hidden text, hitting new rate limits, and dealing with choppier streams in exchange for higher tool limits.\nClaude 5.6 no longer guarantees structured JSON outputs. Moving past Claude 5.5 means paying for failed replies and hidden text, hitting new rate limits, and dealing with choppier streams in exchange for higher tool limits.\nClaude 5.6 no longer guarantees structured JSON outp",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
           "source": "www.notebookcheck.net",
@@ -1499,8 +1995,8 @@
         },
         {
           "id": "6ddc80715bfe8125a7b273d19f70c7890af19c3a",
-          "title": "Claude 5.6 终止有保证的 JSON 输出，并在失败时向您收费 / Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
-          "title_zh": "Claude 5.6 终止有保证的 JSON 输出，并在失败时向您收费",
+          "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+          "title_zh": null,
           "title_en": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
           "title_original": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
           "summary": null,
@@ -1532,7 +2028,7 @@
           "title_zh": "Claude 5.6 取消了 JSON 输出保证，失败时还向你收费",
           "title_en": null,
           "title_original": "Claude 5.6 取消了 JSON 输出保证，失败时还向你收费",
-          "summary": "Claude 5.6 no longer guarantees structured JSON outputs. Moving past Claude 5.5 means paying for failed replies and hidden text, hitting new rate limits, and dealing with choppier streams in exchange for higher tool limits.\nClaude 5.6 no longer guarantees structured JSON outputs. Moving past Claude 5.5 means paying for failed replies and hidden text, hitting new rate limits, and dealing with choppier streams in exchange for higher tool limits.\nClaude 5.6 no longer guarantees structured JSON outp",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
           "source": "www.notebookcheck.net",
@@ -1570,8 +2066,8 @@
         },
         {
           "id": "6ddc80715bfe8125a7b273d19f70c7890af19c3a",
-          "title": "Claude 5.6 终止有保证的 JSON 输出，并在失败时向您收费 / Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
-          "title_zh": "Claude 5.6 终止有保证的 JSON 输出，并在失败时向您收费",
+          "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+          "title_zh": null,
           "title_en": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
           "title_original": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
           "summary": null,
@@ -1592,15 +2088,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5653,
-      "importance": 0.5653,
-      "importance_score": 0.5653,
+      "score": 0.5555,
+      "importance": 0.5555,
+      "importance_score": 0.5555,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9696,
+        "recency": 0.9151,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1615,7 +2111,7 @@
         "title_zh": "Claude 5.6 取消了 JSON 输出保证，失败时还向你收费",
         "title_en": null,
         "title_original": "Claude 5.6 取消了 JSON 输出保证，失败时还向你收费",
-        "summary": "Claude 5.6 no longer guarantees structured JSON outputs. Moving past Claude 5.5 means paying for failed replies and hidden text, hitting new rate limits, and dealing with choppier streams in exchange for higher tool limits.\nClaude 5.6 no longer guarantees structured JSON outputs. Moving past Claude 5.5 means paying for failed replies and hidden text, hitting new rate limits, and dealing with choppier streams in exchange for higher tool limits.\nClaude 5.6 no longer guarantees structured JSON outp",
+        "summary": null,
         "recommend_reason_zh": null,
         "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
         "source": "www.notebookcheck.net",
@@ -1628,28 +2124,28 @@
       }
     },
     {
-      "story_id": "story_49619850ba80",
-      "title": "Axiom MCP — 代理原生机器数据可观测性 / Axiom MCP — Agent-native machine data observability",
-      "url": "https://www.producthunt.com/products/axiomhq",
-      "primary_url": "https://www.producthunt.com/products/axiomhq",
-      "source": "Product Hunt",
-      "source_name": "Product Hunt",
+      "story_id": "story_1bf9e1ff6749",
+      "title": "审计人员得以一窥 Anthropic 内部情况，出来后心有余悸",
+      "url": "https://www.theatlantic.com/technology/2026/12/metr-anthropic-audit/689943",
+      "primary_url": "https://www.theatlantic.com/technology/2026/12/metr-anthropic-audit/689943",
+      "source": "www.theatlantic.com",
+      "source_name": "Buzzing",
       "sources": [
         {
-          "id": "43360800a0d052a09f34d516ff21117a3f502012",
-          "title": "Axiom MCP — 代理原生机器数据可观测性 / Axiom MCP — Agent-native machine data observability",
-          "title_zh": "Axiom MCP — 代理原生机器数据可观测性",
-          "title_en": "Axiom MCP — Agent-native machine data observability",
-          "title_original": "Axiom MCP — Agent-native machine data observability",
-          "summary": "Agent-native machine data observability",
+          "id": "d89ead95fa1a24a021663160f66e4e82dd59c657",
+          "title": "审计人员得以一窥 Anthropic 内部情况，出来后心有余悸",
+          "title_zh": "审计人员得以一窥 Anthropic 内部情况，出来后心有余悸",
+          "title_en": null,
+          "title_original": "审计人员得以一窥 Anthropic 内部情况，出来后心有余悸",
+          "summary": "Title: Just a moment...\nWarning: Target URL returned error 403: Forbidden\nPlease hold a moment…\nWe’re just confirming your site connection is secure.\nThis helps protect our site and our users.\nThanks for your patience.\n## Incompatible browser extension or network configuration\nYour browser extensions or network settings have blocked the security verification process required by www.theatlantic.com. To resolve this, try the following steps:\nTemporarily disable browser extensions:\n1.   Go to your ",
           "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/axiomhq",
-          "source": "Product Hunt",
-          "source_name": "Product Hunt",
-          "site_id": "producthunt",
-          "published_at": "2026-12-15T22:21:44Z",
-          "updated_at": "2026-12-23T16:31:23Z",
-          "recency_basis": "updated_at",
+          "url": "https://www.theatlantic.com/technology/2026/12/metr-anthropic-audit/689943",
+          "source": "www.theatlantic.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-23T20:47:48.698000Z",
+          "updated_at": null,
+          "recency_basis": null,
           "en": {
             "title": null,
             "summary": null,
@@ -1657,18 +2153,18 @@
           }
         },
         {
-          "id": "1f5ace8416b17291a6ea0c7e370a060838bfdc9d",
-          "title": "Axiom MCP",
-          "title_zh": null,
-          "title_en": "Axiom MCP",
-          "title_original": "Axiom MCP",
-          "summary": null,
+          "id": "c48006c6f46567fb07fadafe9837d159fc826c2b",
+          "title": "审计人员得以一窥 Anthropic 内部情况，出来后心有余悸 / Auditors Got a Peek Inside Anthropic. They Came Away Spooked",
+          "title_zh": "审计人员得以一窥 Anthropic 内部情况，出来后心有余悸",
+          "title_en": "Auditors Got a Peek Inside Anthropic. They Came Away Spooked",
+          "title_original": "Auditors Got a Peek Inside Anthropic. They Came Away Spooked",
+          "summary": "Title: Just a moment...\nWarning: Target URL returned error 403: Forbidden\nPlease hold a moment…\nWe’re just confirming your site connection is secure.\nThis helps protect our site and our users.\nThanks for your patience.\n## Incompatible browser extension or network configuration\nYour browser extensions or network settings have blocked the security verification process required by www.theatlantic.com. To resolve this, try the following steps:\nTemporarily disable browser extensions:\n1.   Go to your ",
           "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/axiomhq",
-          "source": "producthunt",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-23T14:22:45.749000Z",
+          "url": "https://www.theatlantic.com/technology/2026/12/metr-anthropic-audit/689943",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-23T19:02:35Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
@@ -1680,25 +2176,25 @@
       ],
       "source_count": 2,
       "source_names": [
-        "Product Hunt",
-        "producthunt"
+        "Hacker News",
+        "www.theatlantic.com"
       ],
       "items": [
         {
-          "id": "43360800a0d052a09f34d516ff21117a3f502012",
-          "title": "Axiom MCP — 代理原生机器数据可观测性 / Axiom MCP — Agent-native machine data observability",
-          "title_zh": "Axiom MCP — 代理原生机器数据可观测性",
-          "title_en": "Axiom MCP — Agent-native machine data observability",
-          "title_original": "Axiom MCP — Agent-native machine data observability",
-          "summary": "Agent-native machine data observability",
+          "id": "d89ead95fa1a24a021663160f66e4e82dd59c657",
+          "title": "审计人员得以一窥 Anthropic 内部情况，出来后心有余悸",
+          "title_zh": "审计人员得以一窥 Anthropic 内部情况，出来后心有余悸",
+          "title_en": null,
+          "title_original": "审计人员得以一窥 Anthropic 内部情况，出来后心有余悸",
+          "summary": "Title: Just a moment...\nWarning: Target URL returned error 403: Forbidden\nPlease hold a moment…\nWe’re just confirming your site connection is secure.\nThis helps protect our site and our users.\nThanks for your patience.\n## Incompatible browser extension or network configuration\nYour browser extensions or network settings have blocked the security verification process required by www.theatlantic.com. To resolve this, try the following steps:\nTemporarily disable browser extensions:\n1.   Go to your ",
           "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/axiomhq",
-          "source": "Product Hunt",
-          "source_name": "Product Hunt",
-          "site_id": "producthunt",
-          "published_at": "2026-12-15T22:21:44Z",
-          "updated_at": "2026-12-23T16:31:23Z",
-          "recency_basis": "updated_at",
+          "url": "https://www.theatlantic.com/technology/2026/12/metr-anthropic-audit/689943",
+          "source": "www.theatlantic.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-23T20:47:48.698000Z",
+          "updated_at": null,
+          "recency_basis": null,
           "en": {
             "title": null,
             "summary": null,
@@ -1706,18 +2202,18 @@
           }
         },
         {
-          "id": "1f5ace8416b17291a6ea0c7e370a060838bfdc9d",
-          "title": "Axiom MCP",
-          "title_zh": null,
-          "title_en": "Axiom MCP",
-          "title_original": "Axiom MCP",
-          "summary": null,
+          "id": "c48006c6f46567fb07fadafe9837d159fc826c2b",
+          "title": "审计人员得以一窥 Anthropic 内部情况，出来后心有余悸 / Auditors Got a Peek Inside Anthropic. They Came Away Spooked",
+          "title_zh": "审计人员得以一窥 Anthropic 内部情况，出来后心有余悸",
+          "title_en": "Auditors Got a Peek Inside Anthropic. They Came Away Spooked",
+          "title_original": "Auditors Got a Peek Inside Anthropic. They Came Away Spooked",
+          "summary": "Title: Just a moment...\nWarning: Target URL returned error 403: Forbidden\nPlease hold a moment…\nWe’re just confirming your site connection is secure.\nThis helps protect our site and our users.\nThanks for your patience.\n## Incompatible browser extension or network configuration\nYour browser extensions or network settings have blocked the security verification process required by www.theatlantic.com. To resolve this, try the following steps:\nTemporarily disable browser extensions:\n1.   Go to your ",
           "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/axiomhq",
-          "source": "producthunt",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-23T14:22:45.749000Z",
+          "url": "https://www.theatlantic.com/technology/2026/12/metr-anthropic-audit/689943",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-23T19:02:35Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
@@ -1729,256 +2225,33 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5921,
-      "importance": 0.5921,
-      "importance_score": 0.5921,
+      "score": 0.5443,
+      "importance": 0.5443,
+      "importance_score": 0.5443,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
-        "source_tier": 0.54,
+        "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9881,
+        "recency": 0.9919,
         "story_heat": 0.25
       },
       "category": "watch",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-23T14:22:45.749000Z",
-      "latest_at": "2026-12-23T16:31:23Z",
+      "earliest_at": "2026-12-23T19:02:35Z",
+      "latest_at": "2026-12-23T20:47:48.698000Z",
       "primary_item": {
-        "id": "43360800a0d052a09f34d516ff21117a3f502012",
-        "title": "Axiom MCP — 代理原生机器数据可观测性 / Axiom MCP — Agent-native machine data observability",
-        "title_zh": "Axiom MCP — 代理原生机器数据可观测性",
-        "title_en": "Axiom MCP — Agent-native machine data observability",
-        "title_original": "Axiom MCP — Agent-native machine data observability",
-        "summary": "Agent-native machine data observability",
-        "recommend_reason_zh": null,
-        "url": "https://www.producthunt.com/products/axiomhq",
-        "source": "Product Hunt",
-        "source_name": "Product Hunt",
-        "en": {
-          "title": null,
-          "summary": null,
-          "reason": null
-        }
-      }
-    },
-    {
-      "story_id": "story_653e781f9002",
-      "title": "AI对气候的影响比此前所知的更糟",
-      "url": "https://skepticalscience.com/ai-worse-for-climate.html",
-      "primary_url": "https://skepticalscience.com/ai-worse-for-climate.html",
-      "source": "skepticalscience.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "45298f1d4d5a4fb8eb7cba41f7e3149f658af2da",
-          "title": "AI对气候的影响比此前所知的更糟",
-          "title_zh": "AI对气候的影响比此前所知的更糟",
-          "title_en": null,
-          "title_original": "AI对气候的影响比此前所知的更糟",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://skepticalscience.com/ai-worse-for-climate.html",
-          "source": "skepticalscience.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-22T22:08:01.258000Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "ddd272ad4d95fc48f5e516800cddff3badfbd45d",
-          "title": "AI对气候的影响比此前所知的更糟 / AI is worse for the climate than previously known",
-          "title_zh": "AI对气候的影响比此前所知的更糟",
-          "title_en": "AI is worse for the climate than previously known",
-          "title_original": "AI is worse for the climate than previously known",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://skepticalscience.com/ai-worse-for-climate.html",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-22T21:02:33Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "dfd8f40d06b6c3ee5328b83539a94abb65b6b6bb",
-          "title": "AI is worse for the climate than previously known",
-          "title_zh": null,
-          "title_en": "AI is worse for the climate than previously known",
-          "title_original": "AI is worse for the climate than previously known",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51013474",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-22T21:02:33Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "fb0f3be1df5b8031000ed0fae9ceecbd925d7351",
-          "title": "AI对气候的影响比此前所知的更糟 / AI is worse for the climate than previously known, studies find",
-          "title_zh": "AI对气候的影响比此前所知的更糟",
-          "title_en": "AI is worse for the climate than previously known, studies find",
-          "title_original": "AI is worse for the climate than previously known, studies find",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://skepticalscience.com/ai-worse-for-climate.html",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-22T21:02:33Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "source_count": 4,
-      "source_names": [
-        "Hacker News",
-        "Hacker News · 24h最热",
-        "hackernews",
-        "skepticalscience.com"
-      ],
-      "items": [
-        {
-          "id": "45298f1d4d5a4fb8eb7cba41f7e3149f658af2da",
-          "title": "AI对气候的影响比此前所知的更糟",
-          "title_zh": "AI对气候的影响比此前所知的更糟",
-          "title_en": null,
-          "title_original": "AI对气候的影响比此前所知的更糟",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://skepticalscience.com/ai-worse-for-climate.html",
-          "source": "skepticalscience.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-22T22:08:01.258000Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "ddd272ad4d95fc48f5e516800cddff3badfbd45d",
-          "title": "AI对气候的影响比此前所知的更糟 / AI is worse for the climate than previously known",
-          "title_zh": "AI对气候的影响比此前所知的更糟",
-          "title_en": "AI is worse for the climate than previously known",
-          "title_original": "AI is worse for the climate than previously known",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://skepticalscience.com/ai-worse-for-climate.html",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-22T21:02:33Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "dfd8f40d06b6c3ee5328b83539a94abb65b6b6bb",
-          "title": "AI is worse for the climate than previously known",
-          "title_zh": null,
-          "title_en": "AI is worse for the climate than previously known",
-          "title_original": "AI is worse for the climate than previously known",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51013474",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-22T21:02:33Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "fb0f3be1df5b8031000ed0fae9ceecbd925d7351",
-          "title": "AI对气候的影响比此前所知的更糟 / AI is worse for the climate than previously known, studies find",
-          "title_zh": "AI对气候的影响比此前所知的更糟",
-          "title_en": "AI is worse for the climate than previously known, studies find",
-          "title_original": "AI is worse for the climate than previously known, studies find",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://skepticalscience.com/ai-worse-for-climate.html",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-22T21:02:33Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "item_count": 4,
-      "duplicate_count": 4,
-      "score": 0.5522,
-      "importance": 0.5522,
-      "importance_score": 0.5522,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.7577,
-        "story_heat": 0.75
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-22T21:02:33Z",
-      "latest_at": "2026-12-22T22:08:01.258000Z",
-      "primary_item": {
-        "id": "45298f1d4d5a4fb8eb7cba41f7e3149f658af2da",
-        "title": "AI对气候的影响比此前所知的更糟",
-        "title_zh": "AI对气候的影响比此前所知的更糟",
+        "id": "d89ead95fa1a24a021663160f66e4e82dd59c657",
+        "title": "审计人员得以一窥 Anthropic 内部情况，出来后心有余悸",
+        "title_zh": "审计人员得以一窥 Anthropic 内部情况，出来后心有余悸",
         "title_en": null,
-        "title_original": "AI对气候的影响比此前所知的更糟",
-        "summary": null,
+        "title_original": "审计人员得以一窥 Anthropic 内部情况，出来后心有余悸",
+        "summary": "Title: Just a moment...\nWarning: Target URL returned error 403: Forbidden\nPlease hold a moment…\nWe’re just confirming your site connection is secure.\nThis helps protect our site and our users.\nThanks for your patience.\n## Incompatible browser extension or network configuration\nYour browser extensions or network settings have blocked the security verification process required by www.theatlantic.com. To resolve this, try the following steps:\nTemporarily disable browser extensions:\n1.   Go to your ",
         "recommend_reason_zh": null,
-        "url": "https://skepticalscience.com/ai-worse-for-climate.html",
-        "source": "skepticalscience.com",
+        "url": "https://www.theatlantic.com/technology/2026/12/metr-anthropic-audit/689943",
+        "source": "www.theatlantic.com",
         "source_name": "Buzzing",
         "en": {
           "title": null,
@@ -1988,7 +2261,144 @@
       }
     },
     {
-      "story_id": "story_223aeb5ba7f3",
+      "story_id": "story_c42a45a4ad4f",
+      "title": "AI 代理沙箱的 Firecracker 与 GVisor / Firecracker vs. GVisor for AI Agent Sandboxes",
+      "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+      "primary_url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+      "source": "Hacker News",
+      "source_name": "TechURLs",
+      "sources": [
+        {
+          "id": "0f5821684ea2fa5400d6cee0ceb8d0b381bc4423",
+          "title": "AI 代理沙箱的 Firecracker 与 GVisor / Firecracker vs. GVisor for AI Agent Sandboxes",
+          "title_zh": "AI 代理沙箱的 Firecracker 与 GVisor",
+          "title_en": "Firecracker vs. GVisor for AI Agent Sandboxes",
+          "title_original": "Firecracker vs. GVisor for AI Agent Sandboxes",
+          "summary": "Compare Firecracker and gVisor for AI agent sandboxes across isolation, Linux and Docker compatibility, 2026 security disclosures, GPU support, and pause/resume.\nCompare Firecracker and gVisor for AI agent sandboxes across isolation, Linux and Docker compatibility, 2026 security disclosures, GPU support, and pause/resume.\nCompare Firecracker and gVisor for AI agent sandboxes across isolation, Linux and Docker compatibility, 2026 security disclosures, GPU support, and pause/resume.\nInsights · Dec",
+          "recommend_reason_zh": null,
+          "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-23T19:56:25Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "a0448f96fd05b5bee0820c8f535978d14ea9d306",
+          "title": "AI 代理沙箱的 Firecracker 与 GVisor / Firecracker vs. GVisor for AI Agent Sandboxes",
+          "title_zh": "AI 代理沙箱的 Firecracker 与 GVisor",
+          "title_en": "Firecracker vs. GVisor for AI Agent Sandboxes",
+          "title_original": "Firecracker vs. GVisor for AI Agent Sandboxes",
+          "summary": "Nested virtualization and having a full VM is really important for isolation, security, and actual users (docker; VMs for tests or agents, android, and so on... it's a long list). Firecracker is great, but you end up building out more than with Cloud Hypervisor. [1] https://www.cloudhypervisor.org/ [2] https://heaven.dev if you're interested\nFirecracker is great, but you end up building out more than with Cloud Hypervisor. [1] https://www.cloudhypervisor.org/ [2] https://heaven.dev if you're int",
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51028083",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-23T19:56:25Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News",
+        "hackernews"
+      ],
+      "items": [
+        {
+          "id": "0f5821684ea2fa5400d6cee0ceb8d0b381bc4423",
+          "title": "AI 代理沙箱的 Firecracker 与 GVisor / Firecracker vs. GVisor for AI Agent Sandboxes",
+          "title_zh": "AI 代理沙箱的 Firecracker 与 GVisor",
+          "title_en": "Firecracker vs. GVisor for AI Agent Sandboxes",
+          "title_original": "Firecracker vs. GVisor for AI Agent Sandboxes",
+          "summary": "Compare Firecracker and gVisor for AI agent sandboxes across isolation, Linux and Docker compatibility, 2026 security disclosures, GPU support, and pause/resume.\nCompare Firecracker and gVisor for AI agent sandboxes across isolation, Linux and Docker compatibility, 2026 security disclosures, GPU support, and pause/resume.\nCompare Firecracker and gVisor for AI agent sandboxes across isolation, Linux and Docker compatibility, 2026 security disclosures, GPU support, and pause/resume.\nInsights · Dec",
+          "recommend_reason_zh": null,
+          "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-23T19:56:25Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "a0448f96fd05b5bee0820c8f535978d14ea9d306",
+          "title": "AI 代理沙箱的 Firecracker 与 GVisor / Firecracker vs. GVisor for AI Agent Sandboxes",
+          "title_zh": "AI 代理沙箱的 Firecracker 与 GVisor",
+          "title_en": "Firecracker vs. GVisor for AI Agent Sandboxes",
+          "title_original": "Firecracker vs. GVisor for AI Agent Sandboxes",
+          "summary": "Nested virtualization and having a full VM is really important for isolation, security, and actual users (docker; VMs for tests or agents, android, and so on... it's a long list). Firecracker is great, but you end up building out more than with Cloud Hypervisor. [1] https://www.cloudhypervisor.org/ [2] https://heaven.dev if you're interested\nFirecracker is great, but you end up building out more than with Cloud Hypervisor. [1] https://www.cloudhypervisor.org/ [2] https://heaven.dev if you're int",
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51028083",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-23T19:56:25Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5422,
+      "importance": 0.5422,
+      "importance_score": 0.5422,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9797,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-23T19:56:25Z",
+      "latest_at": "2026-12-23T19:56:25Z",
+      "primary_item": {
+        "id": "0f5821684ea2fa5400d6cee0ceb8d0b381bc4423",
+        "title": "AI 代理沙箱的 Firecracker 与 GVisor / Firecracker vs. GVisor for AI Agent Sandboxes",
+        "title_zh": "AI 代理沙箱的 Firecracker 与 GVisor",
+        "title_en": "Firecracker vs. GVisor for AI Agent Sandboxes",
+        "title_original": "Firecracker vs. GVisor for AI Agent Sandboxes",
+        "summary": "Compare Firecracker and gVisor for AI agent sandboxes across isolation, Linux and Docker compatibility, 2026 security disclosures, GPU support, and pause/resume.\nCompare Firecracker and gVisor for AI agent sandboxes across isolation, Linux and Docker compatibility, 2026 security disclosures, GPU support, and pause/resume.\nCompare Firecracker and gVisor for AI agent sandboxes across isolation, Linux and Docker compatibility, 2026 security disclosures, GPU support, and pause/resume.\nInsights · Dec",
+        "recommend_reason_zh": null,
+        "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+        "source": "Hacker News",
+        "source_name": "TechURLs",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": null
+        }
+      }
+    },
+    {
+      "story_id": "story_50ce8ed6c730",
       "title": "对 Anthropic 智能体控制与监控系统的独立评估",
       "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment",
       "primary_url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment",
@@ -2038,18 +2448,18 @@
           }
         },
         {
-          "id": "866c0b16be7fce9258671116cea65a973820880a",
-          "title": "对 Anthropic 智能体控制与监控系统的独立评估 / Independent Assessment of Anthropic's Agent Control and Monitoring Systems",
-          "title_zh": "对 Anthropic 智能体控制与监控系统的独立评估",
-          "title_en": "Independent Assessment of Anthropic's Agent Control and Monitoring Systems",
-          "title_original": "Independent Assessment of Anthropic's Agent Control and Monitoring Systems",
+          "id": "3e42d1915ebb9dff752c312f8c05cd58e3577562",
+          "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
+          "title_zh": null,
+          "title_en": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
+          "title_original": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment",
-          "source": "HN Algolia · AI 24h",
-          "source_name": "Hacker News",
-          "site_id": "hackernews",
-          "published_at": "2026-12-22T19:26:52Z",
+          "url": "https://news.ycombinator.com/item?id=51019266",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-23T06:40:37Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
@@ -2062,6 +2472,7 @@
       "source_count": 3,
       "source_names": [
         "HN Algolia · AI 24h",
+        "hackernews",
         "metr.org"
       ],
       "items": [
@@ -2108,18 +2519,18 @@
           }
         },
         {
-          "id": "866c0b16be7fce9258671116cea65a973820880a",
-          "title": "对 Anthropic 智能体控制与监控系统的独立评估 / Independent Assessment of Anthropic's Agent Control and Monitoring Systems",
-          "title_zh": "对 Anthropic 智能体控制与监控系统的独立评估",
-          "title_en": "Independent Assessment of Anthropic's Agent Control and Monitoring Systems",
-          "title_original": "Independent Assessment of Anthropic's Agent Control and Monitoring Systems",
+          "id": "3e42d1915ebb9dff752c312f8c05cd58e3577562",
+          "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
+          "title_zh": null,
+          "title_en": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
+          "title_original": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment",
-          "source": "HN Algolia · AI 24h",
-          "source_name": "Hacker News",
-          "site_id": "hackernews",
-          "published_at": "2026-12-22T19:26:52Z",
+          "url": "https://news.ycombinator.com/item?id=51019266",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-23T06:40:37Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
@@ -2131,22 +2542,22 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5499,
-      "importance": 0.5499,
-      "importance_score": 0.5499,
+      "score": 0.5409,
+      "importance": 0.5409,
+      "importance_score": 0.5409,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8837,
+        "recency": 0.8341,
         "story_heat": 0.5
       },
       "category": "multi_source",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-22T19:26:52Z",
+      "earliest_at": "2026-12-23T06:40:37Z",
       "latest_at": "2026-12-23T08:47:40.276000Z",
       "primary_item": {
         "id": "b4b803ae8e6d4ee7c975e8f8c2011342b2ac50d2",
@@ -2159,417 +2570,6 @@
         "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment",
         "source": "metr.org",
         "source_name": "Buzzing",
-        "en": {
-          "title": null,
-          "summary": null,
-          "reason": null
-        }
-      }
-    },
-    {
-      "story_id": "story_2d475b5a3b62",
-      "title": "Ask HN: 你使用 DeepSeek harness 的体验如何？",
-      "url": "https://news.ycombinator.com/item?id=51021542",
-      "primary_url": "https://news.ycombinator.com/item?id=51021542",
-      "source": "news.ycombinator.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "6dc0426c36ead766ab185acb02f7bf865e9cbdfe",
-          "title": "Ask HN: 你使用 DeepSeek harness 的体验如何？",
-          "title_zh": "Ask HN: 你使用 DeepSeek harness 的体验如何？",
-          "title_en": null,
-          "title_original": "Ask HN: 你使用 DeepSeek harness 的体验如何？",
-          "summary": "- It's read , write , edit , glob  tools are very efficient. They know where to search and edit properly. - It do not do unecessary restricitons and refusals , and can actually go yolo by giving full system access. - I pair it up with Incus containers and let it all go wild , give best and fastest results. - Even with models that aren't big or good enough do really well with it. After  juggling between : OpenCode , Heremes , Pi - i have been using DSH for 3 months now and it bring out the most b",
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51021542",
-          "source": "news.ycombinator.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-23T15:59:42.468000Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "8f381f1ffc553370240b013d51018b50464a957a",
-          "title": "Ask HN: 你使用 DeepSeek harness 的体验如何？ / Ask HN: What is your experience with DeepSeek harness?",
-          "title_zh": "Ask HN: 你使用 DeepSeek harness 的体验如何？",
-          "title_en": "Ask HN: What is your experience with DeepSeek harness?",
-          "title_original": "Ask HN: What is your experience with DeepSeek harness?",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51021542",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-23T11:29:39Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News",
-        "news.ycombinator.com"
-      ],
-      "items": [
-        {
-          "id": "6dc0426c36ead766ab185acb02f7bf865e9cbdfe",
-          "title": "Ask HN: 你使用 DeepSeek harness 的体验如何？",
-          "title_zh": "Ask HN: 你使用 DeepSeek harness 的体验如何？",
-          "title_en": null,
-          "title_original": "Ask HN: 你使用 DeepSeek harness 的体验如何？",
-          "summary": "- It's read , write , edit , glob  tools are very efficient. They know where to search and edit properly. - It do not do unecessary restricitons and refusals , and can actually go yolo by giving full system access. - I pair it up with Incus containers and let it all go wild , give best and fastest results. - Even with models that aren't big or good enough do really well with it. After  juggling between : OpenCode , Heremes , Pi - i have been using DSH for 3 months now and it bring out the most b",
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51021542",
-          "source": "news.ycombinator.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-23T15:59:42.468000Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "8f381f1ffc553370240b013d51018b50464a957a",
-          "title": "Ask HN: 你使用 DeepSeek harness 的体验如何？ / Ask HN: What is your experience with DeepSeek harness?",
-          "title_zh": "Ask HN: 你使用 DeepSeek harness 的体验如何？",
-          "title_en": "Ask HN: What is your experience with DeepSeek harness?",
-          "title_original": "Ask HN: What is your experience with DeepSeek harness?",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51021542",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-23T11:29:39Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5423,
-      "importance": 0.5423,
-      "importance_score": 0.5423,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.9806,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-23T11:29:39Z",
-      "latest_at": "2026-12-23T15:59:42.468000Z",
-      "primary_item": {
-        "id": "6dc0426c36ead766ab185acb02f7bf865e9cbdfe",
-        "title": "Ask HN: 你使用 DeepSeek harness 的体验如何？",
-        "title_zh": "Ask HN: 你使用 DeepSeek harness 的体验如何？",
-        "title_en": null,
-        "title_original": "Ask HN: 你使用 DeepSeek harness 的体验如何？",
-        "summary": "- It's read , write , edit , glob  tools are very efficient. They know where to search and edit properly. - It do not do unecessary restricitons and refusals , and can actually go yolo by giving full system access. - I pair it up with Incus containers and let it all go wild , give best and fastest results. - Even with models that aren't big or good enough do really well with it. After  juggling between : OpenCode , Heremes , Pi - i have been using DSH for 3 months now and it bring out the most b",
-        "recommend_reason_zh": null,
-        "url": "https://news.ycombinator.com/item?id=51021542",
-        "source": "news.ycombinator.com",
-        "source_name": "Buzzing",
-        "en": {
-          "title": null,
-          "summary": null,
-          "reason": null
-        }
-      }
-    },
-    {
-      "story_id": "story_40d0ffd88c52",
-      "title": "GLM-5.4 权重已发布",
-      "url": "https://huggingface.co/zai-org/GLM-5.4",
-      "primary_url": "https://huggingface.co/zai-org/GLM-5.4",
-      "source": "huggingface.co",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "29b6ad6524290d8ca8e4607e2ca63502ab0fd80e",
-          "title": "GLM-5.4 权重已发布",
-          "title_zh": "GLM-5.4 权重已发布",
-          "title_en": null,
-          "title_original": "GLM-5.4 权重已发布",
-          "summary": "GLM-5.4: Toward Generalized Coding with Our First Loop Transformer\nGLM-5.4: Toward Generalized Coding with Our First Loop Transformer\nRun zai-org/GLM-5.4 on Hugging Face's managed compute, monitor its progress, and retrieve the results when it's done.\nPaste one of these prompts into your coding agent:\n👋 Join our WeChat or Discord community. 📖 Check out the GLM-5.4 blog and GLM-5 Technical report . 📍 Use GLM-5.4 API services on Z.ai API Platform.\nGLM-5.4 is our first flagship model built on the L",
-          "recommend_reason_zh": null,
-          "url": "https://huggingface.co/zai-org/GLM-5.4",
-          "source": "huggingface.co",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-23T15:59:42.479000Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "78d36876a510be7c9b527317aafe8b19b5d8e596",
-          "title": "GLM-5.4 权重已发布 / GLM-5.4 Weights Released",
-          "title_zh": "GLM-5.4 权重已发布",
-          "title_en": "GLM-5.4 Weights Released",
-          "title_original": "GLM-5.4 Weights Released",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://huggingface.co/zai-org/GLM-5.4",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-23T14:42:01Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News",
-        "huggingface.co"
-      ],
-      "items": [
-        {
-          "id": "29b6ad6524290d8ca8e4607e2ca63502ab0fd80e",
-          "title": "GLM-5.4 权重已发布",
-          "title_zh": "GLM-5.4 权重已发布",
-          "title_en": null,
-          "title_original": "GLM-5.4 权重已发布",
-          "summary": "GLM-5.4: Toward Generalized Coding with Our First Loop Transformer\nGLM-5.4: Toward Generalized Coding with Our First Loop Transformer\nRun zai-org/GLM-5.4 on Hugging Face's managed compute, monitor its progress, and retrieve the results when it's done.\nPaste one of these prompts into your coding agent:\n👋 Join our WeChat or Discord community. 📖 Check out the GLM-5.4 blog and GLM-5 Technical report . 📍 Use GLM-5.4 API services on Z.ai API Platform.\nGLM-5.4 is our first flagship model built on the L",
-          "recommend_reason_zh": null,
-          "url": "https://huggingface.co/zai-org/GLM-5.4",
-          "source": "huggingface.co",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-23T15:59:42.479000Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "78d36876a510be7c9b527317aafe8b19b5d8e596",
-          "title": "GLM-5.4 权重已发布 / GLM-5.4 Weights Released",
-          "title_zh": "GLM-5.4 权重已发布",
-          "title_en": "GLM-5.4 Weights Released",
-          "title_original": "GLM-5.4 Weights Released",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://huggingface.co/zai-org/GLM-5.4",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-23T14:42:01Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5423,
-      "importance": 0.5423,
-      "importance_score": 0.5423,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.9806,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-23T14:42:01Z",
-      "latest_at": "2026-12-23T15:59:42.479000Z",
-      "primary_item": {
-        "id": "29b6ad6524290d8ca8e4607e2ca63502ab0fd80e",
-        "title": "GLM-5.4 权重已发布",
-        "title_zh": "GLM-5.4 权重已发布",
-        "title_en": null,
-        "title_original": "GLM-5.4 权重已发布",
-        "summary": "GLM-5.4: Toward Generalized Coding with Our First Loop Transformer\nGLM-5.4: Toward Generalized Coding with Our First Loop Transformer\nRun zai-org/GLM-5.4 on Hugging Face's managed compute, monitor its progress, and retrieve the results when it's done.\nPaste one of these prompts into your coding agent:\n👋 Join our WeChat or Discord community. 📖 Check out the GLM-5.4 blog and GLM-5 Technical report . 📍 Use GLM-5.4 API services on Z.ai API Platform.\nGLM-5.4 is our first flagship model built on the L",
-        "recommend_reason_zh": null,
-        "url": "https://huggingface.co/zai-org/GLM-5.4",
-        "source": "huggingface.co",
-        "source_name": "Buzzing",
-        "en": {
-          "title": null,
-          "summary": null,
-          "reason": null
-        }
-      }
-    },
-    {
-      "story_id": "story_eb1ff05db3c0",
-      "title": "Claude 3D Builds 生产什么 / What Claude 3D Builds produces",
-      "url": "https://compilecad.com/claude-3d-builds",
-      "primary_url": "https://compilecad.com/claude-3d-builds",
-      "source": "Hacker News",
-      "source_name": "TechURLs",
-      "sources": [
-        {
-          "id": "a697b07ca74124602da09ff4eb081235179b9b77",
-          "title": "Claude 3D Builds 生产什么 / What Claude 3D Builds produces",
-          "title_zh": "Claude 3D Builds 生产什么",
-          "title_en": "What Claude 3D Builds produces",
-          "title_original": "What Claude 3D Builds produces",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://compilecad.com/claude-3d-builds",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-23T14:08:29Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "dfe88ef2fb9edf5e0505cc299e337c2d451b1c78",
-          "title": "Claude 3D Builds 生产什么 / What Claude 3D Builds produces",
-          "title_zh": "Claude 3D Builds 生产什么",
-          "title_en": "What Claude 3D Builds produces",
-          "title_original": "What Claude 3D Builds produces",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51023248",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-23T14:08:29Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News",
-        "hackernews"
-      ],
-      "items": [
-        {
-          "id": "a697b07ca74124602da09ff4eb081235179b9b77",
-          "title": "Claude 3D Builds 生产什么 / What Claude 3D Builds produces",
-          "title_zh": "Claude 3D Builds 生产什么",
-          "title_en": "What Claude 3D Builds produces",
-          "title_original": "What Claude 3D Builds produces",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://compilecad.com/claude-3d-builds",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-23T14:08:29Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "dfe88ef2fb9edf5e0505cc299e337c2d451b1c78",
-          "title": "Claude 3D Builds 生产什么 / What Claude 3D Builds produces",
-          "title_zh": "Claude 3D Builds 生产什么",
-          "title_en": "What Claude 3D Builds produces",
-          "title_original": "What Claude 3D Builds produces",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51023248",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-23T14:08:29Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5376,
-      "importance": 0.5376,
-      "importance_score": 0.5376,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.9547,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-23T14:08:29Z",
-      "latest_at": "2026-12-23T14:08:29Z",
-      "primary_item": {
-        "id": "a697b07ca74124602da09ff4eb081235179b9b77",
-        "title": "Claude 3D Builds 生产什么 / What Claude 3D Builds produces",
-        "title_zh": "Claude 3D Builds 生产什么",
-        "title_en": "What Claude 3D Builds produces",
-        "title_original": "What Claude 3D Builds produces",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://compilecad.com/claude-3d-builds",
-        "source": "Hacker News",
-        "source_name": "TechURLs",
         "en": {
           "title": null,
           "summary": null,
