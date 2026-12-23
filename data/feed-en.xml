@@ -5,18 +5,13 @@
 <link>https://news.learnprompt.pro/en</link>
 <description>A curated 24-hour radar of AI news: official releases, new models and high-signal discussion.</description>
 <language>en</language>
-<lastBuildDate>Wed, 23 Dec 2026 21:21:28 +0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 23:18:46 +0000</lastBuildDate>
 <atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" type="application/rss+xml" href="https://news.learnprompt.pro/en/feed.xml"/>
 <item>
 <title>Secret scanning adds CrowdStrike and GoDaddy detectors</title>
 <link>https://blog.github.com/changelog/2026-12-23-secret-scanning-adds-crowdstrike-and-godaddy-detectors</link>
 <guid isPermaLink="true">https://blog.github.com/changelog/2026-12-23-secret-scanning-adds-crowdstrike-and-godaddy-detectors</guid>
-<description>This update expands secret scanning's detection coverage:
-This update expands secret scanning's detection coverage:
-December 23, 2026 • 1 minute read
-This update expands secret scanning's detection coverage:
-Partner alerts notify the secret issuer when a secret is found in a public repository through the secret scanning partnership program . User alerts notify you when a secret is found in your repository.
-The following detectors are now included in push protection by default. When push protecti (GitHub Changelog)</description>
+<description>Secret scanning adds CrowdStrike and GoDaddy detectors (GitHub Changelog)</description>
 <category>Official update</category>
 <pubDate>Wed, 23 Dec 2026 18:35:45 +0000</pubDate>
 </item>
@@ -61,6 +56,14 @@ The following detectors are now included in push protection by default. When pus
 <pubDate>Wed, 23 Dec 2026 08:22:02 +0000</pubDate>
 </item>
 <item>
+<title>Anthropic's "shadow company" of AI agents shows just how weird the future of work could get</title>
+<link>https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get</link>
+<guid isPermaLink="true">https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get</guid>
+<description>Anthropic's "shadow company" of AI agents shows just how weird the future of work could get (The Decoder AI News)</description>
+<category>Worth watching</category>
+<pubDate>Wed, 23 Dec 2026 20:58:30 +0000</pubDate>
+</item>
+<item>
 <title>Kimi 给全体会员重置周额度，百万上下文模型敞开用</title>
 <link>https://www.aibase.com/news/33068</link>
 <guid isPermaLink="true">https://www.aibase.com/news/33068</guid>
@@ -82,7 +85,7 @@ The following detectors are now included in push protection by default. When pus
 <guid isPermaLink="true">https://www.producthunt.com/products/things</guid>
 <description>Let your AI assistant organize your to-dos in Things (Product Hunt)</description>
 <category>Worth watching</category>
-<pubDate>Wed, 23 Dec 2026 20:36:23 +0000</pubDate>
+<pubDate>Wed, 23 Dec 2026 23:17:47 +0000</pubDate>
 </item>
 <item>
 <title>百万上下文上新次日，Kimi 给会员“加餐”推 K3.2Flash</title>
@@ -93,13 +96,18 @@ The following detectors are now included in push protection by default. When pus
 <pubDate>Wed, 23 Dec 2026 08:22:02 +0000</pubDate>
 </item>
 <item>
+<title>Axiom MCP — Agent-native machine data observability</title>
+<link>https://www.producthunt.com/products/axiomhq</link>
+<guid isPermaLink="true">https://www.producthunt.com/products/axiomhq</guid>
+<description>Agent-native machine data observability (Product Hunt)</description>
+<category>Worth watching</category>
+<pubDate>Wed, 23 Dec 2026 22:54:57 +0000</pubDate>
+</item>
+<item>
 <title>解读 Anthropic 抛售加密货币</title>
 <link>https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump</link>
 <guid isPermaLink="true">https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump</guid>
-<description>Anthropic released 222 Claude-authored cryptography notes, most backed by Lean 4 proofs. We went through all of them and picked apart the ten worst cases.
-Anthropic released 222 Claude-authored cryptography notes, most backed by Lean 4 proofs. We went through all of them and picked apart the ten worst cases.
-Anthropic released 222 Claude-authored cryptography notes, most backed by Lean 4 proofs. We went through all of them and picked apart the ten worst cases.
-Applied cryptography 2017 · Paris, (symbolic.software)</description>
+<description>解读 Anthropic 抛售加密货币 (symbolic.software)</description>
 <category>Multi-source buzz</category>
 <pubDate>Wed, 23 Dec 2026 20:15:44 +0000</pubDate>
 </item>
@@ -107,20 +115,17 @@ Applied cryptography 2017 · Paris, (symbolic.software)</description>
 <title>Show HN: 追踪 HN 对 AI 实验室及其模型的情绪倾向</title>
 <link>https://www.adriankrebs.ch/hn-lab-sentiment</link>
 <guid isPermaLink="true">https://www.adriankrebs.ch/hn-lab-sentiment</guid>
-<description>I wanted to quantify the recent sentiment shift on Anthropic and built a simple classifier for tracking sentiment by lab and model.
-I wanted to quantify the recent sentiment shift on Anthropic and built a simple classifier for tracking sentiment by lab and model.
-I wanted to quantify the recent sentiment shift on Anthropic and built a simple classifier for tracking sentiment by lab and model.
-I wanted to quantify the recent sentiment shift on Anthropic and built a simple classifier for tracking (www.adriankrebs.ch)</description>
+<description>Show HN: 追踪 HN 对 AI 实验室及其模型的情绪倾向 (www.adriankrebs.ch)</description>
 <category>Multi-source buzz</category>
 <pubDate>Wed, 23 Dec 2026 19:43:36 +0000</pubDate>
 </item>
 <item>
-<title>Axiom MCP — Agent-native machine data observability</title>
-<link>https://www.producthunt.com/products/axiomhq</link>
-<guid isPermaLink="true">https://www.producthunt.com/products/axiomhq</guid>
-<description>Agent-native machine data observability (Product Hunt)</description>
-<category>Worth watching</category>
-<pubDate>Wed, 23 Dec 2026 20:21:59 +0000</pubDate>
+<title>纳入纳指 100 后连跌两日，Anthropic 累跌 11% 创上市最差表现</title>
+<link>https://www.aibase.com/news/33067</link>
+<guid isPermaLink="true">https://www.aibase.com/news/33067</guid>
+<description>纳入纳指 100 后连跌两日，Anthropic 累跌 11% 创上市最差表现 (AIbase)</description>
+<category>Industry news</category>
+<pubDate>Wed, 23 Dec 2026 08:22:02 +0000</pubDate>
 </item>
 <item>
 <title>Show HN: Inferrax——Rust 和 Metal 4.1 LLM 引擎，在 23 GiB 内存中运行 95B MoE</title>
@@ -139,14 +144,6 @@ I wanted to quantify the recent sentiment shift on Anthropic and built a simple 
 <pubDate>Wed, 23 Dec 2026 15:59:42 +0000</pubDate>
 </item>
 <item>
-<title>纳入纳指 100 后连跌两日，Anthropic 累跌 11% 创上市最差表现</title>
-<link>https://www.aibase.com/news/33067</link>
-<guid isPermaLink="true">https://www.aibase.com/news/33067</guid>
-<description>纳入纳指 100 后连跌两日，Anthropic 累跌 11% 创上市最差表现 (AIbase)</description>
-<category>Industry news</category>
-<pubDate>Wed, 23 Dec 2026 08:22:02 +0000</pubDate>
-</item>
-<item>
 <title>Claude 5.6 取消了 JSON 输出保证，失败时还向你收费</title>
 <link>https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html</link>
 <guid isPermaLink="true">https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html</guid>
@@ -155,40 +152,20 @@ I wanted to quantify the recent sentiment shift on Anthropic and built a simple 
 <pubDate>Wed, 23 Dec 2026 15:12:42 +0000</pubDate>
 </item>
 <item>
+<title>Tell HN: 即使有了 Daybreak，OpenAI 也在削弱其模型</title>
+<link>https://news.ycombinator.com/item?id=51027707</link>
+<guid isPermaLink="true">https://news.ycombinator.com/item?id=51027707</guid>
+<description>Separately, I have Daybreak Blue access, and thought I'd test to see if the Anthropic enshittification is contagious.  tl;dr it is. Even with Daybreak enabled, 6.1-Sol refused to break the XOR "encryption" in challenge 2.  To be clear, XOR encryption is not encryption, and it is trivial to defeat:  https://cryptopals.com/sets/1/challenges/6 To test it further I pointed it at the binary for challenge 3, which is a go binary and as soon as Daybreak 6.1-Sol caught wind of crypto it promptly clammed (news.ycombinator.com)</description>
+<category>Worth watching</category>
+<pubDate>Wed, 23 Dec 2026 21:35:41 +0000</pubDate>
+</item>
+<item>
 <title>审计人员得以一窥 Anthropic 内部情况，出来后心有余悸</title>
 <link>https://www.theatlantic.com/technology/2026/12/metr-anthropic-audit/689943</link>
 <guid isPermaLink="true">https://www.theatlantic.com/technology/2026/12/metr-anthropic-audit/689943</guid>
-<description>Title: Just a moment...
-Warning: Target URL returned error 403: Forbidden
-Please hold a moment…
-We’re just confirming your site connection is secure.
-This helps protect our site and our users.
-Thanks for your patience.
-## Incompatible browser extension or network configuration
-Your browser extensions or network settings have blocked the security verification process required by www.theatlantic.com. To resolve this, try the following steps:
-Temporarily disable browser extensions:
-1.   Go to your (www.theatlantic.com)</description>
+<description>审计人员得以一窥 Anthropic 内部情况，出来后心有余悸 (www.theatlantic.com)</description>
 <category>Worth watching</category>
 <pubDate>Wed, 23 Dec 2026 20:47:48 +0000</pubDate>
-</item>
-<item>
-<title>Firecracker vs. GVisor for AI Agent Sandboxes</title>
-<link>https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes</link>
-<guid isPermaLink="true">https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes</guid>
-<description>Compare Firecracker and gVisor for AI agent sandboxes across isolation, Linux and Docker compatibility, 2026 security disclosures, GPU support, and pause/resume.
-Compare Firecracker and gVisor for AI agent sandboxes across isolation, Linux and Docker compatibility, 2026 security disclosures, GPU support, and pause/resume.
-Compare Firecracker and gVisor for AI agent sandboxes across isolation, Linux and Docker compatibility, 2026 security disclosures, GPU support, and pause/resume.
-Insights · Dec (Hacker News)</description>
-<category>Worth watching</category>
-<pubDate>Wed, 23 Dec 2026 19:56:25 +0000</pubDate>
-</item>
-<item>
-<title>对 Anthropic 智能体控制与监控系统的独立评估</title>
-<link>https://metr.org/blog/2026-12-22-anthropic-control-assessment</link>
-<guid isPermaLink="true">https://metr.org/blog/2026-12-22-anthropic-control-assessment</guid>
-<description>对 Anthropic 智能体控制与监控系统的独立评估 (metr.org)</description>
-<category>Multi-source buzz</category>
-<pubDate>Wed, 23 Dec 2026 08:47:40 +0000</pubDate>
 </item>
 </channel>
 </rss>
