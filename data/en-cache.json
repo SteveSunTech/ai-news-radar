@@ -95,6 +95,10 @@
     "at": "2026-12-09T07:41:07.937461Z",
     "text": "Migrating from XCTest to Swift Testing: Lessons from Moving ~10,000 Unit Tests\nMigrating from XCTest to Swift Testing: Lessons from Moving ~10,000 Unit Tests\nWord count: 1,136 words\nReading time: about 4 minutes\nDepop migrated roughly 10,000 XCTest unit tests to Swift Testing, leaning on a syntax-conversion tool and a human-led process to significantly cut CI run times. The main driver was Swift Testing's native support for concurrency, parameterized tests, and a single unified standard. AI agents only assisted; they did not replace human decision-making and validation.\nSwift Testing integrates natively with Swift Concurrency, and its cooperative thread pool improves parallel efficiency on small VMs.\nThe migration used the swift-testing-revolutionary tool, which builds on SwiftSyntax to deliver auditable syntax transformations.\nThe team stuck with a human-led approach to avoid the semantic risks and standard deviations that come with AI-generated code.\nIntended for iOS architects, test infrastructure engineers, and CI/CD optimization engineers.\nWith some help from coding agents, Depop moved about 10,000 unit tests from XCTest to Swift Testing, upgrading"
   },
+  "en1|summary|0b7bffaac60caa0912c4a088a48445e04ad1b688": {
+    "at": "2026-12-23T11:18:44.431901Z",
+    "text": ""
+  },
   "en1|summary|0ce931f3054ac58093941c5c098ad97d9bbc2f9a": {
     "at": "2026-12-14T08:30:05.401153Z",
     "text": ""
@@ -347,6 +351,10 @@
     "at": "2026-12-20T11:18:42.867872Z",
     "text": ""
   },
+  "en1|summary|2d4ea4a9787bdce10a468ecfa8413f61bcb4d259": {
+    "at": "2026-12-23T11:18:44.431901Z",
+    "text": ""
+  },
   "en1|summary|2de750f8e8451926121feeb7ce0e944c1964f6e6": {
     "at": "2026-12-13T15:57:21.969913Z",
     "text": "Kal: I'm sharing a new trick for running high-precision 3D with GPT 6.3 Astra - Feishu Docs\n\nGPT 6.3 Astra is genuinely impressive at 3D, but its performance on other code leaves a lot to be desired — and fine-grained 3D work basically starts at 2–4 hours. After pulling an all-nighter burning through my GPT quota yesterday, I came up with a new prompt ⬇️\n\nThe biggest pitfall is sticking to old habits: capping single files at 5MB in the prompt right from the start. 6.3 Astra then chops fine structures down to a few dozen triangles and smears the textures.\n\nSay only \"make it cinematic\" without specifying a technical route, and 6.3 Astra will happily use Blender for offline frame-by-frame rendering — 7–8 hours of rendering for a ten-minute clip. No way I'm waiting that long!\n\n1️⃣ Drop the capacity limits. Build a high-poly model with hundreds of thousands of faces in Blender, have Cycles bake real lighting and seam shadows into the textures ahead of time, then compress the model with Meshopt and hand it back to Three.js in the browser for 60fps real-time rendering.\n\n2️⃣ Keep text and layout locked down with pre-written art specs — text styling drifts easily when doing 3D.\n\n3️⃣ Audio: since 6.3 Astra can understand audio tracks, music and voiceover..."
@@ -357,6 +365,10 @@
   },
   "en1|summary|2e977c439f4e82d4ca1c5fc6657c29c24357969c": {
     "at": "2026-12-04T11:32:32.576990Z",
+    "text": ""
+  },
+  "en1|summary|2e9ff95b318bb91899721b45e763de6d88bd1098": {
+    "at": "2026-12-23T11:18:44.431901Z",
     "text": ""
   },
   "en1|summary|310fdcb94efe88d2a205ae7576f2b7c8043e8a6c": {
@@ -425,6 +437,10 @@
   },
   "en1|summary|39ff71f459d30723608379bb5142ac9451b1fec4": {
     "at": "2026-12-21T06:33:20.241418Z",
+    "text": ""
+  },
+  "en1|summary|3a2d0d8204faebf9b94aacc78538c5415c6ea61a": {
+    "at": "2026-12-23T11:18:44.431901Z",
     "text": ""
   },
   "en1|summary|3a5f4e54fc72e7e653c98e3322aef7ba12363031": {
@@ -1531,6 +1547,10 @@
     "at": "2026-12-20T02:23:09.257295Z",
     "text": ""
   },
+  "en1|summary|df37366533e7018a386259e24f7867c020407f3a": {
+    "at": "2026-12-23T11:18:44.431901Z",
+    "text": ""
+  },
   "en1|summary|e02efe9befd6689f232a46c019382a42abe0f7ef": {
     "at": "2026-12-12T07:04:16.971074Z",
     "text": "A multi-agent architecture where a production Agent collaborates with design and performance experts, examining the responsibilities of Agents, tools, and designers, the boundaries of human takeover, and system value assessed by quality, correction cost, and cycle time.\n\nWord count: 2,270 | Reading time: approx. 7 minutes\n\nPutting Agents into production requires balancing real-world metrics such as system scale, level of human involvement, operating cost, and failure attribution. Multi-agent architectures and human-machine collaboration are key practical paths for Vision-type tasks. Post-training of large models, inference optimization, and agent safety evaluation form the current engineering focus.\n\nIntended for AI platform engineers, Agent system architects, and AI delivery leads.\n\nAI is moving from an assistant that answers questions to a worker that can understand goals, call systems, and complete tasks. As Agents enter enterprise workflows, the challenge is no longer just \"how to build the AI,\" but which work can be handed to AI, how to accept the results, and how to manage its permissions, costs, and risks.\n\nOn December 18–19, the 2026 AICon Artificial Intelligence Development and Application Conference · Beijing will be held at the Crowne Plaza Beijing Sun Palace. This year's conference, themed \"Exploring the Boundaries of AI Applications,\" will"
@@ -1678,6 +1698,10 @@
   "en1|summary|f29a8040dd08cc63511ce1eae38f9450ba02ed3f": {
     "at": "2026-12-06T14:25:15.593967Z",
     "text": "When AI builds interfaces, does it always fall back on gradients, glows, and frosted glass? The author shares their UI motion library dinggao and the process of repeatedly refining components with Gemini."
+  },
+  "en1|summary|f2cbb1eb442d0560e18f5e4da8843780e9c22e07": {
+    "at": "2026-12-23T11:18:44.431901Z",
+    "text": ""
   },
   "en1|summary|f40959446569a02dd508e2121ba5a7577379f1ca": {
     "at": "2026-12-19T17:20:46.542898Z",
@@ -1938,6 +1962,10 @@
   "en1|title|071a8afa299e9127418916469351d95a12e2830d": {
     "at": "2026-12-10T06:53:29.950694Z",
     "text": "Qwen and Alibaba Health announce strategic partnership, with Qwen to be first to integrate Alibaba Health's self-operated supply chain for drugs, medical devices, and more"
+  },
+  "en1|title|0742bec935ef56ff168cd51f4d7898cf84a7fe45": {
+    "at": "2026-12-23T11:18:44.431901Z",
+    "text": ""
   },
   "en1|title|074c23ea972b5b02cc4599ef8413a22cd1c72bcb": {
     "at": "2026-12-08T08:12:01.540028Z",
@@ -2495,6 +2523,10 @@
     "at": "2026-12-08T11:54:01.288835Z",
     "text": "Up and Running in 30 Minutes Without Blowing Up in Production: A Hands-On Full-Stack AI Customer Service Build with Spring AI + DeepSeek"
   },
+  "en1|title|223f53f37169e253368cec68659a112f00964089": {
+    "at": "2026-12-23T11:18:44.431901Z",
+    "text": ""
+  },
   "en1|title|2281afe3cd91c68d0ebe3392cfa396a23ab090c1": {
     "at": "2026-12-15T05:25:02.007138Z",
     "text": ""
@@ -2757,6 +2789,10 @@
   },
   "en1|title|2e617ad352a09da196c1f1eb96780e6f98850eed": {
     "at": "2026-12-23T09:19:43.360233Z",
+    "text": ""
+  },
+  "en1|title|2f0e53fc2c327503b6508c6635c74f6b0191b3b5": {
+    "at": "2026-12-23T11:18:44.431901Z",
     "text": ""
   },
   "en1|title|2f5810efac91107b9c1b4f8567c6f001c583c74e": {
@@ -3047,6 +3083,10 @@
     "at": "2026-12-04T10:40:04.942108Z",
     "text": "Google launches Agent Compute Engine for securely running AI agents"
   },
+  "en1|title|400bd14206ab5c89f5c24fc2684d332e302730ca": {
+    "at": "2026-12-23T11:18:44.431901Z",
+    "text": ""
+  },
   "en1|title|402c15411262d131bc4f8872dedc805835b848c2": {
     "at": "2026-12-09T07:41:07.937461Z",
     "text": "AI closes in on encryption defenses! Bitcoin's losing streak passes 425 days to set longest record, with weekly losses topping $16 billion"
@@ -3213,6 +3253,10 @@
   },
   "en1|title|48aa3946315e8cdb9f9c0fc6f2fa3fb461a38aba": {
     "at": "2026-12-21T03:22:41.139247Z",
+    "text": ""
+  },
+  "en1|title|48acb708026fa94dcf0d75db85ecb2e11abb4e56": {
+    "at": "2026-12-23T11:18:44.431901Z",
     "text": ""
   },
   "en1|title|48b3be01c5bb78163a6e3edbcb0ba73ea711465c": {
@@ -3564,7 +3608,7 @@
     "text": "ChatGPT tops the US free iPhone app chart for a second straight year, with Gemini jumping to second"
   },
   "en1|title|5b4743423a821270f553a076feb2ac2e5b7ed6b2": {
-    "at": "2026-12-22T11:18:41.677870Z",
+    "at": "2026-12-23T11:18:44.431901Z",
     "text": ""
   },
   "en1|title|5bc8576e1ff0513baf0b395e67f1d697665f8c61": {
@@ -3628,7 +3672,7 @@
     "text": "Lingguang now connects directly with Alipay mini programs, initially integrating 16 merchant services including Luckin Coffee, KFC, Starbucks, and Mixue."
   },
   "en1|title|5efa7119cc183c5ece2259197deaea4f9e64f87a": {
-    "at": "2026-12-22T11:18:41.677870Z",
+    "at": "2026-12-23T11:18:44.431901Z",
     "text": ""
   },
   "en1|title|5f0c00f8706b02d97af415a367671b767262c881": {
@@ -3869,6 +3913,10 @@
   },
   "en1|title|69d4e201ea160b543616c01b8271e0bd3d7a01f4": {
     "at": "2026-12-14T07:34:31.014852Z",
+    "text": ""
+  },
+  "en1|title|69f6c4e74ecb0acc62f2e78e5e38786a303cac40": {
+    "at": "2026-12-23T11:18:44.431901Z",
     "text": ""
   },
   "en1|title|6a0e4eb2254db5b87a3f1e32d1654027fc451f2f": {
@@ -4504,7 +4552,7 @@
     "text": ""
   },
   "en1|title|8d65880c02b1f27c5061c27c9ae123800a731cd4": {
-    "at": "2026-12-22T11:18:41.677870Z",
+    "at": "2026-12-23T11:18:44.431901Z",
     "text": ""
   },
   "en1|title|8d682bf740dcd25654afab2c5abf3b873f6729e6": {
@@ -4621,6 +4669,10 @@
   },
   "en1|title|92b9f2da88ef54872f60ce1a5c546ef5a239b821": {
     "at": "2026-12-16T06:25:10.543523Z",
+    "text": ""
+  },
+  "en1|title|92ec27b6c9974325de879b874c1057c52d96d8cb": {
+    "at": "2026-12-23T11:18:44.431901Z",
     "text": ""
   },
   "en1|title|931c7c78195ab0a00caace93c389c7a0b91984e7": {
@@ -5169,6 +5221,10 @@
   },
   "en1|title|ad5efb6eb1ab77a21fd867d868ea7f1a6856d00c": {
     "at": "2026-12-14T07:34:31.014852Z",
+    "text": ""
+  },
+  "en1|title|ad62aead92fbca300277522e52ebe6eab81e49fb": {
+    "at": "2026-12-23T11:18:44.431901Z",
     "text": ""
   },
   "en1|title|ad822678cc147c74699927f2d05728663fa0043c": {
@@ -6498,6 +6554,10 @@
   "en1|title|f5afea8e7c1821198a40ab8585cf3913d5a8ff96": {
     "at": "2026-12-02T14:26:57.101870Z",
     "text": "The Bitter Lesson Is Devouring Your AI Factory"
+  },
+  "en1|title|f5bd52e1915f601bd04b93801009e60f15b5b0b7": {
+    "at": "2026-12-23T11:18:44.431901Z",
+    "text": ""
   },
   "en1|title|f610ac19b7c7b239c4a8de3617965b87e179eeac": {
     "at": "2026-12-22T11:18:41.677870Z",
