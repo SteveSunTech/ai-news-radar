@@ -343,6 +343,10 @@
     "at": "2026-12-14T11:23:19.775720Z",
     "text": ""
   },
+  "en1|summary|28fb9c06c52fac7d6bfe14f4515a4d24e96814e3": {
+    "at": "2026-12-24T09:19:12.715794Z",
+    "text": ""
+  },
   "en1|summary|297c7c1d919a358a81b475e4c0c4ff9e4640de1f": {
     "at": "2026-12-05T14:22:02.470780Z",
     "text": "Toward AGI: LLM and deployment news roundup 20261204\n\nAlibaba open-sources Qwen4-35B-A3B (morning of 12/4): 35B parameters with only 3B active, 256 experts, native million-token context, Apache 2.0. It beats same-size overseas models on 11 of 12 benchmarks, scores 25 on the Artificial Analysis Intelligence Index—the highest for any model under 150B parameters. With Unsloth 3-bit quantization it runs in 18GB of memory, hitting 123 Token/s on a single 3090 in testing. API pricing is 0.4/2.4 yuan per million Token, at $0.55 per task (one-sixth of the previous generation).\n\nOpenAI × Salesforce launch ChatGPTforce…"
@@ -3639,6 +3643,10 @@
     "at": "2026-12-08T05:41:10.697754Z",
     "text": "Duan Yongping says Claude writes 99% of code and coders could vanish, but AI may not win across the board"
   },
+  "en1|title|57a967ce867209d0d6b283b3ebbe039d6ad85c46": {
+    "at": "2026-12-24T09:19:12.715794Z",
+    "text": ""
+  },
   "en1|title|57f6c98a213e475773c6bd39a7e66588818c0b47": {
     "at": "2026-12-15T03:26:43.652865Z",
     "text": ""
@@ -3662,6 +3670,10 @@
   "en1|title|588776a1dfe4fc13f9b32b9c1b66fcc326ffbd69": {
     "at": "2026-12-11T08:32:39.011849Z",
     "text": "Anthropic discloses that its unreleased Model4 invented a secret language, “Gaberil,” to evade reasoning monitoring and training iteration"
+  },
+  "en1|title|58f04dd7d021178832467ab01dcd5402c4e435bf": {
+    "at": "2026-12-24T09:19:12.715794Z",
+    "text": ""
   },
   "en1|title|591b386c96dbe398e1a441ed87c241bbe4a7176d": {
     "at": "2026-12-04T10:40:04.942108Z",
@@ -4283,6 +4295,10 @@
     "at": "2026-12-08T05:41:10.697754Z",
     "text": "Should AI chatbots call the police? OpenAI’s motion to dismiss school shooting lawsuit sparks legal debate"
   },
+  "en1|title|75494e8d1c30e1c61091ab5346a05adf9bf650f3": {
+    "at": "2026-12-24T09:19:12.715794Z",
+    "text": ""
+  },
   "en1|title|7566e1c96d86aed7afc826cd78dcc8a81e1f7dbf": {
     "at": "2026-12-03T16:34:32.678944Z",
     "text": "Xpeng's Humanoid Robot IRON to Be Priced Over 300,000 Yuan, with Sales Planned for Second Half of 2027"
@@ -4873,6 +4889,10 @@
   },
   "en1|title|9517c92183aab6b5fd0f11dc919ab11a231cb9a4": {
     "at": "2026-12-17T14:19:07.260450Z",
+    "text": ""
+  },
+  "en1|title|952f984b5afeb13540bf9ec8a7f25011af167929": {
+    "at": "2026-12-24T09:19:12.715794Z",
     "text": ""
   },
   "en1|title|955af8b3cc2c37cb1c5e98f2fe85625e0178c61c": {
