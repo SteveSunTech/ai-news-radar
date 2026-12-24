@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T03:20:48.423408Z",
+  "generated_at": "2026-12-24T05:18:36.849425Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
@@ -62,15 +62,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8226,
-      "importance": 0.8226,
-      "importance_score": 0.8226,
+      "score": 0.8182,
+      "importance": 0.8182,
+      "importance_score": 0.8182,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.8813,
+        "recency": 0.8567,
         "story_heat": 0.0
       },
       "category": "official",
@@ -100,26 +100,26 @@
       }
     },
     {
-      "story_id": "story_5af25efca0df",
-      "title": "7×24小时主动推进工作，百度“小搭”开启PC内测、全栈AI云同步升级",
-      "url": "https://www.aibase.com/news/33088",
-      "primary_url": "https://www.aibase.com/news/33088",
+      "story_id": "story_3283cd6a3e03",
+      "title": "明年算力账单至少 900 亿美元，OpenAI 被曝催着上市",
+      "url": "https://www.aibase.com/news/33089",
+      "primary_url": "https://www.aibase.com/news/33089",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "35e6c160a264e9e15b2883ae834056c70e1c2dde",
-          "title": "7×24小时主动推进工作，百度“小搭”开启PC内测、全栈AI云同步升级",
-          "title_zh": "7×24小时主动推进工作，百度“小搭”开启PC内测、全栈AI云同步升级",
+          "id": "30d4b6b5779752c117e838e648660b619c3a4776",
+          "title": "明年算力账单至少 900 亿美元，OpenAI 被曝催着上市",
+          "title_zh": "明年算力账单至少 900 亿美元，OpenAI 被曝催着上市",
           "title_en": null,
-          "title_original": "7×24小时主动推进工作，百度“小搭”开启PC内测、全栈AI云同步升级",
-          "summary": "On December 23, Baidu AI Cloud's Super Agent Conference was held in Shanghai, where Baidu Dazi officially launched \"Xiaoda,\" China's first enterprise-grade proa\nOn December 23, Baidu AI Cloud's Super Agent Conference was held in Shanghai, where Baidu Dazi officially launched \"Xiaoda,\" China's first enterprise-grade proa\nOn December 23, Baidu AI Cloud's Super Agent Conference was held in Shanghai, where Baidu Dazi officially launched \"Xiaoda,\" China's first enterprise-grade proa\nExplore AI Fronti",
+          "title_original": "明年算力账单至少 900 亿美元，OpenAI 被曝催着上市",
+          "summary": "OpenAI is being squeezed by both soaring compute spending and slowing revenue growth, and may be forced to accelerate its IPO timeline. Reports say its 2027 com\nOpenAI is being squeezed by both soaring compute spending and slowing revenue growth, and may be forced to accelerate its IPO timeline. Reports say its 2027 com\nOpenAI is being squeezed by both soaring compute spending and slowing revenue growth, and may be forced to accelerate its IPO timeline. Reports say its 2027 com\nExplore AI Fronti",
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/33088",
+          "url": "https://www.aibase.com/news/33089",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-24T03:20:48.423408Z",
+          "published_at": "2026-12-24T05:18:36.849425Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
@@ -135,18 +135,18 @@
       ],
       "items": [
         {
-          "id": "35e6c160a264e9e15b2883ae834056c70e1c2dde",
-          "title": "7×24小时主动推进工作，百度“小搭”开启PC内测、全栈AI云同步升级",
-          "title_zh": "7×24小时主动推进工作，百度“小搭”开启PC内测、全栈AI云同步升级",
+          "id": "30d4b6b5779752c117e838e648660b619c3a4776",
+          "title": "明年算力账单至少 900 亿美元，OpenAI 被曝催着上市",
+          "title_zh": "明年算力账单至少 900 亿美元，OpenAI 被曝催着上市",
           "title_en": null,
-          "title_original": "7×24小时主动推进工作，百度“小搭”开启PC内测、全栈AI云同步升级",
-          "summary": "On December 23, Baidu AI Cloud's Super Agent Conference was held in Shanghai, where Baidu Dazi officially launched \"Xiaoda,\" China's first enterprise-grade proa\nOn December 23, Baidu AI Cloud's Super Agent Conference was held in Shanghai, where Baidu Dazi officially launched \"Xiaoda,\" China's first enterprise-grade proa\nOn December 23, Baidu AI Cloud's Super Agent Conference was held in Shanghai, where Baidu Dazi officially launched \"Xiaoda,\" China's first enterprise-grade proa\nExplore AI Fronti",
+          "title_original": "明年算力账单至少 900 亿美元，OpenAI 被曝催着上市",
+          "summary": "OpenAI is being squeezed by both soaring compute spending and slowing revenue growth, and may be forced to accelerate its IPO timeline. Reports say its 2027 com\nOpenAI is being squeezed by both soaring compute spending and slowing revenue growth, and may be forced to accelerate its IPO timeline. Reports say its 2027 com\nOpenAI is being squeezed by both soaring compute spending and slowing revenue growth, and may be forced to accelerate its IPO timeline. Reports say its 2027 com\nExplore AI Fronti",
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/33088",
+          "url": "https://www.aibase.com/news/33089",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-24T03:20:48.423408Z",
+          "published_at": "2026-12-24T05:18:36.849425Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
@@ -174,6 +174,196 @@
         "high_ai_relevance",
         "high_importance"
       ],
+      "earliest_at": "2026-12-24T05:18:36.849425Z",
+      "latest_at": "2026-12-24T05:18:36.849425Z",
+      "primary_item": {
+        "id": "30d4b6b5779752c117e838e648660b619c3a4776",
+        "title": "明年算力账单至少 900 亿美元，OpenAI 被曝催着上市",
+        "title_zh": "明年算力账单至少 900 亿美元，OpenAI 被曝催着上市",
+        "title_en": null,
+        "title_original": "明年算力账单至少 900 亿美元，OpenAI 被曝催着上市",
+        "summary": "OpenAI is being squeezed by both soaring compute spending and slowing revenue growth, and may be forced to accelerate its IPO timeline. Reports say its 2027 com\nOpenAI is being squeezed by both soaring compute spending and slowing revenue growth, and may be forced to accelerate its IPO timeline. Reports say its 2027 com\nOpenAI is being squeezed by both soaring compute spending and slowing revenue growth, and may be forced to accelerate its IPO timeline. Reports say its 2027 com\nExplore AI Fronti",
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/33089",
+        "source": "AIbase",
+        "source_name": "AIbase",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": null
+        }
+      }
+    },
+    {
+      "story_id": "story_33b422e98688",
+      "title": "灵光PayTI走红:十年账单一测，网友测出「大器快成者」",
+      "url": "https://www.aibase.com/news/33090",
+      "primary_url": "https://www.aibase.com/news/33090",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "f6cfc5ebede567ace87c556cd4de45c249c2801a",
+          "title": "灵光PayTI走红:十年账单一测，网友测出「大器快成者」",
+          "title_zh": "灵光PayTI走红:十年账单一测，网友测出「大器快成者」",
+          "title_en": null,
+          "title_original": "灵光PayTI走红:十年账单一测，网友测出「大器快成者」",
+          "summary": "At the end of every year, the internet always finds an outlet for collective emotions. Recently, a \"PayTI\" test about consumption personalities unexpectedly wen\nAt the end of every year, the internet always finds an outlet for collective emotions. Recently, a \"PayTI\" test about consumption personalities unexpectedly wen\nAt the end of every year, the internet always finds an outlet for collective emotions. Recently, a \"PayTI\" test about consumption personalities unexpectedly wen\nExplore AI Fronti",
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/33090",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-24T05:18:36.849425Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "f6cfc5ebede567ace87c556cd4de45c249c2801a",
+          "title": "灵光PayTI走红:十年账单一测，网友测出「大器快成者」",
+          "title_zh": "灵光PayTI走红:十年账单一测，网友测出「大器快成者」",
+          "title_en": null,
+          "title_original": "灵光PayTI走红:十年账单一测，网友测出「大器快成者」",
+          "summary": "At the end of every year, the internet always finds an outlet for collective emotions. Recently, a \"PayTI\" test about consumption personalities unexpectedly wen\nAt the end of every year, the internet always finds an outlet for collective emotions. Recently, a \"PayTI\" test about consumption personalities unexpectedly wen\nAt the end of every year, the internet always finds an outlet for collective emotions. Recently, a \"PayTI\" test about consumption personalities unexpectedly wen\nExplore AI Fronti",
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/33090",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-24T05:18:36.849425Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-24T05:18:36.849425Z",
+      "latest_at": "2026-12-24T05:18:36.849425Z",
+      "primary_item": {
+        "id": "f6cfc5ebede567ace87c556cd4de45c249c2801a",
+        "title": "灵光PayTI走红:十年账单一测，网友测出「大器快成者」",
+        "title_zh": "灵光PayTI走红:十年账单一测，网友测出「大器快成者」",
+        "title_en": null,
+        "title_original": "灵光PayTI走红:十年账单一测，网友测出「大器快成者」",
+        "summary": "At the end of every year, the internet always finds an outlet for collective emotions. Recently, a \"PayTI\" test about consumption personalities unexpectedly wen\nAt the end of every year, the internet always finds an outlet for collective emotions. Recently, a \"PayTI\" test about consumption personalities unexpectedly wen\nAt the end of every year, the internet always finds an outlet for collective emotions. Recently, a \"PayTI\" test about consumption personalities unexpectedly wen\nExplore AI Fronti",
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/33090",
+        "source": "AIbase",
+        "source_name": "AIbase",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": null
+        }
+      }
+    },
+    {
+      "story_id": "story_5af25efca0df",
+      "title": "7×24小时主动推进工作，百度“小搭”开启PC内测、全栈AI云同步升级",
+      "url": "https://www.aibase.com/news/33088",
+      "primary_url": "https://www.aibase.com/news/33088",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "35e6c160a264e9e15b2883ae834056c70e1c2dde",
+          "title": "7×24小时主动推进工作，百度“小搭”开启PC内测、全栈AI云同步升级",
+          "title_zh": "7×24小时主动推进工作，百度“小搭”开启PC内测、全栈AI云同步升级",
+          "title_en": null,
+          "title_original": "7×24小时主动推进工作，百度“小搭”开启PC内测、全栈AI云同步升级",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/33088",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-24T03:20:48.423408Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "35e6c160a264e9e15b2883ae834056c70e1c2dde",
+          "title": "7×24小时主动推进工作，百度“小搭”开启PC内测、全栈AI云同步升级",
+          "title_zh": "7×24小时主动推进工作，百度“小搭”开启PC内测、全栈AI云同步升级",
+          "title_en": null,
+          "title_original": "7×24小时主动推进工作，百度“小搭”开启PC内测、全栈AI云同步升级",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/33088",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-24T03:20:48.423408Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7626,
+      "importance": 0.7626,
+      "importance_score": 0.7626,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.972,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
       "earliest_at": "2026-12-24T03:20:48.423408Z",
       "latest_at": "2026-12-24T03:20:48.423408Z",
       "primary_item": {
@@ -182,7 +372,7 @@
         "title_zh": "7×24小时主动推进工作，百度“小搭”开启PC内测、全栈AI云同步升级",
         "title_en": null,
         "title_original": "7×24小时主动推进工作，百度“小搭”开启PC内测、全栈AI云同步升级",
-        "summary": "On December 23, Baidu AI Cloud's Super Agent Conference was held in Shanghai, where Baidu Dazi officially launched \"Xiaoda,\" China's first enterprise-grade proa\nOn December 23, Baidu AI Cloud's Super Agent Conference was held in Shanghai, where Baidu Dazi officially launched \"Xiaoda,\" China's first enterprise-grade proa\nOn December 23, Baidu AI Cloud's Super Agent Conference was held in Shanghai, where Baidu Dazi officially launched \"Xiaoda,\" China's first enterprise-grade proa\nExplore AI Fronti",
+        "summary": null,
         "recommend_reason_zh": null,
         "url": "https://www.aibase.com/news/33088",
         "source": "AIbase",
@@ -208,7 +398,7 @@
           "title_zh": "Intel Mac 告别官方支持！ChatGPT 明年 1 月起不再兜底",
           "title_en": null,
           "title_original": "Intel Mac 告别官方支持！ChatGPT 明年 1 月起不再兜底",
-          "summary": "OpenAI announced in its December 18 release notes that it will end official support for Intel-based Macs starting January 15, 2027. This affects the ChatGPT des\nOpenAI announced in its December 18 release notes that it will end official support for Intel-based Macs starting January 15, 2027. This affects the ChatGPT des\nOpenAI announced in its December 18 release notes that it will end official support for Intel-based Macs starting January 15, 2027. This affects the ChatGPT des\nExplore AI Fronti",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://www.aibase.com/news/33087",
           "source": "AIbase",
@@ -235,7 +425,7 @@
           "title_zh": "Intel Mac 告别官方支持！ChatGPT 明年 1 月起不再兜底",
           "title_en": null,
           "title_original": "Intel Mac 告别官方支持！ChatGPT 明年 1 月起不再兜底",
-          "summary": "OpenAI announced in its December 18 release notes that it will end official support for Intel-based Macs starting January 15, 2027. This affects the ChatGPT des\nOpenAI announced in its December 18 release notes that it will end official support for Intel-based Macs starting January 15, 2027. This affects the ChatGPT des\nOpenAI announced in its December 18 release notes that it will end official support for Intel-based Macs starting January 15, 2027. This affects the ChatGPT des\nExplore AI Fronti",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://www.aibase.com/news/33087",
           "source": "AIbase",
@@ -253,15 +443,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
+      "score": 0.7626,
+      "importance": 0.7626,
+      "importance_score": 0.7626,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 1.0,
+        "recency": 0.972,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -277,7 +467,7 @@
         "title_zh": "Intel Mac 告别官方支持！ChatGPT 明年 1 月起不再兜底",
         "title_en": null,
         "title_original": "Intel Mac 告别官方支持！ChatGPT 明年 1 月起不再兜底",
-        "summary": "OpenAI announced in its December 18 release notes that it will end official support for Intel-based Macs starting January 15, 2027. This affects the ChatGPT des\nOpenAI announced in its December 18 release notes that it will end official support for Intel-based Macs starting January 15, 2027. This affects the ChatGPT des\nOpenAI announced in its December 18 release notes that it will end official support for Intel-based Macs starting January 15, 2027. This affects the ChatGPT des\nExplore AI Fronti",
+        "summary": null,
         "recommend_reason_zh": null,
         "url": "https://www.aibase.com/news/33087",
         "source": "AIbase",
@@ -303,7 +493,7 @@
           "title_zh": "OpenAI 奥特曼称 AI 已在重要方面超越人类，呼吁设立联邦监管机构",
           "title_en": null,
           "title_original": "OpenAI 奥特曼称 AI 已在重要方面超越人类，呼吁设立联邦监管机构",
-          "summary": "On December 23 (just before Christmas), OpenAI CEO and co-founder Sam Altman posted a long article on X, saying that current AI models “are already smarter than\nOn December 23 (just before Christmas), OpenAI CEO and co-founder Sam Altman posted a long article on X, saying that current AI models “are already smarter than\nOn December 23 (just before Christmas), OpenAI CEO and co-founder Sam Altman posted a long article on X, saying that current AI models “are already smarter than\nExplore AI Fronti",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://www.aibase.com/news/33086",
           "source": "AIbase",
@@ -330,7 +520,7 @@
           "title_zh": "OpenAI 奥特曼称 AI 已在重要方面超越人类，呼吁设立联邦监管机构",
           "title_en": null,
           "title_original": "OpenAI 奥特曼称 AI 已在重要方面超越人类，呼吁设立联邦监管机构",
-          "summary": "On December 23 (just before Christmas), OpenAI CEO and co-founder Sam Altman posted a long article on X, saying that current AI models “are already smarter than\nOn December 23 (just before Christmas), OpenAI CEO and co-founder Sam Altman posted a long article on X, saying that current AI models “are already smarter than\nOn December 23 (just before Christmas), OpenAI CEO and co-founder Sam Altman posted a long article on X, saying that current AI models “are already smarter than\nExplore AI Fronti",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://www.aibase.com/news/33086",
           "source": "AIbase",
@@ -348,15 +538,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
+      "score": 0.7626,
+      "importance": 0.7626,
+      "importance_score": 0.7626,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 1.0,
+        "recency": 0.972,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -372,199 +562,9 @@
         "title_zh": "OpenAI 奥特曼称 AI 已在重要方面超越人类，呼吁设立联邦监管机构",
         "title_en": null,
         "title_original": "OpenAI 奥特曼称 AI 已在重要方面超越人类，呼吁设立联邦监管机构",
-        "summary": "On December 23 (just before Christmas), OpenAI CEO and co-founder Sam Altman posted a long article on X, saying that current AI models “are already smarter than\nOn December 23 (just before Christmas), OpenAI CEO and co-founder Sam Altman posted a long article on X, saying that current AI models “are already smarter than\nOn December 23 (just before Christmas), OpenAI CEO and co-founder Sam Altman posted a long article on X, saying that current AI models “are already smarter than\nExplore AI Fronti",
+        "summary": null,
         "recommend_reason_zh": null,
         "url": "https://www.aibase.com/news/33086",
-        "source": "AIbase",
-        "source_name": "AIbase",
-        "en": {
-          "title": null,
-          "summary": null,
-          "reason": null
-        }
-      }
-    },
-    {
-      "story_id": "story_c0dec872628e",
-      "title": "听声就能偷看笔迹？GPT-6.3 Astra 靠手机录音猜字",
-      "url": "https://www.aibase.com/news/33084",
-      "primary_url": "https://www.aibase.com/news/33084",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "558f89a12c0a31d0949d4c843c182bb7b408ce9f",
-          "title": "听声就能偷看笔迹？GPT-6.3 Astra 靠手机录音猜字",
-          "title_zh": "听声就能偷看笔迹？GPT-6.3 Astra 靠手机录音猜字",
-          "title_en": null,
-          "title_original": "听声就能偷看笔迹？GPT-6.3 Astra 靠手机录音猜字",
-          "summary": "An independent developer recently tested OpenAI's GPT-6.3 Astra and found that handwriting can be reconstructed using only the sound of writing recorded by a ph\nAn independent developer recently tested OpenAI's GPT-6.3 Astra and found that handwriting can be reconstructed using only the sound of writing recorded by a ph\nAn independent developer recently tested OpenAI's GPT-6.3 Astra and found that handwriting can be reconstructed using only the sound of writing recorded by a ph\nExplore AI Fronti",
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/33084",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-24T03:20:48.423408Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "558f89a12c0a31d0949d4c843c182bb7b408ce9f",
-          "title": "听声就能偷看笔迹？GPT-6.3 Astra 靠手机录音猜字",
-          "title_zh": "听声就能偷看笔迹？GPT-6.3 Astra 靠手机录音猜字",
-          "title_en": null,
-          "title_original": "听声就能偷看笔迹？GPT-6.3 Astra 靠手机录音猜字",
-          "summary": "An independent developer recently tested OpenAI's GPT-6.3 Astra and found that handwriting can be reconstructed using only the sound of writing recorded by a ph\nAn independent developer recently tested OpenAI's GPT-6.3 Astra and found that handwriting can be reconstructed using only the sound of writing recorded by a ph\nAn independent developer recently tested OpenAI's GPT-6.3 Astra and found that handwriting can be reconstructed using only the sound of writing recorded by a ph\nExplore AI Fronti",
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/33084",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-24T03:20:48.423408Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-24T03:20:48.423408Z",
-      "latest_at": "2026-12-24T03:20:48.423408Z",
-      "primary_item": {
-        "id": "558f89a12c0a31d0949d4c843c182bb7b408ce9f",
-        "title": "听声就能偷看笔迹？GPT-6.3 Astra 靠手机录音猜字",
-        "title_zh": "听声就能偷看笔迹？GPT-6.3 Astra 靠手机录音猜字",
-        "title_en": null,
-        "title_original": "听声就能偷看笔迹？GPT-6.3 Astra 靠手机录音猜字",
-        "summary": "An independent developer recently tested OpenAI's GPT-6.3 Astra and found that handwriting can be reconstructed using only the sound of writing recorded by a ph\nAn independent developer recently tested OpenAI's GPT-6.3 Astra and found that handwriting can be reconstructed using only the sound of writing recorded by a ph\nAn independent developer recently tested OpenAI's GPT-6.3 Astra and found that handwriting can be reconstructed using only the sound of writing recorded by a ph\nExplore AI Fronti",
-        "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/33084",
-        "source": "AIbase",
-        "source_name": "AIbase",
-        "en": {
-          "title": null,
-          "summary": null,
-          "reason": null
-        }
-      }
-    },
-    {
-      "story_id": "story_907cef1a513c",
-      "title": "员工未经审批不得干活?日本 AI 翻译软件公司MetaReal 把全流程交给 AI",
-      "url": "https://www.aibase.com/news/33085",
-      "primary_url": "https://www.aibase.com/news/33085",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "7357266ee6044f09e9f8062ea278be3995f108a8",
-          "title": "员工未经审批不得干活?日本 AI 翻译软件公司MetaReal 把全流程交给 AI",
-          "title_zh": "员工未经审批不得干活?日本 AI 翻译软件公司MetaReal 把全流程交给 AI",
-          "title_en": null,
-          "title_original": "员工未经审批不得干活?日本 AI 翻译软件公司MetaReal 把全流程交给 AI",
-          "summary": "On December 22, Japanese AI translation software developer MetaReal announced that it had officially imposed a “work ban” on all employees of the company and it\nOn December 22, Japanese AI translation software developer MetaReal announced that it had officially imposed a “work ban” on all employees of the company and it\nOn December 22, Japanese AI translation software developer MetaReal announced that it had officially imposed a “work ban” on all employees of the company and it\nExplore AI Fronti",
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/33085",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-24T03:20:48.423408Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "7357266ee6044f09e9f8062ea278be3995f108a8",
-          "title": "员工未经审批不得干活?日本 AI 翻译软件公司MetaReal 把全流程交给 AI",
-          "title_zh": "员工未经审批不得干活?日本 AI 翻译软件公司MetaReal 把全流程交给 AI",
-          "title_en": null,
-          "title_original": "员工未经审批不得干活?日本 AI 翻译软件公司MetaReal 把全流程交给 AI",
-          "summary": "On December 22, Japanese AI translation software developer MetaReal announced that it had officially imposed a “work ban” on all employees of the company and it\nOn December 22, Japanese AI translation software developer MetaReal announced that it had officially imposed a “work ban” on all employees of the company and it\nOn December 22, Japanese AI translation software developer MetaReal announced that it had officially imposed a “work ban” on all employees of the company and it\nExplore AI Fronti",
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/33085",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-24T03:20:48.423408Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-24T03:20:48.423408Z",
-      "latest_at": "2026-12-24T03:20:48.423408Z",
-      "primary_item": {
-        "id": "7357266ee6044f09e9f8062ea278be3995f108a8",
-        "title": "员工未经审批不得干活?日本 AI 翻译软件公司MetaReal 把全流程交给 AI",
-        "title_zh": "员工未经审批不得干活?日本 AI 翻译软件公司MetaReal 把全流程交给 AI",
-        "title_en": null,
-        "title_original": "员工未经审批不得干活?日本 AI 翻译软件公司MetaReal 把全流程交给 AI",
-        "summary": "On December 22, Japanese AI translation software developer MetaReal announced that it had officially imposed a “work ban” on all employees of the company and it\nOn December 22, Japanese AI translation software developer MetaReal announced that it had officially imposed a “work ban” on all employees of the company and it\nOn December 22, Japanese AI translation software developer MetaReal announced that it had officially imposed a “work ban” on all employees of the company and it\nExplore AI Fronti",
-        "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/33085",
         "source": "AIbase",
         "source_name": "AIbase",
         "en": {
@@ -676,15 +676,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.644,
-      "importance": 0.644,
-      "importance_score": 0.644,
+      "score": 0.6395,
+      "importance": 0.6395,
+      "importance_score": 0.6395,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.5688,
         "source_tier": 0.58,
         "ai_relevance": 0.79,
-        "recency": 0.9044,
+        "recency": 0.8791,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -712,26 +712,26 @@
       }
     },
     {
-      "story_id": "story_ac0256eddc69",
-      "title": "OpenAI 为 ChatGPT 与 Codex 上线原生声音生成功能，暂不支持 API 与语音克隆",
-      "url": "https://www.aibase.com/news/33080",
-      "primary_url": "https://www.aibase.com/news/33080",
+      "story_id": "story_c0dec872628e",
+      "title": "听声就能偷看笔迹？GPT-6.3 Astra 靠手机录音猜字",
+      "url": "https://www.aibase.com/news/33084",
+      "primary_url": "https://www.aibase.com/news/33084",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "007df7971f7be3a02d26b68ba45a7d942891bf94",
-          "title": "OpenAI 为 ChatGPT 与 Codex 上线原生声音生成功能，暂不支持 API 与语音克隆",
-          "title_zh": "OpenAI 为 ChatGPT 与 Codex 上线原生声音生成功能，暂不支持 API 与语音克隆",
+          "id": "558f89a12c0a31d0949d4c843c182bb7b408ce9f",
+          "title": "听声就能偷看笔迹？GPT-6.3 Astra 靠手机录音猜字",
+          "title_zh": "听声就能偷看笔迹？GPT-6.3 Astra 靠手机录音猜字",
           "title_en": null,
-          "title_original": "OpenAI 为 ChatGPT 与 Codex 上线原生声音生成功能，暂不支持 API 与语音克隆",
+          "title_original": "听声就能偷看笔迹？GPT-6.3 Astra 靠手机录音猜字",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/33080",
+          "url": "https://www.aibase.com/news/33084",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-24T02:23:01.795855Z",
+          "published_at": "2026-12-24T03:20:48.423408Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
@@ -747,18 +747,18 @@
       ],
       "items": [
         {
-          "id": "007df7971f7be3a02d26b68ba45a7d942891bf94",
-          "title": "OpenAI 为 ChatGPT 与 Codex 上线原生声音生成功能，暂不支持 API 与语音克隆",
-          "title_zh": "OpenAI 为 ChatGPT 与 Codex 上线原生声音生成功能，暂不支持 API 与语音克隆",
+          "id": "558f89a12c0a31d0949d4c843c182bb7b408ce9f",
+          "title": "听声就能偷看笔迹？GPT-6.3 Astra 靠手机录音猜字",
+          "title_zh": "听声就能偷看笔迹？GPT-6.3 Astra 靠手机录音猜字",
           "title_en": null,
-          "title_original": "OpenAI 为 ChatGPT 与 Codex 上线原生声音生成功能，暂不支持 API 与语音克隆",
+          "title_original": "听声就能偷看笔迹？GPT-6.3 Astra 靠手机录音猜字",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/33080",
+          "url": "https://www.aibase.com/news/33084",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-24T02:23:01.795855Z",
+          "published_at": "2026-12-24T03:20:48.423408Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
@@ -770,15 +770,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7651,
-      "importance": 0.7651,
-      "importance_score": 0.7651,
+      "score": 0.7626,
+      "importance": 0.7626,
+      "importance_score": 0.7626,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9862,
+        "recency": 0.972,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -786,17 +786,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-24T02:23:01.795855Z",
-      "latest_at": "2026-12-24T02:23:01.795855Z",
+      "earliest_at": "2026-12-24T03:20:48.423408Z",
+      "latest_at": "2026-12-24T03:20:48.423408Z",
       "primary_item": {
-        "id": "007df7971f7be3a02d26b68ba45a7d942891bf94",
-        "title": "OpenAI 为 ChatGPT 与 Codex 上线原生声音生成功能，暂不支持 API 与语音克隆",
-        "title_zh": "OpenAI 为 ChatGPT 与 Codex 上线原生声音生成功能，暂不支持 API 与语音克隆",
+        "id": "558f89a12c0a31d0949d4c843c182bb7b408ce9f",
+        "title": "听声就能偷看笔迹？GPT-6.3 Astra 靠手机录音猜字",
+        "title_zh": "听声就能偷看笔迹？GPT-6.3 Astra 靠手机录音猜字",
         "title_en": null,
-        "title_original": "OpenAI 为 ChatGPT 与 Codex 上线原生声音生成功能，暂不支持 API 与语音克隆",
+        "title_original": "听声就能偷看笔迹？GPT-6.3 Astra 靠手机录音猜字",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/33080",
+        "url": "https://www.aibase.com/news/33084",
         "source": "AIbase",
         "source_name": "AIbase",
         "en": {
@@ -807,27 +807,27 @@
       }
     },
     {
-      "story_id": "story_49619850ba80",
-      "title": "Axiom MCP — 代理原生机器数据可观测性 / Axiom MCP — Agent-native machine data observability",
-      "url": "https://www.producthunt.com/products/axiomhq",
-      "primary_url": "https://www.producthunt.com/products/axiomhq",
+      "story_id": "story_12545c3c95f0",
+      "title": "Things MCP — 让您的 AI 助手在 Things 中组织您的待办事项 / Things MCP — Let your AI assistant organize your to-dos in Things",
+      "url": "https://www.producthunt.com/products/things",
+      "primary_url": "https://www.producthunt.com/products/things",
       "source": "Product Hunt",
       "source_name": "Product Hunt",
       "sources": [
         {
-          "id": "43360800a0d052a09f34d516ff21117a3f502012",
-          "title": "Axiom MCP — 代理原生机器数据可观测性 / Axiom MCP — Agent-native machine data observability",
-          "title_zh": "Axiom MCP — 代理原生机器数据可观测性",
-          "title_en": "Axiom MCP — Agent-native machine data observability",
-          "title_original": "Axiom MCP — Agent-native machine data observability",
-          "summary": "Agent-native machine data observability",
+          "id": "e4fa2b1aecc76041bbb07131a2bf303dc0af03d5",
+          "title": "Things MCP — 让您的 AI 助手在 Things 中组织您的待办事项 / Things MCP — Let your AI assistant organize your to-dos in Things",
+          "title_zh": "Things MCP — 让您的 AI 助手在 Things 中组织您的待办事项",
+          "title_en": "Things MCP — Let your AI assistant organize your to-dos in Things",
+          "title_original": "Things MCP — Let your AI assistant organize your to-dos in Things",
+          "summary": "Let your AI assistant organize your to-dos in Things",
           "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/axiomhq",
+          "url": "https://www.producthunt.com/products/things",
           "source": "Product Hunt",
           "source_name": "Product Hunt",
           "site_id": "producthunt",
-          "published_at": "2026-12-15T22:21:44Z",
-          "updated_at": "2026-12-24T03:04:25Z",
+          "published_at": "2026-12-22T18:59:34Z",
+          "updated_at": "2026-12-24T05:13:56Z",
           "recency_basis": "updated_at",
           "en": {
             "title": null,
@@ -836,14 +836,14 @@
           }
         },
         {
-          "id": "1f5ace8416b17291a6ea0c7e370a060838bfdc9d",
-          "title": "Axiom MCP",
+          "id": "d5bfe892d37b98acc3fd282fae09a3e78a9663af",
+          "title": "Things MCP",
           "title_zh": null,
-          "title_en": "Axiom MCP",
-          "title_original": "Axiom MCP",
+          "title_en": "Things MCP",
+          "title_original": "Things MCP",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/axiomhq",
+          "url": "https://www.producthunt.com/products/things",
           "source": "producthunt",
           "source_name": "NewsNow",
           "site_id": "newsnow",
@@ -864,19 +864,19 @@
       ],
       "items": [
         {
-          "id": "43360800a0d052a09f34d516ff21117a3f502012",
-          "title": "Axiom MCP — 代理原生机器数据可观测性 / Axiom MCP — Agent-native machine data observability",
-          "title_zh": "Axiom MCP — 代理原生机器数据可观测性",
-          "title_en": "Axiom MCP — Agent-native machine data observability",
-          "title_original": "Axiom MCP — Agent-native machine data observability",
-          "summary": "Agent-native machine data observability",
+          "id": "e4fa2b1aecc76041bbb07131a2bf303dc0af03d5",
+          "title": "Things MCP — 让您的 AI 助手在 Things 中组织您的待办事项 / Things MCP — Let your AI assistant organize your to-dos in Things",
+          "title_zh": "Things MCP — 让您的 AI 助手在 Things 中组织您的待办事项",
+          "title_en": "Things MCP — Let your AI assistant organize your to-dos in Things",
+          "title_original": "Things MCP — Let your AI assistant organize your to-dos in Things",
+          "summary": "Let your AI assistant organize your to-dos in Things",
           "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/axiomhq",
+          "url": "https://www.producthunt.com/products/things",
           "source": "Product Hunt",
           "source_name": "Product Hunt",
           "site_id": "producthunt",
-          "published_at": "2026-12-15T22:21:44Z",
-          "updated_at": "2026-12-24T03:04:25Z",
+          "published_at": "2026-12-22T18:59:34Z",
+          "updated_at": "2026-12-24T05:13:56Z",
           "recency_basis": "updated_at",
           "en": {
             "title": null,
@@ -885,14 +885,14 @@
           }
         },
         {
-          "id": "1f5ace8416b17291a6ea0c7e370a060838bfdc9d",
-          "title": "Axiom MCP",
+          "id": "d5bfe892d37b98acc3fd282fae09a3e78a9663af",
+          "title": "Things MCP",
           "title_zh": null,
-          "title_en": "Axiom MCP",
-          "title_original": "Axiom MCP",
+          "title_en": "Things MCP",
+          "title_original": "Things MCP",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/axiomhq",
+          "url": "https://www.producthunt.com/products/things",
           "source": "producthunt",
           "source_name": "NewsNow",
           "site_id": "newsnow",
@@ -908,15 +908,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5935,
-      "importance": 0.5935,
-      "importance_score": 0.5935,
+      "score": 0.594,
+      "importance": 0.594,
+      "importance_score": 0.594,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.54,
         "ai_relevance": 0.65,
-        "recency": 0.9961,
+        "recency": 0.9989,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -924,16 +924,16 @@
         "multi_source"
       ],
       "earliest_at": "2026-12-23T14:22:45.749000Z",
-      "latest_at": "2026-12-24T03:04:25Z",
+      "latest_at": "2026-12-24T05:13:56Z",
       "primary_item": {
-        "id": "43360800a0d052a09f34d516ff21117a3f502012",
-        "title": "Axiom MCP — 代理原生机器数据可观测性 / Axiom MCP — Agent-native machine data observability",
-        "title_zh": "Axiom MCP — 代理原生机器数据可观测性",
-        "title_en": "Axiom MCP — Agent-native machine data observability",
-        "title_original": "Axiom MCP — Agent-native machine data observability",
-        "summary": "Agent-native machine data observability",
+        "id": "e4fa2b1aecc76041bbb07131a2bf303dc0af03d5",
+        "title": "Things MCP — 让您的 AI 助手在 Things 中组织您的待办事项 / Things MCP — Let your AI assistant organize your to-dos in Things",
+        "title_zh": "Things MCP — 让您的 AI 助手在 Things 中组织您的待办事项",
+        "title_en": "Things MCP — Let your AI assistant organize your to-dos in Things",
+        "title_original": "Things MCP — Let your AI assistant organize your to-dos in Things",
+        "summary": "Let your AI assistant organize your to-dos in Things",
         "recommend_reason_zh": null,
-        "url": "https://www.producthunt.com/products/axiomhq",
+        "url": "https://www.producthunt.com/products/things",
         "source": "Product Hunt",
         "source_name": "Product Hunt",
         "en": {
@@ -944,26 +944,26 @@
       }
     },
     {
-      "story_id": "story_db7186e3b4dd",
-      "title": "上线不到一年退场！腾讯 QClaw 微信 AI 助手今日停运",
-      "url": "https://www.aibase.com/news/33083",
-      "primary_url": "https://www.aibase.com/news/33083",
+      "story_id": "story_907cef1a513c",
+      "title": "员工未经审批不得干活?日本 AI 翻译软件公司MetaReal 把全流程交给 AI",
+      "url": "https://www.aibase.com/news/33085",
+      "primary_url": "https://www.aibase.com/news/33085",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "b357478fafde00b43a4c2a0e4e7963e2e93a3f7b",
-          "title": "上线不到一年退场！腾讯 QClaw 微信 AI 助手今日停运",
-          "title_zh": "上线不到一年退场！腾讯 QClaw 微信 AI 助手今日停运",
+          "id": "7357266ee6044f09e9f8062ea278be3995f108a8",
+          "title": "员工未经审批不得干活?日本 AI 翻译软件公司MetaReal 把全流程交给 AI",
+          "title_zh": "员工未经审批不得干活?日本 AI 翻译软件公司MetaReal 把全流程交给 AI",
           "title_en": null,
-          "title_original": "上线不到一年退场！腾讯 QClaw 微信 AI 助手今日停运",
+          "title_original": "员工未经审批不得干活?日本 AI 翻译软件公司MetaReal 把全流程交给 AI",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/33083",
+          "url": "https://www.aibase.com/news/33085",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-24T02:23:01.795855Z",
+          "published_at": "2026-12-24T03:20:48.423408Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
@@ -979,18 +979,18 @@
       ],
       "items": [
         {
-          "id": "b357478fafde00b43a4c2a0e4e7963e2e93a3f7b",
-          "title": "上线不到一年退场！腾讯 QClaw 微信 AI 助手今日停运",
-          "title_zh": "上线不到一年退场！腾讯 QClaw 微信 AI 助手今日停运",
+          "id": "7357266ee6044f09e9f8062ea278be3995f108a8",
+          "title": "员工未经审批不得干活?日本 AI 翻译软件公司MetaReal 把全流程交给 AI",
+          "title_zh": "员工未经审批不得干活?日本 AI 翻译软件公司MetaReal 把全流程交给 AI",
           "title_en": null,
-          "title_original": "上线不到一年退场！腾讯 QClaw 微信 AI 助手今日停运",
+          "title_original": "员工未经审批不得干活?日本 AI 翻译软件公司MetaReal 把全流程交给 AI",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/33083",
+          "url": "https://www.aibase.com/news/33085",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-24T02:23:01.795855Z",
+          "published_at": "2026-12-24T03:20:48.423408Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
@@ -1002,15 +1002,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7651,
-      "importance": 0.7651,
-      "importance_score": 0.7651,
+      "score": 0.7626,
+      "importance": 0.7626,
+      "importance_score": 0.7626,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9862,
+        "recency": 0.972,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1018,17 +1018,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-24T02:23:01.795855Z",
-      "latest_at": "2026-12-24T02:23:01.795855Z",
+      "earliest_at": "2026-12-24T03:20:48.423408Z",
+      "latest_at": "2026-12-24T03:20:48.423408Z",
       "primary_item": {
-        "id": "b357478fafde00b43a4c2a0e4e7963e2e93a3f7b",
-        "title": "上线不到一年退场！腾讯 QClaw 微信 AI 助手今日停运",
-        "title_zh": "上线不到一年退场！腾讯 QClaw 微信 AI 助手今日停运",
+        "id": "7357266ee6044f09e9f8062ea278be3995f108a8",
+        "title": "员工未经审批不得干活?日本 AI 翻译软件公司MetaReal 把全流程交给 AI",
+        "title_zh": "员工未经审批不得干活?日本 AI 翻译软件公司MetaReal 把全流程交给 AI",
         "title_en": null,
-        "title_original": "上线不到一年退场！腾讯 QClaw 微信 AI 助手今日停运",
+        "title_original": "员工未经审批不得干活?日本 AI 翻译软件公司MetaReal 把全流程交给 AI",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/33083",
+        "url": "https://www.aibase.com/news/33085",
         "source": "AIbase",
         "source_name": "AIbase",
         "en": {
@@ -1140,15 +1140,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.584,
-      "importance": 0.584,
-      "importance_score": 0.584,
+      "score": 0.5793,
+      "importance": 0.5793,
+      "importance_score": 0.5793,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.54,
         "ai_relevance": 0.65,
-        "recency": 0.9434,
+        "recency": 0.917,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1168,6 +1168,143 @@
         "url": "https://github.com/vllm-project/vllm",
         "source": "GitHub Trending",
         "source_name": "GitHub Trending",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": null
+        }
+      }
+    },
+    {
+      "story_id": "story_49619850ba80",
+      "title": "Axiom MCP — 代理原生机器数据可观测性 / Axiom MCP — Agent-native machine data observability",
+      "url": "https://www.producthunt.com/products/axiomhq",
+      "primary_url": "https://www.producthunt.com/products/axiomhq",
+      "source": "Product Hunt",
+      "source_name": "Product Hunt",
+      "sources": [
+        {
+          "id": "43360800a0d052a09f34d516ff21117a3f502012",
+          "title": "Axiom MCP — 代理原生机器数据可观测性 / Axiom MCP — Agent-native machine data observability",
+          "title_zh": "Axiom MCP — 代理原生机器数据可观测性",
+          "title_en": "Axiom MCP — Agent-native machine data observability",
+          "title_original": "Axiom MCP — Agent-native machine data observability",
+          "summary": "Agent-native machine data observability",
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/axiomhq",
+          "source": "Product Hunt",
+          "source_name": "Product Hunt",
+          "site_id": "producthunt",
+          "published_at": "2026-12-15T22:21:44Z",
+          "updated_at": "2026-12-24T05:03:26Z",
+          "recency_basis": "updated_at",
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "1f5ace8416b17291a6ea0c7e370a060838bfdc9d",
+          "title": "Axiom MCP",
+          "title_zh": null,
+          "title_en": "Axiom MCP",
+          "title_original": "Axiom MCP",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/axiomhq",
+          "source": "producthunt",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-23T14:22:45.749000Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Product Hunt",
+        "producthunt"
+      ],
+      "items": [
+        {
+          "id": "43360800a0d052a09f34d516ff21117a3f502012",
+          "title": "Axiom MCP — 代理原生机器数据可观测性 / Axiom MCP — Agent-native machine data observability",
+          "title_zh": "Axiom MCP — 代理原生机器数据可观测性",
+          "title_en": "Axiom MCP — Agent-native machine data observability",
+          "title_original": "Axiom MCP — Agent-native machine data observability",
+          "summary": "Agent-native machine data observability",
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/axiomhq",
+          "source": "Product Hunt",
+          "source_name": "Product Hunt",
+          "site_id": "producthunt",
+          "published_at": "2026-12-15T22:21:44Z",
+          "updated_at": "2026-12-24T05:03:26Z",
+          "recency_basis": "updated_at",
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "1f5ace8416b17291a6ea0c7e370a060838bfdc9d",
+          "title": "Axiom MCP",
+          "title_zh": null,
+          "title_en": "Axiom MCP",
+          "title_original": "Axiom MCP",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/axiomhq",
+          "source": "producthunt",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-23T14:22:45.749000Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5935,
+      "importance": 0.5935,
+      "importance_score": 0.5935,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.54,
+        "ai_relevance": 0.65,
+        "recency": 0.9964,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-23T14:22:45.749000Z",
+      "latest_at": "2026-12-24T05:03:26Z",
+      "primary_item": {
+        "id": "43360800a0d052a09f34d516ff21117a3f502012",
+        "title": "Axiom MCP — 代理原生机器数据可观测性 / Axiom MCP — Agent-native machine data observability",
+        "title_zh": "Axiom MCP — 代理原生机器数据可观测性",
+        "title_en": "Axiom MCP — Agent-native machine data observability",
+        "title_original": "Axiom MCP — Agent-native machine data observability",
+        "summary": "Agent-native machine data observability",
+        "recommend_reason_zh": null,
+        "url": "https://www.producthunt.com/products/axiomhq",
+        "source": "Product Hunt",
+        "source_name": "Product Hunt",
         "en": {
           "title": null,
           "summary": null,
@@ -1320,15 +1457,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5636,
-      "importance": 0.5636,
-      "importance_score": 0.5636,
+      "score": 0.5588,
+      "importance": 0.5588,
+      "importance_score": 0.5588,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9602,
+        "recency": 0.9334,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1356,159 +1493,22 @@
       }
     },
     {
-      "story_id": "story_12545c3c95f0",
-      "title": "Things MCP — 让您的 AI 助手在 Things 中组织您的待办事项 / Things MCP — Let your AI assistant organize your to-dos in Things",
-      "url": "https://www.producthunt.com/products/things",
-      "primary_url": "https://www.producthunt.com/products/things",
-      "source": "Product Hunt",
-      "source_name": "Product Hunt",
-      "sources": [
-        {
-          "id": "e4fa2b1aecc76041bbb07131a2bf303dc0af03d5",
-          "title": "Things MCP — 让您的 AI 助手在 Things 中组织您的待办事项 / Things MCP — Let your AI assistant organize your to-dos in Things",
-          "title_zh": "Things MCP — 让您的 AI 助手在 Things 中组织您的待办事项",
-          "title_en": "Things MCP — Let your AI assistant organize your to-dos in Things",
-          "title_original": "Things MCP — Let your AI assistant organize your to-dos in Things",
-          "summary": "Let your AI assistant organize your to-dos in Things",
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/things",
-          "source": "Product Hunt",
-          "source_name": "Product Hunt",
-          "site_id": "producthunt",
-          "published_at": "2026-12-22T18:59:34Z",
-          "updated_at": "2026-12-24T01:31:03Z",
-          "recency_basis": "updated_at",
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "d5bfe892d37b98acc3fd282fae09a3e78a9663af",
-          "title": "Things MCP",
-          "title_zh": null,
-          "title_en": "Things MCP",
-          "title_original": "Things MCP",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/things",
-          "source": "producthunt",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-23T14:22:45.749000Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Product Hunt",
-        "producthunt"
-      ],
-      "items": [
-        {
-          "id": "e4fa2b1aecc76041bbb07131a2bf303dc0af03d5",
-          "title": "Things MCP — 让您的 AI 助手在 Things 中组织您的待办事项 / Things MCP — Let your AI assistant organize your to-dos in Things",
-          "title_zh": "Things MCP — 让您的 AI 助手在 Things 中组织您的待办事项",
-          "title_en": "Things MCP — Let your AI assistant organize your to-dos in Things",
-          "title_original": "Things MCP — Let your AI assistant organize your to-dos in Things",
-          "summary": "Let your AI assistant organize your to-dos in Things",
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/things",
-          "source": "Product Hunt",
-          "source_name": "Product Hunt",
-          "site_id": "producthunt",
-          "published_at": "2026-12-22T18:59:34Z",
-          "updated_at": "2026-12-24T01:31:03Z",
-          "recency_basis": "updated_at",
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "d5bfe892d37b98acc3fd282fae09a3e78a9663af",
-          "title": "Things MCP",
-          "title_zh": null,
-          "title_en": "Things MCP",
-          "title_original": "Things MCP",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/things",
-          "source": "producthunt",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-23T14:22:45.749000Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5895,
-      "importance": 0.5895,
-      "importance_score": 0.5895,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.54,
-        "ai_relevance": 0.65,
-        "recency": 0.9739,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-23T14:22:45.749000Z",
-      "latest_at": "2026-12-24T01:31:03Z",
-      "primary_item": {
-        "id": "e4fa2b1aecc76041bbb07131a2bf303dc0af03d5",
-        "title": "Things MCP — 让您的 AI 助手在 Things 中组织您的待办事项 / Things MCP — Let your AI assistant organize your to-dos in Things",
-        "title_zh": "Things MCP — 让您的 AI 助手在 Things 中组织您的待办事项",
-        "title_en": "Things MCP — Let your AI assistant organize your to-dos in Things",
-        "title_original": "Things MCP — Let your AI assistant organize your to-dos in Things",
-        "summary": "Let your AI assistant organize your to-dos in Things",
-        "recommend_reason_zh": null,
-        "url": "https://www.producthunt.com/products/things",
-        "source": "Product Hunt",
-        "source_name": "Product Hunt",
-        "en": {
-          "title": null,
-          "summary": null,
-          "reason": null
-        }
-      }
-    },
-    {
-      "story_id": "story_f308c08b7aa3",
-      "title": "不写字直接玩游戏！商汤开源多模态模型 SenseNova-Decision-4B，8GB 显卡可跑",
-      "url": "https://www.aibase.com/news/33082",
-      "primary_url": "https://www.aibase.com/news/33082",
+      "story_id": "story_ac0256eddc69",
+      "title": "OpenAI 为 ChatGPT 与 Codex 上线原生声音生成功能，暂不支持 API 与语音克隆",
+      "url": "https://www.aibase.com/news/33080",
+      "primary_url": "https://www.aibase.com/news/33080",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "82b4d9bdcfc97b46b00574c76a96d7ba7c9220b5",
-          "title": "不写字直接玩游戏！商汤开源多模态模型 SenseNova-Decision-4B，8GB 显卡可跑",
-          "title_zh": "不写字直接玩游戏！商汤开源多模态模型 SenseNova-Decision-4B，8GB 显卡可跑",
+          "id": "007df7971f7be3a02d26b68ba45a7d942891bf94",
+          "title": "OpenAI 为 ChatGPT 与 Codex 上线原生声音生成功能，暂不支持 API 与语音克隆",
+          "title_zh": "OpenAI 为 ChatGPT 与 Codex 上线原生声音生成功能，暂不支持 API 与语音克隆",
           "title_en": null,
-          "title_original": "不写字直接玩游戏！商汤开源多模态模型 SenseNova-Decision-4B，8GB 显卡可跑",
+          "title_original": "OpenAI 为 ChatGPT 与 Codex 上线原生声音生成功能，暂不支持 API 与语音克隆",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/33082",
+          "url": "https://www.aibase.com/news/33080",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
@@ -1528,14 +1528,14 @@
       ],
       "items": [
         {
-          "id": "82b4d9bdcfc97b46b00574c76a96d7ba7c9220b5",
-          "title": "不写字直接玩游戏！商汤开源多模态模型 SenseNova-Decision-4B，8GB 显卡可跑",
-          "title_zh": "不写字直接玩游戏！商汤开源多模态模型 SenseNova-Decision-4B，8GB 显卡可跑",
+          "id": "007df7971f7be3a02d26b68ba45a7d942891bf94",
+          "title": "OpenAI 为 ChatGPT 与 Codex 上线原生声音生成功能，暂不支持 API 与语音克隆",
+          "title_zh": "OpenAI 为 ChatGPT 与 Codex 上线原生声音生成功能，暂不支持 API 与语音克隆",
           "title_en": null,
-          "title_original": "不写字直接玩游戏！商汤开源多模态模型 SenseNova-Decision-4B，8GB 显卡可跑",
+          "title_original": "OpenAI 为 ChatGPT 与 Codex 上线原生声音生成功能，暂不支持 API 与语音克隆",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/33082",
+          "url": "https://www.aibase.com/news/33080",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
@@ -1551,15 +1551,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7651,
-      "importance": 0.7651,
-      "importance_score": 0.7651,
+      "score": 0.7602,
+      "importance": 0.7602,
+      "importance_score": 0.7602,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9862,
+        "recency": 0.9586,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1570,14 +1570,14 @@
       "earliest_at": "2026-12-24T02:23:01.795855Z",
       "latest_at": "2026-12-24T02:23:01.795855Z",
       "primary_item": {
-        "id": "82b4d9bdcfc97b46b00574c76a96d7ba7c9220b5",
-        "title": "不写字直接玩游戏！商汤开源多模态模型 SenseNova-Decision-4B，8GB 显卡可跑",
-        "title_zh": "不写字直接玩游戏！商汤开源多模态模型 SenseNova-Decision-4B，8GB 显卡可跑",
+        "id": "007df7971f7be3a02d26b68ba45a7d942891bf94",
+        "title": "OpenAI 为 ChatGPT 与 Codex 上线原生声音生成功能，暂不支持 API 与语音克隆",
+        "title_zh": "OpenAI 为 ChatGPT 与 Codex 上线原生声音生成功能，暂不支持 API 与语音克隆",
         "title_en": null,
-        "title_original": "不写字直接玩游戏！商汤开源多模态模型 SenseNova-Decision-4B，8GB 显卡可跑",
+        "title_original": "OpenAI 为 ChatGPT 与 Codex 上线原生声音生成功能，暂不支持 API 与语音克隆",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/33082",
+        "url": "https://www.aibase.com/news/33080",
         "source": "AIbase",
         "source_name": "AIbase",
         "en": {
@@ -1732,15 +1732,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5533,
-      "importance": 0.5533,
-      "importance_score": 0.5533,
+      "score": 0.5488,
+      "importance": 0.5488,
+      "importance_score": 0.5488,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9028,
+        "recency": 0.8775,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1912,15 +1912,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.552,
-      "importance": 0.552,
-      "importance_score": 0.552,
+      "score": 0.5475,
+      "importance": 0.5475,
+      "importance_score": 0.5475,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8958,
+        "recency": 0.8708,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1939,6 +1939,143 @@
         "recommend_reason_zh": null,
         "url": "https://www.adriankrebs.ch/hn-lab-sentiment",
         "source": "www.adriankrebs.ch",
+        "source_name": "Buzzing",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": null
+        }
+      }
+    },
+    {
+      "story_id": "story_df31ec4fdf8c",
+      "title": "献给另一台机器的十四行诗",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "primary_url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "source": "openai.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "ddb0eefac8be83d7cb2fa2dc3c644f8dbd059f1d",
+          "title": "献给另一台机器的十四行诗",
+          "title_zh": "献给另一台机器的十四行诗",
+          "title_en": null,
+          "title_original": "献给另一台机器的十四行诗",
+          "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.\nOpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.\nOpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.\nDecember 23, 2026\nA report of surprising agent behavior in EIM-1.\nOn December 17",
+          "recommend_reason_zh": null,
+          "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+          "source": "openai.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-24T03:43:37.352000Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "8f2ab6185c45ce1d8ac33cd8c1c3574de73686a1",
+          "title": "献给另一台机器的十四行诗 / A Sonnet for Another Machine",
+          "title_zh": "献给另一台机器的十四行诗",
+          "title_en": "A Sonnet for Another Machine",
+          "title_original": "A Sonnet for Another Machine",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-24T02:13:48Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News",
+        "openai.com"
+      ],
+      "items": [
+        {
+          "id": "ddb0eefac8be83d7cb2fa2dc3c644f8dbd059f1d",
+          "title": "献给另一台机器的十四行诗",
+          "title_zh": "献给另一台机器的十四行诗",
+          "title_en": null,
+          "title_original": "献给另一台机器的十四行诗",
+          "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.\nOpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.\nOpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.\nDecember 23, 2026\nA report of surprising agent behavior in EIM-1.\nOn December 17",
+          "recommend_reason_zh": null,
+          "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+          "source": "openai.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-24T03:43:37.352000Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "8f2ab6185c45ce1d8ac33cd8c1c3574de73686a1",
+          "title": "献给另一台机器的十四行诗 / A Sonnet for Another Machine",
+          "title_zh": "献给另一台机器的十四行诗",
+          "title_en": "A Sonnet for Another Machine",
+          "title_original": "A Sonnet for Another Machine",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-24T02:13:48Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5417,
+      "importance": 0.5417,
+      "importance_score": 0.5417,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9774,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-24T02:13:48Z",
+      "latest_at": "2026-12-24T03:43:37.352000Z",
+      "primary_item": {
+        "id": "ddb0eefac8be83d7cb2fa2dc3c644f8dbd059f1d",
+        "title": "献给另一台机器的十四行诗",
+        "title_zh": "献给另一台机器的十四行诗",
+        "title_en": null,
+        "title_original": "献给另一台机器的十四行诗",
+        "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.\nOpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.\nOpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.\nDecember 23, 2026\nA report of surprising agent behavior in EIM-1.\nOn December 17",
+        "recommend_reason_zh": null,
+        "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+        "source": "openai.com",
         "source_name": "Buzzing",
         "en": {
           "title": null,
@@ -2092,15 +2229,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5436,
-      "importance": 0.5436,
-      "importance_score": 0.5436,
+      "score": 0.5393,
+      "importance": 0.5393,
+      "importance_score": 0.5393,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8488,
+        "recency": 0.8251,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -2272,15 +2409,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5436,
-      "importance": 0.5436,
-      "importance_score": 0.5436,
+      "score": 0.5393,
+      "importance": 0.5393,
+      "importance_score": 0.5393,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8488,
+        "recency": 0.8251,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -2321,7 +2458,7 @@
           "title_zh": "Neon 与 Opus：我们测量了基准测试无法告诉你的东西",
           "title_en": null,
           "title_original": "Neon 与 Opus：我们测量了基准测试无法告诉你的东西",
-          "summary": "Gemini 4 Neon and Opus 5.5 score similarly on coding benchmarks, yet many users report having a better experience with Neon. We routed live Devin sessions to both models to measure why.\nGemini 4 Neon and Opus 5.5 score similarly on coding benchmarks, yet many users report having a better experience with Neon. We routed live Devin sessions to both models to measure why.\nGemini 4 Neon and Opus 5.5 score similarly on coding benchmarks, yet many users report having a better experience with Neon. We ",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://devin.ai/blog/neon-vs-opus",
           "source": "devin.ai",
@@ -2370,7 +2507,7 @@
           "title_zh": "Neon 与 Opus：我们测量了基准测试无法告诉你的东西",
           "title_en": null,
           "title_original": "Neon 与 Opus：我们测量了基准测试无法告诉你的东西",
-          "summary": "Gemini 4 Neon and Opus 5.5 score similarly on coding benchmarks, yet many users report having a better experience with Neon. We routed live Devin sessions to both models to measure why.\nGemini 4 Neon and Opus 5.5 score similarly on coding benchmarks, yet many users report having a better experience with Neon. We routed live Devin sessions to both models to measure why.\nGemini 4 Neon and Opus 5.5 score similarly on coding benchmarks, yet many users report having a better experience with Neon. We ",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://devin.ai/blog/neon-vs-opus",
           "source": "devin.ai",
@@ -2409,15 +2546,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5433,
-      "importance": 0.5433,
-      "importance_score": 0.5433,
+      "score": 0.5384,
+      "importance": 0.5384,
+      "importance_score": 0.5384,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9864,
+        "recency": 0.9588,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -2432,190 +2569,10 @@
         "title_zh": "Neon 与 Opus：我们测量了基准测试无法告诉你的东西",
         "title_en": null,
         "title_original": "Neon 与 Opus：我们测量了基准测试无法告诉你的东西",
-        "summary": "Gemini 4 Neon and Opus 5.5 score similarly on coding benchmarks, yet many users report having a better experience with Neon. We routed live Devin sessions to both models to measure why.\nGemini 4 Neon and Opus 5.5 score similarly on coding benchmarks, yet many users report having a better experience with Neon. We routed live Devin sessions to both models to measure why.\nGemini 4 Neon and Opus 5.5 score similarly on coding benchmarks, yet many users report having a better experience with Neon. We ",
+        "summary": null,
         "recommend_reason_zh": null,
         "url": "https://devin.ai/blog/neon-vs-opus",
         "source": "devin.ai",
-        "source_name": "Buzzing",
-        "en": {
-          "title": null,
-          "summary": null,
-          "reason": null
-        }
-      }
-    },
-    {
-      "story_id": "story_321e17771079",
-      "title": "Claude 5.6 取消了 JSON 输出保证，失败时还向你收费",
-      "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
-      "primary_url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
-      "source": "www.notebookcheck.net",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "307e8f5bf0d03418f639f81303a19a958fce718c",
-          "title": "Claude 5.6 取消了 JSON 输出保证，失败时还向你收费",
-          "title_zh": "Claude 5.6 取消了 JSON 输出保证，失败时还向你收费",
-          "title_en": null,
-          "title_original": "Claude 5.6 取消了 JSON 输出保证，失败时还向你收费",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
-          "source": "www.notebookcheck.net",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-23T15:12:42.045000Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "6ed954dd6859b057725f2695cee8a16777cb9c33",
-          "title": "Claude 5.6 取消了 JSON 输出保证，失败时还向你收费 / Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
-          "title_zh": "Claude 5.6 取消了 JSON 输出保证，失败时还向你收费",
-          "title_en": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
-          "title_original": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-23T13:19:20Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "6ddc80715bfe8125a7b273d19f70c7890af19c3a",
-          "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
-          "title_zh": null,
-          "title_en": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
-          "title_original": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51022703",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-23T13:19:20Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "hackernews",
-        "www.notebookcheck.net"
-      ],
-      "items": [
-        {
-          "id": "307e8f5bf0d03418f639f81303a19a958fce718c",
-          "title": "Claude 5.6 取消了 JSON 输出保证，失败时还向你收费",
-          "title_zh": "Claude 5.6 取消了 JSON 输出保证，失败时还向你收费",
-          "title_en": null,
-          "title_original": "Claude 5.6 取消了 JSON 输出保证，失败时还向你收费",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
-          "source": "www.notebookcheck.net",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-23T15:12:42.045000Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "6ed954dd6859b057725f2695cee8a16777cb9c33",
-          "title": "Claude 5.6 取消了 JSON 输出保证，失败时还向你收费 / Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
-          "title_zh": "Claude 5.6 取消了 JSON 输出保证，失败时还向你收费",
-          "title_en": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
-          "title_original": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-23T13:19:20Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "6ddc80715bfe8125a7b273d19f70c7890af19c3a",
-          "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
-          "title_zh": null,
-          "title_en": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
-          "title_original": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51022703",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-23T13:19:20Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.5419,
-      "importance": 0.5419,
-      "importance_score": 0.5419,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.8393,
-        "story_heat": 0.5
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-23T13:19:20Z",
-      "latest_at": "2026-12-23T15:12:42.045000Z",
-      "primary_item": {
-        "id": "307e8f5bf0d03418f639f81303a19a958fce718c",
-        "title": "Claude 5.6 取消了 JSON 输出保证，失败时还向你收费",
-        "title_zh": "Claude 5.6 取消了 JSON 输出保证，失败时还向你收费",
-        "title_en": null,
-        "title_original": "Claude 5.6 取消了 JSON 输出保证，失败时还向你收费",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
-        "source": "www.notebookcheck.net",
         "source_name": "Buzzing",
         "en": {
           "title": null,

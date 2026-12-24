@@ -159,6 +159,10 @@
     "at": "2026-12-21T17:21:45.877287Z",
     "text": ""
   },
+  "en1|summary|1363b538108874e69e02173439b6302dcf08e040": {
+    "at": "2026-12-24T05:18:36.849425Z",
+    "text": ""
+  },
   "en1|summary|1373c6e5628444d2cf90f844ca87e05be606cc9e": {
     "at": "2026-12-19T05:18:32.577688Z",
     "text": ""
@@ -815,6 +819,10 @@
     "at": "2026-12-08T08:12:01.540028Z",
     "text": "HappyWan is a multimodal video generation model built for narrative, advertising, and multilingual content creation. A single generation runs up to 45 seconds and can draw on up to 70 multimodal references. This HappyWan case library spans narrative shorts, product ads, action sequences, and video editing, with notes on camera work, character consistency, materials, and emotional expression for each entry. Come co-create with us!"
   },
+  "en1|summary|7133777907255e6406f441303439c844a8644411": {
+    "at": "2026-12-24T05:18:36.849425Z",
+    "text": ""
+  },
   "en1|summary|7137875c47db2fea35ddae88ecfd6747e1c91ed8": {
     "at": "2026-12-16T02:20:45.609789Z",
     "text": ""
@@ -997,6 +1005,10 @@
   },
   "en1|summary|873b87b35470593b2fc28a878a627019938e76f5": {
     "at": "2026-12-22T09:20:36.817110Z",
+    "text": ""
+  },
+  "en1|summary|87c1692f92babcbd3b98b3153d12600ff502c5cf": {
+    "at": "2026-12-24T05:18:36.849425Z",
     "text": ""
   },
   "en1|summary|87fdc6754f9d48ff40cbd119d20130ac27a8c109": {
@@ -1359,6 +1371,10 @@
     "at": "2026-12-05T04:22:04.592326Z",
     "text": "Big tech has already turned AI vulnerability fixing into external products, and each company is approaching it from a different angle.\n\nWord count: 4,758. Reading time: about 16 minutes.\n\nA piece of pure safe Rust code exploited a flaw in the compiler's borrow-checking logic to bypass checks and access freed memory — a vulnerability that went undetected for seven years. Anthropic used Claude to surface hundreds of deep security flaws across the Rust compiler, the Linux eBPF verifier, macOS and Caliptra. AI is becoming a new paradigm for system-level security auditing, challenging the traditional engineering assumption that \"the language itself is the safety guarantee.\"\n\nIntended for systems programming engineers, security researchers, and compiler developers.\n\nA piece of Rust code using no unsafe keyword somehow slipped past the compiler's checks and accessed freed memory at runtime.\n\nBy Rust's design, this should never happen. It compiled because the compiler's own borrow-checking logic had a flaw.\n\nSurprisingly, the bug had lain dormant for seven years and was only reported to the Rust community after Claude helped researchers find it.\n\nIn research published on December 2, Anthropic found not only dozens of type-safety issues in the Rust compiler but also, in Linux's"
   },
+  "en1|summary|c327a02ded3086e83b73f3a7ab90ca00319c9f64": {
+    "at": "2026-12-24T05:18:36.849425Z",
+    "text": ""
+  },
   "en1|summary|c4d362c8222cf45170e642e87fb5d017078b619f": {
     "at": "2026-12-08T22:24:21.315752Z",
     "text": ""
@@ -1527,6 +1543,10 @@
     "at": "2026-12-18T07:20:11.186725Z",
     "text": ""
   },
+  "en1|summary|d6ccf45cff11567dcb78e868d54a8e1d9dd3819c": {
+    "at": "2026-12-24T05:18:36.849425Z",
+    "text": ""
+  },
   "en1|summary|d708fe32fc4d866e308fe9f1f9f1263e236d26d2": {
     "at": "2026-12-05T10:40:05.201969Z",
     "text": "Rebuilding DeepSeek Chat with SolidJS — and Putting ew-solid-ui Through the Wringer\n\nBy the time ew-solid-ui reached 0.0.9, the docs were written, the examples were written, and the unit tests were all green. Everything looked peaceful. But I knew full well that none of it proved much: one button on a page, one modal on a page, one dropdown on another page, each neatly laid out — of course nothing goes wrong.\n\nA component library's real exam is never in Storybook. Throw it into production: a dropdown nested inside a modal, a button hanging off the right of an input, streaming text pushed every few dozen milliseconds, light and dark mode switching at any moment, a phone keyboard popping up and eating half the screen — whether it can still hold its ground then is what actually counts.\n\nSo I wanted a real project to test it on. Writing another admin dashboard felt pointless — those pages are basically just tables stacked together and won't reveal much. After looking around, I finally set my sights on DeepSeek's chat demo.\n\nThe reasoning was practical: the thing has high enough interaction density to hit nearly every weak spot in the component library, and it's also a ready-made design spec — spacing, corner radius, and colors are all laid out on the page, so I didn't have to agonize over visuals and could pour all my energy into one question.\n\n| Can CSS variables handle a whole external theme?"
@@ -1542,6 +1562,10 @@
   "en1|summary|d8eff2bb11e816db419735ab1c233d79b7353a4d": {
     "at": "2026-12-12T07:04:16.971074Z",
     "text": "Critically evaluating AI output requires solid long-term memory neural connections of your own—connections that relying on generative AI alone cannot build.\n\nWord count: 1,840. Reading time: about 6 minutes.\n\nKey content: Oakley argues that critical thinking depends on strong neural connections in long-term memory; generative AI cannot replace foundational cognitive training and may instead mask the absence of those connections; \"grokking\" is essentially knowledge compression and pattern generalization, analogous to the hippocampal–basal ganglia pathway in the human brain.\n\nKey points: neural connections in long-term memory are a prerequisite for checking AI output; rote memorization (such as multiplication tables) builds a retrievable cognitive foundation; having an LLM ask questions in reverse can expose blind spots in understanding and strengthen internalization of expertise.\n\nIntended for frontline developers, technical educators, and AI product designers.\n\nIn her keynote \"Grokking the Brain: What AI Reveals About How You Really Learn\" at GOTO Copenhagen, Barbara Oakley said: critical thinking about AI output depends on solid neural connections in long-term memory; handing tasks off to generative AI builds no connections at all. Grokking refers to what happens when an AI neural network, after continuing training beyond the mere memorization stage, compresses data into a simple pattern that lets it analyze numbers it has never seen."
+  },
+  "en1|summary|d9ba550bba330d87e41ff6f35d520a4c08cdd1c6": {
+    "at": "2026-12-24T05:18:36.849425Z",
+    "text": ""
   },
   "en1|summary|daa37ffa8d26fdbf0469237180b3e7289d3af2c7": {
     "at": "2026-12-16T17:21:17.887305Z",
@@ -1827,6 +1851,10 @@
     "at": "2026-12-21T11:19:04.657106Z",
     "text": ""
   },
+  "en1|title|00deeea933eaeb1199deaf0c2ed1c760ea677ebe": {
+    "at": "2026-12-24T05:18:36.849425Z",
+    "text": ""
+  },
   "en1|title|010116a401569f26d4a5e60c81cd55736a902317": {
     "at": "2026-12-11T16:28:43.145900Z",
     "text": "Why AI-made web pages are instantly recognizable"
@@ -1913,6 +1941,10 @@
   },
   "en1|title|0450c9e0be4acc70b3d5ae24c61881d77485a1b0": {
     "at": "2026-12-22T23:18:30.531650Z",
+    "text": ""
+  },
+  "en1|title|0536f1bd3b8afbe18d1d9c1d485ac7c18b101205": {
+    "at": "2026-12-24T05:18:36.849425Z",
     "text": ""
   },
   "en1|title|055946d143b10ffb725505c5b72bb1b4fb2e9198": {
@@ -2057,6 +2089,10 @@
   },
   "en1|title|0b92a88a8a469d26715f4b5462e64beb8da0e09a": {
     "at": "2026-12-21T23:18:42.932018Z",
+    "text": ""
+  },
+  "en1|title|0b9eb717c2c69cb2b0a432816914b42040259f5b": {
+    "at": "2026-12-24T05:18:36.849425Z",
     "text": ""
   },
   "en1|title|0bc7bfa85f93011f6b6c575bdb8dc518cbe151b4": {
@@ -2630,6 +2666,10 @@
   "en1|title|2631d3c83302d6c103084b9f99ad0426889b27bb": {
     "at": "2026-12-08T08:12:01.540028Z",
     "text": "Suno plans to introduce a human involvement label to distinguish AI-assisted tracks from one-click generation."
+  },
+  "en1|title|2684990bf3702f30ca72397e4a448da1c4b7b42d": {
+    "at": "2026-12-24T05:18:36.849425Z",
+    "text": ""
   },
   "en1|title|2691a2103a756b15b4d5b1acc985119ca12ee4ea": {
     "at": "2026-12-15T02:28:48.044227Z",
@@ -4055,6 +4095,10 @@
     "at": "2026-12-16T06:25:10.543523Z",
     "text": ""
   },
+  "en1|title|6fec597bf6c0cffb7440da3b61176be0e97615d3": {
+    "at": "2026-12-24T05:18:36.849425Z",
+    "text": ""
+  },
   "en1|title|700045cbf9ba7801489996deac39ee48eaa4ac15": {
     "at": "2026-12-16T11:18:31.532372Z",
     "text": ""
@@ -4523,6 +4567,10 @@
     "at": "2026-12-22T09:20:36.817110Z",
     "text": ""
   },
+  "en1|title|8796c5d8add71aa9e9c210e261eec1fa9f6d9dea": {
+    "at": "2026-12-24T05:18:36.849425Z",
+    "text": ""
+  },
   "en1|title|888b73b430358cc853640fe70413ddeb68be8407": {
     "at": "2026-12-19T17:20:46.542898Z",
     "text": ""
@@ -4873,6 +4921,10 @@
   },
   "en1|title|9b05b6e28bd86c9727cf18ea83121d41fe6be99d": {
     "at": "2026-12-17T01:18:51.563397Z",
+    "text": ""
+  },
+  "en1|title|9b57ca988f2562828ddc800af74da5c874e93b5c": {
+    "at": "2026-12-24T05:18:36.849425Z",
     "text": ""
   },
   "en1|title|9ba460626e47b4c293ba643048f6c145097e2cc4": {
@@ -5435,6 +5487,10 @@
     "at": "2026-12-14T07:34:31.014852Z",
     "text": ""
   },
+  "en1|title|b6fc6c015f16f4a0f4b969ec34f57837c21f8d0e": {
+    "at": "2026-12-24T05:18:36.849425Z",
+    "text": ""
+  },
   "en1|title|b7108fdb3d97115457c6c07e18b467ca5f0abd21": {
     "at": "2026-12-22T23:18:30.531650Z",
     "text": ""
@@ -5798,6 +5854,10 @@
   "en1|title|c7efd633813ae3ad0c86417af56e22e0dbb94e04": {
     "at": "2026-12-09T07:41:07.937461Z",
     "text": "DigitalOcean MicroVM is now generally available: simplifying Agent workflows with isolated, recoverable VMs"
+  },
+  "en1|title|c7fb1e52dfb6dcd89831e558d62864138170a976": {
+    "at": "2026-12-24T05:18:36.849425Z",
+    "text": ""
   },
   "en1|title|c7fdf4971f53f81c123811d2da0c51c2743988e0": {
     "at": "2026-12-09T12:52:40.569779Z",
