@@ -227,6 +227,10 @@
     "at": "2026-12-13T02:54:46.539488Z",
     "text": "Software ate the world, and now it's starving\nSoftware ate the world, and now it's starving\nSoftware ate the world, and now it's starving\nAs I type these words, I feel a twinge of awkwardness: after all, for the past two decades, I've poured all my energy into building, acquiring, and holding internet and software businesses.\nI love software. My entire career has been spent buying what I jokingly call the internet's \"dry cleaners\" and \"car washes\": those quietly profitable, unremarkable software companies with extremely high customer stickiness and recurring revenue, and then waiting for them to compound.\nFor twenty years, SaaS has been absolutely the greatest business model on Earth: high margins, customer lock-in, predictable cash flow. The entire private equity empire, whether Vista, Thoma Bravo, or Constellation Software, has treated software subscriptions as an invincible toll booth against inflation, accumulating tens of billions of dollars in staggering wealth.\nBut now? I think the era of software as a broad category is basically over.\nWe're like a group of portrait painters, and the camera has just been invented.\nFifteen years ago, Marc Andreessen wrote that famous prediction: software is eating the world.\nAnd soon, OpenAI, Anthropic, and Google are about to devour software entirely.\nInvestor Brad Gerstner"
   },
+  "en1|summary|19f941b8c0a67cc1917e2fbbd111438c3e0b6ece": {
+    "at": "2026-12-24T11:18:35.017742Z",
+    "text": ""
+  },
   "en1|summary|1a997f90af7e7f9f823d8626b6d23079ded0f398": {
     "at": "2026-12-13T02:54:46.539488Z",
     "text": "From Chatbot to AI Agent: The Four-Year Evolution of ChatGPT\n\nOn November 30, 2022, OpenAI officially released ChatGPT.\n\nAt the time, few could have imagined that an AI product capable of chatting in natural language would, in just a few short years, change the way people access information, learn, write code, and even get work done.\n\nLooking back at ChatGPT's journey from its birth to today, what it has gone through is not just upgrades in model parameters, but repeated breakthroughs in product form and the boundaries of its capabilities.\n\nI. 2022: ChatGPT is born, and AI begins to reach the mainstream\n\nOn November 30, 2022, ChatGPT launched based on GPT-3.5.\n\nIts biggest breakthrough was not the amount of knowledge it held, but that it let ordinary people converse continuously with AI in everyday language for the first time.\n\nWriting articles, translating, answering questions, explaining knowledge, writing code... AI moved from the lab into ordinary people's lives.\n\nII. 2023: From a chat tool to a professional assistant\n\nIn March 2023, GPT-4 was released.\n\nIts complex reasoning, math, programming, and professional knowledge capabilities improved markedly, and ChatGPT began to be able to handle complex tasks.\n\nThat year, OpenAI"
@@ -647,6 +651,10 @@
     "at": "2026-12-14T09:29:27.623626Z",
     "text": ""
   },
+  "en1|summary|53e43267ee33cecac9a3d38d96794ee998e14884": {
+    "at": "2026-12-24T11:18:35.017742Z",
+    "text": ""
+  },
   "en1|summary|5480307782294b6625557151273f55123574d1ad": {
     "at": "2026-12-17T14:19:07.260450Z",
     "text": ""
@@ -750,6 +758,10 @@
   "en1|summary|65d1972f4ff85efd5f4301045f904c25ca6d702b": {
     "at": "2026-12-04T22:00:00.569504Z",
     "text": "Agent Context Fundamentals: Why Remembering Is Harder Than Reasoning\n\nThere's a question I keep running into in interview prep materials, worded almost identically every time:\n\n> Your Agent is going to serve one user for three years. The longer the conversation runs, the less fits in context. So how does it remember what the user said three years ago? Do RAG with a vector database, dump the entire history in, retrieve the most similar at query time. Three years ago the user said they liked little cakes; retrieval pulls up two entries. Which one does the Agent believe? — The last one.\n\nThe standard answer is \"the last one.\" Delivered fast and confident, and then the interview is over.\n\nBecause that line hides a hole nobody follows up on: **how do you know which one is the last one?**\n\nIf both memories carry timestamps, then sure, you can compare. But real memories don't look like that. Three years ago, in a Xiaohongshu-style chat, the user said \"I've really been craving something sweet lately.\" Yesterday, discussing a health checkup report, they said \"my doctor told me to quit sugar.\" These two aren't a new-versus-old relationship — they're a context relationship. Force-pick the latter and you end up with an Agent that hands a birthday cake to a diabetic. It isn't wrong; it just doesn't know that \"quit sugar\" and \"craving something sweet\" can both be true.\n\n**The genuinely hard part of a memory system was never \"storing it\" — it's the arithmetic: which entries still count.**\n\nThese two things are an entire engineering effort apart. Storing is putting things into the database..."
+  },
+  "en1|summary|66598e5e121de66ad51047cab6bf6f4cdc05a221": {
+    "at": "2026-12-24T11:18:35.017742Z",
+    "text": ""
   },
   "en1|summary|670dc10c1d21d9d98d22ee194ad25466eeb37655": {
     "at": "2026-12-06T03:56:50.333372Z",
@@ -893,6 +905,10 @@
   },
   "en1|summary|7690c70cf7ac7f5850b4a29ae210521cfd9c2e37": {
     "at": "2026-12-21T09:22:58.757219Z",
+    "text": ""
+  },
+  "en1|summary|776192a62469931ca60f8d64af02c3dafb17106b": {
+    "at": "2026-12-24T11:18:35.017742Z",
     "text": ""
   },
   "en1|summary|77748ab499c35d2215435e4715e5fe93475c4d22": {
@@ -1145,6 +1161,10 @@
   },
   "en1|summary|96825c394f3b23252482702fed2f3f7d33991937": {
     "at": "2026-12-14T17:24:26.649216Z",
+    "text": ""
+  },
+  "en1|summary|96dad0243b39da0a64cc835b41b9e77f6647ffb6": {
+    "at": "2026-12-24T11:18:35.017742Z",
     "text": ""
   },
   "en1|summary|9758aec8dec500305969eeed2fa29af66b2d33a8": {
@@ -1686,6 +1706,10 @@
   "en1|summary|e6d1ef5b359d97e01a13d7db9c48eca102443ace": {
     "at": "2026-12-09T02:38:40.748138Z",
     "text": "Cloudflare has open-sourced Kitesurf, a browser engine for AI agents, on GitHub under the Apache 2.0 license.\n\nCloudflare has open-sourced Kitesurf, a browser engine for AI agents, on GitHub under the Apache 2.0 license.\n\nWord count: 1,747 words | Read time: about 6 minutes\n\nCloudflare has open-sourced Kitesurf, a lightweight browser engine built with Rust/WASM that runs on Workers, is CDP-compatible, and is optimized for AI agent automation.\n\nIt uses modular components including Blitz (HTML/DOM/layout), Stylo (CSS), and Boa (JS), with memory and CPU usage significantly lower than Chromium; all components can be built, debugged, and deployed to Workers locally; the Apache 2.0 license allows free modification and private deployment.\n\nIntended for AI agent engineers, browser engine developers, and Serverless architects.\n\nCloudflare recently open-sourced Kitesurf, a browser engine for AI agents, and published it on GitHub under the Apache 2.0 license. The engine runs on Cloudfla…"
+  },
+  "en1|summary|e78f327f941b7d625fb1b7c2ac9d03c3803dd06a": {
+    "at": "2026-12-24T11:18:35.017742Z",
+    "text": ""
   },
   "en1|summary|e83f8d4d0fac62b744175143bf1754403832a590": {
     "at": "2026-12-05T23:16:12.992806Z",
@@ -2246,6 +2270,10 @@
   "en1|title|11d02c3c60110d03c216d55c127ede8f6d35c32b": {
     "at": "2026-12-04T02:01:55.439151Z",
     "text": "Sketches to playable 2D/3D games in minutes! Google launches AI creation tool Pillowfort"
+  },
+  "en1|title|11f51b88eabe94a7d512de13d7bf52b14597cb9e": {
+    "at": "2026-12-24T11:18:35.017742Z",
+    "text": ""
   },
   "en1|title|11f9555999f0ffb43fb217b48eaadcd9691915f0": {
     "at": "2026-12-08T08:12:01.540028Z",
@@ -3043,6 +3071,10 @@
     "at": "2026-12-21T23:18:42.932018Z",
     "text": ""
   },
+  "en1|title|372073b1b331cf2a0a15db953b4f1b0e5845150c": {
+    "at": "2026-12-24T11:18:35.017742Z",
+    "text": ""
+  },
   "en1|title|379212a1ce51a75ec523feab49750eef46d7da5d": {
     "at": "2026-12-17T08:21:45.994174Z",
     "text": ""
@@ -3147,6 +3179,10 @@
     "at": "2026-12-05T10:40:05.201969Z",
     "text": "I used AI to unify our CSS from \"everyone has their own style\" into design system Tokens — no more arguing over \"which color to use"
   },
+  "en1|title|3e7f5c4fd19185459a6358d8e0b8935a327fa69e": {
+    "at": "2026-12-24T11:18:35.017742Z",
+    "text": ""
+  },
   "en1|title|3e8da3b6465f431e88ea6bbf8c683c198457a455": {
     "at": "2026-12-11T12:01:53.842037Z",
     "text": "How to make authentic pixel art games with AI"
@@ -3173,6 +3209,10 @@
   },
   "en1|title|3faf63c04525f942c982f690a0ae55fd070c6002": {
     "at": "2026-12-22T01:19:56.805072Z",
+    "text": ""
+  },
+  "en1|title|3fb74ccc34948dac9824699ba7f9664cd61c5885": {
+    "at": "2026-12-24T11:18:35.017742Z",
     "text": ""
   },
   "en1|title|3fb985dd3a0d73d4ce545c07a28cb4c9d5ecf303": {
@@ -4823,6 +4863,10 @@
     "at": "2026-12-07T09:53:42.242501Z",
     "text": "All-new Xiaomi AI Glasses Pro set for December 10 launch with major upgrades to its large image sensor and 4K recording"
   },
+  "en1|title|924ff5a0763b028bc09fa3183e4296e3ad9b3a45": {
+    "at": "2026-12-24T11:18:35.017742Z",
+    "text": ""
+  },
   "en1|title|92b4d238509424041f485ce66788b5eecf7aebfc": {
     "at": "2026-12-17T14:19:07.260450Z",
     "text": ""
@@ -4869,6 +4913,10 @@
   },
   "en1|title|9404b1ae9ae3d8216bb59a14f6ad2340339022dc": {
     "at": "2026-12-18T17:21:01.661549Z",
+    "text": ""
+  },
+  "en1|title|94058fae47224023e9c4ab0ea9e12a813daca244": {
+    "at": "2026-12-24T11:18:35.017742Z",
     "text": ""
   },
   "en1|title|9435e7743c7fb719728b0440ee3beab02bdae939": {
@@ -5473,6 +5521,10 @@
   },
   "en1|title|b0e0e3da466027ce05b98af007d44655956bd0a9": {
     "at": "2026-12-20T05:18:41.562523Z",
+    "text": ""
+  },
+  "en1|title|b0e908e1f5da0be10bee7885982f591ec2ab9943": {
+    "at": "2026-12-24T11:18:35.017742Z",
     "text": ""
   },
   "en1|title|b0f0a5c7850ef4df391435dca081dead29440bd5": {
@@ -6095,6 +6147,10 @@
     "at": "2026-12-08T08:12:01.540028Z",
     "text": "From human use to Agent use: how is OpenCloudOS rebuilding the OS for the AI era?"
   },
+  "en1|title|d167cfaa0a499c3e17a9a08bf3799fa5fd464c69": {
+    "at": "2026-12-24T11:18:35.017742Z",
+    "text": ""
+  },
   "en1|title|d176921ca7eb27f894ec93f4caf5aee5df58978a": {
     "at": "2026-12-09T12:52:40.569779Z",
     "text": "Five ways to hook AI into coding — the delivery and the account bans are worlds apart"
@@ -6389,6 +6445,10 @@
   },
   "en1|title|e25237a011be7bb89cff2d41fc3ecf39cbe7111d": {
     "at": "2026-12-22T17:21:18.852064Z",
+    "text": ""
+  },
+  "en1|title|e2c37176792b7e46be5b34410db6df0c8e82e2aa": {
+    "at": "2026-12-24T11:18:35.017742Z",
     "text": ""
   },
   "en1|title|e368cc590893819e1938a5fb002211eac47004a5": {
@@ -6882,6 +6942,10 @@
   "en2|reason|02f11a215b6e9b9810b25692ac5797277e3a65c3": {
     "at": "2026-12-04T10:40:04.942108Z",
     "text": "Zeniscan promises a five-minute accessibility risk scan and AI agent readiness check, but the page delivers only a CAPTCHA security prompt, leaving readers with no substantive content on either claim."
+  },
+  "en2|reason|033cab5cc969a852deb73a99bd31576d2e3d9448": {
+    "at": "2026-12-24T11:18:35.017742Z",
+    "text": ""
   },
   "en2|reason|037016754ddc63d974e85750ea285cf35867146a": {
     "at": "2026-12-12T07:04:16.971074Z",
@@ -8947,6 +9011,10 @@
     "at": "2026-12-13T19:56:03.610828Z",
     "text": "Two days of testing GPT-6.3 Astra, Opus 5.5 and Gemini with identical prompts found GPT-6.3 better at 3D assets, voice-emotion recognition and spotting fleeting errors, while Opus 5.5 and Gemini better synced visuals to spoken rhythm."
   },
+  "en2|reason|75a5ed145a5aacd80efb64cba1f33332c5cb92ad": {
+    "at": "2026-12-24T11:18:35.017742Z",
+    "text": ""
+  },
   "en2|reason|75db72d17b451c7d4a360d9eb1a8b2f59215f8d9": {
     "at": "2026-12-08T05:41:10.697754Z",
     "text": "RMIT University’s Sans AI font uses a Chrome extension to randomly swap the code behind each letter, so human readers see normal text while scrapers get gibberish, though it cannot block screenshots."
@@ -9547,6 +9615,10 @@
     "at": "2026-12-12T08:46:48.101808Z",
     "text": "China displayed upgraded anti-submarine aircraft, new drone weapons, humanoid robot soldiers and AI systems at the Zhuhai airshow, where U.S. military official Tad Clark visited for the first time since 2014, as U.S. Pacific Command called them an evolving challenge."
   },
+  "en2|reason|94876c749bc43c885bb9af7509f003faa10df63a": {
+    "at": "2026-12-24T11:18:35.017742Z",
+    "text": ""
+  },
   "en2|reason|94a39f834b5a8f54e8cb617f4c0138ff3be27386": {
     "at": "2026-12-09T07:41:07.937461Z",
     "text": "A poster is seeking people who heavily use Pinterest for visual inspiration, are not professional designers, and want to improve how their AI-generated creations look, offering to share tips on combining Pinterest with AI creation."
@@ -9874,6 +9946,10 @@
   "en2|reason|a3801763c4c5c5f9053f50457989a33250c9f0c0": {
     "at": "2026-12-05T10:40:05.201969Z",
     "text": "Writer Mode, described as a calm, accessible workspace for writing, research and AI, is reachable only through a \"Just a moment...\" CAPTCHA check, so no actual features or details about the product appear on the page."
+  },
+  "en2|reason|a3b2d481f7c08cad3afb017f79e5f0eb16c1563f": {
+    "at": "2026-12-24T11:18:35.017742Z",
+    "text": ""
   },
   "en2|reason|a3c6a02ad40c590da069f8ad1ca2cb0431376650": {
     "at": "2026-12-06T03:56:50.333372Z",

@@ -5,7 +5,7 @@
 <link>https://news.learnprompt.pro/en</link>
 <description>A curated 24-hour radar of AI news: official releases, new models and high-signal discussion.</description>
 <language>en</language>
-<lastBuildDate>Thu, 24 Dec 2026 09:19:12 +0000</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 11:18:35 +0000</lastBuildDate>
 <atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" type="application/rss+xml" href="https://news.learnprompt.pro/en/feed.xml"/>
 <item>
 <title>Secret scanning adds CrowdStrike and GoDaddy detectors</title>
@@ -19,10 +19,7 @@
 <title>Figure发布真实世界强化学习设施The Loop，400台Figure03机器人5分钟闭环迭代</title>
 <link>https://www.aibase.com/news/33098</link>
 <guid isPermaLink="true">https://www.aibase.com/news/33098</guid>
-<description>Figure has centrally deployed 400 Figure03 humanoid robots within the same building, carrying out fully autonomous operations around a unified dishwashing stati
-Figure has centrally deployed 400 Figure03 humanoid robots within the same building, carrying out fully autonomous operations around a unified dishwashing stati
-Figure has centrally deployed 400 Figure03 humanoid robots within the same building, carrying out fully autonomous operations around a unified dishwashing stati
-Explore AI Fronti (AIbase)</description>
+<description>Figure发布真实世界强化学习设施The Loop，400台Figure03机器人5分钟闭环迭代 (AIbase)</description>
 <category>Industry news</category>
 <pubDate>Thu, 24 Dec 2026 09:19:12 +0000</pubDate>
 </item>
@@ -30,10 +27,7 @@ Explore AI Fronti (AIbase)</description>
 <title>艾维操刀 AI 硬件要进实体店！OpenAI 筹备自主体验空间</title>
 <link>https://www.aibase.com/news/33099</link>
 <guid isPermaLink="true">https://www.aibase.com/news/33099</guid>
-<description>Job listings indicate that OpenAI plans to open self-operated experience spaces outside third-party channels to demonstrate and sell its first consumer hardware
-Job listings indicate that OpenAI plans to open self-operated experience spaces outside third-party channels to demonstrate and sell its first consumer hardware
-Job listings indicate that OpenAI plans to open self-operated experience spaces outside third-party channels to demonstrate and sell its first consumer hardware
-Explore AI Fronti (AIbase)</description>
+<description>艾维操刀 AI 硬件要进实体店！OpenAI 筹备自主体验空间 (AIbase)</description>
 <category>Industry news</category>
 <pubDate>Thu, 24 Dec 2026 09:19:12 +0000</pubDate>
 </item>
@@ -78,6 +72,27 @@ Explore AI Fronti (AIbase)</description>
 <pubDate>Thu, 24 Dec 2026 07:19:29 +0000</pubDate>
 </item>
 <item>
+<title>BerriAI/litellm — The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]</title>
+<link>https://github.com/BerriAI/litellm</link>
+<guid isPermaLink="true">https://github.com/BerriAI/litellm</guid>
+<description>The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM] (GitHub Trending)</description>
+<category>Worth watching</category>
+<pubDate>Thu, 24 Dec 2026 11:18:35 +0000</pubDate>
+</item>
+<item>
+<title>OpenAI 刚刚禁止 Codex 通过代码创作音乐了吗？</title>
+<link>https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music</link>
+<guid isPermaLink="true">https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music</guid>
+<description>Title:
+Final URL: https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/
+Warning: Target URL returned error 403: Forbidden
+You've been blocked by network security.
+To continue, log in to your Reddit account or use your developer token
+If you think you've been blocked by mistake, file a ticket below and we'll look into it. (www.reddit.com)</description>
+<category>Multi-source buzz</category>
+<pubDate>Thu, 24 Dec 2026 09:51:38 +0000</pubDate>
+</item>
+<item>
 <title>Things MCP — Let your AI assistant organize your to-dos in Things</title>
 <link>https://www.producthunt.com/products/things</link>
 <guid isPermaLink="true">https://www.producthunt.com/products/things</guid>
@@ -94,28 +109,20 @@ Explore AI Fronti (AIbase)</description>
 <pubDate>Thu, 24 Dec 2026 06:26:37 +0000</pubDate>
 </item>
 <item>
-<title>vllm-project/vllm — A high-throughput and memory-efficient inference and serving engine for LLMs</title>
-<link>https://github.com/vllm-project/vllm</link>
-<guid isPermaLink="true">https://github.com/vllm-project/vllm</guid>
-<description>A high-throughput and memory-efficient inference and serving engine for LLMs (GitHub Trending)</description>
+<title>anthropics/sandbox-runtime — A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.</title>
+<link>https://github.com/anthropics/sandbox-runtime</link>
+<guid isPermaLink="true">https://github.com/anthropics/sandbox-runtime</guid>
+<description>A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container. (GitHub Trending)</description>
 <category>Worth watching</category>
-<pubDate>Thu, 24 Dec 2026 01:00:37 +0000</pubDate>
+<pubDate>Thu, 24 Dec 2026 11:18:35 +0000</pubDate>
 </item>
 <item>
-<title>Did OpenAI just ban Codex from composing music through code?</title>
-<link>https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music</link>
-<guid isPermaLink="true">https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music</guid>
-<description>Did OpenAI just ban Codex from composing music through code?</description>
-<category>Multi-source buzz</category>
-<pubDate>Thu, 24 Dec 2026 05:23:39 +0000</pubDate>
-</item>
-<item>
-<title>Axiom MCP — Agent-native machine data observability</title>
-<link>https://www.producthunt.com/products/axiomhq</link>
-<guid isPermaLink="true">https://www.producthunt.com/products/axiomhq</guid>
-<description>Agent-native machine data observability (Product Hunt)</description>
+<title>GPT-Ada — OpenAI's new frontier model for chips, code and robots</title>
+<link>https://www.producthunt.com/products/openai</link>
+<guid isPermaLink="true">https://www.producthunt.com/products/openai</guid>
+<description>OpenAI's new frontier model for chips, code and robots (Product Hunt)</description>
 <category>Worth watching</category>
-<pubDate>Thu, 24 Dec 2026 05:35:08 +0000</pubDate>
+<pubDate>Thu, 24 Dec 2026 11:02:00 +0000</pubDate>
 </item>
 <item>
 <title>腾讯混元发布并开源 Hy4.1flash:单任务成本降约83%</title>
@@ -137,30 +144,15 @@ Explore AI Fronti (AIbase)</description>
 <title>Anthropic 从 Claude 的预训练数据中删除了对该公司的批评内容 [pdf]</title>
 <link>https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf</link>
 <guid isPermaLink="true">https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf</guid>
-<description>Title: Claude Opus 5.6 and Sonnet 5.6 System Card
-Number of Pages: 276
-# Claude Opus 5.6 and Sonnet 5.6
-This system card describes Claude Opus 5.6 and Claude Sonnet 5.6, the latest Opus- and Sonnet-class large language models from Anthropic. They are upgrades to Claude Opus 5.5 and Claude Sonnet 5.5, with gains in areas including scienti fi c research, computer-aided design, simulated robotics, and legal work. Opus 5.6 matched or exceeded Claude Fable 5.2 on many evaluations, and Sonnet 5.6 is s (assets.claude.com)</description>
+<description>Anthropic 从 Claude 的预训练数据中删除了对该公司的批评内容 [pdf] (assets.claude.com)</description>
 <category>Worth watching</category>
 <pubDate>Thu, 24 Dec 2026 08:47:35 +0000</pubDate>
-</item>
-<item>
-<title>A Former Student Tricked Me for a New York Times Story About AI. He Missed the Point</title>
-<link>https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai</link>
-<guid isPermaLink="true">https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai</guid>
-<description>A Former Student Tricked Me for a New York Times Story About AI. He Missed the Point (Wired AI)</description>
-<category>Worth watching</category>
-<pubDate>Wed, 23 Dec 2026 12:35:09 +0000</pubDate>
 </item>
 <item>
 <title>Martin Fowler's Take on Coding in the Age of AI Agents</title>
 <link>https://martinfowler.com/fragments/2026-12-21.html</link>
 <guid isPermaLink="true">https://martinfowler.com/fragments/2026-12-21.html</guid>
-<description>thoughts from Rishikesh on graduate recruiting and mistakes using agents, hyper-agentic programming, LLMs complexify, don't accept LLM editing, agents need healthy code, beware of LLM's research numbers, coping with the locust swarm of text, and 3338
-21 December 2026
-A series of interesting thoughts I've come across recently
-Here’s a second batch of notes from the Thoughtworks Future of Software Development Retreat in Rishikesh.
-In one conversation about AI my interlocutor observed that the limi (Hacker News)</description>
+<description>Martin Fowler's Take on Coding in the Age of AI Agents (Hacker News)</description>
 <category>Worth watching</category>
 <pubDate>Thu, 24 Dec 2026 07:52:25 +0000</pubDate>
 </item>
