@@ -271,6 +271,10 @@
     "at": "2026-12-16T11:18:31.532372Z",
     "text": ""
   },
+  "en1|summary|200a75c7ebceee71f0bb330ed9f958d788772905": {
+    "at": "2026-12-24T08:23:01.902583Z",
+    "text": ""
+  },
   "en1|summary|216dec4e198b34b20f84022bd2e3a5ec963f87a2": {
     "at": "2026-12-09T07:41:07.937461Z",
     "text": "This article further explores how to implement AgentOps with Amazon Bedrock AgentCore, accelerate Agentic AI workloads into production, validate the quality of Agents and their tools, and drive scaled adoption of Agentic AI across the enterprise.\n\nLength: 12,773 characters\nReading time: about 42 minutes\n\nThe non-deterministic nature of Agentic AI challenges traditional DevOps. AgentOps, a new operational practice framework, focuses on deployment, governance, and continuous improvement in production environments. Based on Amazon Bedrock AgentCore, this article proposes an adaptable reference architecture covering four pillars: governance and security, build and operations, evaluation, and observability.\n\nAgentOps emphasizes three hard requirements: governance and security, evaluation, and observability. The reference architecture must be tailored to each enterprise's actual business needs and is not out-of-the-box; the principles are universal, but the implementation examples are tied to the Amazon Web Services stack.\n\nIntended for AI platform engineers, MLOps engineers, and cloud..."
@@ -521,6 +525,10 @@
   },
   "en1|summary|41f10ba6c0e9681a4a59a556bb92d7e5c9d3aac5": {
     "at": "2026-12-16T06:25:10.543523Z",
+    "text": ""
+  },
+  "en1|summary|422b28506f7179c5be5520a2d408f9340204b6bb": {
+    "at": "2026-12-24T08:23:01.902583Z",
     "text": ""
   },
   "en1|summary|423aa45e42f9eea4d000291e3110428eaf3b0e21": {
@@ -1601,6 +1609,10 @@
   },
   "en1|summary|df37366533e7018a386259e24f7867c020407f3a": {
     "at": "2026-12-23T11:18:44.431901Z",
+    "text": ""
+  },
+  "en1|summary|dfe76b90a4a17c39695b099184e83beeadb052fd": {
+    "at": "2026-12-24T08:23:01.902583Z",
     "text": ""
   },
   "en1|summary|e02efe9befd6689f232a46c019382a42abe0f7ef": {
@@ -2888,7 +2900,7 @@
     "text": "AICon Beijing 2026 Opens Soon | As AI Takes On Work, 13 Tracks and 58 Talks Tackle the Real Challenges of Deploying Agents in Production"
   },
   "en1|title|3036edf7245efee3fa319526d597047bdc6e3b80": {
-    "at": "2026-12-23T08:22:02.921934Z",
+    "at": "2026-12-24T08:23:01.902583Z",
     "text": ""
   },
   "en1|title|307e013071cce430205f1d4204a7016267675697": {
@@ -3037,6 +3049,10 @@
   },
   "en1|title|37e5f61a8db76f8045b8d873bbfac604b754e726": {
     "at": "2026-12-21T17:21:45.877287Z",
+    "text": ""
+  },
+  "en1|title|38276d52b13988d0900f6106dfdd87706c194536": {
+    "at": "2026-12-24T08:23:01.902583Z",
     "text": ""
   },
   "en1|title|394d7931f7578de25afcffacea4582ea60c8b9a3": {
@@ -4091,6 +4107,10 @@
     "at": "2026-12-07T09:53:42.242501Z",
     "text": "Lessons from running an LLM honeypot network"
   },
+  "en1|title|6e05a2b1fa83936500161995cfe7e8f8a11f2609": {
+    "at": "2026-12-24T08:23:01.902583Z",
+    "text": ""
+  },
   "en1|title|6e06aa6ddc2f83b482ce97b9b289ec8f6957cf7e": {
     "at": "2026-12-08T05:41:10.697754Z",
     "text": "ByteDance consolidates its AI development entry points as Coze is rebranded TRAE Lite and folded into the TRAE ecosystem"
@@ -4572,7 +4592,7 @@
     "text": ""
   },
   "en1|title|85f48696f6afad82c5c75f1ed31895e893023828": {
-    "at": "2026-12-23T08:22:02.921934Z",
+    "at": "2026-12-24T08:23:01.902583Z",
     "text": ""
   },
   "en1|title|85fb93b1f70be26b509bab85c7356a2785b5f44e": {
@@ -4661,6 +4681,10 @@
   },
   "en1|title|8b4fc390733b80786bbddc3100f4bdaba9b75186": {
     "at": "2026-12-23T05:18:45.049198Z",
+    "text": ""
+  },
+  "en1|title|8b7e97e7a787098e7c9c39e139494fed75b3bbbb": {
+    "at": "2026-12-24T08:23:01.902583Z",
     "text": ""
   },
   "en1|title|8c3e1b55065749233af6a9a736a01f6a2c412df3": {
@@ -4909,6 +4933,10 @@
   },
   "en1|title|97d712041617e90661fe0b95cd102c9285149a7a": {
     "at": "2026-12-21T07:21:36.390483Z",
+    "text": ""
+  },
+  "en1|title|97ee6548d99ebee3375861eb571fbde5774d44d1": {
+    "at": "2026-12-24T08:23:01.902583Z",
     "text": ""
   },
   "en1|title|988e7268538b252672e8e0091eb19c9919596349": {
@@ -5330,6 +5358,10 @@
   "en1|title|acf4732fbb8c506f1bb0970c34cf62d5007bc644": {
     "at": "2026-12-03T18:49:45.036664Z",
     "text": "Holy crap—newest student loophole: a free year of Google AI Pro. Hurry, this one's about to close https://one.google.com/ai-student?"
+  },
+  "en1|title|ad1f3183311d5e83f36a9782691c772c80b8f7b5": {
+    "at": "2026-12-24T08:23:01.902583Z",
+    "text": ""
   },
   "en1|title|ad5ae19301060d8460ebec18df51b3601d2a57c6": {
     "at": "2026-12-21T02:23:45.503304Z",
