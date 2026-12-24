@@ -603,6 +603,10 @@
     "at": "2026-12-16T08:24:00.147838Z",
     "text": ""
   },
+  "en1|summary|4fbcafd5ba40c57ea70ada9d828c4837c97b5811": {
+    "at": "2026-12-24T07:19:29.568923Z",
+    "text": ""
+  },
   "en1|summary|4fea95dbfa20378449b26cd7bbb37989c3aeead2": {
     "at": "2026-12-09T07:41:07.937461Z",
     "text": "AWS Context is now generally available, enabling enterprises to build a shared context graph that lets agents query business relationships and reduces reliance on manual prompts and skills.\n\nWord count: 1,127; reading time: about 4 minutes.\n\nAWS Context is a graph service available at no additional cost. It maps enterprise data, terminology, and rules into a queryable shared context graph, enabling agents to securely retrieve and trace results based on IAM permissions.\n\nContext graphs improve agent accuracy more than expanding context windows; source visibility makes production environments auditable; graphs support human governance and continuous evolution and have been validated at millions of queries per day.\n\nIntended for AI platform engineers, MLOps engineers, and enterprise knowledge graph architects.\n\nAWS announced that AWS Context is generally available. The service can build a shared enterprise context graph that maps how data, terminology, and rules relate within an organization, enabling agents to query this map rather than relying solely on hand-written prompts and skills. AWS said creating and storing these graphs for its eligible database and analytics services incurs no additional charge.\n\nThe service connects directly to where data and documents already reside, mapping business terminology, calculation logic, and policies..."
@@ -1145,6 +1149,10 @@
   },
   "en1|summary|9885c0573a419732fa533e932da557d57e281aab": {
     "at": "2026-12-19T08:21:33.307266Z",
+    "text": ""
+  },
+  "en1|summary|98a072058a2ce3a651eac23707d7f3a3cdcb6582": {
+    "at": "2026-12-24T07:19:29.568923Z",
     "text": ""
   },
   "en1|summary|9b903b00c2e7aa6717853b54845425a8e6cb35a5": {
@@ -2627,6 +2635,10 @@
     "at": "2026-12-07T04:16:38.785146Z",
     "text": "3–10x faster, but no more \"Cursor\": Musk renames programmers' favorite to Grok Build"
   },
+  "en1|title|2498df5c2ff2ca57b8748036c35988077632e753": {
+    "at": "2026-12-24T07:19:29.568923Z",
+    "text": ""
+  },
   "en1|title|24b6bc57792fcf866bfdb8177d88826f3c79ec63": {
     "at": "2026-12-18T05:18:27.263624Z",
     "text": ""
@@ -3753,6 +3765,10 @@
   },
   "en1|title|5f2748847f65a3ac600f6cc1428840981dd27ada": {
     "at": "2026-12-17T05:18:47.871691Z",
+    "text": ""
+  },
+  "en1|title|5f73e7b5b4a835f25290220720363227b98a5383": {
+    "at": "2026-12-24T07:19:29.568923Z",
     "text": ""
   },
   "en1|title|5f9a077474939f4722849a37d4b8c7bda51524e9": {
@@ -5615,6 +5631,10 @@
     "at": "2026-12-22T08:22:42.437107Z",
     "text": ""
   },
+  "en1|title|bb2c7a2b0c61dfff256e1c07393c28a8fc38b665": {
+    "at": "2026-12-24T07:19:29.568923Z",
+    "text": ""
+  },
   "en1|title|bb9423151424dfc060c8257f3acc820478237953": {
     "at": "2026-12-09T12:52:40.569779Z",
     "text": "Google releases Nano Banana 3, says it can select a single object in an image to edit | AI news briefs for December 9. Google launched its new image model Nano Banana 3, and the image creation interface in the Gemini app got a redesign too."
@@ -6510,6 +6530,10 @@
   "en1|title|edce43a0e73c6039f4510054d2409a12c11c5b8b": {
     "at": "2026-12-04T10:40:04.942108Z",
     "text": "Lukewarm GPT-6.2 reception drags on growth as OpenAI's Q4 revenue reportedly falls short of internal targets"
+  },
+  "en1|title|ee27686f240672d360f736528599747e4a6218eb": {
+    "at": "2026-12-24T07:19:29.568923Z",
+    "text": ""
   },
   "en1|title|ee6263f0707499e299f79832a759457c86cbb864": {
     "at": "2026-12-09T12:52:40.569779Z",
