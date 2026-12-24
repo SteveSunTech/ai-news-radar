@@ -67,6 +67,10 @@
     "at": "2026-12-06T03:56:50.333372Z",
     "text": "2026 Frontend Interviews: After Digging Through 11 AI Interview Write-Ups, These 10 Topics Are Guaranteed to Come Up\n\nFrontend engineers who were laid off over the past two years and are back on the interview circuit share the same feeling: they spent a week memorizing canned answers, and the interviewer never asked a single one. It used to be enough to field questions on closures, the prototype chain, and writing a Promise by hand. Now interviewers open with: \"This is a virtual scrolling component Claude wrote. What's wrong with it? You have 10 minutes—talk me through your fixes as you go.\"\n\nTo keep this article from being skewed by a single sample, I read all 11 pieces from 6 independent authors in full: 7 highly upvoted interview write-ups and question banks from Juejin, 2 first-hand write-ups from InfoQ, and two 2026 English-language interview question banks—then cross-compared and distilled them. The conclusion is clear: in 2026 frontend interviews, AI is no longer a bonus—it's a threshold.\n\nBelow are the 10 must-know topics, deduplicated and cross-validated, each with real interview questions and prep advice.\n\nThe bottom line first: 90% of engineering-role interviewers don't test Transformer theory or Attention formulas—that's for algorithm roles. They care about three things:\n\n1. Whether you can use AI to boost efficiency: how do you use AI to write code day to day? Using"
   },
+  "en1|summary|097adc1f5ca37985a921aa6279cc8ed8a276d40d": {
+    "at": "2026-12-24T02:23:01.795855Z",
+    "text": ""
+  },
   "en1|summary|09cca1b030606c84b21bc3fa50b5356b888db656": {
     "at": "2026-12-14T11:23:19.775720Z",
     "text": ""
@@ -1151,6 +1155,10 @@
     "at": "2026-12-05T14:22:02.470780Z",
     "text": "# An AI Company Should Let Its Employees Use AI That Isn't Its Own\n\nOn December 4, Tencent issued a rather intriguing internal notice: it was pausing its earlier Token quota management pilot and, starting December 7, scrapping the cap on the share of usage that could go to external models. From January 2027, departments will be free to allocate employee usage quotas themselves based on their total Token budget and actual work needs.\n\nThe backstory is simple enough. To drive internal dogfooding, Tencent had ruled that employees could spend only one-tenth of their monthly budget on non-Hunyuan models. Frontline staff pushed back en masse, and the project team ended up issuing a public apology and withdrawing the pilot.\n\nI have no interest in arguing over how good a model Hunyuan actually is, nor in speculating about the personnel dynamics and inter-departmental jockeying behind the policy. What interests me more is…"
   },
+  "en1|summary|9f9741e0c22fdd4f1f4a3ff50cc5b60b86307a03": {
+    "at": "2026-12-24T02:23:01.795855Z",
+    "text": ""
+  },
   "en1|summary|a13b0829cf270fcf0ebd1ae936f00a70b0361757": {
     "at": "2026-12-21T14:19:22.920756Z",
     "text": ""
@@ -2015,6 +2023,10 @@
     "at": "2026-12-10T01:29:53.694975Z",
     "text": "Back at the helm on a $1 salary, what signal does Nvidia's executive pay overhaul send?"
   },
+  "en1|title|0a3dcee7107b12ca9e994230b2c93693cbf9851c": {
+    "at": "2026-12-24T02:23:01.795855Z",
+    "text": ""
+  },
   "en1|title|0a570dfbe0fcf3afd68ce79914aa908d4c3e5d5c": {
     "at": "2026-12-18T14:19:17.911365Z",
     "text": ""
@@ -2678,6 +2690,10 @@
   "en1|title|29bfcd29f64249edce5b58621bf6195499ae401f": {
     "at": "2026-12-07T04:16:38.785146Z",
     "text": "Anthropic and OpenAI jointly warn that testing revealed cryptographic weaknesses, accelerating the post-quantum migration in the first half of 2027."
+  },
+  "en1|title|29d6da11ab2c3a91d3c8d032ee439d17c7c3c1e2": {
+    "at": "2026-12-24T02:23:01.795855Z",
+    "text": ""
   },
   "en1|title|29f2ed1ec369ad1e9cf86dad0fc6c778610699b3": {
     "at": "2026-12-03T16:34:32.678944Z",
@@ -3779,6 +3795,10 @@
     "at": "2026-12-04T02:01:55.439151Z",
     "text": "How to master AI agents (Claude, Grok Bot, Gemini, and more)"
   },
+  "en1|title|646b7726090cc0515fd0e52789b97f945eca9fb6": {
+    "at": "2026-12-24T02:23:01.795855Z",
+    "text": ""
+  },
   "en1|title|64cdc06e609db92d839e9e35c02542d79c7345a4": {
     "at": "2026-12-10T06:53:29.950694Z",
     "text": "langbot-app/LangBot — Production-grade platform for building agentic IM bots — a production-grade multi-platform bot development platform with Workflow, Agent, and knowledge base orchestration plus a plugin system / bots for Discord, Slack, LINE, Telegram, WeChat (WeCom, WeCom smart bots, Official Accounts), Feishu…"
@@ -3894,6 +3914,10 @@
   "en1|title|695282f3f6b6d4c1ef0ff004c279ec40d4539194": {
     "at": "2026-12-07T04:16:38.785146Z",
     "text": "Confluent rewrote the Kafka core client with AI, spent three months hitting dead ends and had to start over midway: every unit test passed, but performance fell apart"
+  },
+  "en1|title|698b72eacfb10374ba6fd575a1c9fc14de070e84": {
+    "at": "2026-12-24T02:23:01.795855Z",
+    "text": ""
   },
   "en1|title|6998e5c3ec57fc823818d7fd6d360abaf81a5d75": {
     "at": "2026-12-03T18:49:45.036664Z",
@@ -4511,6 +4535,10 @@
     "at": "2026-12-11T08:32:39.011849Z",
     "text": "Anthropic chief weighs in: Jensen Huang and Mark Zuckerberg underestimate AI risk"
   },
+  "en1|title|8b25b561ab0050fb1d5dc55790c5f7609d7412b8": {
+    "at": "2026-12-24T02:23:01.795855Z",
+    "text": ""
+  },
   "en1|title|8b312fbf7c847ec42ce2ea3d17bd84f2a91e4758": {
     "at": "2026-12-06T23:24:22.893531Z",
     "text": "Codex Computer-Use Harness: An Architecture Analysis"
@@ -4831,6 +4859,10 @@
     "at": "2026-12-11T08:32:39.011849Z",
     "text": "Designing an Agent Sandbox from Scratch: The Linux Fundamentals Behind Sandboxes"
   },
+  "en1|title|9d36e9fbda0aad4034e3656c943325a464620d92": {
+    "at": "2026-12-24T02:23:01.795855Z",
+    "text": ""
+  },
   "en1|title|9d50135c15cfa36a6729455b6859bf63811f0294": {
     "at": "2026-12-11T08:32:39.011849Z",
     "text": "When AI Degrades, Do Your Skills Degrade Too?"
@@ -4854,6 +4886,10 @@
   "en1|title|9e7af6ed4d921148fadfbeaa97575a48c012700f": {
     "at": "2026-12-04T22:00:00.569504Z",
     "text": "Google turned me over to collections: GCP's 20-minute AI alert fired 10 hours late ($76,000 bill)"
+  },
+  "en1|title|9eadbef5904b3219c7bc8f2a1d488e384d6ae7a5": {
+    "at": "2026-12-24T02:23:01.795855Z",
+    "text": ""
   },
   "en1|title|9eefbaed54116232c6f63893de1782f2a26c8651": {
     "at": "2026-12-21T07:21:36.390483Z",
@@ -6394,6 +6430,10 @@
   "en1|title|f0f75b4f6d566fdc0bba6c161306ccca91a8509a": {
     "at": "2026-12-13T15:57:21.969913Z",
     "text": "Bringing self-managed Agents into external collaboration quickly, and practices for governing Agents"
+  },
+  "en1|title|f0f8c74b7b644774436efbd654bee33344cf0d26": {
+    "at": "2026-12-24T02:23:01.795855Z",
+    "text": ""
   },
   "en1|title|f127e4005d0fe35194c09f7096e8c130aadda8b6": {
     "at": "2026-12-13T02:54:46.539488Z",
