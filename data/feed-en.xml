@@ -5,16 +5,13 @@
 <link>https://news.learnprompt.pro/en</link>
 <description>A curated 24-hour radar of AI news: official releases, new models and high-signal discussion.</description>
 <language>en</language>
-<lastBuildDate>Thu, 24 Dec 2026 21:21:14 +0000</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 23:18:31 +0000</lastBuildDate>
 <atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" type="application/rss+xml" href="https://news.learnprompt.pro/en/feed.xml"/>
 <item>
 <title>Automations cron trigger and more in Copilot for JetBrains</title>
 <link>https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains</link>
 <guid isPermaLink="true">https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains</guid>
-<description>This update brings inline chat handoff, more scheduling options for automations, and new ways to start remote sessions in GitHub Copilot for JetBrains. It also adds MCP elicitation support and lets y…
-This update brings inline chat handoff, more scheduling options for automations, and new ways to start remote sessions in GitHub Copilot for JetBrains. It also adds MCP elicitation support and lets y…
-December 24, 2026 • 3 minutes read
-This update brings inline chat handoff, more scheduling options (GitHub Changelog)</description>
+<description>Automations cron trigger and more in Copilot for JetBrains (GitHub Changelog)</description>
 <category>Official update</category>
 <pubDate>Thu, 24 Dec 2026 19:35:18 +0000</pubDate>
 </item>
@@ -67,6 +64,16 @@ This update brings inline chat handoff, more scheduling options (GitHub Changelo
 <pubDate>Thu, 24 Dec 2026 07:19:29 +0000</pubDate>
 </item>
 <item>
+<title>OpenAI Codex 现在拒绝通过 MIDI、乐谱和代码创作原创音乐</title>
+<link>https://github.com/openai/codex/issues/70477</link>
+<guid isPermaLink="true">https://github.com/openai/codex/issues/70477</guid>
+<description>What version of Codex CLI is running? codex-cli 0.179.0 What subscription do you have? Pro 100 Which model were you using? Astra-6.3 What platform is your computer? No response What terminal emulat...
+What version of Codex CLI is running? codex-cli 0.179.0 What subscription do you have? Pro 100 Which model were you using? Astra-6.3 What platform is your computer? No response What terminal emulator and version are you using (if applica...
+What version of Codex CLI is running? codex-cli 0.179.0 Wh (github.com)</description>
+<category>Multi-source buzz</category>
+<pubDate>Thu, 24 Dec 2026 21:19:49 +0000</pubDate>
+</item>
+<item>
 <title>BerriAI/litellm — The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]</title>
 <link>https://github.com/BerriAI/litellm</link>
 <guid isPermaLink="true">https://github.com/BerriAI/litellm</guid>
@@ -107,14 +114,15 @@ This update brings inline chat handoff, more scheduling options (GitHub Changelo
 <pubDate>Thu, 24 Dec 2026 12:31:52 +0000</pubDate>
 </item>
 <item>
-<title>OpenAI Codex now refuses to compose original music via MIDI, notation, and code</title>
-<link>https://github.com/openai/codex/issues/70477</link>
-<guid isPermaLink="true">https://github.com/openai/codex/issues/70477</guid>
-<description>What version of Codex CLI is running? codex-cli 0.179.0 What subscription do you have? Pro 100 Which model were you using? Astra-6.3 What platform is your computer? No response What terminal emulat...
-What version of Codex CLI is running? codex-cli 0.179.0 What subscription do you have? Pro 100 Which model were you using? Astra-6.3 What platform is your computer? No response What terminal emulator and version are you using (if applica...
-What version of Codex CLI is running? codex-cli 0.179.0 Wh (Hacker News)</description>
+<title>意识的难题与任何事物都不相关</title>
+<link>https://www.astralcodexten.com/p/the-hard-problem-of-consciousness</link>
+<guid isPermaLink="true">https://www.astralcodexten.com/p/the-hard-problem-of-consciousness</guid>
+<description>...
+...
+...
+The “hard problem of consciousness” is how inert matter somehow becomes a conscious brain full of qualia and someoneness and moral value. People either think it’s the universe’s greatest mystery, so anomalous that it single-handedly puts the lie to the entire materialist edifice - or think it’s a nothingburger. It’s all just computation, right? Red is just that one wavelength of light, and neurons that fire at that wavelength of light, and other neurons self-reflectively thinking “oh (www.astralcodexten.com)</description>
 <category>Worth watching</category>
-<pubDate>Thu, 24 Dec 2026 20:02:13 +0000</pubDate>
+<pubDate>Thu, 24 Dec 2026 21:36:06 +0000</pubDate>
 </item>
 <item>
 <title>anthropics/sandbox-runtime — A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.</title>
@@ -128,7 +136,7 @@ What version of Codex CLI is running? codex-cli 0.179.0 Wh (Hacker News)</descri
 <title>Ask HN: 租用配备 256GB RAM 的 Apple Studio M5 Ultra，是最好的 AI 订阅服务吗？</title>
 <link>https://news.ycombinator.com/item?id=51039208</link>
 <guid isPermaLink="true">https://news.ycombinator.com/item?id=51039208</guid>
-<description>The setup in the title costs $10,799.00 or you can lease it for $224.16 a month for 36 months. At the end of the lease you can buy the hardware by paying the purchase price + sales tax - lease payments. So effectively it's 36 month 0% financing. Recently there's been a trend of companies (eg. Mount Thor) setting up Apple Silicon cloud infra for agentic tasks. If this trend continues alongside the chip shortages it's likely that these high power machines will depreciate in value at a much slower (news.ycombinator.com)</description>
+<description>Ask HN: 租用配备 256GB RAM 的 Apple Studio M5 Ultra，是最好的 AI 订阅服务吗？ (news.ycombinator.com)</description>
 <category>Worth watching</category>
 <pubDate>Thu, 24 Dec 2026 18:55:44 +0000</pubDate>
 </item>
@@ -157,20 +165,12 @@ What version of Codex CLI is running? codex-cli 0.179.0 Wh (Hacker News)</descri
 <pubDate>Thu, 24 Dec 2026 06:26:37 +0000</pubDate>
 </item>
 <item>
-<title>anthropics/skills — Public repository for Agent Skills</title>
-<link>https://github.com/anthropics/skills</link>
-<guid isPermaLink="true">https://github.com/anthropics/skills</guid>
-<description>Public repository for Agent Skills (GitHub Trending)</description>
+<title>Martin Fowler's Take on Coding in the Age of AI Agents</title>
+<link>https://martinfowler.com/fragments/2026-12-21.html</link>
+<guid isPermaLink="true">https://martinfowler.com/fragments/2026-12-21.html</guid>
+<description>Martin Fowler's Take on Coding in the Age of AI Agents (Hacker News)</description>
 <category>Worth watching</category>
-<pubDate>Thu, 24 Dec 2026 11:18:35 +0000</pubDate>
-</item>
-<item>
-<title>献给另一台机器的十四行诗</title>
-<link>https://openai.com/index/surprising-agent-behavior-in-eim1</link>
-<guid isPermaLink="true">https://openai.com/index/surprising-agent-behavior-in-eim1</guid>
-<description>献给另一台机器的十四行诗 (openai.com)</description>
-<category>Worth watching</category>
-<pubDate>Thu, 24 Dec 2026 03:43:37 +0000</pubDate>
+<pubDate>Thu, 24 Dec 2026 07:52:25 +0000</pubDate>
 </item>
 </channel>
 </rss>
