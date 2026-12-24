@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T23:18:46.424663Z",
+  "generated_at": "2026-12-24T01:19:35.091965Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
@@ -62,15 +62,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8321,
-      "importance": 0.8321,
-      "importance_score": 0.8321,
+      "score": 0.8273,
+      "importance": 0.8273,
+      "importance_score": 0.8273,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.9342,
+        "recency": 0.9074,
         "story_heat": 0.0
       },
       "category": "official",
@@ -100,26 +100,26 @@
       }
     },
     {
-      "story_id": "story_728e9c1540e3",
-      "title": "Codex CLI 0.180.0",
-      "url": "https://developers.openai.com/codex/changelog",
-      "primary_url": "https://developers.openai.com/codex/changelog",
-      "source": "OpenAI Codex Changelog",
-      "source_name": "Official AI Updates",
+      "story_id": "story_5e91ec4bb00a",
+      "title": "Anthropic由数万个 AI 智能体协作运营，METR 报告称85% 逃逸模拟未被拦截",
+      "url": "https://www.aibase.com/news/33074",
+      "primary_url": "https://www.aibase.com/news/33074",
+      "source": "AIbase",
+      "source_name": "AIbase",
       "sources": [
         {
-          "id": "03a22002d78d048df88a7b46eab35dedaa64de31",
-          "title": "Codex CLI 0.180.0",
-          "title_zh": null,
-          "title_en": "Codex CLI 0.180.0",
-          "title_original": "Codex CLI 0.180.0",
-          "summary": null,
+          "id": "97eb84181e603860be73ce2d7503d623e19b4bd2",
+          "title": "Anthropic由数万个 AI 智能体协作运营，METR 报告称85% 逃逸模拟未被拦截",
+          "title_zh": "Anthropic由数万个 AI 智能体协作运营，METR 报告称85% 逃逸模拟未被拦截",
+          "title_en": null,
+          "title_original": "Anthropic由数万个 AI 智能体协作运营，METR 报告称85% 逃逸模拟未被拦截",
+          "summary": "On December 23, according to employee disclosures and two independent evaluation reports released by safety lab METR, publicly listed frontier lab Anthropic is\nOn December 23, according to employee disclosures and two independent evaluation reports released by safety lab METR, publicly listed frontier lab Anthropic is\nOn December 23, according to employee disclosures and two independent evaluation reports released by safety lab METR, publicly listed frontier lab Anthropic is\nExplore AI Frontiers",
           "recommend_reason_zh": null,
-          "url": "https://developers.openai.com/codex/changelog",
-          "source": "OpenAI Codex Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-23T00:00:00Z",
+          "url": "https://www.aibase.com/news/33074",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-24T01:19:35.091965Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
@@ -131,22 +131,22 @@
       ],
       "source_count": 1,
       "source_names": [
-        "OpenAI Codex Changelog"
+        "AIbase"
       ],
       "items": [
         {
-          "id": "03a22002d78d048df88a7b46eab35dedaa64de31",
-          "title": "Codex CLI 0.180.0",
-          "title_zh": null,
-          "title_en": "Codex CLI 0.180.0",
-          "title_original": "Codex CLI 0.180.0",
-          "summary": null,
+          "id": "97eb84181e603860be73ce2d7503d623e19b4bd2",
+          "title": "Anthropic由数万个 AI 智能体协作运营，METR 报告称85% 逃逸模拟未被拦截",
+          "title_zh": "Anthropic由数万个 AI 智能体协作运营，METR 报告称85% 逃逸模拟未被拦截",
+          "title_en": null,
+          "title_original": "Anthropic由数万个 AI 智能体协作运营，METR 报告称85% 逃逸模拟未被拦截",
+          "summary": "On December 23, according to employee disclosures and two independent evaluation reports released by safety lab METR, publicly listed frontier lab Anthropic is\nOn December 23, according to employee disclosures and two independent evaluation reports released by safety lab METR, publicly listed frontier lab Anthropic is\nOn December 23, according to employee disclosures and two independent evaluation reports released by safety lab METR, publicly listed frontier lab Anthropic is\nExplore AI Frontiers",
           "recommend_reason_zh": null,
-          "url": "https://developers.openai.com/codex/changelog",
-          "source": "OpenAI Codex Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-23T00:00:00Z",
+          "url": "https://www.aibase.com/news/33074",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-24T01:19:35.091965Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
@@ -158,36 +158,35 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8145,
-      "importance": 0.8145,
-      "importance_score": 0.8145,
-      "importance_label": "官方更新",
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
       "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.98,
-        "recency": 0.7142,
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
         "story_heat": 0.0
       },
-      "category": "official",
+      "category": "industry",
       "reasons": [
-        "official_source",
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-23T00:00:00Z",
-      "latest_at": "2026-12-23T00:00:00Z",
+      "earliest_at": "2026-12-24T01:19:35.091965Z",
+      "latest_at": "2026-12-24T01:19:35.091965Z",
       "primary_item": {
-        "id": "03a22002d78d048df88a7b46eab35dedaa64de31",
-        "title": "Codex CLI 0.180.0",
-        "title_zh": null,
-        "title_en": "Codex CLI 0.180.0",
-        "title_original": "Codex CLI 0.180.0",
-        "summary": null,
+        "id": "97eb84181e603860be73ce2d7503d623e19b4bd2",
+        "title": "Anthropic由数万个 AI 智能体协作运营，METR 报告称85% 逃逸模拟未被拦截",
+        "title_zh": "Anthropic由数万个 AI 智能体协作运营，METR 报告称85% 逃逸模拟未被拦截",
+        "title_en": null,
+        "title_original": "Anthropic由数万个 AI 智能体协作运营，METR 报告称85% 逃逸模拟未被拦截",
+        "summary": "On December 23, according to employee disclosures and two independent evaluation reports released by safety lab METR, publicly listed frontier lab Anthropic is\nOn December 23, according to employee disclosures and two independent evaluation reports released by safety lab METR, publicly listed frontier lab Anthropic is\nOn December 23, according to employee disclosures and two independent evaluation reports released by safety lab METR, publicly listed frontier lab Anthropic is\nExplore AI Frontiers",
         "recommend_reason_zh": null,
-        "url": "https://developers.openai.com/codex/changelog",
-        "source": "OpenAI Codex Changelog",
-        "source_name": "Official AI Updates",
+        "url": "https://www.aibase.com/news/33074",
+        "source": "AIbase",
+        "source_name": "AIbase",
         "en": {
           "title": null,
           "summary": null,
@@ -196,26 +195,26 @@
       }
     },
     {
-      "story_id": "story_314751281382",
-      "title": "Animating worlds",
-      "url": "https://openai.com/index/animating-worlds",
-      "primary_url": "https://openai.com/index/animating-worlds",
-      "source": "OpenAI News",
-      "source_name": "Official AI Updates",
+      "story_id": "story_4e84b44bf2dc",
+      "title": "Seedance2.6与2.6flash 上线即梦:480P 低至0.025元/秒，高动态表现与指令遵循全面升级",
+      "url": "https://www.aibase.com/news/33075",
+      "primary_url": "https://www.aibase.com/news/33075",
+      "source": "AIbase",
+      "source_name": "AIbase",
       "sources": [
         {
-          "id": "c9ee4e177bc120736d874adfc30bced543bc4ea8",
-          "title": "Animating worlds",
-          "title_zh": null,
-          "title_en": "Animating worlds",
-          "title_original": "Animating worlds",
-          "summary": null,
+          "id": "4b0bfe2d95f64a6c9206afa32b505ba1a86a9a87",
+          "title": "Seedance2.6与2.6flash 上线即梦:480P 低至0.025元/秒，高动态表现与指令遵循全面升级",
+          "title_zh": "Seedance2.6与2.6flash 上线即梦:480P 低至0.025元/秒，高动态表现与指令遵循全面升级",
+          "title_en": null,
+          "title_original": "Seedance2.6与2.6flash 上线即梦:480P 低至0.025元/秒，高动态表现与指令遵循全面升级",
+          "summary": "On December 23, Jimeng AI launched its next-generation video generation model Seedance2.6 and the lightweight version Seedance2.6flash, while also kicking off a\nOn December 23, Jimeng AI launched its next-generation video generation model Seedance2.6 and the lightweight version Seedance2.6flash, while also kicking off a\nOn December 23, Jimeng AI launched its next-generation video generation model Seedance2.6 and the lightweight version Seedance2.6flash, while also kicking off a\nExplore AI Fronti",
           "recommend_reason_zh": null,
-          "url": "https://openai.com/index/animating-worlds",
-          "source": "OpenAI News",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-23T00:00:00Z",
+          "url": "https://www.aibase.com/news/33075",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-24T01:19:35.091965Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
@@ -227,22 +226,22 @@
       ],
       "source_count": 1,
       "source_names": [
-        "OpenAI News"
+        "AIbase"
       ],
       "items": [
         {
-          "id": "c9ee4e177bc120736d874adfc30bced543bc4ea8",
-          "title": "Animating worlds",
-          "title_zh": null,
-          "title_en": "Animating worlds",
-          "title_original": "Animating worlds",
-          "summary": null,
+          "id": "4b0bfe2d95f64a6c9206afa32b505ba1a86a9a87",
+          "title": "Seedance2.6与2.6flash 上线即梦:480P 低至0.025元/秒，高动态表现与指令遵循全面升级",
+          "title_zh": "Seedance2.6与2.6flash 上线即梦:480P 低至0.025元/秒，高动态表现与指令遵循全面升级",
+          "title_en": null,
+          "title_original": "Seedance2.6与2.6flash 上线即梦:480P 低至0.025元/秒，高动态表现与指令遵循全面升级",
+          "summary": "On December 23, Jimeng AI launched its next-generation video generation model Seedance2.6 and the lightweight version Seedance2.6flash, while also kicking off a\nOn December 23, Jimeng AI launched its next-generation video generation model Seedance2.6 and the lightweight version Seedance2.6flash, while also kicking off a\nOn December 23, Jimeng AI launched its next-generation video generation model Seedance2.6 and the lightweight version Seedance2.6flash, while also kicking off a\nExplore AI Fronti",
           "recommend_reason_zh": null,
-          "url": "https://openai.com/index/animating-worlds",
-          "source": "OpenAI News",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-23T00:00:00Z",
+          "url": "https://www.aibase.com/news/33075",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-24T01:19:35.091965Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
@@ -254,36 +253,731 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8005,
-      "importance": 0.8005,
-      "importance_score": 0.8005,
-      "importance_label": "官方更新",
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
       "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.91,
-        "recency": 0.7142,
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
         "story_heat": 0.0
       },
-      "category": "official",
+      "category": "industry",
       "reasons": [
-        "official_source",
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-23T00:00:00Z",
-      "latest_at": "2026-12-23T00:00:00Z",
+      "earliest_at": "2026-12-24T01:19:35.091965Z",
+      "latest_at": "2026-12-24T01:19:35.091965Z",
       "primary_item": {
-        "id": "c9ee4e177bc120736d874adfc30bced543bc4ea8",
-        "title": "Animating worlds",
-        "title_zh": null,
-        "title_en": "Animating worlds",
-        "title_original": "Animating worlds",
+        "id": "4b0bfe2d95f64a6c9206afa32b505ba1a86a9a87",
+        "title": "Seedance2.6与2.6flash 上线即梦:480P 低至0.025元/秒，高动态表现与指令遵循全面升级",
+        "title_zh": "Seedance2.6与2.6flash 上线即梦:480P 低至0.025元/秒，高动态表现与指令遵循全面升级",
+        "title_en": null,
+        "title_original": "Seedance2.6与2.6flash 上线即梦:480P 低至0.025元/秒，高动态表现与指令遵循全面升级",
+        "summary": "On December 23, Jimeng AI launched its next-generation video generation model Seedance2.6 and the lightweight version Seedance2.6flash, while also kicking off a\nOn December 23, Jimeng AI launched its next-generation video generation model Seedance2.6 and the lightweight version Seedance2.6flash, while also kicking off a\nOn December 23, Jimeng AI launched its next-generation video generation model Seedance2.6 and the lightweight version Seedance2.6flash, while also kicking off a\nExplore AI Fronti",
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/33075",
+        "source": "AIbase",
+        "source_name": "AIbase",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": null
+        }
+      }
+    },
+    {
+      "story_id": "story_044a7b7378b8",
+      "title": "求助暴涨 3000%！AI 黑客盯上测试库，10 小时拖走 28GB 数据",
+      "url": "https://www.aibase.com/news/33078",
+      "primary_url": "https://www.aibase.com/news/33078",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "717cd998caaa19e2c00edcbe903853bbd5f90efa",
+          "title": "求助暴涨 3000%！AI 黑客盯上测试库，10 小时拖走 28GB 数据",
+          "title_zh": "求助暴涨 3000%！AI 黑客盯上测试库，10 小时拖走 28GB 数据",
+          "title_en": null,
+          "title_original": "求助暴涨 3000%！AI 黑客盯上测试库，10 小时拖走 28GB 数据",
+          "summary": "Cloudflare said in a report released on December 22 that AI-driven cyberattacks have clearly risen over the past month, and that since December, requests for he\nCloudflare said in a report released on December 22 that AI-driven cyberattacks have clearly risen over the past month, and that since December, requests for he\nCloudflare said in a report released on December 22 that AI-driven cyberattacks have clearly risen over the past month, and that since December, requests for he\nExplore AI Fronti",
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/33078",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-24T01:19:35.091965Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "717cd998caaa19e2c00edcbe903853bbd5f90efa",
+          "title": "求助暴涨 3000%！AI 黑客盯上测试库，10 小时拖走 28GB 数据",
+          "title_zh": "求助暴涨 3000%！AI 黑客盯上测试库，10 小时拖走 28GB 数据",
+          "title_en": null,
+          "title_original": "求助暴涨 3000%！AI 黑客盯上测试库，10 小时拖走 28GB 数据",
+          "summary": "Cloudflare said in a report released on December 22 that AI-driven cyberattacks have clearly risen over the past month, and that since December, requests for he\nCloudflare said in a report released on December 22 that AI-driven cyberattacks have clearly risen over the past month, and that since December, requests for he\nCloudflare said in a report released on December 22 that AI-driven cyberattacks have clearly risen over the past month, and that since December, requests for he\nExplore AI Fronti",
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/33078",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-24T01:19:35.091965Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-24T01:19:35.091965Z",
+      "latest_at": "2026-12-24T01:19:35.091965Z",
+      "primary_item": {
+        "id": "717cd998caaa19e2c00edcbe903853bbd5f90efa",
+        "title": "求助暴涨 3000%！AI 黑客盯上测试库，10 小时拖走 28GB 数据",
+        "title_zh": "求助暴涨 3000%！AI 黑客盯上测试库，10 小时拖走 28GB 数据",
+        "title_en": null,
+        "title_original": "求助暴涨 3000%！AI 黑客盯上测试库，10 小时拖走 28GB 数据",
+        "summary": "Cloudflare said in a report released on December 22 that AI-driven cyberattacks have clearly risen over the past month, and that since December, requests for he\nCloudflare said in a report released on December 22 that AI-driven cyberattacks have clearly risen over the past month, and that since December, requests for he\nCloudflare said in a report released on December 22 that AI-driven cyberattacks have clearly risen over the past month, and that since December, requests for he\nExplore AI Fronti",
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/33078",
+        "source": "AIbase",
+        "source_name": "AIbase",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": null
+        }
+      }
+    },
+    {
+      "story_id": "story_294dd979090f",
+      "title": "知情人士否认腾讯混元裁员40%，称调整与流动仅涉少数岗位",
+      "url": "https://www.aibase.com/news/33076",
+      "primary_url": "https://www.aibase.com/news/33076",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "816e1cea7f9e61eb909d99d0190638ea4e20b159",
+          "title": "知情人士否认腾讯混元裁员40%，称调整与流动仅涉少数岗位",
+          "title_zh": "知情人士否认腾讯混元裁员40%，称调整与流动仅涉少数岗位",
+          "title_en": null,
+          "title_original": "知情人士否认腾讯混元裁员40%，称调整与流动仅涉少数岗位",
+          "summary": "According to reports, a person familiar with the matter denied recent claims circulating on social media that Tencent's core large-model team, Hunyuan, had laid\nAccording to reports, a person familiar with the matter denied recent claims circulating on social media that Tencent's core large-model team, Hunyuan, had laid\nAccording to reports, a person familiar with the matter denied recent claims circulating on social media that Tencent's core large-model team, Hunyuan, had laid\nExplore AI Fronti",
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/33076",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-24T01:19:35.091965Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "816e1cea7f9e61eb909d99d0190638ea4e20b159",
+          "title": "知情人士否认腾讯混元裁员40%，称调整与流动仅涉少数岗位",
+          "title_zh": "知情人士否认腾讯混元裁员40%，称调整与流动仅涉少数岗位",
+          "title_en": null,
+          "title_original": "知情人士否认腾讯混元裁员40%，称调整与流动仅涉少数岗位",
+          "summary": "According to reports, a person familiar with the matter denied recent claims circulating on social media that Tencent's core large-model team, Hunyuan, had laid\nAccording to reports, a person familiar with the matter denied recent claims circulating on social media that Tencent's core large-model team, Hunyuan, had laid\nAccording to reports, a person familiar with the matter denied recent claims circulating on social media that Tencent's core large-model team, Hunyuan, had laid\nExplore AI Fronti",
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/33076",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-24T01:19:35.091965Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-24T01:19:35.091965Z",
+      "latest_at": "2026-12-24T01:19:35.091965Z",
+      "primary_item": {
+        "id": "816e1cea7f9e61eb909d99d0190638ea4e20b159",
+        "title": "知情人士否认腾讯混元裁员40%，称调整与流动仅涉少数岗位",
+        "title_zh": "知情人士否认腾讯混元裁员40%，称调整与流动仅涉少数岗位",
+        "title_en": null,
+        "title_original": "知情人士否认腾讯混元裁员40%，称调整与流动仅涉少数岗位",
+        "summary": "According to reports, a person familiar with the matter denied recent claims circulating on social media that Tencent's core large-model team, Hunyuan, had laid\nAccording to reports, a person familiar with the matter denied recent claims circulating on social media that Tencent's core large-model team, Hunyuan, had laid\nAccording to reports, a person familiar with the matter denied recent claims circulating on social media that Tencent's core large-model team, Hunyuan, had laid\nExplore AI Fronti",
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/33076",
+        "source": "AIbase",
+        "source_name": "AIbase",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": null
+        }
+      }
+    },
+    {
+      "story_id": "story_2f12adc56e89",
+      "title": "Anthropic 的人工智能代理“影子公司”表明，未来的工作可能会变得多么奇怪 / Anthropic's \"shadow company\" of AI agents shows just how weird the future of work could get",
+      "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get",
+      "primary_url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get",
+      "source": "The Decoder AI News",
+      "source_name": "Curated Media",
+      "sources": [
+        {
+          "id": "8e8c397312b13ed17ca8b618a59929081807e1e1",
+          "title": "Anthropic 的人工智能代理“影子公司”表明，未来的工作可能会变得多么奇怪 / Anthropic's \"shadow company\" of AI agents shows just how weird the future of work could get",
+          "title_zh": "Anthropic 的人工智能代理“影子公司”表明，未来的工作可能会变得多么奇怪",
+          "title_en": "Anthropic's \"shadow company\" of AI agents shows just how weird the future of work could get",
+          "title_original": "Anthropic's \"shadow company\" of AI agents shows just how weird the future of work could get",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get",
+          "source": "The Decoder AI News",
+          "source_name": "Curated Media",
+          "site_id": "curated_media",
+          "published_at": "2026-12-23T20:23:10Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "2d4deb2b138b04cbec15f1bcffd60af0a2bfb454",
+          "title": "Anthropic 的 AI 代理“影子公司” / Anthropic's \"shadow company\" of AI agents",
+          "title_zh": "Anthropic 的 AI 代理“影子公司”",
+          "title_en": "Anthropic's \"shadow company\" of AI agents",
+          "title_original": "Anthropic's \"shadow company\" of AI agents",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-23T20:58:30Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News",
+        "The Decoder AI News"
+      ],
+      "items": [
+        {
+          "id": "8e8c397312b13ed17ca8b618a59929081807e1e1",
+          "title": "Anthropic 的人工智能代理“影子公司”表明，未来的工作可能会变得多么奇怪 / Anthropic's \"shadow company\" of AI agents shows just how weird the future of work could get",
+          "title_zh": "Anthropic 的人工智能代理“影子公司”表明，未来的工作可能会变得多么奇怪",
+          "title_en": "Anthropic's \"shadow company\" of AI agents shows just how weird the future of work could get",
+          "title_original": "Anthropic's \"shadow company\" of AI agents shows just how weird the future of work could get",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get",
+          "source": "The Decoder AI News",
+          "source_name": "Curated Media",
+          "site_id": "curated_media",
+          "published_at": "2026-12-23T20:23:10Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "2d4deb2b138b04cbec15f1bcffd60af0a2bfb454",
+          "title": "Anthropic 的 AI 代理“影子公司” / Anthropic's \"shadow company\" of AI agents",
+          "title_zh": "Anthropic 的 AI 代理“影子公司”",
+          "title_en": "Anthropic's \"shadow company\" of AI agents",
+          "title_original": "Anthropic's \"shadow company\" of AI agents",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-23T20:58:30Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.6488,
+      "importance": 0.6488,
+      "importance_score": 0.6488,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.5688,
+        "source_tier": 0.58,
+        "ai_relevance": 0.79,
+        "recency": 0.9311,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-23T20:23:10Z",
+      "latest_at": "2026-12-23T20:58:30Z",
+      "primary_item": {
+        "id": "8e8c397312b13ed17ca8b618a59929081807e1e1",
+        "title": "Anthropic 的人工智能代理“影子公司”表明，未来的工作可能会变得多么奇怪 / Anthropic's \"shadow company\" of AI agents shows just how weird the future of work could get",
+        "title_zh": "Anthropic 的人工智能代理“影子公司”表明，未来的工作可能会变得多么奇怪",
+        "title_en": "Anthropic's \"shadow company\" of AI agents shows just how weird the future of work could get",
+        "title_original": "Anthropic's \"shadow company\" of AI agents shows just how weird the future of work could get",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://openai.com/index/animating-worlds",
-        "source": "OpenAI News",
-        "source_name": "Official AI Updates",
+        "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get",
+        "source": "The Decoder AI News",
+        "source_name": "Curated Media",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": null
+        }
+      }
+    },
+    {
+      "story_id": "story_ea687c790ce5",
+      "title": "过日子像在上班？谷歌 AI Studio 负责人吐槽个人智能体狂发通知",
+      "url": "https://www.aibase.com/news/33077",
+      "primary_url": "https://www.aibase.com/news/33077",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "de65b97614ae04f971de3191bcc66136799ef272",
+          "title": "过日子像在上班？谷歌 AI Studio 负责人吐槽个人智能体狂发通知",
+          "title_zh": "过日子像在上班？谷歌 AI Studio 负责人吐槽个人智能体狂发通知",
+          "title_en": null,
+          "title_original": "过日子像在上班？谷歌 AI Studio 负责人吐槽个人智能体狂发通知",
+          "summary": "On December 24, Business Insider reported that Logan Kilpatrick, head of Google AI Studio, said bluntly on the a16z podcast that personal AI agents have potenti\nOn December 24, Business Insider reported that Logan Kilpatrick, head of Google AI Studio, said bluntly on the a16z podcast that personal AI agents have potenti\nOn December 24, Business Insider reported that Logan Kilpatrick, head of Google AI Studio, said bluntly on the a16z podcast that personal AI agents have potenti\nExplore AI Fronti",
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/33077",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-24T01:19:35.091965Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "de65b97614ae04f971de3191bcc66136799ef272",
+          "title": "过日子像在上班？谷歌 AI Studio 负责人吐槽个人智能体狂发通知",
+          "title_zh": "过日子像在上班？谷歌 AI Studio 负责人吐槽个人智能体狂发通知",
+          "title_en": null,
+          "title_original": "过日子像在上班？谷歌 AI Studio 负责人吐槽个人智能体狂发通知",
+          "summary": "On December 24, Business Insider reported that Logan Kilpatrick, head of Google AI Studio, said bluntly on the a16z podcast that personal AI agents have potenti\nOn December 24, Business Insider reported that Logan Kilpatrick, head of Google AI Studio, said bluntly on the a16z podcast that personal AI agents have potenti\nOn December 24, Business Insider reported that Logan Kilpatrick, head of Google AI Studio, said bluntly on the a16z podcast that personal AI agents have potenti\nExplore AI Fronti",
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/33077",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-24T01:19:35.091965Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-24T01:19:35.091965Z",
+      "latest_at": "2026-12-24T01:19:35.091965Z",
+      "primary_item": {
+        "id": "de65b97614ae04f971de3191bcc66136799ef272",
+        "title": "过日子像在上班？谷歌 AI Studio 负责人吐槽个人智能体狂发通知",
+        "title_zh": "过日子像在上班？谷歌 AI Studio 负责人吐槽个人智能体狂发通知",
+        "title_en": null,
+        "title_original": "过日子像在上班？谷歌 AI Studio 负责人吐槽个人智能体狂发通知",
+        "summary": "On December 24, Business Insider reported that Logan Kilpatrick, head of Google AI Studio, said bluntly on the a16z podcast that personal AI agents have potenti\nOn December 24, Business Insider reported that Logan Kilpatrick, head of Google AI Studio, said bluntly on the a16z podcast that personal AI agents have potenti\nOn December 24, Business Insider reported that Logan Kilpatrick, head of Google AI Studio, said bluntly on the a16z podcast that personal AI agents have potenti\nExplore AI Fronti",
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/33077",
+        "source": "AIbase",
+        "source_name": "AIbase",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": null
+        }
+      }
+    },
+    {
+      "story_id": "story_49619850ba80",
+      "title": "Axiom MCP — 代理原生机器数据可观测性 / Axiom MCP — Agent-native machine data observability",
+      "url": "https://www.producthunt.com/products/axiomhq",
+      "primary_url": "https://www.producthunt.com/products/axiomhq",
+      "source": "Product Hunt",
+      "source_name": "Product Hunt",
+      "sources": [
+        {
+          "id": "43360800a0d052a09f34d516ff21117a3f502012",
+          "title": "Axiom MCP — 代理原生机器数据可观测性 / Axiom MCP — Agent-native machine data observability",
+          "title_zh": "Axiom MCP — 代理原生机器数据可观测性",
+          "title_en": "Axiom MCP — Agent-native machine data observability",
+          "title_original": "Axiom MCP — Agent-native machine data observability",
+          "summary": "Agent-native machine data observability",
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/axiomhq",
+          "source": "Product Hunt",
+          "source_name": "Product Hunt",
+          "site_id": "producthunt",
+          "published_at": "2026-12-15T22:21:44Z",
+          "updated_at": "2026-12-24T00:47:37Z",
+          "recency_basis": "updated_at",
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "1f5ace8416b17291a6ea0c7e370a060838bfdc9d",
+          "title": "Axiom MCP",
+          "title_zh": null,
+          "title_en": "Axiom MCP",
+          "title_original": "Axiom MCP",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/axiomhq",
+          "source": "producthunt",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-23T14:22:45.749000Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Product Hunt",
+        "producthunt"
+      ],
+      "items": [
+        {
+          "id": "43360800a0d052a09f34d516ff21117a3f502012",
+          "title": "Axiom MCP — 代理原生机器数据可观测性 / Axiom MCP — Agent-native machine data observability",
+          "title_zh": "Axiom MCP — 代理原生机器数据可观测性",
+          "title_en": "Axiom MCP — Agent-native machine data observability",
+          "title_original": "Axiom MCP — Agent-native machine data observability",
+          "summary": "Agent-native machine data observability",
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/axiomhq",
+          "source": "Product Hunt",
+          "source_name": "Product Hunt",
+          "site_id": "producthunt",
+          "published_at": "2026-12-15T22:21:44Z",
+          "updated_at": "2026-12-24T00:47:37Z",
+          "recency_basis": "updated_at",
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "1f5ace8416b17291a6ea0c7e370a060838bfdc9d",
+          "title": "Axiom MCP",
+          "title_zh": null,
+          "title_en": "Axiom MCP",
+          "title_original": "Axiom MCP",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/axiomhq",
+          "source": "producthunt",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-23T14:22:45.749000Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5928,
+      "importance": 0.5928,
+      "importance_score": 0.5928,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.54,
+        "ai_relevance": 0.65,
+        "recency": 0.9923,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-23T14:22:45.749000Z",
+      "latest_at": "2026-12-24T00:47:37Z",
+      "primary_item": {
+        "id": "43360800a0d052a09f34d516ff21117a3f502012",
+        "title": "Axiom MCP — 代理原生机器数据可观测性 / Axiom MCP — Agent-native machine data observability",
+        "title_zh": "Axiom MCP — 代理原生机器数据可观测性",
+        "title_en": "Axiom MCP — Agent-native machine data observability",
+        "title_original": "Axiom MCP — Agent-native machine data observability",
+        "summary": "Agent-native machine data observability",
+        "recommend_reason_zh": null,
+        "url": "https://www.producthunt.com/products/axiomhq",
+        "source": "Product Hunt",
+        "source_name": "Product Hunt",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": null
+        }
+      }
+    },
+    {
+      "story_id": "story_7ac30915c088",
+      "title": "vllm-project/vllm — 面向 LLM 的高吞吐、省内存推理与服务引擎 / vllm-project/vllm — A high-throughput and memory-efficient inference and serving engine for LLMs",
+      "url": "https://github.com/vllm-project/vllm",
+      "primary_url": "https://github.com/vllm-project/vllm",
+      "source": "GitHub Trending",
+      "source_name": "GitHub Trending",
+      "sources": [
+        {
+          "id": "9fc85ca1966db8f2683b68f4870eff1c06f2c9b0",
+          "title": "vllm-project/vllm — 面向 LLM 的高吞吐、省内存推理与服务引擎 / vllm-project/vllm — A high-throughput and memory-efficient inference and serving engine for LLMs",
+          "title_zh": "vllm-project/vllm — 面向 LLM 的高吞吐、省内存推理与服务引擎",
+          "title_en": "vllm-project/vllm — A high-throughput and memory-efficient inference and serving engine for LLMs",
+          "title_original": "vllm-project/vllm — A high-throughput and memory-efficient inference and serving engine for LLMs",
+          "summary": "A high-throughput and memory-efficient inference and serving engine for LLMs",
+          "recommend_reason_zh": "vLLM 源自 UC Berkeley，拥有 2000 多名贡献者，支持 Hugging Face 上 200 多种模型架构，是兼顾高吞吐和省内存的 LLM 推理引擎。",
+          "url": "https://github.com/vllm-project/vllm",
+          "source": "GitHub Trending",
+          "source_name": "GitHub Trending",
+          "site_id": "github_trending",
+          "published_at": null,
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "859fcf610bc81304fba9f592ea4cb02660d12ab0",
+          "title": "vllm-project 提供高吞吐、内存高效的 LLM 推理服务引擎",
+          "title_zh": "vllm-project 提供高吞吐、内存高效的 LLM 推理服务引擎",
+          "title_en": "vllm-project /      vllm",
+          "title_original": "vllm-project /      vllm",
+          "summary": "A high-throughput and memory-efficient inference and serving engine for LLMs - vllm-project/vllm\nA high-throughput and memory-efficient inference and serving engine for LLMs - vllm-project/vllm\nA high-throughput and memory-efficient inference and serving engine for LLMs - vllm-project/vllm\nA high-throughput and memory-efficient inference and serving engine for LLMs\n| Documentation | Blog | Paper | Twitter/X | User Forum | Developer Slack |\n🔥 We have built a vLLM website to help you get started w",
+          "recommend_reason_zh": null,
+          "url": "https://github.com/vllm-project/vllm",
+          "source": "github",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-24T01:00:37.957000Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "GitHub Trending",
+        "github"
+      ],
+      "items": [
+        {
+          "id": "9fc85ca1966db8f2683b68f4870eff1c06f2c9b0",
+          "title": "vllm-project/vllm — 面向 LLM 的高吞吐、省内存推理与服务引擎 / vllm-project/vllm — A high-throughput and memory-efficient inference and serving engine for LLMs",
+          "title_zh": "vllm-project/vllm — 面向 LLM 的高吞吐、省内存推理与服务引擎",
+          "title_en": "vllm-project/vllm — A high-throughput and memory-efficient inference and serving engine for LLMs",
+          "title_original": "vllm-project/vllm — A high-throughput and memory-efficient inference and serving engine for LLMs",
+          "summary": "A high-throughput and memory-efficient inference and serving engine for LLMs",
+          "recommend_reason_zh": "vLLM 源自 UC Berkeley，拥有 2000 多名贡献者，支持 Hugging Face 上 200 多种模型架构，是兼顾高吞吐和省内存的 LLM 推理引擎。",
+          "url": "https://github.com/vllm-project/vllm",
+          "source": "GitHub Trending",
+          "source_name": "GitHub Trending",
+          "site_id": "github_trending",
+          "published_at": null,
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "859fcf610bc81304fba9f592ea4cb02660d12ab0",
+          "title": "vllm-project 提供高吞吐、内存高效的 LLM 推理服务引擎",
+          "title_zh": "vllm-project 提供高吞吐、内存高效的 LLM 推理服务引擎",
+          "title_en": "vllm-project /      vllm",
+          "title_original": "vllm-project /      vllm",
+          "summary": "A high-throughput and memory-efficient inference and serving engine for LLMs - vllm-project/vllm\nA high-throughput and memory-efficient inference and serving engine for LLMs - vllm-project/vllm\nA high-throughput and memory-efficient inference and serving engine for LLMs - vllm-project/vllm\nA high-throughput and memory-efficient inference and serving engine for LLMs\n| Documentation | Blog | Paper | Twitter/X | User Forum | Developer Slack |\n🔥 We have built a vLLM website to help you get started w",
+          "recommend_reason_zh": null,
+          "url": "https://github.com/vllm-project/vllm",
+          "source": "github",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-24T01:00:37.957000Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.589,
+      "importance": 0.589,
+      "importance_score": 0.589,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.54,
+        "ai_relevance": 0.65,
+        "recency": 0.9713,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-23T23:18:46.424663Z",
+      "latest_at": "2026-12-24T01:00:37.957000Z",
+      "primary_item": {
+        "id": "9fc85ca1966db8f2683b68f4870eff1c06f2c9b0",
+        "title": "vllm-project/vllm — 面向 LLM 的高吞吐、省内存推理与服务引擎 / vllm-project/vllm — A high-throughput and memory-efficient inference and serving engine for LLMs",
+        "title_zh": "vllm-project/vllm — 面向 LLM 的高吞吐、省内存推理与服务引擎",
+        "title_en": "vllm-project/vllm — A high-throughput and memory-efficient inference and serving engine for LLMs",
+        "title_original": "vllm-project/vllm — A high-throughput and memory-efficient inference and serving engine for LLMs",
+        "summary": "A high-throughput and memory-efficient inference and serving engine for LLMs",
+        "recommend_reason_zh": "vLLM 源自 UC Berkeley，拥有 2000 多名贡献者，支持 Hugging Face 上 200 多种模型架构，是兼顾高吞吐和省内存的 LLM 推理引擎。",
+        "url": "https://github.com/vllm-project/vllm",
+        "source": "GitHub Trending",
+        "source_name": "GitHub Trending",
         "en": {
           "title": null,
           "summary": null,
@@ -350,15 +1044,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.739,
-      "importance": 0.739,
-      "importance_score": 0.739,
+      "score": 0.7346,
+      "importance": 0.7346,
+      "importance_score": 0.7346,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8409,
+        "recency": 0.8168,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -378,6 +1072,683 @@
         "url": "https://www.aibase.com/news/33073",
         "source": "AIbase",
         "source_name": "AIbase",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": null
+        }
+      }
+    },
+    {
+      "story_id": "story_c42a45a4ad4f",
+      "title": "AI Agent 沙箱：Firecracker 与 GVisor 对比",
+      "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+      "primary_url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+      "source": "e2b.dev",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "17a6b366fd1c52dc986766d83ec067a8081f45cd",
+          "title": "AI Agent 沙箱：Firecracker 与 GVisor 对比",
+          "title_zh": "AI Agent 沙箱：Firecracker 与 GVisor 对比",
+          "title_en": null,
+          "title_original": "AI Agent 沙箱：Firecracker 与 GVisor 对比",
+          "summary": "Compare Firecracker and gVisor for AI agent sandboxes across isolation, Linux and Docker compatibility, 2026 security disclosures, GPU support, and pause/resume.\nCompare Firecracker and gVisor for AI agent sandboxes across isolation, Linux and Docker compatibility, 2026 security disclosures, GPU support, and pause/resume.\nCompare Firecracker and gVisor for AI agent sandboxes across isolation, Linux and Docker compatibility, 2026 security disclosures, GPU support, and pause/resume.\nInsights · Dec",
+          "recommend_reason_zh": null,
+          "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+          "source": "e2b.dev",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-24T00:32:04.478000Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "0f5821684ea2fa5400d6cee0ceb8d0b381bc4423",
+          "title": "AI Agent 沙箱：Firecracker 与 GVisor 对比 / Firecracker vs. GVisor for AI Agent Sandboxes",
+          "title_zh": "AI Agent 沙箱：Firecracker 与 GVisor 对比",
+          "title_en": "Firecracker vs. GVisor for AI Agent Sandboxes",
+          "title_original": "Firecracker vs. GVisor for AI Agent Sandboxes",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-23T19:56:25Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "a0448f96fd05b5bee0820c8f535978d14ea9d306",
+          "title": "AI 代理沙箱的 Firecracker 与 GVisor / Firecracker vs. GVisor for AI Agent Sandboxes",
+          "title_zh": "AI 代理沙箱的 Firecracker 与 GVisor",
+          "title_en": "Firecracker vs. GVisor for AI Agent Sandboxes",
+          "title_original": "Firecracker vs. GVisor for AI Agent Sandboxes",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51028083",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-23T19:56:25Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "Hacker News",
+        "e2b.dev",
+        "hackernews"
+      ],
+      "items": [
+        {
+          "id": "17a6b366fd1c52dc986766d83ec067a8081f45cd",
+          "title": "AI Agent 沙箱：Firecracker 与 GVisor 对比",
+          "title_zh": "AI Agent 沙箱：Firecracker 与 GVisor 对比",
+          "title_en": null,
+          "title_original": "AI Agent 沙箱：Firecracker 与 GVisor 对比",
+          "summary": "Compare Firecracker and gVisor for AI agent sandboxes across isolation, Linux and Docker compatibility, 2026 security disclosures, GPU support, and pause/resume.\nCompare Firecracker and gVisor for AI agent sandboxes across isolation, Linux and Docker compatibility, 2026 security disclosures, GPU support, and pause/resume.\nCompare Firecracker and gVisor for AI agent sandboxes across isolation, Linux and Docker compatibility, 2026 security disclosures, GPU support, and pause/resume.\nInsights · Dec",
+          "recommend_reason_zh": null,
+          "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+          "source": "e2b.dev",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-24T00:32:04.478000Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "0f5821684ea2fa5400d6cee0ceb8d0b381bc4423",
+          "title": "AI Agent 沙箱：Firecracker 与 GVisor 对比 / Firecracker vs. GVisor for AI Agent Sandboxes",
+          "title_zh": "AI Agent 沙箱：Firecracker 与 GVisor 对比",
+          "title_en": "Firecracker vs. GVisor for AI Agent Sandboxes",
+          "title_original": "Firecracker vs. GVisor for AI Agent Sandboxes",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-23T19:56:25Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "a0448f96fd05b5bee0820c8f535978d14ea9d306",
+          "title": "AI 代理沙箱的 Firecracker 与 GVisor / Firecracker vs. GVisor for AI Agent Sandboxes",
+          "title_zh": "AI 代理沙箱的 Firecracker 与 GVisor",
+          "title_en": "Firecracker vs. GVisor for AI Agent Sandboxes",
+          "title_original": "Firecracker vs. GVisor for AI Agent Sandboxes",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51028083",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-23T19:56:25Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.5688,
+      "importance": 0.5688,
+      "importance_score": 0.5688,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9886,
+        "story_heat": 0.5
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-23T19:56:25Z",
+      "latest_at": "2026-12-24T00:32:04.478000Z",
+      "primary_item": {
+        "id": "17a6b366fd1c52dc986766d83ec067a8081f45cd",
+        "title": "AI Agent 沙箱：Firecracker 与 GVisor 对比",
+        "title_zh": "AI Agent 沙箱：Firecracker 与 GVisor 对比",
+        "title_en": null,
+        "title_original": "AI Agent 沙箱：Firecracker 与 GVisor 对比",
+        "summary": "Compare Firecracker and gVisor for AI agent sandboxes across isolation, Linux and Docker compatibility, 2026 security disclosures, GPU support, and pause/resume.\nCompare Firecracker and gVisor for AI agent sandboxes across isolation, Linux and Docker compatibility, 2026 security disclosures, GPU support, and pause/resume.\nCompare Firecracker and gVisor for AI agent sandboxes across isolation, Linux and Docker compatibility, 2026 security disclosures, GPU support, and pause/resume.\nInsights · Dec",
+        "recommend_reason_zh": null,
+        "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+        "source": "e2b.dev",
+        "source_name": "Buzzing",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": null
+        }
+      }
+    },
+    {
+      "story_id": "story_12545c3c95f0",
+      "title": "Things MCP — 让您的 AI 助手在 Things 中组织您的待办事项 / Things MCP — Let your AI assistant organize your to-dos in Things",
+      "url": "https://www.producthunt.com/products/things",
+      "primary_url": "https://www.producthunt.com/products/things",
+      "source": "Product Hunt",
+      "source_name": "Product Hunt",
+      "sources": [
+        {
+          "id": "e4fa2b1aecc76041bbb07131a2bf303dc0af03d5",
+          "title": "Things MCP — 让您的 AI 助手在 Things 中组织您的待办事项 / Things MCP — Let your AI assistant organize your to-dos in Things",
+          "title_zh": "Things MCP — 让您的 AI 助手在 Things 中组织您的待办事项",
+          "title_en": "Things MCP — Let your AI assistant organize your to-dos in Things",
+          "title_original": "Things MCP — Let your AI assistant organize your to-dos in Things",
+          "summary": "Let your AI assistant organize your to-dos in Things",
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/things",
+          "source": "Product Hunt",
+          "source_name": "Product Hunt",
+          "site_id": "producthunt",
+          "published_at": "2026-12-22T18:59:34Z",
+          "updated_at": "2026-12-24T00:24:42Z",
+          "recency_basis": "updated_at",
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "d5bfe892d37b98acc3fd282fae09a3e78a9663af",
+          "title": "Things MCP",
+          "title_zh": null,
+          "title_en": "Things MCP",
+          "title_original": "Things MCP",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/things",
+          "source": "producthunt",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-23T14:22:45.749000Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Product Hunt",
+        "producthunt"
+      ],
+      "items": [
+        {
+          "id": "e4fa2b1aecc76041bbb07131a2bf303dc0af03d5",
+          "title": "Things MCP — 让您的 AI 助手在 Things 中组织您的待办事项 / Things MCP — Let your AI assistant organize your to-dos in Things",
+          "title_zh": "Things MCP — 让您的 AI 助手在 Things 中组织您的待办事项",
+          "title_en": "Things MCP — Let your AI assistant organize your to-dos in Things",
+          "title_original": "Things MCP — Let your AI assistant organize your to-dos in Things",
+          "summary": "Let your AI assistant organize your to-dos in Things",
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/things",
+          "source": "Product Hunt",
+          "source_name": "Product Hunt",
+          "site_id": "producthunt",
+          "published_at": "2026-12-22T18:59:34Z",
+          "updated_at": "2026-12-24T00:24:42Z",
+          "recency_basis": "updated_at",
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "d5bfe892d37b98acc3fd282fae09a3e78a9663af",
+          "title": "Things MCP",
+          "title_zh": null,
+          "title_en": "Things MCP",
+          "title_original": "Things MCP",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/things",
+          "source": "producthunt",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-23T14:22:45.749000Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5918,
+      "importance": 0.5918,
+      "importance_score": 0.5918,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.54,
+        "ai_relevance": 0.65,
+        "recency": 0.9869,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-23T14:22:45.749000Z",
+      "latest_at": "2026-12-24T00:24:42Z",
+      "primary_item": {
+        "id": "e4fa2b1aecc76041bbb07131a2bf303dc0af03d5",
+        "title": "Things MCP — 让您的 AI 助手在 Things 中组织您的待办事项 / Things MCP — Let your AI assistant organize your to-dos in Things",
+        "title_zh": "Things MCP — 让您的 AI 助手在 Things 中组织您的待办事项",
+        "title_en": "Things MCP — Let your AI assistant organize your to-dos in Things",
+        "title_original": "Things MCP — Let your AI assistant organize your to-dos in Things",
+        "summary": "Let your AI assistant organize your to-dos in Things",
+        "recommend_reason_zh": null,
+        "url": "https://www.producthunt.com/products/things",
+        "source": "Product Hunt",
+        "source_name": "Product Hunt",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": null
+        }
+      }
+    },
+    {
+      "story_id": "story_230c67a0a343",
+      "title": "解读 Anthropic 抛售加密货币",
+      "url": "https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump",
+      "primary_url": "https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump",
+      "source": "symbolic.software",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "f20d419725c00ef16593b189756dec1b03ec4c98",
+          "title": "解读 Anthropic 抛售加密货币",
+          "title_zh": "解读 Anthropic 抛售加密货币",
+          "title_en": null,
+          "title_original": "解读 Anthropic 抛售加密货币",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump",
+          "source": "symbolic.software",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-23T20:15:44.395000Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "4de995d1d987bbecbb90f7b3d5d8818b6bd69906",
+          "title": "解读 Anthropic 抛售加密货币 / Making sense of Anthropic's crypto dump",
+          "title_zh": "解读 Anthropic 抛售加密货币",
+          "title_en": "Making sense of Anthropic's crypto dump",
+          "title_original": "Making sense of Anthropic's crypto dump",
+          "summary": "Anthropic released 222 Claude-authored cryptography notes, most backed by Lean 4 proofs. We went through all of them and picked apart the ten worst cases.\nAnthropic released 222 Claude-authored cryptography notes, most backed by Lean 4 proofs. We went through all of them and picked apart the ten worst cases.\nAnthropic released 222 Claude-authored cryptography notes, most backed by Lean 4 proofs. We went through all of them and picked apart the ten worst cases.\nApplied cryptography 2017 · Paris, ",
+          "recommend_reason_zh": null,
+          "url": "https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-23T12:58:14Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "0815779c11075777f22c75ae38843e9c9e03fdf4",
+          "title": "Making sense of Anthropic's crypto dump",
+          "title_zh": null,
+          "title_en": "Making sense of Anthropic's crypto dump",
+          "title_original": "Making sense of Anthropic's crypto dump",
+          "summary": "Seems almost too good to be true, with ~61 bits of QC security? Could we get ~120 bits of QC if doubling the size/width of the internal data structures and operations in SHRINCS? Signature generation and verification would blow up a bit, but not to a crazy degree; worth it for a proven lower bound of this magnitude?\nCould we get ~120 bits of QC if doubling the size/width of the internal data structures and operations in SHRINCS? Signature generation and verification would blow up a bit, but not ",
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51022452",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-23T12:58:14Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "Hacker News · 24h最热",
+        "hackernews",
+        "symbolic.software"
+      ],
+      "items": [
+        {
+          "id": "f20d419725c00ef16593b189756dec1b03ec4c98",
+          "title": "解读 Anthropic 抛售加密货币",
+          "title_zh": "解读 Anthropic 抛售加密货币",
+          "title_en": null,
+          "title_original": "解读 Anthropic 抛售加密货币",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump",
+          "source": "symbolic.software",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-23T20:15:44.395000Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "4de995d1d987bbecbb90f7b3d5d8818b6bd69906",
+          "title": "解读 Anthropic 抛售加密货币 / Making sense of Anthropic's crypto dump",
+          "title_zh": "解读 Anthropic 抛售加密货币",
+          "title_en": "Making sense of Anthropic's crypto dump",
+          "title_original": "Making sense of Anthropic's crypto dump",
+          "summary": "Anthropic released 222 Claude-authored cryptography notes, most backed by Lean 4 proofs. We went through all of them and picked apart the ten worst cases.\nAnthropic released 222 Claude-authored cryptography notes, most backed by Lean 4 proofs. We went through all of them and picked apart the ten worst cases.\nAnthropic released 222 Claude-authored cryptography notes, most backed by Lean 4 proofs. We went through all of them and picked apart the ten worst cases.\nApplied cryptography 2017 · Paris, ",
+          "recommend_reason_zh": null,
+          "url": "https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-23T12:58:14Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "0815779c11075777f22c75ae38843e9c9e03fdf4",
+          "title": "Making sense of Anthropic's crypto dump",
+          "title_zh": null,
+          "title_en": "Making sense of Anthropic's crypto dump",
+          "title_original": "Making sense of Anthropic's crypto dump",
+          "summary": "Seems almost too good to be true, with ~61 bits of QC security? Could we get ~120 bits of QC if doubling the size/width of the internal data structures and operations in SHRINCS? Signature generation and verification would blow up a bit, but not to a crazy degree; worth it for a proven lower bound of this magnitude?\nCould we get ~120 bits of QC if doubling the size/width of the internal data structures and operations in SHRINCS? Signature generation and verification would blow up a bit, but not ",
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51022452",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-23T12:58:14Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.5581,
+      "importance": 0.5581,
+      "importance_score": 0.5581,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9295,
+        "story_heat": 0.5
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-23T12:58:14Z",
+      "latest_at": "2026-12-23T20:15:44.395000Z",
+      "primary_item": {
+        "id": "f20d419725c00ef16593b189756dec1b03ec4c98",
+        "title": "解读 Anthropic 抛售加密货币",
+        "title_zh": "解读 Anthropic 抛售加密货币",
+        "title_en": null,
+        "title_original": "解读 Anthropic 抛售加密货币",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump",
+        "source": "symbolic.software",
+        "source_name": "Buzzing",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": null
+        }
+      }
+    },
+    {
+      "story_id": "story_dc30203c82e1",
+      "title": "Show HN: 追踪 HN 对 AI 实验室及其模型的情绪倾向",
+      "url": "https://www.adriankrebs.ch/hn-lab-sentiment",
+      "primary_url": "https://www.adriankrebs.ch/hn-lab-sentiment",
+      "source": "www.adriankrebs.ch",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "e32bc9a63c5cd578f3992fcc647e3ced1086e1c1",
+          "title": "Show HN: 追踪 HN 对 AI 实验室及其模型的情绪倾向",
+          "title_zh": "Show HN: 追踪 HN 对 AI 实验室及其模型的情绪倾向",
+          "title_en": null,
+          "title_original": "Show HN: 追踪 HN 对 AI 实验室及其模型的情绪倾向",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.adriankrebs.ch/hn-lab-sentiment",
+          "source": "www.adriankrebs.ch",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-23T19:43:36.653000Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "1d41b3e32b837687662a2be2b1ef73a6bd1f2647",
+          "title": "Show HN: 追踪 HN 对 AI 实验室及其模型的情绪倾向 / Show HN: Tracking HN sentiment on AI labs and their models",
+          "title_zh": "Show HN: 追踪 HN 对 AI 实验室及其模型的情绪倾向",
+          "title_en": "Show HN: Tracking HN sentiment on AI labs and their models",
+          "title_original": "Show HN: Tracking HN sentiment on AI labs and their models",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.adriankrebs.ch/hn-lab-sentiment",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-23T17:46:50Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "ea084cde9f2ddb1fd0cb989a9c385058b6a920c8",
+          "title": "Show HN：跟踪 HN 对 AI 实验室及其模型的情绪 / Show HN: Tracking HN sentiment on AI labs and their models",
+          "title_zh": "Show HN：跟踪 HN 对 AI 实验室及其模型的情绪",
+          "title_en": "Show HN: Tracking HN sentiment on AI labs and their models",
+          "title_original": "Show HN: Tracking HN sentiment on AI labs and their models",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51026332",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-23T17:46:50Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "Hacker News · 24h最热",
+        "hackernews",
+        "www.adriankrebs.ch"
+      ],
+      "items": [
+        {
+          "id": "e32bc9a63c5cd578f3992fcc647e3ced1086e1c1",
+          "title": "Show HN: 追踪 HN 对 AI 实验室及其模型的情绪倾向",
+          "title_zh": "Show HN: 追踪 HN 对 AI 实验室及其模型的情绪倾向",
+          "title_en": null,
+          "title_original": "Show HN: 追踪 HN 对 AI 实验室及其模型的情绪倾向",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.adriankrebs.ch/hn-lab-sentiment",
+          "source": "www.adriankrebs.ch",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-23T19:43:36.653000Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "1d41b3e32b837687662a2be2b1ef73a6bd1f2647",
+          "title": "Show HN: 追踪 HN 对 AI 实验室及其模型的情绪倾向 / Show HN: Tracking HN sentiment on AI labs and their models",
+          "title_zh": "Show HN: 追踪 HN 对 AI 实验室及其模型的情绪倾向",
+          "title_en": "Show HN: Tracking HN sentiment on AI labs and their models",
+          "title_original": "Show HN: Tracking HN sentiment on AI labs and their models",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.adriankrebs.ch/hn-lab-sentiment",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-23T17:46:50Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "ea084cde9f2ddb1fd0cb989a9c385058b6a920c8",
+          "title": "Show HN：跟踪 HN 对 AI 实验室及其模型的情绪 / Show HN: Tracking HN sentiment on AI labs and their models",
+          "title_zh": "Show HN：跟踪 HN 对 AI 实验室及其模型的情绪",
+          "title_en": "Show HN: Tracking HN sentiment on AI labs and their models",
+          "title_original": "Show HN: Tracking HN sentiment on AI labs and their models",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51026332",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-23T17:46:50Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.5568,
+      "importance": 0.5568,
+      "importance_score": 0.5568,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9223,
+        "story_heat": 0.5
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-23T17:46:50Z",
+      "latest_at": "2026-12-23T19:43:36.653000Z",
+      "primary_item": {
+        "id": "e32bc9a63c5cd578f3992fcc647e3ced1086e1c1",
+        "title": "Show HN: 追踪 HN 对 AI 实验室及其模型的情绪倾向",
+        "title_zh": "Show HN: 追踪 HN 对 AI 实验室及其模型的情绪倾向",
+        "title_en": null,
+        "title_original": "Show HN: 追踪 HN 对 AI 实验室及其模型的情绪倾向",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.adriankrebs.ch/hn-lab-sentiment",
+        "source": "www.adriankrebs.ch",
+        "source_name": "Buzzing",
         "en": {
           "title": null,
           "summary": null,
@@ -444,15 +1815,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7327,
-      "importance": 0.7327,
-      "importance_score": 0.7327,
+      "score": 0.7285,
+      "importance": 0.7285,
+      "importance_score": 0.7285,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8059,
+        "recency": 0.7828,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -470,1247 +1841,6 @@
         "summary": null,
         "recommend_reason_zh": null,
         "url": "https://www.aibase.com/news/33071",
-        "source": "AIbase",
-        "source_name": "AIbase",
-        "en": {
-          "title": null,
-          "summary": null,
-          "reason": null
-        }
-      }
-    },
-    {
-      "story_id": "story_8620a2de732a",
-      "title": "Copilot 迎进 Claude 5.6 双雄，办公套件多模型混战升级",
-      "url": "https://www.aibase.com/news/33070",
-      "primary_url": "https://www.aibase.com/news/33070",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "9a42d94b97ac68d751103405ebdc16e134b2270c",
-          "title": "Copilot 迎进 Claude 5.6 双雄，办公套件多模型混战升级",
-          "title_zh": "Copilot 迎进 Claude 5.6 双雄，办公套件多模型混战升级",
-          "title_en": null,
-          "title_original": "Copilot 迎进 Claude 5.6 双雄，办公套件多模型混战升级",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/33070",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-23T08:22:02.921934Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "9a42d94b97ac68d751103405ebdc16e134b2270c",
-          "title": "Copilot 迎进 Claude 5.6 双雄，办公套件多模型混战升级",
-          "title_zh": "Copilot 迎进 Claude 5.6 双雄，办公套件多模型混战升级",
-          "title_en": null,
-          "title_original": "Copilot 迎进 Claude 5.6 双雄，办公套件多模型混战升级",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/33070",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-23T08:22:02.921934Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7327,
-      "importance": 0.7327,
-      "importance_score": 0.7327,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.8059,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-23T08:22:02.921934Z",
-      "latest_at": "2026-12-23T08:22:02.921934Z",
-      "primary_item": {
-        "id": "9a42d94b97ac68d751103405ebdc16e134b2270c",
-        "title": "Copilot 迎进 Claude 5.6 双雄，办公套件多模型混战升级",
-        "title_zh": "Copilot 迎进 Claude 5.6 双雄，办公套件多模型混战升级",
-        "title_en": null,
-        "title_original": "Copilot 迎进 Claude 5.6 双雄，办公套件多模型混战升级",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/33070",
-        "source": "AIbase",
-        "source_name": "AIbase",
-        "en": {
-          "title": null,
-          "summary": null,
-          "reason": null
-        }
-      }
-    },
-    {
-      "story_id": "story_2f12adc56e89",
-      "title": "Anthropic 的人工智能代理“影子公司”表明，未来的工作可能会变得多么奇怪 / Anthropic's \"shadow company\" of AI agents shows just how weird the future of work could get",
-      "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get",
-      "primary_url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get",
-      "source": "The Decoder AI News",
-      "source_name": "Curated Media",
-      "sources": [
-        {
-          "id": "8e8c397312b13ed17ca8b618a59929081807e1e1",
-          "title": "Anthropic 的人工智能代理“影子公司”表明，未来的工作可能会变得多么奇怪 / Anthropic's \"shadow company\" of AI agents shows just how weird the future of work could get",
-          "title_zh": "Anthropic 的人工智能代理“影子公司”表明，未来的工作可能会变得多么奇怪",
-          "title_en": "Anthropic's \"shadow company\" of AI agents shows just how weird the future of work could get",
-          "title_original": "Anthropic's \"shadow company\" of AI agents shows just how weird the future of work could get",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get",
-          "source": "The Decoder AI News",
-          "source_name": "Curated Media",
-          "site_id": "curated_media",
-          "published_at": "2026-12-23T20:23:10Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "2d4deb2b138b04cbec15f1bcffd60af0a2bfb454",
-          "title": "Anthropic 的 AI 代理“影子公司” / Anthropic's \"shadow company\" of AI agents",
-          "title_zh": "Anthropic 的 AI 代理“影子公司”",
-          "title_en": "Anthropic's \"shadow company\" of AI agents",
-          "title_original": "Anthropic's \"shadow company\" of AI agents",
-          "summary": "No Anthropic employee has written their own code in months, says Samuel Marks, the company's head of scalable oversight. Instead, a vast fleet of agents handles most of the work. The agents exchange more messages among themselves each day than Reddit gets in comments, invent their own jargon, and enforce self-made rules on humans. Even Anthropic struggles to keep tabs on its own \"shadow company.\"\nNo Anthropic employee has written their own code in months, says Samuel Marks, the company's head of",
-          "recommend_reason_zh": null,
-          "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-23T20:58:30Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News",
-        "The Decoder AI News"
-      ],
-      "items": [
-        {
-          "id": "8e8c397312b13ed17ca8b618a59929081807e1e1",
-          "title": "Anthropic 的人工智能代理“影子公司”表明，未来的工作可能会变得多么奇怪 / Anthropic's \"shadow company\" of AI agents shows just how weird the future of work could get",
-          "title_zh": "Anthropic 的人工智能代理“影子公司”表明，未来的工作可能会变得多么奇怪",
-          "title_en": "Anthropic's \"shadow company\" of AI agents shows just how weird the future of work could get",
-          "title_original": "Anthropic's \"shadow company\" of AI agents shows just how weird the future of work could get",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get",
-          "source": "The Decoder AI News",
-          "source_name": "Curated Media",
-          "site_id": "curated_media",
-          "published_at": "2026-12-23T20:23:10Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "2d4deb2b138b04cbec15f1bcffd60af0a2bfb454",
-          "title": "Anthropic 的 AI 代理“影子公司” / Anthropic's \"shadow company\" of AI agents",
-          "title_zh": "Anthropic 的 AI 代理“影子公司”",
-          "title_en": "Anthropic's \"shadow company\" of AI agents",
-          "title_original": "Anthropic's \"shadow company\" of AI agents",
-          "summary": "No Anthropic employee has written their own code in months, says Samuel Marks, the company's head of scalable oversight. Instead, a vast fleet of agents handles most of the work. The agents exchange more messages among themselves each day than Reddit gets in comments, invent their own jargon, and enforce self-made rules on humans. Even Anthropic struggles to keep tabs on its own \"shadow company.\"\nNo Anthropic employee has written their own code in months, says Samuel Marks, the company's head of",
-          "recommend_reason_zh": null,
-          "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-23T20:58:30Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.6538,
-      "importance": 0.6538,
-      "importance_score": 0.6538,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.5688,
-        "source_tier": 0.58,
-        "ai_relevance": 0.79,
-        "recency": 0.9586,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-23T20:23:10Z",
-      "latest_at": "2026-12-23T20:58:30Z",
-      "primary_item": {
-        "id": "8e8c397312b13ed17ca8b618a59929081807e1e1",
-        "title": "Anthropic 的人工智能代理“影子公司”表明，未来的工作可能会变得多么奇怪 / Anthropic's \"shadow company\" of AI agents shows just how weird the future of work could get",
-        "title_zh": "Anthropic 的人工智能代理“影子公司”表明，未来的工作可能会变得多么奇怪",
-        "title_en": "Anthropic's \"shadow company\" of AI agents shows just how weird the future of work could get",
-        "title_original": "Anthropic's \"shadow company\" of AI agents shows just how weird the future of work could get",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get",
-        "source": "The Decoder AI News",
-        "source_name": "Curated Media",
-        "en": {
-          "title": null,
-          "summary": null,
-          "reason": null
-        }
-      }
-    },
-    {
-      "story_id": "story_392b14bf645d",
-      "title": "Kimi 给全体会员重置周额度，百万上下文模型敞开用",
-      "url": "https://www.aibase.com/news/33068",
-      "primary_url": "https://www.aibase.com/news/33068",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "b7aa3381bb3391a09a376db938ef0166ae776697",
-          "title": "Kimi 给全体会员重置周额度，百万上下文模型敞开用",
-          "title_zh": "Kimi 给全体会员重置周额度，百万上下文模型敞开用",
-          "title_en": null,
-          "title_original": "Kimi 给全体会员重置周额度，百万上下文模型敞开用",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/33068",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-23T08:22:02.921934Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "b7aa3381bb3391a09a376db938ef0166ae776697",
-          "title": "Kimi 给全体会员重置周额度，百万上下文模型敞开用",
-          "title_zh": "Kimi 给全体会员重置周额度，百万上下文模型敞开用",
-          "title_en": null,
-          "title_original": "Kimi 给全体会员重置周额度，百万上下文模型敞开用",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/33068",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-23T08:22:02.921934Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7327,
-      "importance": 0.7327,
-      "importance_score": 0.7327,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.8059,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-23T08:22:02.921934Z",
-      "latest_at": "2026-12-23T08:22:02.921934Z",
-      "primary_item": {
-        "id": "b7aa3381bb3391a09a376db938ef0166ae776697",
-        "title": "Kimi 给全体会员重置周额度，百万上下文模型敞开用",
-        "title_zh": "Kimi 给全体会员重置周额度，百万上下文模型敞开用",
-        "title_en": null,
-        "title_original": "Kimi 给全体会员重置周额度，百万上下文模型敞开用",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/33068",
-        "source": "AIbase",
-        "source_name": "AIbase",
-        "en": {
-          "title": null,
-          "summary": null,
-          "reason": null
-        }
-      }
-    },
-    {
-      "story_id": "story_ed8a68f0e570",
-      "title": "微软 Copilot 接入 Anthropic Claude Opus5.6与 Sonnet5.6，覆盖 Office 核心组件",
-      "url": "https://www.aibase.com/news/33069",
-      "primary_url": "https://www.aibase.com/news/33069",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "295ecdf1fbb780144368b39eb7189c3617215fcd",
-          "title": "微软 Copilot 接入 Anthropic Claude Opus5.6与 Sonnet5.6，覆盖 Office 核心组件",
-          "title_zh": "微软 Copilot 接入 Anthropic Claude Opus5.6与 Sonnet5.6，覆盖 Office 核心组件",
-          "title_en": null,
-          "title_original": "微软 Copilot 接入 Anthropic Claude Opus5.6与 Sonnet5.6，覆盖 Office 核心组件",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/33069",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-23T08:22:02.921934Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "295ecdf1fbb780144368b39eb7189c3617215fcd",
-          "title": "微软 Copilot 接入 Anthropic Claude Opus5.6与 Sonnet5.6，覆盖 Office 核心组件",
-          "title_zh": "微软 Copilot 接入 Anthropic Claude Opus5.6与 Sonnet5.6，覆盖 Office 核心组件",
-          "title_en": null,
-          "title_original": "微软 Copilot 接入 Anthropic Claude Opus5.6与 Sonnet5.6，覆盖 Office 核心组件",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/33069",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-23T08:22:02.921934Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7327,
-      "importance": 0.7327,
-      "importance_score": 0.7327,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.8059,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-23T08:22:02.921934Z",
-      "latest_at": "2026-12-23T08:22:02.921934Z",
-      "primary_item": {
-        "id": "295ecdf1fbb780144368b39eb7189c3617215fcd",
-        "title": "微软 Copilot 接入 Anthropic Claude Opus5.6与 Sonnet5.6，覆盖 Office 核心组件",
-        "title_zh": "微软 Copilot 接入 Anthropic Claude Opus5.6与 Sonnet5.6，覆盖 Office 核心组件",
-        "title_en": null,
-        "title_original": "微软 Copilot 接入 Anthropic Claude Opus5.6与 Sonnet5.6，覆盖 Office 核心组件",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/33069",
-        "source": "AIbase",
-        "source_name": "AIbase",
-        "en": {
-          "title": null,
-          "summary": null,
-          "reason": null
-        }
-      }
-    },
-    {
-      "story_id": "story_12545c3c95f0",
-      "title": "Things MCP — 让您的 AI 助手在 Things 中组织您的待办事项 / Things MCP — Let your AI assistant organize your to-dos in Things",
-      "url": "https://www.producthunt.com/products/things",
-      "primary_url": "https://www.producthunt.com/products/things",
-      "source": "Product Hunt",
-      "source_name": "Product Hunt",
-      "sources": [
-        {
-          "id": "e4fa2b1aecc76041bbb07131a2bf303dc0af03d5",
-          "title": "Things MCP — 让您的 AI 助手在 Things 中组织您的待办事项 / Things MCP — Let your AI assistant organize your to-dos in Things",
-          "title_zh": "Things MCP — 让您的 AI 助手在 Things 中组织您的待办事项",
-          "title_en": "Things MCP — Let your AI assistant organize your to-dos in Things",
-          "title_original": "Things MCP — Let your AI assistant organize your to-dos in Things",
-          "summary": "Let your AI assistant organize your to-dos in Things",
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/things",
-          "source": "Product Hunt",
-          "source_name": "Product Hunt",
-          "site_id": "producthunt",
-          "published_at": "2026-12-22T18:59:34Z",
-          "updated_at": "2026-12-23T23:17:47Z",
-          "recency_basis": "updated_at",
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "d5bfe892d37b98acc3fd282fae09a3e78a9663af",
-          "title": "Things MCP",
-          "title_zh": null,
-          "title_en": "Things MCP",
-          "title_original": "Things MCP",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/things",
-          "source": "producthunt",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-23T14:22:45.749000Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Product Hunt",
-        "producthunt"
-      ],
-      "items": [
-        {
-          "id": "e4fa2b1aecc76041bbb07131a2bf303dc0af03d5",
-          "title": "Things MCP — 让您的 AI 助手在 Things 中组织您的待办事项 / Things MCP — Let your AI assistant organize your to-dos in Things",
-          "title_zh": "Things MCP — 让您的 AI 助手在 Things 中组织您的待办事项",
-          "title_en": "Things MCP — Let your AI assistant organize your to-dos in Things",
-          "title_original": "Things MCP — Let your AI assistant organize your to-dos in Things",
-          "summary": "Let your AI assistant organize your to-dos in Things",
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/things",
-          "source": "Product Hunt",
-          "source_name": "Product Hunt",
-          "site_id": "producthunt",
-          "published_at": "2026-12-22T18:59:34Z",
-          "updated_at": "2026-12-23T23:17:47Z",
-          "recency_basis": "updated_at",
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "d5bfe892d37b98acc3fd282fae09a3e78a9663af",
-          "title": "Things MCP",
-          "title_zh": null,
-          "title_en": "Things MCP",
-          "title_original": "Things MCP",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/things",
-          "source": "producthunt",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-23T14:22:45.749000Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5942,
-      "importance": 0.5942,
-      "importance_score": 0.5942,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.54,
-        "ai_relevance": 0.65,
-        "recency": 0.9998,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-23T14:22:45.749000Z",
-      "latest_at": "2026-12-23T23:17:47Z",
-      "primary_item": {
-        "id": "e4fa2b1aecc76041bbb07131a2bf303dc0af03d5",
-        "title": "Things MCP — 让您的 AI 助手在 Things 中组织您的待办事项 / Things MCP — Let your AI assistant organize your to-dos in Things",
-        "title_zh": "Things MCP — 让您的 AI 助手在 Things 中组织您的待办事项",
-        "title_en": "Things MCP — Let your AI assistant organize your to-dos in Things",
-        "title_original": "Things MCP — Let your AI assistant organize your to-dos in Things",
-        "summary": "Let your AI assistant organize your to-dos in Things",
-        "recommend_reason_zh": null,
-        "url": "https://www.producthunt.com/products/things",
-        "source": "Product Hunt",
-        "source_name": "Product Hunt",
-        "en": {
-          "title": null,
-          "summary": null,
-          "reason": null
-        }
-      }
-    },
-    {
-      "story_id": "story_647cf90b6c83",
-      "title": "百万上下文上新次日，Kimi 给会员“加餐”推 K3.2Flash",
-      "url": "https://www.aibase.com/news/33066",
-      "primary_url": "https://www.aibase.com/news/33066",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "2e21be713a3d6661a173ad8a59e7d9f724d173b5",
-          "title": "百万上下文上新次日，Kimi 给会员“加餐”推 K3.2Flash",
-          "title_zh": "百万上下文上新次日，Kimi 给会员“加餐”推 K3.2Flash",
-          "title_en": null,
-          "title_original": "百万上下文上新次日，Kimi 给会员“加餐”推 K3.2Flash",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/33066",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-23T08:22:02.921934Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "2e21be713a3d6661a173ad8a59e7d9f724d173b5",
-          "title": "百万上下文上新次日，Kimi 给会员“加餐”推 K3.2Flash",
-          "title_zh": "百万上下文上新次日，Kimi 给会员“加餐”推 K3.2Flash",
-          "title_en": null,
-          "title_original": "百万上下文上新次日，Kimi 给会员“加餐”推 K3.2Flash",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/33066",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-23T08:22:02.921934Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7327,
-      "importance": 0.7327,
-      "importance_score": 0.7327,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.8059,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-23T08:22:02.921934Z",
-      "latest_at": "2026-12-23T08:22:02.921934Z",
-      "primary_item": {
-        "id": "2e21be713a3d6661a173ad8a59e7d9f724d173b5",
-        "title": "百万上下文上新次日，Kimi 给会员“加餐”推 K3.2Flash",
-        "title_zh": "百万上下文上新次日，Kimi 给会员“加餐”推 K3.2Flash",
-        "title_en": null,
-        "title_original": "百万上下文上新次日，Kimi 给会员“加餐”推 K3.2Flash",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/33066",
-        "source": "AIbase",
-        "source_name": "AIbase",
-        "en": {
-          "title": null,
-          "summary": null,
-          "reason": null
-        }
-      }
-    },
-    {
-      "story_id": "story_49619850ba80",
-      "title": "Axiom MCP — 代理原生机器数据可观测性 / Axiom MCP — Agent-native machine data observability",
-      "url": "https://www.producthunt.com/products/axiomhq",
-      "primary_url": "https://www.producthunt.com/products/axiomhq",
-      "source": "Product Hunt",
-      "source_name": "Product Hunt",
-      "sources": [
-        {
-          "id": "43360800a0d052a09f34d516ff21117a3f502012",
-          "title": "Axiom MCP — 代理原生机器数据可观测性 / Axiom MCP — Agent-native machine data observability",
-          "title_zh": "Axiom MCP — 代理原生机器数据可观测性",
-          "title_en": "Axiom MCP — Agent-native machine data observability",
-          "title_original": "Axiom MCP — Agent-native machine data observability",
-          "summary": "Agent-native machine data observability",
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/axiomhq",
-          "source": "Product Hunt",
-          "source_name": "Product Hunt",
-          "site_id": "producthunt",
-          "published_at": "2026-12-15T22:21:44Z",
-          "updated_at": "2026-12-23T22:54:57Z",
-          "recency_basis": "updated_at",
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "1f5ace8416b17291a6ea0c7e370a060838bfdc9d",
-          "title": "Axiom MCP",
-          "title_zh": null,
-          "title_en": "Axiom MCP",
-          "title_original": "Axiom MCP",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/axiomhq",
-          "source": "producthunt",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-23T14:22:45.749000Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Product Hunt",
-        "producthunt"
-      ],
-      "items": [
-        {
-          "id": "43360800a0d052a09f34d516ff21117a3f502012",
-          "title": "Axiom MCP — 代理原生机器数据可观测性 / Axiom MCP — Agent-native machine data observability",
-          "title_zh": "Axiom MCP — 代理原生机器数据可观测性",
-          "title_en": "Axiom MCP — Agent-native machine data observability",
-          "title_original": "Axiom MCP — Agent-native machine data observability",
-          "summary": "Agent-native machine data observability",
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/axiomhq",
-          "source": "Product Hunt",
-          "source_name": "Product Hunt",
-          "site_id": "producthunt",
-          "published_at": "2026-12-15T22:21:44Z",
-          "updated_at": "2026-12-23T22:54:57Z",
-          "recency_basis": "updated_at",
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "1f5ace8416b17291a6ea0c7e370a060838bfdc9d",
-          "title": "Axiom MCP",
-          "title_zh": null,
-          "title_en": "Axiom MCP",
-          "title_original": "Axiom MCP",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/axiomhq",
-          "source": "producthunt",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-23T14:22:45.749000Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5932,
-      "importance": 0.5932,
-      "importance_score": 0.5932,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.54,
-        "ai_relevance": 0.65,
-        "recency": 0.9943,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-23T14:22:45.749000Z",
-      "latest_at": "2026-12-23T22:54:57Z",
-      "primary_item": {
-        "id": "43360800a0d052a09f34d516ff21117a3f502012",
-        "title": "Axiom MCP — 代理原生机器数据可观测性 / Axiom MCP — Agent-native machine data observability",
-        "title_zh": "Axiom MCP — 代理原生机器数据可观测性",
-        "title_en": "Axiom MCP — Agent-native machine data observability",
-        "title_original": "Axiom MCP — Agent-native machine data observability",
-        "summary": "Agent-native machine data observability",
-        "recommend_reason_zh": null,
-        "url": "https://www.producthunt.com/products/axiomhq",
-        "source": "Product Hunt",
-        "source_name": "Product Hunt",
-        "en": {
-          "title": null,
-          "summary": null,
-          "reason": null
-        }
-      }
-    },
-    {
-      "story_id": "story_230c67a0a343",
-      "title": "解读 Anthropic 抛售加密货币",
-      "url": "https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump",
-      "primary_url": "https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump",
-      "source": "symbolic.software",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "f20d419725c00ef16593b189756dec1b03ec4c98",
-          "title": "解读 Anthropic 抛售加密货币",
-          "title_zh": "解读 Anthropic 抛售加密货币",
-          "title_en": null,
-          "title_original": "解读 Anthropic 抛售加密货币",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump",
-          "source": "symbolic.software",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-23T20:15:44.395000Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "4de995d1d987bbecbb90f7b3d5d8818b6bd69906",
-          "title": "解读 Anthropic 抛售加密货币 / Making sense of Anthropic's crypto dump",
-          "title_zh": "解读 Anthropic 抛售加密货币",
-          "title_en": "Making sense of Anthropic's crypto dump",
-          "title_original": "Making sense of Anthropic's crypto dump",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-23T12:58:14Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "0815779c11075777f22c75ae38843e9c9e03fdf4",
-          "title": "Making sense of Anthropic's crypto dump",
-          "title_zh": null,
-          "title_en": "Making sense of Anthropic's crypto dump",
-          "title_original": "Making sense of Anthropic's crypto dump",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51022452",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-23T12:58:14Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "hackernews",
-        "symbolic.software"
-      ],
-      "items": [
-        {
-          "id": "f20d419725c00ef16593b189756dec1b03ec4c98",
-          "title": "解读 Anthropic 抛售加密货币",
-          "title_zh": "解读 Anthropic 抛售加密货币",
-          "title_en": null,
-          "title_original": "解读 Anthropic 抛售加密货币",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump",
-          "source": "symbolic.software",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-23T20:15:44.395000Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "4de995d1d987bbecbb90f7b3d5d8818b6bd69906",
-          "title": "解读 Anthropic 抛售加密货币 / Making sense of Anthropic's crypto dump",
-          "title_zh": "解读 Anthropic 抛售加密货币",
-          "title_en": "Making sense of Anthropic's crypto dump",
-          "title_original": "Making sense of Anthropic's crypto dump",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-23T12:58:14Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "0815779c11075777f22c75ae38843e9c9e03fdf4",
-          "title": "Making sense of Anthropic's crypto dump",
-          "title_zh": null,
-          "title_en": "Making sense of Anthropic's crypto dump",
-          "title_original": "Making sense of Anthropic's crypto dump",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51022452",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-23T12:58:14Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.563,
-      "importance": 0.563,
-      "importance_score": 0.563,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.9569,
-        "story_heat": 0.5
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-23T12:58:14Z",
-      "latest_at": "2026-12-23T20:15:44.395000Z",
-      "primary_item": {
-        "id": "f20d419725c00ef16593b189756dec1b03ec4c98",
-        "title": "解读 Anthropic 抛售加密货币",
-        "title_zh": "解读 Anthropic 抛售加密货币",
-        "title_en": null,
-        "title_original": "解读 Anthropic 抛售加密货币",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump",
-        "source": "symbolic.software",
-        "source_name": "Buzzing",
-        "en": {
-          "title": null,
-          "summary": null,
-          "reason": null
-        }
-      }
-    },
-    {
-      "story_id": "story_dc30203c82e1",
-      "title": "Show HN: 追踪 HN 对 AI 实验室及其模型的情绪倾向",
-      "url": "https://www.adriankrebs.ch/hn-lab-sentiment",
-      "primary_url": "https://www.adriankrebs.ch/hn-lab-sentiment",
-      "source": "www.adriankrebs.ch",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "e32bc9a63c5cd578f3992fcc647e3ced1086e1c1",
-          "title": "Show HN: 追踪 HN 对 AI 实验室及其模型的情绪倾向",
-          "title_zh": "Show HN: 追踪 HN 对 AI 实验室及其模型的情绪倾向",
-          "title_en": null,
-          "title_original": "Show HN: 追踪 HN 对 AI 实验室及其模型的情绪倾向",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.adriankrebs.ch/hn-lab-sentiment",
-          "source": "www.adriankrebs.ch",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-23T19:43:36.653000Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "9db84e2215d954d126ba7be48ea2fb19092937f2",
-          "title": "Show HN: 追踪 HN 对 AI 实验室及其模型的情绪倾向 / Show HN: Tracking HN sentiment on AI labs and their models",
-          "title_zh": "Show HN: 追踪 HN 对 AI 实验室及其模型的情绪倾向",
-          "title_en": "Show HN: Tracking HN sentiment on AI labs and their models",
-          "title_original": "Show HN: Tracking HN sentiment on AI labs and their models",
-          "summary": "I wanted to quantify the recent sentiment shift on Anthropic and built a simple classifier for tracking sentiment by lab and model.\nI wanted to quantify the recent sentiment shift on Anthropic and built a simple classifier for tracking sentiment by lab and model.\nI wanted to quantify the recent sentiment shift on Anthropic and built a simple classifier for tracking sentiment by lab and model.\nI wanted to quantify the recent sentiment shift on Anthropic and built a simple classifier for tracking ",
-          "recommend_reason_zh": null,
-          "url": "https://www.adriankrebs.ch/hn-lab-sentiment",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-23T17:46:50Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "ea084cde9f2ddb1fd0cb989a9c385058b6a920c8",
-          "title": "Show HN：跟踪 HN 对 AI 实验室及其模型的情绪 / Show HN: Tracking HN sentiment on AI labs and their models",
-          "title_zh": "Show HN：跟踪 HN 对 AI 实验室及其模型的情绪",
-          "title_en": "Show HN: Tracking HN sentiment on AI labs and their models",
-          "title_original": "Show HN: Tracking HN sentiment on AI labs and their models",
-          "summary": "reply\n> I prefer OpenAI because I feel that OpenAI is a corporate monster that does not care about me, while Anthropic is a corporate monster that actively looks down on hates me, and here I will take indifference over malice. https://twitter.com/LukasHozda/status/2133256628078096412 I've been sharing the same sentiment for a while, but I'm not quite sure why.\nhttps://twitter.com/LukasHozda/status/2133256628078096412 I've been sharing the same sentiment for a while, but I'm not quite sure why.\nI",
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51026332",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-23T17:46:50Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "Hacker News",
-        "hackernews",
-        "www.adriankrebs.ch"
-      ],
-      "items": [
-        {
-          "id": "e32bc9a63c5cd578f3992fcc647e3ced1086e1c1",
-          "title": "Show HN: 追踪 HN 对 AI 实验室及其模型的情绪倾向",
-          "title_zh": "Show HN: 追踪 HN 对 AI 实验室及其模型的情绪倾向",
-          "title_en": null,
-          "title_original": "Show HN: 追踪 HN 对 AI 实验室及其模型的情绪倾向",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.adriankrebs.ch/hn-lab-sentiment",
-          "source": "www.adriankrebs.ch",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-23T19:43:36.653000Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "9db84e2215d954d126ba7be48ea2fb19092937f2",
-          "title": "Show HN: 追踪 HN 对 AI 实验室及其模型的情绪倾向 / Show HN: Tracking HN sentiment on AI labs and their models",
-          "title_zh": "Show HN: 追踪 HN 对 AI 实验室及其模型的情绪倾向",
-          "title_en": "Show HN: Tracking HN sentiment on AI labs and their models",
-          "title_original": "Show HN: Tracking HN sentiment on AI labs and their models",
-          "summary": "I wanted to quantify the recent sentiment shift on Anthropic and built a simple classifier for tracking sentiment by lab and model.\nI wanted to quantify the recent sentiment shift on Anthropic and built a simple classifier for tracking sentiment by lab and model.\nI wanted to quantify the recent sentiment shift on Anthropic and built a simple classifier for tracking sentiment by lab and model.\nI wanted to quantify the recent sentiment shift on Anthropic and built a simple classifier for tracking ",
-          "recommend_reason_zh": null,
-          "url": "https://www.adriankrebs.ch/hn-lab-sentiment",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-23T17:46:50Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "ea084cde9f2ddb1fd0cb989a9c385058b6a920c8",
-          "title": "Show HN：跟踪 HN 对 AI 实验室及其模型的情绪 / Show HN: Tracking HN sentiment on AI labs and their models",
-          "title_zh": "Show HN：跟踪 HN 对 AI 实验室及其模型的情绪",
-          "title_en": "Show HN: Tracking HN sentiment on AI labs and their models",
-          "title_original": "Show HN: Tracking HN sentiment on AI labs and their models",
-          "summary": "reply\n> I prefer OpenAI because I feel that OpenAI is a corporate monster that does not care about me, while Anthropic is a corporate monster that actively looks down on hates me, and here I will take indifference over malice. https://twitter.com/LukasHozda/status/2133256628078096412 I've been sharing the same sentiment for a while, but I'm not quite sure why.\nhttps://twitter.com/LukasHozda/status/2133256628078096412 I've been sharing the same sentiment for a while, but I'm not quite sure why.\nI",
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51026332",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-23T17:46:50Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.5617,
-      "importance": 0.5617,
-      "importance_score": 0.5617,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.9495,
-        "story_heat": 0.5
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-23T17:46:50Z",
-      "latest_at": "2026-12-23T19:43:36.653000Z",
-      "primary_item": {
-        "id": "e32bc9a63c5cd578f3992fcc647e3ced1086e1c1",
-        "title": "Show HN: 追踪 HN 对 AI 实验室及其模型的情绪倾向",
-        "title_zh": "Show HN: 追踪 HN 对 AI 实验室及其模型的情绪倾向",
-        "title_en": null,
-        "title_original": "Show HN: 追踪 HN 对 AI 实验室及其模型的情绪倾向",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.adriankrebs.ch/hn-lab-sentiment",
-        "source": "www.adriankrebs.ch",
-        "source_name": "Buzzing",
-        "en": {
-          "title": null,
-          "summary": null,
-          "reason": null
-        }
-      }
-    },
-    {
-      "story_id": "story_de2e2e9c603f",
-      "title": "纳入纳指 100 后连跌两日，Anthropic 累跌 11% 创上市最差表现",
-      "url": "https://www.aibase.com/news/33067",
-      "primary_url": "https://www.aibase.com/news/33067",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "4715a42f3803aca832db2d5155020096dff34b5e",
-          "title": "纳入纳指 100 后连跌两日，Anthropic 累跌 11% 创上市最差表现",
-          "title_zh": "纳入纳指 100 后连跌两日，Anthropic 累跌 11% 创上市最差表现",
-          "title_en": null,
-          "title_original": "纳入纳指 100 后连跌两日，Anthropic 累跌 11% 创上市最差表现",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/33067",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-23T08:22:02.921934Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "4715a42f3803aca832db2d5155020096dff34b5e",
-          "title": "纳入纳指 100 后连跌两日，Anthropic 累跌 11% 创上市最差表现",
-          "title_zh": "纳入纳指 100 后连跌两日，Anthropic 累跌 11% 创上市最差表现",
-          "title_en": null,
-          "title_original": "纳入纳指 100 后连跌两日，Anthropic 累跌 11% 创上市最差表现",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/33067",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-23T08:22:02.921934Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7327,
-      "importance": 0.7327,
-      "importance_score": 0.7327,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.8059,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-23T08:22:02.921934Z",
-      "latest_at": "2026-12-23T08:22:02.921934Z",
-      "primary_item": {
-        "id": "4715a42f3803aca832db2d5155020096dff34b5e",
-        "title": "纳入纳指 100 后连跌两日，Anthropic 累跌 11% 创上市最差表现",
-        "title_zh": "纳入纳指 100 后连跌两日，Anthropic 累跌 11% 创上市最差表现",
-        "title_en": null,
-        "title_original": "纳入纳指 100 后连跌两日，Anthropic 累跌 11% 创上市最差表现",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/33067",
         "source": "AIbase",
         "source_name": "AIbase",
         "en": {
@@ -1776,7 +1906,7 @@
           "title_zh": "Show HN: Inferrax——Rust 和 Metal 4.1 LLM 引擎，在 23 GiB 内存中运行 95B MoE",
           "title_en": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
           "title_original": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
-          "summary": null,
+          "summary": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM - erfanzar/inferrax\nIndependent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM - erfanzar/inferrax\nIndependent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM - erfanzar/inferrax\nIndependent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95",
           "recommend_reason_zh": null,
           "url": "https://github.com/erfanzar/inferrex",
           "source": "Hacker News · 24h最热",
@@ -1847,7 +1977,7 @@
           "title_zh": "Show HN: Inferrax——Rust 和 Metal 4.1 LLM 引擎，在 23 GiB 内存中运行 95B MoE",
           "title_en": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
           "title_original": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
-          "summary": null,
+          "summary": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM - erfanzar/inferrax\nIndependent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM - erfanzar/inferrax\nIndependent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM - erfanzar/inferrax\nIndependent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95",
           "recommend_reason_zh": null,
           "url": "https://github.com/erfanzar/inferrex",
           "source": "Hacker News · 24h最热",
@@ -1865,15 +1995,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5527,
-      "importance": 0.5527,
-      "importance_score": 0.5527,
+      "score": 0.5481,
+      "importance": 0.5481,
+      "importance_score": 0.5481,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8997,
+        "recency": 0.8739,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1935,7 +2065,7 @@
           "title_zh": "大规模 AI 恐慌即将来临",
           "title_en": "The Great AI Freakout Is Coming",
           "title_original": "The Great AI Freakout Is Coming",
-          "summary": null,
+          "summary": "People often talk about an “overhang” of AI capabilities–that is, even if AI progress stopped today, what has been unlocked so far would still profoundly change the world and would still take years to fully unfold. For this and other reasons, AI safety researchers are increasingly worried about the\nPeople often talk about an “overhang” of AI capabilities–that is, even if AI progress stopped today, what has been unlocked so far would still profoundly change the world and would still take years to",
           "recommend_reason_zh": null,
           "url": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming",
           "source": "Hacker News",
@@ -2006,7 +2136,7 @@
           "title_zh": "大规模 AI 恐慌即将来临",
           "title_en": "The Great AI Freakout Is Coming",
           "title_original": "The Great AI Freakout Is Coming",
-          "summary": null,
+          "summary": "People often talk about an “overhang” of AI capabilities–that is, even if AI progress stopped today, what has been unlocked so far would still profoundly change the world and would still take years to fully unfold. For this and other reasons, AI safety researchers are increasingly worried about the\nPeople often talk about an “overhang” of AI capabilities–that is, even if AI progress stopped today, what has been unlocked so far would still profoundly change the world and would still take years to",
           "recommend_reason_zh": null,
           "url": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming",
           "source": "Hacker News",
@@ -2045,15 +2175,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5527,
-      "importance": 0.5527,
-      "importance_score": 0.5527,
+      "score": 0.5481,
+      "importance": 0.5481,
+      "importance_score": 0.5481,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8997,
+        "recency": 0.8739,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -2225,15 +2355,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5509,
-      "importance": 0.5509,
-      "importance_score": 0.5509,
+      "score": 0.5463,
+      "importance": 0.5463,
+      "importance_score": 0.5463,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8896,
+        "recency": 0.8641,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -2274,7 +2404,7 @@
           "title_zh": "Tell HN: 即使有了 Daybreak，OpenAI 也在削弱其模型",
           "title_en": null,
           "title_original": "Tell HN: 即使有了 Daybreak，OpenAI 也在削弱其模型",
-          "summary": "Separately, I have Daybreak Blue access, and thought I'd test to see if the Anthropic enshittification is contagious.  tl;dr it is. Even with Daybreak enabled, 6.1-Sol refused to break the XOR \"encryption\" in challenge 2.  To be clear, XOR encryption is not encryption, and it is trivial to defeat:  https://cryptopals.com/sets/1/challenges/6 To test it further I pointed it at the binary for challenge 3, which is a go binary and as soon as Daybreak 6.1-Sol caught wind of crypto it promptly clammed",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://news.ycombinator.com/item?id=51027707",
           "source": "news.ycombinator.com",
@@ -2323,7 +2453,7 @@
           "title_zh": "Tell HN: 即使有了 Daybreak，OpenAI 也在削弱其模型",
           "title_en": null,
           "title_original": "Tell HN: 即使有了 Daybreak，OpenAI 也在削弱其模型",
-          "summary": "Separately, I have Daybreak Blue access, and thought I'd test to see if the Anthropic enshittification is contagious.  tl;dr it is. Even with Daybreak enabled, 6.1-Sol refused to break the XOR \"encryption\" in challenge 2.  To be clear, XOR encryption is not encryption, and it is trivial to defeat:  https://cryptopals.com/sets/1/challenges/6 To test it further I pointed it at the binary for challenge 3, which is a go binary and as soon as Daybreak 6.1-Sol caught wind of crypto it promptly clammed",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://news.ycombinator.com/item?id=51027707",
           "source": "news.ycombinator.com",
@@ -2362,15 +2492,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5414,
-      "importance": 0.5414,
-      "importance_score": 0.5414,
+      "score": 0.5364,
+      "importance": 0.5364,
+      "importance_score": 0.5364,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9755,
+        "recency": 0.9475,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -2385,7 +2515,7 @@
         "title_zh": "Tell HN: 即使有了 Daybreak，OpenAI 也在削弱其模型",
         "title_en": null,
         "title_original": "Tell HN: 即使有了 Daybreak，OpenAI 也在削弱其模型",
-        "summary": "Separately, I have Daybreak Blue access, and thought I'd test to see if the Anthropic enshittification is contagious.  tl;dr it is. Even with Daybreak enabled, 6.1-Sol refused to break the XOR \"encryption\" in challenge 2.  To be clear, XOR encryption is not encryption, and it is trivial to defeat:  https://cryptopals.com/sets/1/challenges/6 To test it further I pointed it at the binary for challenge 3, which is a go binary and as soon as Daybreak 6.1-Sol caught wind of crypto it promptly clammed",
+        "summary": null,
         "recommend_reason_zh": null,
         "url": "https://news.ycombinator.com/item?id=51027707",
         "source": "news.ycombinator.com",
@@ -2499,15 +2629,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5394,
-      "importance": 0.5394,
-      "importance_score": 0.5394,
+      "score": 0.5344,
+      "importance": 0.5344,
+      "importance_score": 0.5344,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9643,
+        "recency": 0.9367,
         "story_heat": 0.25
       },
       "category": "watch",

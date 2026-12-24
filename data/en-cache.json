@@ -1415,6 +1415,10 @@
     "at": "2026-12-18T11:18:39.503359Z",
     "text": ""
   },
+  "en1|summary|cc4c89839c3573e6bd381a94fc197fba400c7f02": {
+    "at": "2026-12-24T01:19:35.091965Z",
+    "text": ""
+  },
   "en1|summary|cc7c90188b2498d3b4f7c555a05378310d151665": {
     "at": "2026-12-13T06:51:19.265159Z",
     "text": "Two commands I used to type back to back every time, so I merged them into one: first ask one question at a time until there's no ambiguity, then a four-step interrogation that changes only the smallest single line. Includes the full instruction text, routing table, three fixes for cross-talk, and a verification script — paste into Trae and it works.\n\nI have a fixed habit when I work: first have the AI clarify the requirement, then let it act — and touch only what needs touching. These were originally two commands, and I'd almost always type them twice in a row. So I merged them into one: hit a single slash, and it asks what needs asking first, then changes just that one line.\n\nThe previous post, AI33, covered how to block a single patch — if one sentence can explain it, don't write three layers of validation; first work out whether the program is missing a fact or a judgment. This post goes one level further: writing \"who to ask first, when to stop\" into a single fixed command. The five forms of over-engineering and the \"rule or code\" test from AI33 won't be repeated here.\n\nFirst, the source: the requirement-clarification section borrows from Matt Pocock's grill-me approach — have the AI interview you instead, asking until both sides agree on what's meant (grill-me). I adapted it to one question at a time for how I use Trae, then merged it with the original \"don't change things you shouldn't\" instruction into one. What follows runs in this order: what each of the two halves handles → how to split them → why they can be merged → where they cross wires → putting it into Trae → having the AI write it for you → when not to use it → how to verify it. Full instructions at the end."
@@ -1554,6 +1558,10 @@
   "en1|summary|e02efe9befd6689f232a46c019382a42abe0f7ef": {
     "at": "2026-12-12T07:04:16.971074Z",
     "text": "A multi-agent architecture where a production Agent collaborates with design and performance experts, examining the responsibilities of Agents, tools, and designers, the boundaries of human takeover, and system value assessed by quality, correction cost, and cycle time.\n\nWord count: 2,270 | Reading time: approx. 7 minutes\n\nPutting Agents into production requires balancing real-world metrics such as system scale, level of human involvement, operating cost, and failure attribution. Multi-agent architectures and human-machine collaboration are key practical paths for Vision-type tasks. Post-training of large models, inference optimization, and agent safety evaluation form the current engineering focus.\n\nIntended for AI platform engineers, Agent system architects, and AI delivery leads.\n\nAI is moving from an assistant that answers questions to a worker that can understand goals, call systems, and complete tasks. As Agents enter enterprise workflows, the challenge is no longer just \"how to build the AI,\" but which work can be handed to AI, how to accept the results, and how to manage its permissions, costs, and risks.\n\nOn December 18–19, the 2026 AICon Artificial Intelligence Development and Application Conference · Beijing will be held at the Crowne Plaza Beijing Sun Palace. This year's conference, themed \"Exploring the Boundaries of AI Applications,\" will"
+  },
+  "en1|summary|e0a4ebae1bdfa003c8b5ee8358e38f11a24e9124": {
+    "at": "2026-12-24T01:19:35.091965Z",
+    "text": ""
   },
   "en1|summary|e12fea14f3eec504a221d1f3495c4909a4c1ff2c": {
     "at": "2026-12-16T17:21:17.887305Z",
@@ -2767,6 +2775,10 @@
     "at": "2026-12-23T09:19:43.360233Z",
     "text": ""
   },
+  "en1|title|2e72086331e2763a6b174d02885b026b4c12f0cf": {
+    "at": "2026-12-24T01:19:35.091965Z",
+    "text": ""
+  },
   "en1|title|2f0e53fc2c327503b6508c6635c74f6b0191b3b5": {
     "at": "2026-12-23T11:18:44.431901Z",
     "text": ""
@@ -3703,6 +3715,10 @@
     "at": "2026-12-15T05:25:02.007138Z",
     "text": ""
   },
+  "en1|title|617cd9b643e520bbc7204023e2d5e203c77bc35f": {
+    "at": "2026-12-24T01:19:35.091965Z",
+    "text": ""
+  },
   "en1|title|61990783177a963fca9a61b1fd6c627247e99e15": {
     "at": "2026-12-08T05:41:10.697754Z",
     "text": "Roundup of recently released AI voice models"
@@ -4062,6 +4078,10 @@
   "en1|title|731de77134d2a83f1e286539df84aac8f25c7208": {
     "at": "2026-12-08T08:12:01.540028Z",
     "text": "Agents don't clock off, so servers can't just chase peak performance: HPE ProLiant Gen13 starts weighing long-term stability and Token economics"
+  },
+  "en1|title|73385a83db0c64705c6d4d402464a0e9b93a375c": {
+    "at": "2026-12-24T01:19:35.091965Z",
+    "text": ""
   },
   "en1|title|73b0e4fe0db049d7f9897b7c956e936965b4c30c": {
     "at": "2026-12-08T22:24:21.315752Z",
@@ -5027,6 +5047,10 @@
     "at": "2026-12-16T06:25:10.543523Z",
     "text": ""
   },
+  "en1|title|a5cdc8f8b178f6519fd6809c8303609fa3de8b1a": {
+    "at": "2026-12-24T01:19:35.091965Z",
+    "text": ""
+  },
   "en1|title|a61ad042cc43e0006d12f37b011ead8f5a9b5748": {
     "at": "2026-12-14T07:34:31.014852Z",
     "text": ""
@@ -5081,6 +5105,10 @@
   },
   "en1|title|a8cdd2307529fe057c296c6ea91bf29115ce293e": {
     "at": "2026-12-16T14:18:56.914377Z",
+    "text": ""
+  },
+  "en1|title|a8edf21dac214e8903f263de8af979bce82e59d1": {
+    "at": "2026-12-24T01:19:35.091965Z",
     "text": ""
   },
   "en1|title|a92217b36b57732303c447fe658f73a961ad11c9": {
@@ -5382,6 +5410,10 @@
   "en1|title|b8613bb13b63fae3d1424797f3bd9b1f13735573": {
     "at": "2026-12-13T02:54:46.539488Z",
     "text": "In-depth analysis of the current US-China AI gap"
+  },
+  "en1|title|b897ba2845fdf0843c93f14cd9a8cce6f0410c10": {
+    "at": "2026-12-24T01:19:35.091965Z",
+    "text": ""
   },
   "en1|title|b8a6fcf0350eb9e0cf6fa50bd4094b20f859a9e9": {
     "at": "2026-12-23T21:21:28.454595Z",
@@ -6031,6 +6063,10 @@
     "at": "2026-12-05T04:22:04.592326Z",
     "text": "Goodbye, Claude: China's SOTA model has arrived"
   },
+  "en1|title|dbe2a10c91eadb41e8b53f03c565c7c6320aacef": {
+    "at": "2026-12-24T01:19:35.091965Z",
+    "text": ""
+  },
   "en1|title|dc8b47c4023b5ba32cbe4474aead5485d52df576": {
     "at": "2026-12-15T08:28:38.100908Z",
     "text": ""
@@ -6089,6 +6125,10 @@
   },
   "en1|title|df9e8ee90e8b84470302557a4a077070fe7677c6": {
     "at": "2026-12-14T17:24:26.649216Z",
+    "text": ""
+  },
+  "en1|title|dfae372564bc4d530d47d8dfd6324524844c6ccc": {
+    "at": "2026-12-24T01:19:35.091965Z",
     "text": ""
   },
   "en1|title|dfba2e862d2dd345d979649742f6b7e8dc8bfc3c": {
