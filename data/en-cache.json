@@ -311,6 +311,10 @@
     "at": "2026-12-06T23:24:22.893531Z",
     "text": "AI can operate your computer for you, but the awkward part is that the moment it starts, it fights you for the mouse and steals focus. This article breaks down Codex's Computer-Use Harness and examines how Codex's impact on control of your computer can be kept to a minimum."
   },
+  "en1|summary|2489158a195a658a234ebd45bfc37c6a3fb27570": {
+    "at": "2026-12-24T14:18:36.899024Z",
+    "text": ""
+  },
   "en1|summary|24b8d1c588da0ce99baa48cdea721efe1de32824": {
     "at": "2026-12-21T05:20:27.031036Z",
     "text": ""
@@ -862,6 +866,10 @@
   "en1|summary|71d51b74fbabbee164ef6e5078d1daedcef4e4ef": {
     "at": "2026-12-09T02:38:40.748138Z",
     "text": "This article explains how to use Agent execution traces recorded in Strands Evals to evaluate Skill selection and instruction following, how to add deterministic Skill-routing checks to test suites, and how to use AgentCore Evaluations to assess a Skill’s actual execution behavior based on OpenTelemetry Trace.\n\nLength: 7,458 characters. Reading time: about 24 minutes.\n\nGeneral-purpose agents need to be integrated into enterprise-grade business processes, but hardcoded rules lead to poor maintainability. Skills are modular instruction units that encapsulate domain tasks in a standardized format such as SKILL.md. Based on the open Agent Skills standard, Skills can be reused across platforms and loaded on demand.\n\nSkills decouple business logic from the agent core, improving maintainability; they support declarative definition of high-value workflows such as compliance and document processing; and they follow open standards to enable cross-runtime portability.\n\nAudience: AI engineering leads, LLM application architects, SR."
+  },
+  "en1|summary|7206956d0dfee328d5e72d3793eba37d0273bf4d": {
+    "at": "2026-12-24T14:18:36.899024Z",
+    "text": ""
   },
   "en1|summary|720e9bcf4e1c2657e0f0cddaa3a027043e4707b8": {
     "at": "2026-12-09T12:52:40.569779Z",
@@ -4419,6 +4427,10 @@
     "at": "2026-12-14T11:23:19.775720Z",
     "text": ""
   },
+  "en1|title|7a29d7774f286c0009d17f6c3d511e9a1c6a892b": {
+    "at": "2026-12-24T14:18:36.899024Z",
+    "text": ""
+  },
   "en1|title|7a70836ace7f13632229972dd3460b5fa5df9a6c": {
     "at": "2026-12-11T16:28:43.145900Z",
     "text": "From RAW to Agent: How I Built a Desktop App That Edits Photos and Teaches"
@@ -4833,6 +4845,10 @@
   },
   "en1|title|9062e3da60fc1c0fe18e6f22db4d413850f9c674": {
     "at": "2026-12-14T07:34:31.014852Z",
+    "text": ""
+  },
+  "en1|title|90f674e2b48af20a2924a5073bf7302d41f47f5b": {
+    "at": "2026-12-24T14:18:36.899024Z",
     "text": ""
   },
   "en1|title|911f916a87b46f6c3a97211ea0983926cb6a3406": {
@@ -6094,6 +6110,10 @@
   "en1|title|cd6e8ba3b51691332172e74b8043bd5cd5b60dc4": {
     "at": "2026-12-08T05:41:10.697754Z",
     "text": "MiniMax open-sources MFlashKV: domestic SSD approach cuts costs by about 99.4%"
+  },
+  "en1|title|cd81bc6d6c7abe513724ad9d92a650470ec73966": {
+    "at": "2026-12-24T14:18:36.899024Z",
+    "text": ""
   },
   "en1|title|cda4b1b5deea91c4fbe5733f69f464da1d48dfa0": {
     "at": "2026-12-14T07:34:31.014852Z",
@@ -10022,6 +10042,10 @@
   "en2|reason|a847115ebb72e8df95f7866295c9ce520bd5091a": {
     "at": "2026-12-13T19:56:03.610828Z",
     "text": "A 20-year ERP backend developer built an AI mistake notebook for his high-schooler that aligns exam papers and answer sheets by question number, uses DeepSeek V4 Pro for answers and error causes, and adds data isolation after a privacy warning."
+  },
+  "en2|reason|a89b78a1f213fe18f869b55ca78584f0977cddbc": {
+    "at": "2026-12-24T14:18:36.899024Z",
+    "text": ""
   },
   "en2|reason|a8b9614132a4596f7dd4c451978100fa4db5916a": {
     "at": "2026-12-13T06:51:19.265159Z",
