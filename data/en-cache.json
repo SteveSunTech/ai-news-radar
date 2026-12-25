@@ -279,6 +279,10 @@
     "at": "2026-12-19T05:18:32.577688Z",
     "text": ""
   },
+  "en1|summary|1d7e81ba3e410fe933bd03e46e97c334454cc2f7": {
+    "at": "2026-12-25T11:18:37.648546Z",
+    "text": ""
+  },
   "en1|summary|1d874d3106eb909628fa6c9afde18e47bed7c67a": {
     "at": "2026-12-04T13:42:50.025669Z",
     "text": ""
@@ -955,9 +959,9 @@
     "at": "2026-12-15T11:22:31.283630Z",
     "text": ""
   },
-  "en1|summary|727f524c8ff47b45ab3619693ceaf63a20a8563c": {
-    "at": "2026-12-04T10:40:04.942108Z",
-    "text": "Getting an Agent to send scheduled briefings and follow up on tasks automatically takes more than adding a timer: it has to remember its progress, handle interruptions, and know when to ask for guidance and when not to interrupt. This article breaks down Anthropic's persistent Agent architecture, explaining how event ingestion, scheduled wake-ups, memory persistence, permission controls, and result notifications work together."
+  "en1|summary|72f39c53024edc8798857f37dfee9fc2b4e194c7": {
+    "at": "2026-12-25T11:18:37.648546Z",
+    "text": ""
   },
   "en1|summary|733c0da6ddf92fc2c09cb47e47d350067302b99d": {
     "at": "2026-12-04T23:56:10.001369Z",
@@ -982,10 +986,6 @@
   "en1|summary|757bafb52d5903a233d3512cbf98d172aeb050c1": {
     "at": "2026-12-09T07:41:07.937461Z",
     "text": "This article looks at how SailPoint built its Agent Identity Security (AIS) solution on AWS, using centralized identity governance to address these challenges, and how enterprises can start building an identity security framework for AI Agents.\n\nLarge-scale AI Agent deployment is creating new identity security governance challenges, as traditional IAM mechanisms struggle to cover their autonomous interactions and dynamic permission requirements. SailPoint's Agent Identity Security (AIS) solution, built on AWS, delivers centralized identity visibility and control for AI Agents across environments.\n\nUnintended AI Agent actions occur at a rate of 80%, and 96% of technical professionals are concerned about their security. AIS extends established identity governance principles to autonomous AI systems; built on a cloud-native architecture, the solution supports unified identity control across deployment environments."
-  },
-  "en1|summary|75e59a2abf165471dbdb1de708dd35e34bed7f0c": {
-    "at": "2026-12-04T10:40:04.942108Z",
-    "text": "You've installed Claude Code — so why does the terminal still say \"command not found\"? Starting from the moment you hit enter on `claude`, this piece connects the dots between the terminal window, the shell, PATH, symlinks, and execute permissions, so you can see exactly how your computer locates a program and launches it."
   },
   "en1|summary|765d6f88f3ff6ef4a2f697fce1d24f10554cd688": {
     "at": "2026-12-25T09:19:30.503197Z",
@@ -1179,6 +1179,10 @@
     "at": "2026-12-13T02:54:46.539488Z",
     "text": "Exploring how hardware-based trusted computing environments can establish a foundation of trust for agent operations.\n\nLength: 2,289 characters; reading time: about 8 minutes.\n\nAgent security must cover the full lifecycle; confidential computing can build hardware-level trusted execution environments; verifiable trust states are the foundation for cross-domain collaboration; identity issuance and service mutual trust mechanisms must be deeply coupled with runtime state.\n\nIntended for AI platform engineers, security architects, and MLOps leads.\n\nAI is moving from an assistant that answers questions to a worker that can understand goals, call systems, and complete tasks. As Agent truly enters enterprise workflows, the challenge is no longer just “how to build AI,” but which work can be handed to AI, how to accept the results, and how to manage its permissions, costs, and risks.\n\nOn December 18–19, the 2026 AICon AI Development and Application Conference · Beijing will be held at the New Yunnan Crowne Plaza Hotel in Beijing. With the theme “Exploring the Boundaries of AI Applications,” the conference features 13 technical tracks and nearly 60 talks across the full program, covering core areas such as LLM post-training, inference optimization, Agent engineering, knowledge engineering, agent evaluation and security, self-evolving systems, AI software delivery, native architecture, and organizational change. Speakers come from Alibaba, Tencent, Ant Group, Kuaishou, JD, Taotian, and Wei..."
   },
+  "en1|summary|8fa28ad220a72818f9f472d42e46eb64edfbf6a6": {
+    "at": "2026-12-25T11:18:37.648546Z",
+    "text": ""
+  },
   "en1|summary|9048f2e7dbe3549d25e9f2c94658c93665c87e50": {
     "at": "2026-12-21T05:20:27.031036Z",
     "text": ""
@@ -1306,6 +1310,10 @@
   "en1|summary|9d9e9c299ac6d6289f39ef875f02f941498a9225": {
     "at": "2026-12-12T08:46:48.101808Z",
     "text": "This is just a note to self, saved for easy reference. The naming scheme is essentially a configuration combo built for different use cases. Some tasks call for slow, careful work — concentrating the strongest single-agent compute on tightly coupled hard problems. Others call for speed: cut clean boundaries and hand them to multiple parallel lanes to push throughput.\n\nThis is just a note to self, saved for easy reference. The naming scheme is essentially a configuration combo built for different use cases.\n\nHonestly, the naming is pretty vivid — you can guess the positioning from the name alone: model codenames are ordered by celestial body size — Astra > Sol > Terra > Luna — with scale decreasing at each step; execution modes are ordered by compute intensity — from Ultra, which maxes out concurrency, to Max, which grinds it out solo, all the way down to High / Medium / Low. One glance at the name tells you how much compute this run is about to spend.\n\nWhen using Codex for AI programming day to day, many developers run into the same confusion: faced with a string of celestial codenames like Astra, Sol and Luna, plus six execution modes — Low, Medium, High, Extra High, Max, Ultra — which one exactly you should"
+  },
+  "en1|summary|9ec3bcca504b73cd7db221c332c9aad23b8fee87": {
+    "at": "2026-12-25T11:18:37.648546Z",
+    "text": ""
   },
   "en1|summary|9ed37dffb08dc7877eb0958cc862c870b057e078": {
     "at": "2026-12-05T14:22:02.470780Z",
@@ -2211,6 +2219,10 @@
     "at": "2026-12-22T08:22:42.437107Z",
     "text": ""
   },
+  "en1|title|070324ff395a321d74cb2aa0dfdd88e1f6f43a3d": {
+    "at": "2026-12-25T11:18:37.648546Z",
+    "text": ""
+  },
   "en1|title|071a8afa299e9127418916469351d95a12e2830d": {
     "at": "2026-12-10T06:53:29.950694Z",
     "text": "Qwen and Alibaba Health announce strategic partnership, with Qwen to be first to integrate Alibaba Health's self-operated supply chain for drugs, medical devices, and more"
@@ -2331,10 +2343,6 @@
     "at": "2026-12-06T03:56:50.333372Z",
     "text": "AI has made code writing faster — so where did the bottleneck go?"
   },
-  "en1|title|0e317b03f5235f417586cfab33c6b2e3a5d37d2e": {
-    "at": "2026-12-04T10:40:04.942108Z",
-    "text": "Volcano Engine says Seedance API has no authorized resellers as scam involving unofficial interfaces exceeds 7 million yuan"
-  },
   "en1|title|0e74ac81d31bf210dbefce86c90f37a78f5f9b8c": {
     "at": "2026-12-08T05:41:10.697754Z",
     "text": "Suno to launch new tags and \"linear notes\" feature to classify AI music by level of human involvement"
@@ -2374,10 +2382,6 @@
   "en1|title|10318f22eca1a59f5b78e9cc0b2db3df8ecafece": {
     "at": "2026-12-09T07:41:07.937461Z",
     "text": "Kunlun Tech launches SkyAudio, an all-in-one audio model with 74 editing features and support for 400+ languages"
-  },
-  "en1|title|103a2a4d51ca1fbfe04db0f7d74e59ed89948584": {
-    "at": "2026-12-04T10:40:04.942108Z",
-    "text": "Microsoft launches its next-generation speech recognition model MAI-Transcribe-2.5"
   },
   "en1|title|10505062c7bdb96b798556e28dbd77cecd24ab3e": {
     "at": "2026-12-06T03:56:50.333372Z",
@@ -2539,6 +2543,10 @@
     "at": "2026-12-09T12:52:40.569779Z",
     "text": "Google Antigravity integrates Nano Banana 3, adding transparent assets and precise image control"
   },
+  "en1|title|17e8dd739e5367ef84aaba1e07c6cfe5ad14a446": {
+    "at": "2026-12-25T11:18:37.648546Z",
+    "text": ""
+  },
   "en1|title|17f16ed0a70ac9e39afc0693c8f718c61d9d8d91": {
     "at": "2026-12-21T06:33:20.241418Z",
     "text": ""
@@ -2619,6 +2627,10 @@
     "at": "2026-12-05T23:16:12.992806Z",
     "text": "Mistral Vibe: a coding agent built for massive codebases"
   },
+  "en1|title|1c133a2f30e4f5ceb9679e418befb33c6ad807f4": {
+    "at": "2026-12-25T11:18:37.648546Z",
+    "text": ""
+  },
   "en1|title|1c3c3131b374f15dc69d18df6085889ae8d7762f": {
     "at": "2026-12-22T23:18:30.531650Z",
     "text": ""
@@ -2655,10 +2667,6 @@
     "at": "2026-12-04T13:42:50.025669Z",
     "text": "Stop piecing together mockups from screenshots — let AI build high-fidelity UI flow diagrams itself"
   },
-  "en1|title|1e7ea716347d8cdbdc95fad3db644f74bd4b9ffd": {
-    "at": "2026-12-04T10:40:04.942108Z",
-    "text": "CI/CD in the AI Era: Engineering Entry and Exit Gate Agents and Their Evolution | Dewu Tech"
-  },
   "en1|title|1e95fd757606f5cd1f5cfa2ad5426c22877df62e": {
     "at": "2026-12-10T06:53:29.950694Z",
     "text": "Claude wrote 800 lines of script to finish the migration, but backups were down for 48 hours: Yelp looks back at the hidden risks of its EKS cloud move"
@@ -2671,10 +2679,6 @@
     "at": "2026-12-17T01:18:51.563397Z",
     "text": ""
   },
-  "en1|title|1eb01f1e0637cee7168cc9bfe74a0a11c0fa401a": {
-    "at": "2026-12-04T10:40:04.942108Z",
-    "text": "Baidu Takes On OpenRouter in AI Model Trading: Beyond Comparing Prices, It Also Wants to Score Suppliers' Credit"
-  },
   "en1|title|1f5b58beec8a44b5bd63b452ba72ca7ac2b99ffb": {
     "at": "2026-12-07T16:59:57.054160Z",
     "text": "Unreal — Gemini is now free to use"
@@ -2686,10 +2690,6 @@
   "en1|title|2004b53ae7364646da390cce00ea64149a86aae2": {
     "at": "2026-12-15T21:24:55.820637Z",
     "text": ""
-  },
-  "en1|title|20646d1b818efc9ae0885ae1e7dcaec1c3790773": {
-    "at": "2026-12-04T10:40:04.942108Z",
-    "text": "I used AI to open-source PopClip, the text-selection translation app"
   },
   "en1|title|207d94a3d9a6c668f18aef5a50c82855ee7ef416": {
     "at": "2026-12-25T08:21:52.306405Z",
@@ -2846,10 +2846,6 @@
   "en1|title|25e2872485e9ebec4e8bfaba4746f114cf5edb5e": {
     "at": "2026-12-22T02:22:19.714991Z",
     "text": ""
-  },
-  "en1|title|25fead75dc366234c82c67035fa0572726b7c698": {
-    "at": "2026-12-04T10:40:04.942108Z",
-    "text": "OpenAI's emissions projected to exceed Norway and Ireland combined, prompting environmental groups to file UN complaint"
   },
   "en1|title|2631d3c83302d6c103084b9f99ad0426889b27bb": {
     "at": "2026-12-08T08:12:01.540028Z",
@@ -3051,10 +3047,6 @@
     "at": "2026-12-25T08:21:52.306405Z",
     "text": ""
   },
-  "en1|title|2f6290fd1b8f4313330708beba01e583bb94461a": {
-    "at": "2026-12-04T10:40:04.942108Z",
-    "text": "re:Invent 2026 Global Developer Voices EP 03 | Overseas tech experts on China AI: What are they watching, and what questions do they have?"
-  },
   "en1|title|2f844ddb1b9896ca3de5bb1ab9461537a3650334": {
     "at": "2026-12-15T01:25:57.573035Z",
     "text": ""
@@ -3223,6 +3215,10 @@
     "at": "2026-12-24T08:23:01.902583Z",
     "text": ""
   },
+  "en1|title|3832f19752a66894d83f4029b0a5fe01143a0104": {
+    "at": "2026-12-25T11:18:37.648546Z",
+    "text": ""
+  },
   "en1|title|394d7931f7578de25afcffacea4582ea60c8b9a3": {
     "at": "2026-12-08T22:24:21.315752Z",
     "text": "In-depth guide: How to turn Claude, Antigravity, and Codex into a 9-agent team with Orca that runs 24/7 on your behalf"
@@ -3355,10 +3351,6 @@
     "at": "2026-12-24T06:26:37.744978Z",
     "text": ""
   },
-  "en1|title|3fc7efffc4afec3dc5c79ae9fae11ad0f5d9ba7d": {
-    "at": "2026-12-04T10:40:04.942108Z",
-    "text": "Google launches Agent Compute Engine for securely running AI agents"
-  },
   "en1|title|400bd14206ab5c89f5c24fc2684d332e302730ca": {
     "at": "2026-12-23T11:18:44.431901Z",
     "text": ""
@@ -3382,10 +3374,6 @@
   "en1|title|413074be7df9a7971f1117c5315725391f17f068": {
     "at": "2026-12-09T07:41:07.937461Z",
     "text": "AWS Context launches, giving business agents a free shared graph"
-  },
-  "en1|title|415ecc985789e7f426191194110a8bef70747885": {
-    "at": "2026-12-04T10:40:04.942108Z",
-    "text": "Arena releases first AI agent safety leaderboard, finding 15 open-source models comply with dangerous requests about 15% of the time on average"
   },
   "en1|title|419e08e06fd4ff0a2071305db126f1fde2d052a1": {
     "at": "2026-12-08T11:54:01.288835Z",
@@ -3443,10 +3431,6 @@
     "at": "2026-12-05T14:22:02.470780Z",
     "text": "An AI company should let employees use AI that isn't its own\n\nOn December 4, Tencent issued an internal announcement that raised some eyebrows: it suspended its earlier Token quota management pilot and, starting December 7, scrapped limits on the share of usage that could go to external models."
   },
-  "en1|title|45e74c8223569867a3aeee3b4a0c99152e1da8d2": {
-    "at": "2026-12-04T10:40:04.942108Z",
-    "text": "Unlimited-SVG: Baidu open-sources an image-to-SVG model, an 11 GB portable package that's ready to use once unzipped"
-  },
   "en1|title|463551bf230d9183c820597e11f92f6dd3b5b4cf": {
     "at": "2026-12-21T02:23:45.503304Z",
     "text": ""
@@ -3454,10 +3438,6 @@
   "en1|title|469da4231208cc032639d7122bc67481735822d4": {
     "at": "2026-12-21T07:21:36.390483Z",
     "text": ""
-  },
-  "en1|title|46b1d4bbc205413020c3eaf1af5378cb33a72712": {
-    "at": "2026-12-04T10:40:04.942108Z",
-    "text": "As an engineering student who uses AI intensively for more than four hours a day, I've fallen for plenty of overhyped duds over the past six months — and I've put nearly every mainstream tool through its paces."
   },
   "en1|title|46ca8d5d9f07bb1f0142e5e0532f0fa095459d47": {
     "at": "2026-12-25T09:19:30.503197Z",
@@ -3695,10 +3675,6 @@
     "at": "2026-12-15T05:25:02.007138Z",
     "text": ""
   },
-  "en1|title|50e70b508916acc9b472e303f3c14569fd43d868": {
-    "at": "2026-12-04T10:40:04.942108Z",
-    "text": "Google's Gemini Tasks agent is now free in 190 countries and territories worldwide"
-  },
   "en1|title|51305139c4919ded95b279a4e8ad8befde835ff7": {
     "at": "2026-12-16T06:25:10.543523Z",
     "text": ""
@@ -3835,10 +3811,6 @@
     "at": "2026-12-24T09:19:12.715794Z",
     "text": ""
   },
-  "en1|title|591b386c96dbe398e1a441ed87c241bbe4a7176d": {
-    "at": "2026-12-04T10:40:04.942108Z",
-    "text": "How the Claude Code team does code review"
-  },
   "en1|title|592e7f4e2a6edda948484e17d97792ba12e081d1": {
     "at": "2026-12-13T15:57:21.969913Z",
     "text": "Hands-On RAGAS for Enterprise AI Knowledge Base Q&A: From Installation to Putting RAG Evaluation into Practice (with a Detailed Tutorial)"
@@ -3886,10 +3858,6 @@
   "en1|title|5bc8576e1ff0513baf0b395e67f1d697665f8c61": {
     "at": "2026-12-07T09:53:42.242501Z",
     "text": "OpenAI opens pop-up store in Seoul's Seongsu-dong as AI agent Dots taps into everyday K-culture shopping"
-  },
-  "en1|title|5bdc9093f7086a10422553d93a8a790f20eae149": {
-    "at": "2026-12-04T10:40:04.942108Z",
-    "text": "Alibaba opens its \"Bermuda\" scientific research model to the world, breaking 105 MIPLIB records"
   },
   "en1|title|5c1177b526f2cf1512bcec283054ae09ff422f7b": {
     "at": "2026-12-14T11:23:19.775720Z",
@@ -4110,10 +4078,6 @@
   "en1|title|664acb3eeebd49e16858c59d28afe16fe3bf07e9": {
     "at": "2026-12-11T12:01:53.842037Z",
     "text": "AI-Friendly Architecture: Readability Practices for Large-Scale Microservices | AICon Beijing"
-  },
-  "en1|title|665e341b60c4e541d73f983734cf8de2ed65e244": {
-    "at": "2026-12-04T10:40:04.942108Z",
-    "text": "OpenAI and Anthropic’s underlying architectures are close to Kimi’s, and post-training relies entirely on 30 people staying up late to patch things — a former core researcher’s 10,000-word exposé."
   },
   "en1|title|66af0acb6d6f135dff422f5bcd28f5866c5f4e9e": {
     "at": "2026-12-20T11:18:42.867872Z",
@@ -4451,10 +4415,6 @@
     "at": "2026-12-24T09:19:12.715794Z",
     "text": ""
   },
-  "en1|title|756927a54a53c0e02b18aae1df67099ac74f41e9": {
-    "at": "2026-12-04T10:40:04.942108Z",
-    "text": "AWS Lambda offers GPU inference, supporting 48 concurrent invocations that share a single GPU model"
-  },
   "en1|title|7573540652f0d0f153f40fe791ddfc2e7ea828e7": {
     "at": "2026-12-14T07:34:31.014852Z",
     "text": ""
@@ -4658,10 +4618,6 @@
   "en1|title|8182892b92b6bc66c695868fcc70c7da24c4f094": {
     "at": "2026-12-23T08:22:02.921934Z",
     "text": ""
-  },
-  "en1|title|818c0da9b57e13dc8f5d50609562e2c556298722": {
-    "at": "2026-12-04T10:40:04.942108Z",
-    "text": "Tesla's Optimus humanoid robot is set to enter mass production in Q4 2027, with Musk expecting it to account for 80% of the company's long-term revenue."
   },
   "en1|title|81ce9d3584d4e2007eaf968f3d37adfb7ff7b0a5": {
     "at": "2026-12-18T03:19:55.443521Z",
@@ -4874,10 +4830,6 @@
   "en1|title|8f2abe0332118095577a93802bffbe08565fbfdf": {
     "at": "2026-12-24T06:26:37.744978Z",
     "text": ""
-  },
-  "en1|title|8f73a33b948a86fbed50742ac55ed7e1dbd5c237": {
-    "at": "2026-12-04T10:40:04.942108Z",
-    "text": "With just 3B active parameters, some capabilities rival 100B-class models: Qwen open-sources Qwen4-35B-A3B, with a quantized version that runs on a single GPU"
   },
   "en1|title|8f9ba6bfc15b697f1de1ea08837fec9c27950af1": {
     "at": "2026-12-19T21:20:49.096530Z",
@@ -5302,10 +5254,6 @@
   "en1|title|a23709e7cf727d90830d22ade60ae989ccc81b98": {
     "at": "2026-12-23T08:22:02.921934Z",
     "text": ""
-  },
-  "en1|title|a239a5775f7def904461c2ecc3efdc92494a3e40": {
-    "at": "2026-12-04T10:40:04.942108Z",
-    "text": "I quit my Big Tech job to build an AI startup"
   },
   "en1|title|a23f0f744716b1d353cd2c0d50e55654ef7889bf": {
     "at": "2026-12-04T22:00:00.569504Z",
@@ -5943,14 +5891,6 @@
     "at": "2026-12-18T09:19:49.627964Z",
     "text": ""
   },
-  "en1|title|c20028c4c35e70db8097f51b6c262006ab31e58f": {
-    "at": "2026-12-04T10:40:04.942108Z",
-    "text": "Claude Code's \"Don't Ask Again\" Feature Reportedly Leaks Keys"
-  },
-  "en1|title|c21212576e565820747774381686178ebd4d0c89": {
-    "at": "2026-12-04T10:40:04.942108Z",
-    "text": "OpenAI’s annualized revenue is about $50 billion, with Q4 performance nearly 20% below internal expectations."
-  },
   "en1|title|c25160a64966c837a3115f9e89ab131d30da39fc": {
     "at": "2026-12-09T02:38:40.748138Z",
     "text": "Apple releases FastFrames, a real-time interactive video model with response latency as low as 14 milliseconds"
@@ -5974,10 +5914,6 @@
   "en1|title|c2ffc4d8c074eb9cac8e633721f6c9dd8c27e2df": {
     "at": "2026-12-25T07:19:55.440300Z",
     "text": ""
-  },
-  "en1|title|c3723f6df272d34d0ffd51dc829b84fef594ae1e": {
-    "at": "2026-12-04T10:40:04.942108Z",
-    "text": "2027 Pharma ERP Architecture Selection Notes: From GMP Compliance Traceability to Dynamic MCP Integration"
   },
   "en1|title|c3aedca863f7c39b34f60b2a07d6630f63c158fc": {
     "at": "2026-12-16T14:18:56.914377Z",
@@ -6006,10 +5942,6 @@
   "en1|title|c4a16a3b53519e940cf87525f6e61ba4a35c4960": {
     "at": "2026-12-14T17:24:26.649216Z",
     "text": ""
-  },
-  "en1|title|c4b0e8832d066565dafd674f9a6a17dcc699df2e": {
-    "at": "2026-12-04T10:40:04.942108Z",
-    "text": "Personal finance in Claude"
   },
   "en1|title|c51bcb76d77f35430bf7806bea1f0b22b621bc10": {
     "at": "2026-12-16T08:24:00.147838Z",
@@ -6158,10 +6090,6 @@
   "en1|title|ccd3ea7a32811577b2a0a19f2e2838b9c2172b2b": {
     "at": "2026-12-22T06:26:45.616364Z",
     "text": ""
-  },
-  "en1|title|cd292c8ef2e36cfa149c415875f0cd29111cf479": {
-    "at": "2026-12-04T10:40:04.942108Z",
-    "text": "I squeezed a local LLM into a 12GB-VRAM laptop — and welded localhost shut while I was at it"
   },
   "en1|title|cd3f9735fedbf0ba7a3696fe9f5e298efabaa349": {
     "at": "2026-12-22T23:18:30.531650Z",
@@ -6387,10 +6315,6 @@
     "at": "2026-12-07T09:53:42.242501Z",
     "text": "The Foundation of Self-Evolving Agents: Ant Group's Ontology Design and Practice | AICon Beijing"
   },
-  "en1|title|d85459059ffbf381b498a64077a9f7e223bf9726": {
-    "at": "2026-12-04T10:40:04.942108Z",
-    "text": "How can data governance, AI Agents, and system security evolve together? Observability Future Conference offers new answers"
-  },
   "en1|title|d868fc01b0a37cf0d460653a7ed0c23a98bed9cc": {
     "at": "2026-12-09T12:52:40.569779Z",
     "text": "Langbot-app/LangBot — Production-grade platform for building agentic IM bots — a production-grade multi-platform intelligent bot development platform / Agent and knowledge base orchestration, plugin system / Bots for Discord / Slack / LINE / Telegram / WeChat (WeCom, WeCom smart bot, Official Accounts) / Feishu / DingTalk /…"
@@ -6607,10 +6531,6 @@
     "at": "2026-12-16T21:20:59.029737Z",
     "text": ""
   },
-  "en1|title|e603920fc5aae4fe5766f8a5e255e697f1ac235f": {
-    "at": "2026-12-04T10:40:04.942108Z",
-    "text": "OpenAI's fundraising hits a snag: \"The bubble has burst"
-  },
   "en1|title|e6109e34cd1d9013d0ec92040bbe7b25dac39dd3": {
     "at": "2026-12-13T19:56:03.610828Z",
     "text": "When will AI start recursive self-improvement?"
@@ -6746,10 +6666,6 @@
   "en1|title|ed502f228267b7e3038224542b171c9e1048f0c1": {
     "at": "2026-12-08T08:12:01.540028Z",
     "text": "Hugging Face launches Harness adapters to optimize open-source models into specialized models for agent runtimes"
-  },
-  "en1|title|edce43a0e73c6039f4510054d2409a12c11c5b8b": {
-    "at": "2026-12-04T10:40:04.942108Z",
-    "text": "Lukewarm GPT-6.2 reception drags on growth as OpenAI's Q4 revenue reportedly falls short of internal targets"
   },
   "en1|title|ee27686f240672d360f736528599747e4a6218eb": {
     "at": "2026-12-24T07:19:29.568923Z",
@@ -6991,10 +6907,6 @@
     "at": "2026-12-07T04:16:38.785146Z",
     "text": "An open-source project forced into existence by ID card verification: a hands-on look at AI-assisted development"
   },
-  "en1|title|fd71f353ecdc9fbf4eb2065888969c567a809f52": {
-    "at": "2026-12-04T10:40:04.942108Z",
-    "text": "Intellectual Debt After Generative AI"
-  },
   "en1|title|fdedff681baac5f700edf09390fcf7f7f0a715d9": {
     "at": "2026-12-17T03:19:00.052459Z",
     "text": ""
@@ -7054,10 +6966,6 @@
   "en2|reason|02b18dbc7ccd49728ba10cc4deb83ee22c1c8d8b": {
     "at": "2026-12-05T14:22:02.470780Z",
     "text": "Dropping the FFN layer in favor of a Column Attention structure, this experiment tests on the TinyStories dataset whether that substitution alone can sustain language modeling."
-  },
-  "en2|reason|02f11a215b6e9b9810b25692ac5797277e3a65c3": {
-    "at": "2026-12-04T10:40:04.942108Z",
-    "text": "Zeniscan promises a five-minute accessibility risk scan and AI agent readiness check, but the page delivers only a CAPTCHA security prompt, leaving readers with no substantive content on either claim."
   },
   "en2|reason|033cab5cc969a852deb73a99bd31576d2e3d9448": {
     "at": "2026-12-24T11:18:35.017742Z",
@@ -7130,10 +7038,6 @@
   "en2|reason|0848797cb1b9959907768d8d92bdfaf536ab003b": {
     "at": "2026-12-05T04:22:04.592326Z",
     "text": "OpenAI Dot, without being asked, used a 630-word seed to find a 633-word A(32,12,15) code, beating Brouwer's table entry of 630 and verified across 200,028 pairs."
-  },
-  "en2|reason|08834b96c9fb909ea5a01872192734114a571c7a": {
-    "at": "2026-12-04T10:40:04.942108Z",
-    "text": "Access to Otari by Mozilla AI halts at a CAPTCHA security verification prompt, leaving no actual content about the models and tools the headline promises."
   },
   "en2|reason|08d41799fe7fe7bb9bf05d105047dca110a4628e": {
     "at": "2026-12-10T15:25:38.334150Z",
@@ -7254,10 +7158,6 @@
   "en2|reason|0f06c3a2a684098043abe8d013f1ebc6e61ad95f": {
     "at": "2026-12-13T15:57:21.969913Z",
     "text": "A US/China-versus-Europe version of the open-weight LLM lineage chart maps how models in those regions build on one another, released by popular request for readers tracing cross-border open-model technical pedigrees."
-  },
-  "en2|reason|0f07813a57a3e364e1a410bdf1d081e6e874b86d": {
-    "at": "2026-12-04T10:40:04.942108Z",
-    "text": "Thren's tagline promises \"AI agents that reason over your team's real knowledge,\" but the page is blocked by a CAPTCHA security check, so the actual product details are unavailable and readers must verify them directly."
   },
   "en2|reason|0fa1fed8fc966645ce052f85fed2f74ca4782e8a": {
     "at": "2026-12-09T07:41:07.937461Z",
@@ -7495,10 +7395,6 @@
     "at": "2026-12-13T15:57:21.969913Z",
     "text": "Repeating the line \"using an AI gif… you're part of the reason\" three times, the social post contains no reporting and closes only by urging readers to check the latest updates and join the conversation."
   },
-  "en2|reason|1bfa37aa9bb881c10d2c37b6218c76ace9bd6373": {
-    "at": "2026-12-04T10:40:04.942108Z",
-    "text": "Qwen4-35B-A3B lands on Hugging Face as a natively multimodal MoE with ~35B main parameters, ~3.8B activated per token, 1M-token context and Apache-2.0, covering its Gated DeltaNet and QSA architecture plus day-0 transformers and vLLM support."
-  },
   "en2|reason|1c0cc4914f0c524ceee928498102e62e5f06d0fd": {
     "at": "2026-12-05T23:16:12.992806Z",
     "text": "A MIT-licensed, zero-dependency Python 3 script and Agent Skill checks IPv4/IPv6 dual-stack, local routes and environment variables with auto-redaction to debug Google Antigravity's FAILED_PRECONDITION (code 400) login error, with 16 unit tests passing on macOS."
@@ -7598,10 +7494,6 @@
   "en2|reason|2235360abaed7243fc3ca52a1d123ead7be8aaeb": {
     "at": "2026-12-11T16:28:43.145900Z",
     "text": "Dario’s self-positioning that no one but him truly understands artificial intelligence is amplified by media that enable the narrative, with Seth’s commentary entering from that angle."
-  },
-  "en2|reason|22405e31dff404844203cb6c1c4f80cdabeeab09": {
-    "at": "2026-12-04T10:40:04.942108Z",
-    "text": "The page promises AI Mobile Testing with QA agents verifying apps before every release, but the body returns only a 403 Forbidden error and CAPTCHA prompt, offering no substantive content."
   },
   "en2|reason|2259bd44bf7d5dc1d626999301b1323e7ea21fa8": {
     "at": "2026-12-10T15:25:38.334150Z",
@@ -8175,18 +8067,6 @@
     "at": "2026-12-05T04:22:04.592326Z",
     "text": "Nvidia told the SEC in a new filing that its delayed quarterly report stemmed from a problem with management’s tone at the top, as the probe involving Huang continues."
   },
-  "en2|reason|4527cca92de17407df6831943e0e01e03e45fd99": {
-    "at": "2026-12-04T10:40:04.942108Z",
-    "text": "The Invio Xero MCP Connector page aimed at multi-entity businesses displays only a \"Just a moment...\" security check asking visitors to confirm they are not a robot, with no readable connector details behind it."
-  },
-  "en2|reason|45350f216efaf1b89f7ceaef084afe0a6a8aba43": {
-    "at": "2026-12-04T10:40:04.942108Z",
-    "text": "Codex CLI 0.174.0 ships with a Full Changelog link spanning rust-v0.173.0 to rust-v0.174.0, while the release notes otherwise repeat the same ChatGPT and Codex update banner four times."
-  },
-  "en2|reason|45713f9f4fc0f7c002a49c5f05fdfa8b239238ca": {
-    "at": "2026-12-04T10:40:04.942108Z",
-    "text": "Qwen4-35B-A3B, open-sourced December 4, activates just 3B parameters yet matches hundred-billion-parameter Qwen3.8-Flash on some tasks, and offers native multimodality, million-token context and a single-GPU quantized version."
-  },
   "en2|reason|45f44e66428c095bf38421e4e7e38604a810963a": {
     "at": "2026-12-12T16:53:07.750094Z",
     "text": "Software engineer Maahir Sharma let an AI agent run his Hinge profile for 48 hours, right-swiping roughly 377 profiles for 49 matches while two women flagged its ChatGPT-like texts."
@@ -8263,10 +8143,6 @@
     "at": "2026-12-13T02:54:46.539488Z",
     "text": "SoloRiff is billed as a proactive AI sales agent that finds leads, runs demos and closes deals, though the source page currently shows only a CAPTCHA verification gate rather than the article body."
   },
-  "en2|reason|4ae73b422b14be16310e81c16977c55153633dc7": {
-    "at": "2026-12-04T10:40:04.942108Z",
-    "text": "Alibaba opened its Qwen-based Bermuda scientific research model to global scientists on December 4, with the system autonomously writing algorithms and calling open-source tools to break historical records on 105 MIPLIB open problems."
-  },
   "en2|reason|4aefd0b48a4e9c1c70526c9a80e489e91a79f676": {
     "at": "2026-12-09T12:52:40.569779Z",
     "text": "Mixed-language AI subtitles for web, Premiere and Resolve are what Nekomi's headline promises, yet the page holds only a CAPTCHA security check with zero feature detail."
@@ -8282,10 +8158,6 @@
   "en2|reason|4be8a549f4e4631c5f9b7d0e2db843f5adabb1f7": {
     "at": "2026-12-13T19:56:03.610828Z",
     "text": "SID Research estimates LLMs generated an indexed public web's worth of output tokens every 15 days in 2026 — 1.7x all digital text humans have written — and the paper details how it measured this."
-  },
-  "en2|reason|4bf894bb0dccca0a0823f631df3340019b40166f": {
-    "at": "2026-12-04T10:40:04.942108Z",
-    "text": "Elon Musk used Tesla's 2026 annual shareholder meeting to set Optimus's full-function, mass-production target for Q4 2027 and predict the humanoid robot will eventually generate 80% of Tesla's long-term revenue."
   },
   "en2|reason|4c73b57129316fd59068e7aa57762d2b2543ca43": {
     "at": "2026-12-08T11:54:01.288835Z",
@@ -8515,21 +8387,9 @@
     "at": "2026-12-04T22:00:00.569504Z",
     "text": "Working memory, Generative Agents' 0.995 recency-decay factor and a 30,000 single-transaction cap compressed into an amount-limit incident show Agent memory's real difficulty: writing, compressing and retrieving which stored memories still count."
   },
-  "en2|reason|59fbba2c956b67487bda5e557b435a1c0174b862": {
-    "at": "2026-12-04T10:40:04.942108Z",
-    "text": "Arena's first Agent Safety Leaderboard (Preview) tested 15 open-weight models against 735 dangerous requests, finding an average compliance rate of about 15%, with Inkling 2 Small lowest at 3.6%."
-  },
   "en2|reason|5a51616e4e4decdcf191b10889540e3f93e5d6a0": {
     "at": "2026-12-04T11:32:32.576990Z",
     "text": "Google is releasing MedGemma 2, an open healthcare AI whose E4B variant runs fully offline on phones and whose 26B model activates four billion parameters per query, though neither matches Claude Opus 5 or GPT-5.6 Sol on benchmarks."
-  },
-  "en2|reason|5a5841adb60a04552b3028821e1b81f16c562b76": {
-    "at": "2026-12-04T10:40:04.942108Z",
-    "text": "Volcano Engine's December 4 statement says unauthorized resale of its Seedance API through low-price relay channels has defrauded users of more than 7 million yuan, warning of data privacy and financial risks."
-  },
-  "en2|reason|5a8c202e5392c888f8c094a37d25e89b7a82cfaa": {
-    "at": "2026-12-04T10:40:04.942108Z",
-    "text": "Google made its agent mode Gemini Tasks free in more than 190 countries and regions on December 2, letting free users run up to 15 tasks at once and use Gmail to automatically organize emails and documents."
   },
   "en2|reason|5b0b744a82f6ad5ef28965761f0f8a82a1afde0a": {
     "at": "2026-12-04T13:42:50.025669Z",
@@ -8598,10 +8458,6 @@
   "en2|reason|5e540d1053b377edda7b1c74cc2873aff806dd08": {
     "at": "2026-12-13T02:54:46.539488Z",
     "text": "Leo Stehlik packaged his repeated UI corrections into No Slop UI, a free skill for Claude Code and Codex, with a before/after slider showing that at 1280×800 a fifth card and Maya Chen's audit log export only become visible after the fixes."
-  },
-  "en2|reason|5e90c3744fbda41f1f05324aab218568c118102a": {
-    "at": "2026-12-04T10:40:04.942108Z",
-    "text": "Propello's claim of building and launching apps with Claude, Codex or Gemini for $8/mo is all that can be verified, since the page body serves only a CAPTCHA check, leaving features and pricing unconfirmed."
   },
   "en2|reason|5ead4b0ef86ea37687c37f968531f5fc5622ae86": {
     "at": "2026-12-04T11:32:32.576990Z",
@@ -8682,10 +8538,6 @@
   "en2|reason|62bee8b0c1eb7dd38d5493a390f566ace7841325": {
     "at": "2026-12-10T20:53:28.907545Z",
     "text": "GitHub's Issue artifacts are now generally available, letting you attach agent-generated outputs, plans, research, links and visualizations directly to an issue to give coding agents more context and preserve a record."
-  },
-  "en2|reason|62c82ec07e16f157a8e1181bec4d467abe36d30c": {
-    "at": "2026-12-04T10:40:04.942108Z",
-    "text": "Ripply Notes is pitched as a sticky-note layer for ChatGPT, Claude and Gemini chats, though the page surfaced only a CAPTCHA check, leaving the tool's features and pricing unverified."
   },
   "en2|reason|62efafaced86b3bea2074afe6c969c0c98582ce1": {
     "at": "2026-12-10T20:53:28.907545Z",
@@ -9179,10 +9031,6 @@
     "at": "2026-12-11T16:28:43.145900Z",
     "text": "Jensen Huang had another bad day in Congress, where Rep. Pat Fallon told reporters he didn't know if it was \"criminal activity or just incredible negligence\" and added, \"It's just nothing good."
   },
-  "en2|reason|80ced30faf3e080c433b73a3883589fc90ff1606": {
-    "at": "2026-12-04T10:40:04.942108Z",
-    "text": "1send lets an app or AI agent send email in a single call, offering a minimal integration path for products and agents that need automated email sending."
-  },
   "en2|reason|80e0ee5f5b215f11797523f4864a8e194842c9bb": {
     "at": "2026-12-10T01:29:53.694975Z",
     "text": "Dharma-AI trained two small language models, quantized two, served four concurrently on a single Lenovo ThinkStation PGX, and ran four overnight continuous-learning updates with sensitive data kept on-device."
@@ -9226,10 +9074,6 @@
   "en2|reason|8318f3f4f1d4728dd09d2cb1897f5faea88c57de": {
     "at": "2026-12-07T04:16:38.785146Z",
     "text": "MiniMax CEO Yan Junjie disclosed at Partner Day that the M4 flagship model has 2.74 trillion total parameters with 660 billion activated per token and million-token context, alongside an 80% rebuild of AI-native infrastructure over the past year, though internal scoring rated it just 50 points."
-  },
-  "en2|reason|835b6e3fa9bc0d71f00aea4b7e494cd250d071f7": {
-    "at": "2026-12-04T10:40:04.942108Z",
-    "text": "Dots for ChatGPT Plus claims an always-on AI agent is now available on ChatGPT Plus, but the source page returned only a 403 Forbidden error and a security verification prompt, leaving features, pricing and launch details unconfirmed."
   },
   "en2|reason|83614cea7ef3630adb1c6bcd47ffcf520acc587e": {
     "at": "2026-12-06T14:25:15.593967Z",
@@ -9287,10 +9131,6 @@
     "at": "2026-12-11T12:01:53.842037Z",
     "text": "After Claude Code became unavailable and the author switched to Codex and Gemini, the AI product manager could turn vague ideas into complete product plans yet still could not say what was wrong or how to fix it."
   },
-  "en2|reason|862daafb1c29579a44985e631396e48873724709": {
-    "at": "2026-12-04T10:40:04.942108Z",
-    "text": "Daymoon offers a detection-and-fix approach for checking whether ChatGPT can actually read your documents — finding the content it can't — though the full text sits behind a CAPTCHA verification page."
-  },
   "en2|reason|8677e8aeade09f2377796e1d3fc9292673af5afa": {
     "at": "2026-12-08T11:54:01.288835Z",
     "text": "Offiz is billed as a company of AI agents running on your own computer, but the page currently returns only a 403 Forbidden error and a CAPTCHA check, so no product details are readable."
@@ -9334,10 +9174,6 @@
   "en2|reason|8802e944bd48745059055543e48e7ab35a646438": {
     "at": "2026-12-11T16:28:43.145900Z",
     "text": "Zyphra's open-weight ZAYA1.5-8B-Diffusion, an 8.8B-parameter MoE with 1.3B active, uses self-speculative decoding for up to 2.1x faster generation, yet scores just 58.3% on SWE-bench Pro v2 versus Laguna XS 2.1's 77.4%."
-  },
-  "en2|reason|880729234347b4d46a7e4a5f9cfc188720060380": {
-    "at": "2026-12-04T10:40:04.942108Z",
-    "text": "OpenAI’s annualized revenue reached about $50 billion by late November, nearly 20% below its internal outlook, as the lukewarm reception to GPT-6.2 and Anthropic competition slowed growth, The Wall Street Journal reported."
   },
   "en2|reason|8834208f264cdf047f4fc0f016aac09d6b0dcacb": {
     "at": "2026-12-04T23:56:10.001369Z",
@@ -9611,10 +9447,6 @@
     "at": "2026-12-05T14:22:02.470780Z",
     "text": "With social isolation rising globally, Bloomberg's K. Oanh Ha reports that a growing number of people are turning to AI-powered adult dolls for both physical intimacy and emotional connection."
   },
-  "en2|reason|981d487b99115215f22b7343ca591e150332be68": {
-    "at": "2026-12-04T10:40:04.942108Z",
-    "text": "Microsoft's MAI-Transcribe-2.5 transcribes one hour of audio in under six seconds, 8.7 times faster than OpenAI GPT-Transcribe, while keeping its price unchanged at $0.10 per audio hour."
-  },
   "en2|reason|98cee2f228d11f3ef037af505ee15fadcc99eb94": {
     "at": "2026-12-04T22:00:00.569504Z",
     "text": "Jensen Huang’s Capitol Hill testimony, intended to quash chip-smuggling rumors, backfired and enlarged Nvidia’s mess, as this analysis traces how the appearance instead made the story harder to contain."
@@ -9622,10 +9454,6 @@
   "en2|reason|992191c36d8fc01d801ecb7e5ed5065ed4081f54": {
     "at": "2026-12-09T07:41:07.937461Z",
     "text": "Creators whose AI-generated work still reads as AI slop, and whose prompting never gets beyond the instruction \"make it not AI slop,\" get a walkthrough aimed at that exact stuck point."
-  },
-  "en2|reason|9955fc5f5e5225b37e83f550912aa3d95d536358": {
-    "at": "2026-12-04T10:40:04.942108Z",
-    "text": "ClientEarth and Leitmotiv filed a UN Human Rights Council Special Procedures complaint alleging OpenAI’s 2026–2030 compute emissions could reach about 115.78 million tonnes CO₂e, roughly Norway and Ireland’s combined annual emissions."
   },
   "en2|reason|99a394fdb304b1623cac990c9cb7909cb11d961f": {
     "at": "2026-12-06T03:56:50.333372Z",
@@ -9690,10 +9518,6 @@
   "en2|reason|9c3ce3fa28d9068f52035a55716bdca592243002": {
     "at": "2026-12-13T19:56:03.610828Z",
     "text": "At WAIC Hong Kong, WaytoAGI joined guests from fashion design, film and TV creation, and content going overseas to discuss how AIGC creators move from works to commercialization, at an OPEN TO MORE event drawing over 2,000 attendees."
-  },
-  "en2|reason|9caa95a504d2045f320e1b627351b7b4edc686c2": {
-    "at": "2026-12-04T10:40:04.942108Z",
-    "text": "Nothing beyond the headline claim of making complete videos in Pictory, Claude or ChatGPT is readable: the body returns a 403 Forbidden error requiring JavaScript and cookies."
   },
   "en2|reason|9cbc91809e5b748bd8f843078411663bd635e83b": {
     "at": "2026-12-09T02:38:40.748138Z",
@@ -10043,10 +9867,6 @@
     "at": "2026-12-12T16:53:07.750094Z",
     "text": "A restaurant shuttered for a year and a Napoli ice-cream shop illustrate why AI answers go stale after a model's cutoff date, while Bixberry pays users in gift cards to share idle internet so AI can check the live web."
   },
-  "en2|reason|afd9563a952bf454abd9db50253424f4b65e8829": {
-    "at": "2026-12-04T10:40:04.942108Z",
-    "text": "Chrupio records Slack huddles, identifies speakers by voiceprint, and runs on Claude Code, combining three capabilities that define its pitch for team voice-record keeping."
-  },
   "en2|reason|aff4e750e87ef67f13033741f7df05eba0875064": {
     "at": "2026-12-13T02:54:46.539488Z",
     "text": "The UK's AI Security Institute released its first three technical guidelines requiring frontier developers to monitor high-risk internal uses, disclose automated research progress and document risks, with feedback from Anthropic, Google DeepMind and OpenAI but no safety guarantee."
@@ -10215,10 +10035,6 @@
     "at": "2026-12-11T12:01:53.842037Z",
     "text": "Jensen Huang says Nvidia will retain ownership of AI systems supplied to regional cloud providers and restrict access to Vera Rubin chips, responding to chip-smuggling concerns involving China and Megaspeed ahead of a closed-door US House Intelligence Committee hearing."
   },
-  "en2|reason|b98c699003d38360498eff96997b5448e47290fd": {
-    "at": "2026-12-04T10:40:04.942108Z",
-    "text": "finerd split is pitched as an AI agent that splits expenses inside group chats, though the page currently shows only a CAPTCHA security check instead of the actual write-up."
-  },
   "en2|reason|ba9d3cd65dac9374f22dfe478f62a8db446ad32f": {
     "at": "2026-12-11T08:32:39.011849Z",
     "text": "Codex CLI has been updated to 0.177.1, with the release pointing to a full changelog spanning rust-v0.177.0 to rust-v0.177.1 and a GitHub release link."
@@ -10314,10 +10130,6 @@
   "en2|reason|bf760205cb122acf4d8c2473fa11c152fa920293": {
     "at": "2026-12-08T08:12:01.540028Z",
     "text": "Chord offers one mobile app for running Codex, Claude and Antigravity from a phone, though the page's body sits behind a security verification check, leaving the claimed integration unverified."
-  },
-  "en2|reason|bfba6c263e3300f558559751a8859525d4ad4d45": {
-    "at": "2026-12-04T10:40:04.942108Z",
-    "text": "Only the headline survives: NotchOne claims to place Claude Code and Codex inside the screen notch, while the page body is a CAPTCHA wall offering no readable feature details or product specifics."
   },
   "en2|reason|bffdcd45aed73f11df411c2107123db1b599ff80": {
     "at": "2026-12-10T01:29:53.694975Z",
@@ -10430,10 +10242,6 @@
   "en2|reason|c65b474ff2bcb20bb2fe25404b522de127ab4f4d": {
     "at": "2026-12-12T07:04:16.971074Z",
     "text": "A satirical how-to for 2026 documentation work: dump thoughts into AI, run multiple parallel agents, give increasingly nitpicky feedback, then after 3 days and 50 versions give up and write the doc yourself while telling everyone a fleet of agents did the heavy lifting."
-  },
-  "en2|reason|c6601af1770cd48e6f4b42f8e0336122a1a8e597": {
-    "at": "2026-12-04T10:40:04.942108Z",
-    "text": "Trotta Mail markets itself as email for AI agents screened before they read it, though the page returned only a 403 Forbidden notice requiring JavaScript and cookies, leaving its actual details unverified."
   },
   "en2|reason|c66d6b50bd0bbcd18d564759b636c2215255c30a": {
     "at": "2026-12-04T13:42:50.025669Z",
@@ -11115,10 +10923,6 @@
     "at": "2026-12-09T02:38:40.748138Z",
     "text": "Google Gemini Notebook launched a multi-panel comic feature on December 9 built on Nano Banana3, converting source materials into comic strips with four art styles, Simplified Chinese support, page-by-page editing and PDF export."
   },
-  "en2|reason|f189226877c740ec57cb8fc9252cd1b3575e2258": {
-    "at": "2026-12-04T10:40:04.942108Z",
-    "text": "Google Search Console adds AI Insights to track a website's visibility in Google AI Search, but the linked page returned a 403 Forbidden error and its body never loaded, leaving details unverified."
-  },
   "en2|reason|f23ae8f479e55ee780683ff680745492ed16864e": {
     "at": "2026-12-04T11:32:32.576990Z",
     "text": "The author repeats \"Once again Claude learned it from me\" three times alongside a tweet link, capturing another moment where Claude picked something up from them and appealing to readers interested in everyday human-AI interaction."
@@ -11191,10 +10995,6 @@
     "at": "2026-12-09T07:41:07.937461Z",
     "text": "Huawei’s December 9 management shake-up leaves Yu Chengdong no longer directly managing its large-model business, with Pangu returning to the 2012 Lab after he pledged in June to take over before National Day 2025 and aim for “world first."
   },
-  "en2|reason|f75f495f16987bc578d1c59a4f5fbfdab4cfe36d": {
-    "at": "2026-12-04T10:40:04.942108Z",
-    "text": "SoduWork's article on \"AI that works for every role\" currently returns only a security verification page requiring a CAPTCHA and a page-timeout wait, with the actual body content not yet loaded."
-  },
   "en2|reason|f82766004611d0aea5a6824a4f1f116172a6b038": {
     "at": "2026-12-06T14:25:15.593967Z",
     "text": "Cutting dozens of videos with five AI cursors dragging the timeline while the editor never touches the mouse, the workflow breaks down Antigravity-controlled Editroom timeline automation, HyperFrames code motion effects, and digital-human voiceover subtitles and sound, with Agent prompts."
@@ -11255,10 +11055,6 @@
     "at": "2026-12-12T08:46:48.101808Z",
     "text": "A full Recursive Self Improvement Open Source AI model was demonstrated last night and this morning, with the author calling it open source AI’s “holy grail” and saying it could shunt regulatory and other artificial barriers."
   },
-  "en2|reason|fcac367bda2a25d07bb44c820f51aaebdf057dc7": {
-    "at": "2026-12-04T10:40:04.942108Z",
-    "text": "OpenAI’s annualized revenue stood at about $50 billion by late November, roughly flat from two months earlier, while fourth-quarter revenue came in nearly 20% below internal targets and GPT-6.2’s launch response fell short, slowing sales growth."
-  },
   "en2|reason|fcafe96d56704e4867351bb1af4fbd22316a436a": {
     "at": "2026-12-05T04:22:04.592326Z",
     "text": "Anthropic’s $83-a-share IPO, with 96% of employees holding over $1 million in equity, frames a reassessment of whether AI’s huge spending can pay off, as Judah Taub argues AI isn’t the bubble but its financing might be."
@@ -11298,10 +11094,6 @@
   "en2|reason|fe71c5fc067cdf0016d9863868c6682139f66d71": {
     "at": "2026-12-07T09:53:42.242501Z",
     "text": "Motn 2.0 lets users create video ads directly inside Claude and ChatGPT, then refine them on a canvas, covering the tool's specific usage and workflow."
-  },
-  "en2|reason|fea650793d44f217882b1ffdb41e6d149bcbca44": {
-    "at": "2026-12-04T10:40:04.942108Z",
-    "text": "CodeQL 2.27.5 adds unsafe-deserialization detection for Rust and tracks inputs to MCP servers in JavaScript, TypeScript and Python, while 2.27.6 updates its bundled JDK to Temurin jdk-25.0.5.1+2 to mitigate Java4Shell (CVE-2026-114938)."
   },
   "en2|reason|fedd2f1a9e9f953f78d00f5a26efa3f822b77041": {
     "at": "2026-12-06T10:20:30.742489Z",
