@@ -415,6 +415,10 @@
     "at": "2026-12-23T11:18:44.431901Z",
     "text": ""
   },
+  "en1|summary|2d5d65c79c62f193bbcb001725bd52739c4489e8": {
+    "at": "2026-12-25T09:19:30.503197Z",
+    "text": ""
+  },
   "en1|summary|2de750f8e8451926121feeb7ce0e944c1964f6e6": {
     "at": "2026-12-13T15:57:21.969913Z",
     "text": "Kal: I'm sharing a new trick for running high-precision 3D with GPT 6.3 Astra - Feishu Docs\n\nGPT 6.3 Astra is genuinely impressive at 3D, but its performance on other code leaves a lot to be desired — and fine-grained 3D work basically starts at 2–4 hours. After pulling an all-nighter burning through my GPT quota yesterday, I came up with a new prompt ⬇️\n\nThe biggest pitfall is sticking to old habits: capping single files at 5MB in the prompt right from the start. 6.3 Astra then chops fine structures down to a few dozen triangles and smears the textures.\n\nSay only \"make it cinematic\" without specifying a technical route, and 6.3 Astra will happily use Blender for offline frame-by-frame rendering — 7–8 hours of rendering for a ten-minute clip. No way I'm waiting that long!\n\n1️⃣ Drop the capacity limits. Build a high-poly model with hundreds of thousands of faces in Blender, have Cycles bake real lighting and seam shadows into the textures ahead of time, then compress the model with Meshopt and hand it back to Three.js in the browser for 60fps real-time rendering.\n\n2️⃣ Keep text and layout locked down with pre-written art specs — text styling drifts easily when doing 3D.\n\n3️⃣ Audio: since 6.3 Astra can understand audio tracks, music and voiceover..."
@@ -502,6 +506,10 @@
   "en1|summary|3954300ae1166c562adf5e114a24485a296b092f": {
     "at": "2026-12-08T22:24:21.315752Z",
     "text": "The whole company is using AI, accounts have been handed out—but has the amount of work actually getting done increased over the past six months? MIT tracked more than 300 enterprise projects, and 95% of them contributed almost nothing to profit. Anthropic’s randomized experiment is even more blunt: when it offered free $200-a-month memberships, adoption at one point rose to 80%, but final output increased by only 4%. What’s really behind this?"
+  },
+  "en1|summary|39d4f5e7126eeb8fb841bf9084018be08405223e": {
+    "at": "2026-12-25T09:19:30.503197Z",
+    "text": ""
   },
   "en1|summary|39ff71f459d30723608379bb5142ac9451b1fec4": {
     "at": "2026-12-21T06:33:20.241418Z",
@@ -978,6 +986,10 @@
   "en1|summary|75e59a2abf165471dbdb1de708dd35e34bed7f0c": {
     "at": "2026-12-04T10:40:04.942108Z",
     "text": "You've installed Claude Code — so why does the terminal still say \"command not found\"? Starting from the moment you hit enter on `claude`, this piece connects the dots between the terminal window, the shell, PATH, symlinks, and execute permissions, so you can see exactly how your computer locates a program and launches it."
+  },
+  "en1|summary|765d6f88f3ff6ef4a2f697fce1d24f10554cd688": {
+    "at": "2026-12-25T09:19:30.503197Z",
+    "text": ""
   },
   "en1|summary|7690c70cf7ac7f5850b4a29ae210521cfd9c2e37": {
     "at": "2026-12-21T09:22:58.757219Z",
@@ -1911,6 +1923,10 @@
     "at": "2026-12-23T11:18:44.431901Z",
     "text": ""
   },
+  "en1|summary|f34c3972466f4287a67c65914e147e2e43e7234d": {
+    "at": "2026-12-25T09:19:30.503197Z",
+    "text": ""
+  },
   "en1|summary|f40959446569a02dd508e2121ba5a7577379f1ca": {
     "at": "2026-12-19T17:20:46.542898Z",
     "text": ""
@@ -1933,6 +1949,10 @@
   },
   "en1|summary|f6fab6ceae99a3b4f68533f2a934a7e09cd9c373": {
     "at": "2026-12-05T14:22:02.470780Z",
+    "text": ""
+  },
+  "en1|summary|f798ff8b8643705ea4228b4805f3e33625c01c0d": {
+    "at": "2026-12-25T09:19:30.503197Z",
     "text": ""
   },
   "en1|summary|f8049c25133ad5ec370b59dc24f310c19368801f": {
@@ -2106,6 +2126,10 @@
   "en1|title|03fd33a1346d9abe5d530458ef3e74ce3df22d8c": {
     "at": "2026-12-13T15:57:21.969913Z",
     "text": "So how good is GPT-6.3-Astra really?"
+  },
+  "en1|title|044161f848d6d3a62b556bb99d673ac84e3149d8": {
+    "at": "2026-12-25T09:19:30.503197Z",
+    "text": ""
   },
   "en1|title|04417dcd5b99ead2c41c4c9eb317f6cd3793684e": {
     "at": "2026-12-10T20:53:28.907545Z",
@@ -2487,6 +2511,10 @@
     "at": "2026-12-04T13:42:50.025669Z",
     "text": "AI Coding Agent Review 01: They can all write basic code, but efficiency and Token consumption vary wildly"
   },
+  "en1|title|171675305a9cccc728141629b398da0e79f7af51": {
+    "at": "2026-12-25T09:19:30.503197Z",
+    "text": ""
+  },
   "en1|title|1730c04972cff6533be6fc46fd61508d2ae026fd": {
     "at": "2026-12-16T17:21:17.887305Z",
     "text": ""
@@ -2845,6 +2873,10 @@
   },
   "en1|title|26e73bb1f675707b12ce95b14ea65d69a7d41573": {
     "at": "2026-12-16T01:18:50.609433Z",
+    "text": ""
+  },
+  "en1|title|26fdeebd2dafb6982955d879b7d8bc9850b10678": {
+    "at": "2026-12-25T09:19:30.503197Z",
     "text": ""
   },
   "en1|title|275ec8d98da5ce814cf96ea6b798da61c8e6d9e5": {
@@ -3387,6 +3419,10 @@
     "at": "2026-12-15T11:22:31.283630Z",
     "text": ""
   },
+  "en1|title|444368899d9f4a81f2be2a628cf32eb3519e7893": {
+    "at": "2026-12-25T09:19:30.503197Z",
+    "text": ""
+  },
   "en1|title|4489a2d0dec29f42187b948c4409f58b625354f9": {
     "at": "2026-12-23T05:18:45.049198Z",
     "text": ""
@@ -3422,6 +3458,10 @@
   "en1|title|46b1d4bbc205413020c3eaf1af5378cb33a72712": {
     "at": "2026-12-04T10:40:04.942108Z",
     "text": "As an engineering student who uses AI intensively for more than four hours a day, I've fallen for plenty of overhyped duds over the past six months — and I've put nearly every mainstream tool through its paces."
+  },
+  "en1|title|46ca8d5d9f07bb1f0142e5e0532f0fa095459d47": {
+    "at": "2026-12-25T09:19:30.503197Z",
+    "text": ""
   },
   "en1|title|46cf0c00d120601225202de69b90ce19fc01b88b": {
     "at": "2026-12-07T16:59:57.054160Z",
@@ -3709,6 +3749,10 @@
   },
   "en1|title|5402b88b7552b194cfcd23b7328ba5fbe7670194": {
     "at": "2026-12-21T08:25:15.408137Z",
+    "text": ""
+  },
+  "en1|title|542ba5e15e2b37288bf5e2bac11047ce6b895cad": {
+    "at": "2026-12-25T09:19:30.503197Z",
     "text": ""
   },
   "en1|title|54385ad7327a89ac3b6f25190873e8c7493a6d43": {
@@ -4370,6 +4414,10 @@
   "en1|title|740179efa92feebcf789983ee1068c1a1e623f9b": {
     "at": "2026-12-08T08:12:01.540028Z",
     "text": "Reportedly, Alipay's AI makes another move: Lingguang takes over Abao and makes a full push into life services"
+  },
+  "en1|title|741cfb24c498b9a59f5455bef05752aefbae9723": {
+    "at": "2026-12-25T09:19:30.503197Z",
+    "text": ""
   },
   "en1|title|7448c903cba18b774e557a87281319e6d8bc7638": {
     "at": "2026-12-07T09:53:42.242501Z",
@@ -5863,6 +5911,10 @@
     "at": "2026-12-16T21:20:59.029737Z",
     "text": ""
   },
+  "en1|title|c0e4e386a96169b5fa6154d5252345ec25d43570": {
+    "at": "2026-12-25T09:19:30.503197Z",
+    "text": ""
+  },
   "en1|title|c10b2d4f4ae9e646cbc0b3a302a38d9e76e51107": {
     "at": "2026-12-25T05:18:49.768940Z",
     "text": ""
@@ -6166,6 +6218,10 @@
   "en1|title|d08ff888803b9c638383f38d334e6786989b7ff7": {
     "at": "2026-12-11T12:01:53.842037Z",
     "text": "AI Servers Rent-Only, With Spot Checks? Nvidia Plans Leasing Overhaul to Prevent Resale"
+  },
+  "en1|title|d0d3677b6b847522d16735dbd3202f74cb785a95": {
+    "at": "2026-12-25T09:19:30.503197Z",
+    "text": ""
   },
   "en1|title|d10496a3e6b7959e5e4bf6a638996758baffbe86": {
     "at": "2026-12-25T07:19:55.440300Z",
@@ -6654,6 +6710,10 @@
   "en1|title|ebd7f024173280df972f77759280ba651b224934": {
     "at": "2026-12-13T19:56:03.610828Z",
     "text": "Deterministic BitTorrent info hashes for open-weight models"
+  },
+  "en1|title|ec1d366dd1d97f6821347d6d479233f447fb0d89": {
+    "at": "2026-12-25T09:19:30.503197Z",
+    "text": ""
   },
   "en1|title|ec27639b783cf2fa2fa20effb39454029514f9e7": {
     "at": "2026-12-16T17:21:17.887305Z",
