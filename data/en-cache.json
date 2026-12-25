@@ -595,6 +595,10 @@
     "at": "2026-12-04T11:32:32.576990Z",
     "text": "Unknown\nUnknown\nWord count: 6,271 characters\nReading time: about 21 minutes\n\nAs AI Agents move into enterprise R&D, operations, and security workflows, a new question is emerging: a system running normally does not mean the Agent completed the right task, and tool calls that return no errors do not mean the final result meets business expectations.\n\nTraditional observability platforms focus on metrics, logs, traces, and resource status, helping engineers answer whether a system is online, whether a service is stable, and where a failure occurred. But for an Agent that must understand the business, call tools, and execute tasks in sequence, that information is not enough. Enterprises also need to know whether it understood the business rules, why it chose a particular tool, what happened during execution, and whether the final result can be trusted.\n\nThat means observability platforms are undergoing a role change: from watching system status to understanding business context, analyzing Agent behavior, and providing the basis for task quality and execution security.\n\nOn December 2, at Guance's first \"Observability Future Conference,\" Guance CEO Jiang Shuomiao laid out the company's product lineup in this direction, with representatives from Amazon Web Services, Geely Auto, Meiyijia, vivo, Sangfor, and Hesi in attendance. The event ran more than three hours and spanned DataKit 2.0, Beacon, and FlowPort through to QueryHub and Unify Catalo"
   },
+  "en1|summary|4457aa9cbfca56e28c5a3a9a6e27e1882f7a09b0": {
+    "at": "2026-12-25T07:19:55.440300Z",
+    "text": ""
+  },
   "en1|summary|446bfc2a89554c0cbe0033b2eb1bd3c928b18b58": {
     "at": "2026-12-17T17:20:52.343052Z",
     "text": ""
@@ -2971,6 +2975,10 @@
     "at": "2026-12-07T16:59:57.054160Z",
     "text": "WorkBuddy's Practical Guide to the Full Medical Research Workflow: AI Agent Workflows from Clinical Data Cleaning and Topic Selection to Peer Review and Submission"
   },
+  "en1|title|2df01036f7a6fcdc8b4ebcdef3e8108b02284f29": {
+    "at": "2026-12-25T07:19:55.440300Z",
+    "text": ""
+  },
   "en1|title|2e4e72ece9c56202fc402566b4a486b5972be6be": {
     "at": "2026-12-16T23:18:30.303655Z",
     "text": ""
@@ -3190,6 +3198,10 @@
   "en1|title|3acb7a1d9806970ef5ef7da60cea156646ab3b8e": {
     "at": "2026-12-13T19:56:03.610828Z",
     "text": "Effective Context Engineering for AI Agents"
+  },
+  "en1|title|3ae2184a669547c0169d0c6524f5814a690798ec": {
+    "at": "2026-12-25T07:19:55.440300Z",
+    "text": ""
   },
   "en1|title|3b480c78574524d1939d1ea6b2d71035ab7ce1dc": {
     "at": "2026-12-23T17:21:09.511995Z",
@@ -5867,6 +5879,10 @@
     "at": "2026-12-25T06:27:05.973637Z",
     "text": ""
   },
+  "en1|title|c2ffc4d8c074eb9cac8e633721f6c9dd8c27e2df": {
+    "at": "2026-12-25T07:19:55.440300Z",
+    "text": ""
+  },
   "en1|title|c3723f6df272d34d0ffd51dc829b84fef594ae1e": {
     "at": "2026-12-04T10:40:04.942108Z",
     "text": "2027 Pharma ERP Architecture Selection Notes: From GMP Compliance Traceability to Dynamic MCP Integration"
@@ -6111,6 +6127,10 @@
     "at": "2026-12-11T12:01:53.842037Z",
     "text": "AI Servers Rent-Only, With Spot Checks? Nvidia Plans Leasing Overhaul to Prevent Resale"
   },
+  "en1|title|d10496a3e6b7959e5e4bf6a638996758baffbe86": {
+    "at": "2026-12-25T07:19:55.440300Z",
+    "text": ""
+  },
   "en1|title|d1215fb1f6193c6eb25cd7596b2d36b331aaa353": {
     "at": "2026-12-12T16:53:07.750094Z",
     "text": "Search Speculation: AI Manipulates Research to Back Up Its Own Views"
@@ -6353,6 +6373,10 @@
   },
   "en1|title|dd1ba5f2115298760b7b740451067218af2c159a": {
     "at": "2026-12-23T02:22:24.914699Z",
+    "text": ""
+  },
+  "en1|title|dd694c662a823fdc58a7bc30cd5050f8cc8afbfa": {
+    "at": "2026-12-25T07:19:55.440300Z",
     "text": ""
   },
   "en1|title|dd76f7278ec119d9779037de8b02588fff59f675": {
