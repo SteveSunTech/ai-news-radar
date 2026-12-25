@@ -987,6 +987,10 @@
     "at": "2026-12-06T14:25:15.593967Z",
     "text": "How to stop AI-written code from rotting at 100,000 lines: my AGENTS.md, pre-push gates, and a living wiki\n\nOver the past six months, most engineers who have used Cursor, Codex, or Claude Code intensively to build real, mid-to-large-scale systems have ridden the same emotional curve.\n\nThe first two weeks feel like a cheat code: you knock out three or four requirements a day — business logic, unit tests, frontend components, DDL scripts — everything flowing effortlessly. You start to believe one person can match a small engineering team.\n\nBut once the repo grows to a dozen submodules and tens of thousands or even 100,000-plus lines, and you hit month three of high-frequency iteration, a strange kind of rot starts surfacing all at once:\n\n• Ask AI to add a new mode to a business config, and to save itself trouble it skips domain modeling, casually flattening a dozen mutually exclusive fields into one nullable catch-all class — or even threading `Map<String, Object>` through four layers;\n\n• Ask it to change a piece of logic in the core domain, and it slaps a Web or ORM annotation into a pure domain module that was strictly framework-free — and the build still passes cleanly;\n\n• Ask it to fix an edge-case bug, and after changing two lines without adding a single regression test, it's already rushing to run `git push` for you;\n\n• The most insidious and most fatal problem is \"context poisoning\" — the repo still contains two [docs] someone forgot about six months ago"
   },
+  "en1|summary|7ce888901908073cfbd40e074cbe37261a0f8752": {
+    "at": "2026-12-25T01:19:03.725300Z",
+    "text": ""
+  },
   "en1|summary|7e34ebff0c185cb27d5f8e00477534d24965e861": {
     "at": "2026-12-15T11:22:31.283630Z",
     "text": ""
@@ -1235,6 +1239,10 @@
     "at": "2026-12-10T06:53:29.950694Z",
     "text": "Production-grade multi-platform development platform for building agentic bots, with workflow, Agent, knowledge base orchestration, and a plugin system. Bots for Discord, Slack, LINE, Telegram, WeChat (WeCom, WeCom smart bot, Official Accounts), Feishu, DingTalk, QQ, and Matrix. Integrates with ChatGPT (GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw/hermes agent, and Multica."
   },
+  "en1|summary|9ce7be52d06bffb2440cce2f737d04cc462700c3": {
+    "at": "2026-12-25T01:19:03.725300Z",
+    "text": ""
+  },
   "en1|summary|9d05335fbab6672423095c294dd587cd791ccb90": {
     "at": "2026-12-16T06:25:10.543523Z",
     "text": ""
@@ -1330,6 +1338,10 @@
   "en1|summary|af16cb10ae86f9365a31cda9127dd7256e8dad3e": {
     "at": "2026-12-04T13:42:50.025669Z",
     "text": "With the same DeepSeek V4.1 Flash model, how do uni-agent, Claude, Codex, and Trae differ as Coding Agents?\n\nNow that many developers use multiple AI Coding Agents, a key question is: when different AI Agents connect to the same underlying large model, how much do they actually differ in real-world development? To provide an objective, reproducible reference, this evaluation compares four Coding Agents—uni-agent, Claude, Codex, and Trae—head-to-head under identical benchmark conditions to assess their foundational development implementation capabilities. All four Agents are uniformly configured with DeepSeek V4.1 Flash, with the thinking level set to high. All tests use the same development asset project (uni-app x Steam Mode empty project template + uniCloud, already linked to a test service space, baseline branch question/series-unicloud-1), with identical prompts, and changes strictly limited to the current branch; viewing other branches or other projects is prohibited. Evaluation date: November 27, 2026. The machine is a Redmi Book Pro 14 2022 with AMD Ry"
+  },
+  "en1|summary|af552ff6925c4141973aebc27c6156adbc043b26": {
+    "at": "2026-12-25T01:19:03.725300Z",
+    "text": ""
   },
   "en1|summary|b0b0630ea313a82151fc32668d25bbddbbc8eea2": {
     "at": "2026-12-14T11:23:19.775720Z",
@@ -1839,6 +1851,10 @@
     "at": "2026-12-19T02:22:48.109909Z",
     "text": ""
   },
+  "en1|summary|f2964ce61a619731ac63d4d213af43638f850b4c": {
+    "at": "2026-12-25T01:19:03.725300Z",
+    "text": ""
+  },
   "en1|summary|f29a8040dd08cc63511ce1eae38f9450ba02ed3f": {
     "at": "2026-12-06T14:25:15.593967Z",
     "text": "When AI builds interfaces, does it always fall back on gradients, glows, and frosted glass? The author shares their UI motion library dinggao and the process of repeatedly refining components with Gemini."
@@ -2255,6 +2271,10 @@
     "at": "2026-12-18T17:21:01.661549Z",
     "text": ""
   },
+  "en1|title|0f66ed0c7e2d2ff6536bc714e2122bdd121c47e7": {
+    "at": "2026-12-25T01:19:03.725300Z",
+    "text": ""
+  },
   "en1|title|0f80cf1445355ef1389ee4937313488e75116e8d": {
     "at": "2026-12-17T06:25:46.204603Z",
     "text": ""
@@ -2389,6 +2409,10 @@
   },
   "en1|title|154e6a00a2c3aab1df0b77cbbc28fc8c3a85f14a": {
     "at": "2026-12-15T08:28:38.100908Z",
+    "text": ""
+  },
+  "en1|title|155bc1f243edb40b3144a64b0fe40497c07362a5": {
+    "at": "2026-12-25T01:19:03.725300Z",
     "text": ""
   },
   "en1|title|15ade6bbc70c57b6decf2bcd2b0614a0597d0580": {
@@ -4591,6 +4615,10 @@
     "at": "2026-12-09T07:41:07.937461Z",
     "text": "Quiver launches on-device AI news reader that aggregates content from multiple sources and filters by topic"
   },
+  "en1|title|8507673b163f30b68a5fcba4564f300851299e61": {
+    "at": "2026-12-25T01:19:03.725300Z",
+    "text": ""
+  },
   "en1|title|8583fa5c68b3b242e45c52768824ae51762599f7": {
     "at": "2026-12-13T02:54:46.539488Z",
     "text": "OpenAI claims to have proven the Schanuel conjecture [pdf]"
@@ -4623,8 +4651,16 @@
     "at": "2026-12-04T02:01:55.439151Z",
     "text": "Flux 3.1 image"
   },
+  "en1|title|876520664e3ddf534669acbc5470d9958856ed52": {
+    "at": "2026-12-25T01:19:03.725300Z",
+    "text": ""
+  },
   "en1|title|876915a72251130907b92182523ac194a73cd5ab": {
     "at": "2026-12-22T09:20:36.817110Z",
+    "text": ""
+  },
+  "en1|title|877446961df51031381735b2ec76dc950f4e5882": {
+    "at": "2026-12-25T01:19:03.725300Z",
     "text": ""
   },
   "en1|title|8796c5d8add71aa9e9c210e261eec1fa9f6d9dea": {
@@ -5367,6 +5403,10 @@
     "at": "2026-12-08T22:24:21.315752Z",
     "text": "Building cost-effective AI applications: choose the right model, use caching well, and test continuously"
   },
+  "en1|title|acecbec12faae2523ce831bcb7fd98b6d08cbc70": {
+    "at": "2026-12-25T01:19:03.725300Z",
+    "text": ""
+  },
   "en1|title|aced3a61b66107cc26ee006066ecea3770cf2608": {
     "at": "2026-12-20T02:23:09.257295Z",
     "text": ""
@@ -5565,6 +5605,10 @@
   },
   "en1|title|b7108fdb3d97115457c6c07e18b467ca5f0abd21": {
     "at": "2026-12-22T23:18:30.531650Z",
+    "text": ""
+  },
+  "en1|title|b717b43bcb151ba8b037942d1efef025a69c665c": {
+    "at": "2026-12-25T01:19:03.725300Z",
     "text": ""
   },
   "en1|title|b746afbd37f60fe93477e03d012082ff105334b8": {
@@ -6087,6 +6131,10 @@
     "at": "2026-12-20T02:23:09.257295Z",
     "text": ""
   },
+  "en1|title|d2315591004ad82dede8721cbee0e85d56b5b61b": {
+    "at": "2026-12-25T01:19:03.725300Z",
+    "text": ""
+  },
   "en1|title|d236ccdf97e77f2cd35527e909a6c2dc4283a50f": {
     "at": "2026-12-21T05:20:27.031036Z",
     "text": ""
@@ -6149,6 +6197,10 @@
   },
   "en1|title|d5b49db187dcdf2550be56351316092f2578075b": {
     "at": "2026-12-21T06:33:20.241418Z",
+    "text": ""
+  },
+  "en1|title|d5b659e2553185bf12b81b343bfffb240f1596fc": {
+    "at": "2026-12-25T01:19:03.725300Z",
     "text": ""
   },
   "en1|title|d5cbf0c4ecad8b1ad38b80798414f45caadd771c": {
@@ -6643,6 +6695,10 @@
     "at": "2026-12-13T15:57:21.969913Z",
     "text": "Mistake Notebook Series, Part 1 — After 20 Years in ERP, I Built an AI Wrong-Answer Tool for My High School Senior"
   },
+  "en1|title|f57425dc5053bd899fec86dd4e5567680b07e3c3": {
+    "at": "2026-12-25T01:19:03.725300Z",
+    "text": ""
+  },
   "en1|title|f5bd52e1915f601bd04b93801009e60f15b5b0b7": {
     "at": "2026-12-23T11:18:44.431901Z",
     "text": ""
@@ -6709,6 +6765,10 @@
   },
   "en1|title|f8c955ccbba71806e6cc1638d346aabdfc82ec4d": {
     "at": "2026-12-14T07:34:31.014852Z",
+    "text": ""
+  },
+  "en1|title|f913cc39b9dd719b5d0a28df8d01a63796df5d2b": {
+    "at": "2026-12-25T01:19:03.725300Z",
     "text": ""
   },
   "en1|title|f931b8c6a0f248958bd1de429c4d8ae20e8dd8b5": {
