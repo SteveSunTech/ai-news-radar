@@ -79,6 +79,10 @@
     "at": "2026-12-06T03:56:50.333372Z",
     "text": "2026 Frontend Interviews: After Digging Through 11 AI Interview Write-Ups, These 10 Topics Are Guaranteed to Come Up\n\nFrontend engineers who were laid off over the past two years and are back on the interview circuit share the same feeling: they spent a week memorizing canned answers, and the interviewer never asked a single one. It used to be enough to field questions on closures, the prototype chain, and writing a Promise by hand. Now interviewers open with: \"This is a virtual scrolling component Claude wrote. What's wrong with it? You have 10 minutes—talk me through your fixes as you go.\"\n\nTo keep this article from being skewed by a single sample, I read all 11 pieces from 6 independent authors in full: 7 highly upvoted interview write-ups and question banks from Juejin, 2 first-hand write-ups from InfoQ, and two 2026 English-language interview question banks—then cross-compared and distilled them. The conclusion is clear: in 2026 frontend interviews, AI is no longer a bonus—it's a threshold.\n\nBelow are the 10 must-know topics, deduplicated and cross-validated, each with real interview questions and prep advice.\n\nThe bottom line first: 90% of engineering-role interviewers don't test Transformer theory or Attention formulas—that's for algorithm roles. They care about three things:\n\n1. Whether you can use AI to boost efficiency: how do you use AI to write code day to day? Using"
   },
+  "en1|summary|096de64844df6707b3b60de2ca8f818c93a01576": {
+    "at": "2026-12-25T06:27:05.973637Z",
+    "text": ""
+  },
   "en1|summary|097adc1f5ca37985a921aa6279cc8ed8a276d40d": {
     "at": "2026-12-24T02:23:01.795855Z",
     "text": ""
@@ -351,6 +355,10 @@
     "at": "2026-12-08T11:54:01.288835Z",
     "text": "AI means if you can talk, you can build\n\nhttps://t.co/me2vJrhTih\n\nAI means if you can talk, you can build\n\nhttps://t.co/me2vJrhTih\n\nAI means if you can talk, you can build\n\nhttps://t.co/me2vJrhTih\n\nCheck out the latest updates and join the conversation"
   },
+  "en1|summary|2506cde86de722e005f88da403eb38a27999de39": {
+    "at": "2026-12-25T06:27:05.973637Z",
+    "text": ""
+  },
   "en1|summary|259776691f1211e9b4cbf6f007c7b277c075642c": {
     "at": "2026-12-14T11:23:19.775720Z",
     "text": ""
@@ -497,6 +505,10 @@
   },
   "en1|summary|3a5f4e54fc72e7e653c98e3322aef7ba12363031": {
     "at": "2026-12-17T03:19:00.052459Z",
+    "text": ""
+  },
+  "en1|summary|3aa485a88e7291806cc04e353e8eade7293c7800": {
+    "at": "2026-12-25T06:27:05.973637Z",
     "text": ""
   },
   "en1|summary|3b4c61d7e39247b3fe744f9533f49ee155651019": {
@@ -1247,6 +1259,10 @@
     "at": "2026-12-07T16:59:57.054160Z",
     "text": "From enterprise legacy systems and front-end UI generation to a cloud-based self-evolving R&D platform, three speakers drew on real-world cases to break down the actual bottlenecks and engineering practices that emerge once AI enters the R&D delivery pipeline.\n\nFrom enterprise legacy systems and front-end UI generation to a cloud-based self-evolving R&D platform, three speakers drew on real-world cases to break down the actual bottlenecks and engineering practices that emerge once AI enters the R&D delivery pipeline.\n\nWord count: 4,683 words\nReading time: about 15 minutes\n\nThree frontline experts analyze the real bottlenecks in putting AI engineering into production based on enterprise-scale scenarios. Suitable for back-end architects, front-end tech leads, and R&D efficiency engineers.\n\nA single requirement used to take 2 to 3 person-days. Now, with AI, the code can be written in just 2 to 3 hours—yet end to end, overall delivery efficiency has improved by only about 5%.\n\nThis is a set of internal practice data shared by Honor IT technical architect Wang Wei during the pre-conference livestream for AICon Beijing. Coding at individual points has gotten faster, but end-to-end delivery has not sped up proportionally. So where is the time actually going?\n\nAround this question, Tencent Lightweight Cloud R&D expert Jiang Lu, serving as both guest and host, joined Wang Wei and Taobao senior front-end technical expert Zhou Tingting for a discussion in the livestream. From enterprise legacy systems and front-end UI generation to a cloud-based self-evolving R&D platform, the three speakers drew on real-world cases to break down the actual bottlenecks and engineering practices that emerge once AI enters the R&D delivery pipeline. (For livestream details, see the replay video: ht"
   },
+  "en1|summary|9c6b40344e78e29ac42fdcb99afce92b83a4b0ea": {
+    "at": "2026-12-25T06:27:05.973637Z",
+    "text": ""
+  },
   "en1|summary|9cd1785b3922498310e55a35c132e866c3e120ca": {
     "at": "2026-12-10T06:53:29.950694Z",
     "text": "Production-grade multi-platform development platform for building agentic bots, with workflow, Agent, knowledge base orchestration, and a plugin system. Bots for Discord, Slack, LINE, Telegram, WeChat (WeCom, WeCom smart bot, Official Accounts), Feishu, DingTalk, QQ, and Matrix. Integrates with ChatGPT (GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw/hermes agent, and Multica."
@@ -1667,6 +1683,10 @@
     "at": "2026-12-16T17:21:17.887305Z",
     "text": ""
   },
+  "en1|summary|dacacad4f19ae7b03336f6ba9c80bb5ca5253879": {
+    "at": "2026-12-25T06:27:05.973637Z",
+    "text": ""
+  },
   "en1|summary|dc1470180ef316af93ab011e85a664cfe8368e66": {
     "at": "2026-12-18T11:18:39.503359Z",
     "text": ""
@@ -1951,6 +1971,10 @@
     "at": "2026-12-23T17:21:09.511995Z",
     "text": ""
   },
+  "en1|summary|fda0902522a7139c1310cd748d6ed71488b5a28b": {
+    "at": "2026-12-25T06:27:05.973637Z",
+    "text": ""
+  },
   "en1|summary|fdb85bf38898654f6b4479d963a78cffa7e8a7ff": {
     "at": "2026-12-25T05:18:49.768940Z",
     "text": ""
@@ -2005,6 +2029,10 @@
   },
   "en1|title|0146f61ff55b15743e62f3d695a42a80fc595dbf": {
     "at": "2026-12-19T17:20:46.542898Z",
+    "text": ""
+  },
+  "en1|title|0166ebc7ddee2380779727b93a7e5ad2ed27c0d6": {
+    "at": "2026-12-25T06:27:05.973637Z",
     "text": ""
   },
   "en1|title|01bec1260ca6ec146d369eedf03e74065f285104": {
@@ -5835,6 +5863,10 @@
     "at": "2026-12-15T17:23:56.609464Z",
     "text": ""
   },
+  "en1|title|c2f86c0e5b4f42ee7746a181a55aed744260cdf3": {
+    "at": "2026-12-25T06:27:05.973637Z",
+    "text": ""
+  },
   "en1|title|c3723f6df272d34d0ffd51dc829b84fef594ae1e": {
     "at": "2026-12-04T10:40:04.942108Z",
     "text": "2027 Pharma ERP Architecture Selection Notes: From GMP Compliance Traceability to Dynamic MCP Integration"
@@ -6259,6 +6291,10 @@
     "at": "2026-12-21T08:25:15.408137Z",
     "text": ""
   },
+  "en1|title|da0b14f10da4f6fab03b05f7b22965ab042a9dcc": {
+    "at": "2026-12-25T06:27:05.973637Z",
+    "text": ""
+  },
   "en1|title|da63b063f4d1f54cccd9f8c7be037957a8cda9e2": {
     "at": "2026-12-10T01:29:53.694975Z",
     "text": "Nvidia, Microsoft, and OpenAI join forces to make Agent context interoperable! Anthropic absent"
@@ -6590,6 +6626,10 @@
   "en1|title|ee6263f0707499e299f79832a759457c86cbb864": {
     "at": "2026-12-09T12:52:40.569779Z",
     "text": "Make the AI listen only to you: blocking out bystander interruptions in practice"
+  },
+  "en1|title|ee6efa56d22b17ce6f29da3fa62add3ada57b4d0": {
+    "at": "2026-12-25T06:27:05.973637Z",
+    "text": ""
   },
   "en1|title|ee94d8e17cb2917d684dccfb2037f9b90ac4d418": {
     "at": "2026-12-23T03:20:30.563582Z",
