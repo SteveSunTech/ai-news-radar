@@ -5,7 +5,7 @@
 <link>https://news.learnprompt.pro/en</link>
 <description>A curated 24-hour radar of AI news: official releases, new models and high-signal discussion.</description>
 <language>en</language>
-<lastBuildDate>Fri, 25 Dec 2026 21:21:19 +0000</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 23:18:45 +0000</lastBuildDate>
 <atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" type="application/rss+xml" href="https://news.learnprompt.pro/en/feed.xml"/>
 <item>
 <title>连最稳的AI代理也会“脑补”?DeepMind新基准揭露日常任务失误率</title>
@@ -56,12 +56,12 @@
 <pubDate>Fri, 25 Dec 2026 08:21:52 +0000</pubDate>
 </item>
 <item>
-<title>Pushary for Partners — Bring users back when your AI agent needs their OK</title>
-<link>https://www.producthunt.com/products/pushary</link>
-<guid isPermaLink="true">https://www.producthunt.com/products/pushary</guid>
-<description>Bring users back when your AI agent needs their OK (Product Hunt)</description>
+<title>Sound Generation in ChatGPT and Codex — Generate realistic sound for games, videos and animations</title>
+<link>https://www.producthunt.com/products/chatgpt</link>
+<guid isPermaLink="true">https://www.producthunt.com/products/chatgpt</guid>
+<description>Generate realistic sound for games, videos and animations (Product Hunt)</description>
 <category>Worth watching</category>
-<pubDate>Fri, 25 Dec 2026 21:23:22 +0000</pubDate>
+<pubDate>Fri, 25 Dec 2026 23:11:58 +0000</pubDate>
 </item>
 <item>
 <title>给狗狗戴上 AI“体检仪”:Maven Pet 实测曝光，实用与短板并存</title>
@@ -72,26 +72,32 @@
 <pubDate>Fri, 25 Dec 2026 08:21:52 +0000</pubDate>
 </item>
 <item>
+<title>Anthropic 员工证实 Opus 5.6 对规则和护栏的偏执</title>
+<link>https://twitter.com/_sholtodouglas/status/2136543791209455758</link>
+<guid isPermaLink="true">https://twitter.com/_sholtodouglas/status/2136543791209455758</guid>
+<description>We’ve detected that JavaScript is disabled in this browser. Please
+          enable JavaScript or switch to a supported browser to continue using
+          x.com. You can see a list of supported browsers in our Help Center.
+Help Center
+Terms of Service Privacy Policy Cookie Policy Imprint Ads Info © 2026 X Corp. (twitter.com)</description>
+<category>Multi-source buzz</category>
+<pubDate>Fri, 25 Dec 2026 23:11:31 +0000</pubDate>
+</item>
+<item>
+<title>Pushary for Partners — Bring users back when your AI agent needs their OK</title>
+<link>https://www.producthunt.com/products/pushary</link>
+<guid isPermaLink="true">https://www.producthunt.com/products/pushary</guid>
+<description>Bring users back when your AI agent needs their OK (Product Hunt)</description>
+<category>Worth watching</category>
+<pubDate>Fri, 25 Dec 2026 23:11:58 +0000</pubDate>
+</item>
+<item>
 <title>Inference Cooperative 是由用户掌控的 AI</title>
 <link>https://docs.inference.coop</link>
 <guid isPermaLink="true">https://docs.inference.coop</guid>
-<description>Member-readable documentation for the Inference Cooperative: how to join and use the service, the model catalogue, API access, governance and policies.
-AI, governed together.
-The Inference Cooperative is a member-governed project providing more ethical AI
-inference. Members pay dues on a sliding scale and, in return, get AI
-chat and API access through shared, cooperatively governed infrastructure. We
-are fiscally sponsored by Metagov , a nonprofit, and
-funded through our Open Collective . (docs.inference.coop)</description>
+<description>Inference Cooperative 是由用户掌控的 AI (docs.inference.coop)</description>
 <category>Multi-source buzz</category>
 <pubDate>Fri, 25 Dec 2026 18:23:38 +0000</pubDate>
-</item>
-<item>
-<title>Sound Generation in ChatGPT and Codex — Generate realistic sound for games, videos and animations</title>
-<link>https://www.producthunt.com/products/chatgpt</link>
-<guid isPermaLink="true">https://www.producthunt.com/products/chatgpt</guid>
-<description>Generate realistic sound for games, videos and animations (Product Hunt)</description>
-<category>Worth watching</category>
-<pubDate>Fri, 25 Dec 2026 20:46:48 +0000</pubDate>
 </item>
 <item>
 <title>超百个 Claude 组团造城，骑行逛曼哈顿还有 670 个停车点</title>
@@ -113,21 +119,15 @@ funded through our Open Collective . (docs.inference.coop)</description>
 <title>Jev 1.16</title>
 <link>https://typesafe.ai/blog/jev-1-16</link>
 <guid isPermaLink="true">https://typesafe.ai/blog/jev-1-16</guid>
-<description>TypeSafe AI is an AI lab building machine-native intelligence infrastructure for automation, designed to make decisions within software. Try our first System One Model, Jev, in early access.
-TypeSafe AI is an AI lab building machine-native intelligence infrastructure for automation, designed to make decisions within software. Try our first System One Model, Jev, in early access.
-TypeSafe AI is an AI lab building machine-native intelligence infrastructure for automation, designed to make decision</description>
+<description>Jev 1.16 (typesafe.ai)</description>
 <category>Worth watching</category>
-<pubDate>Fri, 25 Dec 2026 19:15:02 +0000</pubDate>
+<pubDate>Fri, 25 Dec 2026 22:07:29 +0000</pubDate>
 </item>
 <item>
 <title>Ask HN: Anthropic 是否使用已选择退出的 Claude 追踪数据来构建强化学习环境？</title>
 <link>https://news.ycombinator.com/item?id=51050528</link>
 <guid isPermaLink="true">https://news.ycombinator.com/item?id=51050528</guid>
-<description>https://www.anthropic.com/legal/privacy Section 10 says about my inputs and outputs:
-To improve the Services and conduct research (excluding model training) Section 2 says:
-...to train and improve Anthropic AI models, unless you opt out through your account settings. Q: If I opt out, can they still use my traces to build RL environments to solve problems that are "alike" to mine? That would explain these subsidized $20/$200 subscriptions.
-Section 10 says about my inputs and outputs:
-To improve t (news.ycombinator.com)</description>
+<description>Ask HN: Anthropic 是否使用已选择退出的 Claude 追踪数据来构建强化学习环境？ (news.ycombinator.com)</description>
 <category>Worth watching</category>
 <pubDate>Fri, 25 Dec 2026 17:51:46 +0000</pubDate>
 </item>
@@ -140,24 +140,12 @@ To improve t (news.ycombinator.com)</description>
 <pubDate>Fri, 25 Dec 2026 07:19:55 +0000</pubDate>
 </item>
 <item>
-<title>Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails</title>
-<link>https://twitter.com/_sholtodouglas/status/2136543791209455758</link>
-<guid isPermaLink="true">https://twitter.com/_sholtodouglas/status/2136543791209455758</guid>
-<description>We’ve detected that JavaScript is disabled in this browser. Please
-          enable JavaScript or switch to a supported browser to continue using
-          x.com. You can see a list of supported browsers in our Help Center.
-Help Center
-Terms of Service Privacy Policy Cookie Policy Imprint Ads Info © 2026 X Corp. (Hacker News)</description>
+<title>How Google Builds a Data Center Supply Chain AI Platform with ADK and MCP</title>
+<link>https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp</link>
+<guid isPermaLink="true">https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp</guid>
+<description>How Google Builds a Data Center Supply Chain AI Platform with ADK and MCP (Hacker News)</description>
 <category>Worth watching</category>
-<pubDate>Fri, 25 Dec 2026 19:58:31 +0000</pubDate>
-</item>
-<item>
-<title>Anthropic 收了我 265.62 美元，48 小时后锁定了我的账户，并拒绝退款 [pdf]</title>
-<link>https://rockdesk.io/Evidence_Packet_TS-01a2a3d0.pdf</link>
-<guid isPermaLink="true">https://rockdesk.io/Evidence_Packet_TS-01a2a3d0.pdf</guid>
-<description>Anthropic 收了我 265.62 美元，48 小时后锁定了我的账户，并拒绝退款 [pdf] (rockdesk.io)</description>
-<category>Worth watching</category>
-<pubDate>Fri, 25 Dec 2026 03:59:45 +0000</pubDate>
+<pubDate>Fri, 25 Dec 2026 17:35:19 +0000</pubDate>
 </item>
 <item>
 <title>自己干活反倒扣绩效？日本公司下“作业禁止令”逼员工交权</title>
@@ -168,19 +156,18 @@ Terms of Service Privacy Policy Cookie Policy Imprint Ads Info © 2026 X Corp. (
 <pubDate>Fri, 25 Dec 2026 07:19:55 +0000</pubDate>
 </item>
 <item>
-<title>How Google Builds a Data Center Supply Chain AI Platform with ADK and MCP</title>
-<link>https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp</link>
-<guid isPermaLink="true">https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp</guid>
-<description>How Google built a governed data center supply chain AI platform using ADK, Gemini, Spanner, BigQuery, and Remote MCP for operators and IDE builders.
-Data centers depend on thousands of long-lead electrical and mechanical assets like chillers, generators, and transformers moving across ERP purchase orders, supplier commit portals, master agreements, engineering Bills of Materials (BOMs), and shifting construction schedules. Unlike commodity IT hardware, heavy infrastructure has 9-to-12+ month ma (Hacker News)</description>
-<category>Worth watching</category>
-<pubDate>Fri, 25 Dec 2026 17:35:19 +0000</pubDate>
-</item>
-<item>
 <title>从翻车机到“智能体遥控器”，Rabbit R1 靠 OS3 求重生</title>
 <link>https://www.aibase.com/news/33113</link>
 <guid isPermaLink="true">https://www.aibase.com/news/33113</guid>
 <description>从翻车机到“智能体遥控器”，Rabbit R1 靠 OS3 求重生 (AIbase)</description>
+<category>Industry news</category>
+<pubDate>Fri, 25 Dec 2026 06:27:05 +0000</pubDate>
+</item>
+<item>
+<title>押注 HomeView 闯进客厅，苹果智能家居卡在兼容关</title>
+<link>https://www.aibase.com/news/33112</link>
+<guid isPermaLink="true">https://www.aibase.com/news/33112</guid>
+<description>押注 HomeView 闯进客厅，苹果智能家居卡在兼容关 (AIbase)</description>
 <category>Industry news</category>
 <pubDate>Fri, 25 Dec 2026 06:27:05 +0000</pubDate>
 </item>
