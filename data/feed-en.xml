@@ -5,18 +5,13 @@
 <link>https://news.learnprompt.pro/en</link>
 <description>A curated 24-hour radar of AI news: official releases, new models and high-signal discussion.</description>
 <language>en</language>
-<lastBuildDate>Sat, 26 Dec 2026 21:21:13 +0000</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 23:18:13 +0000</lastBuildDate>
 <atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" type="application/rss+xml" href="https://news.learnprompt.pro/en/feed.xml"/>
 <item>
 <title>Secret scanning adds Anthropic and Baseten detectors</title>
 <link>https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors</link>
 <guid isPermaLink="true">https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors</guid>
-<description>This update expands secret scanning's detection coverage:
-This update expands secret scanning's detection coverage:
-December 26, 2026 • 1 minute read
-This update expands secret scanning's detection coverage:
-When a Baseten API key is found in a public repository, GitHub reports it to Baseten through the secret scanning partnership program so the key can be revoked or rotated.
-Partner alerts notify the secret issuer when a secret is found in a public repository through the secret scanning partner (GitHub Changelog)</description>
+<description>Secret scanning adds Anthropic and Baseten detectors (GitHub Changelog)</description>
 <category>Official update</category>
 <pubDate>Sat, 26 Dec 2026 20:43:11 +0000</pubDate>
 </item>
@@ -26,7 +21,7 @@ Partner alerts notify the secret issuer when a secret is found in a public repos
 <guid isPermaLink="true">https://www.producthunt.com/products/second-brain-cloudflare</guid>
 <description>One open-source memory for Claude, ChatGPT and Cursor (Product Hunt)</description>
 <category>Worth watching</category>
-<pubDate>Sat, 26 Dec 2026 21:23:52 +0000</pubDate>
+<pubDate>Sat, 26 Dec 2026 23:20:17 +0000</pubDate>
 </item>
 <item>
 <title>anthropics/claude-code-action</title>
@@ -40,27 +35,23 @@ Partner alerts notify the secret issuer when a secret is found in a public repos
 <title>Ask HN: 你希望如何在人工智能时代创业？</title>
 <link>https://news.ycombinator.com/item?id=51063812</link>
 <guid isPermaLink="true">https://news.ycombinator.com/item?id=51063812</guid>
-<description>What is the solution for the solo hacker out there?
-Build a business that has either data edge or network effects. Pure software business is dead. People will only pay for things that AI cannot replicate. I had this conversation at work numerous times this year. The internal tech and dev teams hate it. They are passionate about their work and they are clinging to legacy models of how this will play out. Common refrain is: who is going to maintain all these vibe coded apps and dashboards from non (news.ycombinator.com)</description>
+<description>Ask HN: 你希望如何在人工智能时代创业？ (news.ycombinator.com)</description>
 <category>Multi-source buzz</category>
 <pubDate>Sat, 26 Dec 2026 20:47:43 +0000</pubDate>
 </item>
 <item>
-<title>GPT-6.2 Cyber — OpenAI's security model for exploits, patches and binaries</title>
-<link>https://www.producthunt.com/products/openai</link>
-<guid isPermaLink="true">https://www.producthunt.com/products/openai</guid>
-<description>OpenAI's security model for exploits, patches and binaries (Product Hunt)</description>
+<title>Figma for ChatGPT — Design, spec and hand off to code without leaving ChatGPT</title>
+<link>https://www.producthunt.com/products/figma</link>
+<guid isPermaLink="true">https://www.producthunt.com/products/figma</guid>
+<description>Design, spec and hand off to code without leaving ChatGPT (Product Hunt)</description>
 <category>Worth watching</category>
-<pubDate>Sat, 26 Dec 2026 21:18:54 +0000</pubDate>
+<pubDate>Sat, 26 Dec 2026 23:20:17 +0000</pubDate>
 </item>
 <item>
 <title>约11个月后，前沿AI以笔记本电脑大小的开放模型形式问世</title>
 <link>https://epoch.ai/data-insights/laptop-open-models-eci-gap</link>
 <guid isPermaLink="true">https://epoch.ai/data-insights/laptop-open-models-eci-gap</guid>
-<description>Open-weight models under 40 billion parameters match frontier capability an average of 11.2 months later on the Epoch Capabilities Index.
-Open-weight models under 40 billion parameters match frontier capability an average of 11.2 months later on the Epoch Capabilities Index.
-Open-weight models under 40 billion parameters match frontier capability an average of 11.2 months later on the Epoch Capabilities Index.
-Since January 2024, the most capable open-weight models small enough to fit on a 48GB (epoch.ai)</description>
+<description>约11个月后，前沿AI以笔记本电脑大小的开放模型形式问世 (epoch.ai)</description>
 <category>Multi-source buzz</category>
 <pubDate>Sat, 26 Dec 2026 17:19:49 +0000</pubDate>
 </item>
@@ -81,20 +72,12 @@ Since January 2024, the most capable open-weight models small enough to fit on a
 <pubDate>Sat, 26 Dec 2026 13:36:49 +0000</pubDate>
 </item>
 <item>
-<title>Figma for ChatGPT — Design, spec and hand off to code without leaving ChatGPT</title>
-<link>https://www.producthunt.com/products/figma</link>
-<guid isPermaLink="true">https://www.producthunt.com/products/figma</guid>
-<description>Design, spec and hand off to code without leaving ChatGPT (Product Hunt)</description>
+<title>GPT-6.2 Cyber — OpenAI's security model for exploits, patches and binaries</title>
+<link>https://www.producthunt.com/products/openai</link>
+<guid isPermaLink="true">https://www.producthunt.com/products/openai</guid>
+<description>OpenAI's security model for exploits, patches and binaries (Product Hunt)</description>
 <category>Worth watching</category>
-<pubDate>Sat, 26 Dec 2026 20:56:46 +0000</pubDate>
-</item>
-<item>
-<title>LLM 中的邪恶吸引子状态</title>
-<link>https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms</link>
-<guid isPermaLink="true">https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms</guid>
-<description>LLM 中的邪恶吸引子状态 (www.lesswrong.com)</description>
-<category>Multi-source buzz</category>
-<pubDate>Sat, 26 Dec 2026 03:27:36 +0000</pubDate>
+<pubDate>Sat, 26 Dec 2026 23:16:12 +0000</pubDate>
 </item>
 </channel>
 </rss>
