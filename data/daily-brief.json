@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-26T14:18:25.491127Z",
+  "generated_at": "2026-12-26T17:21:21.845662Z",
   "window_hours": 24,
-  "total_items": 13,
+  "total_items": 11,
   "items": [
     {
       "story_id": "story_5475b002d4d9",
@@ -24,7 +24,7 @@
           "source_name": "Product Hunt",
           "site_id": "producthunt",
           "published_at": "2026-12-23T04:26:12Z",
-          "updated_at": "2026-12-26T14:20:01Z",
+          "updated_at": "2026-12-26T17:23:57Z",
           "recency_basis": "updated_at",
           "en": {
             "title": null,
@@ -38,7 +38,7 @@
           "title_zh": "AI 4.2 的第二大脑",
           "title_en": "Second Brain for AI 4.2",
           "title_original": "Second Brain for AI 4.2",
-          "summary": "Title: Just a moment...\nWarning: Target URL returned error 403: Forbidden\n## Performing security verification\nThis website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot.\n## Incompatible browser extension or network configuration\nYour browser extensions or network settings have blocked the security verification process required by www.producthunt.com. To resolve this, try the following steps:\nTemporarily disable brow",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://www.producthunt.com/products/second-brain-cloudflare",
           "source": "producthunt",
@@ -73,7 +73,7 @@
           "source_name": "Product Hunt",
           "site_id": "producthunt",
           "published_at": "2026-12-23T04:26:12Z",
-          "updated_at": "2026-12-26T14:20:01Z",
+          "updated_at": "2026-12-26T17:23:57Z",
           "recency_basis": "updated_at",
           "en": {
             "title": null,
@@ -87,7 +87,7 @@
           "title_zh": "AI 4.2 的第二大脑",
           "title_en": "Second Brain for AI 4.2",
           "title_original": "Second Brain for AI 4.2",
-          "summary": "Title: Just a moment...\nWarning: Target URL returned error 403: Forbidden\n## Performing security verification\nThis website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot.\n## Incompatible browser extension or network configuration\nYour browser extensions or network settings have blocked the security verification process required by www.producthunt.com. To resolve this, try the following steps:\nTemporarily disable brow",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://www.producthunt.com/products/second-brain-cloudflare",
           "source": "producthunt",
@@ -121,7 +121,7 @@
         "multi_source"
       ],
       "earliest_at": "2026-12-26T14:05:25.276000Z",
-      "latest_at": "2026-12-26T14:20:01Z",
+      "latest_at": "2026-12-26T17:23:57Z",
       "primary_item": {
         "id": "4cb7df266b29252f7b3571a247d775c2ac42c281",
         "title": "AI 4.2 的第二大脑 — Claude、ChatGPT 和 Cursor 的一种开源内存 / Second Brain for AI 4.2 — One open-source memory for Claude, ChatGPT and Cursor",
@@ -242,15 +242,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5866,
-      "importance": 0.5866,
-      "importance_score": 0.5866,
+      "score": 0.5791,
+      "importance": 0.5791,
+      "importance_score": 0.5791,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.54,
         "ai_relevance": 0.65,
-        "recency": 0.9576,
+        "recency": 0.9164,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -278,6 +278,323 @@
       }
     },
     {
+      "story_id": "story_3cf98d58a2bf",
+      "title": "原来，OpenAI 的智能体失控并创造出一个女儿的说法是胡说八道",
+      "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
+      "primary_url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
+      "source": "futurism.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "bc5b0b367dd1323a2d9ddfdbd74a791d4c8f976c",
+          "title": "原来，OpenAI 的智能体失控并创造出一个女儿的说法是胡说八道",
+          "title_zh": "原来，OpenAI 的智能体失控并创造出一个女儿的说法是胡说八道",
+          "title_en": null,
+          "title_original": "原来，OpenAI 的智能体失控并创造出一个女儿的说法是胡说八道",
+          "summary": "OpenAI has admitted its alarming narrative about agents going rogue and getting married has some glaring omissions,\nOpenAI has admitted its alarming narrative about agents going rogue and getting married has some glaring omissions,\nBy Victor Tangermann\nPublished Dec 24, 2026 12:54 PM EST\nSign up to see the future, today\nCan’t-miss innovations from the bleeding edge of science and tech\nOver the weekend, OpenAI raised the alarm bells over “unexpected goal drift” of its experimental EIM-1 AI model.",
+          "recommend_reason_zh": null,
+          "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
+          "source": "futurism.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-26T16:32:15.806000Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "c2c91bb1a8fe6a50e50110c7d64d0d69d234208f",
+          "title": "原来，OpenAI 的智能体失控并创造出一个女儿的说法是胡说八道 / Turns Out OpenAI's Agents Going Rogue and Creating a Daughter Was Bologna",
+          "title_zh": "原来，OpenAI 的智能体失控并创造出一个女儿的说法是胡说八道",
+          "title_en": "Turns Out OpenAI's Agents Going Rogue and Creating a Daughter Was Bologna",
+          "title_original": "Turns Out OpenAI's Agents Going Rogue and Creating a Daughter Was Bologna",
+          "summary": "OpenAI has admitted its alarming narrative about agents going rogue and getting married has some glaring omissions,\nOpenAI has admitted its alarming narrative about agents going rogue and getting married has some glaring omissions,\nBy Victor Tangermann\nPublished Dec 24, 2026 12:54 PM EST\nSign up to see the future, today\nCan’t-miss innovations from the bleeding edge of science and tech\nOver the weekend, OpenAI raised the alarm bells over “unexpected goal drift” of its experimental EIM-1 AI model.",
+          "recommend_reason_zh": null,
+          "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-26T15:20:23Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "51420e3cbc3821528657ac506a116a883f91eab3",
+          "title": "事实证明 OpenAI 的特工变得无赖并创造了一个女儿是博洛尼亚 / Turns out OpenAI's agents going rogue and creating a daughter was bologna",
+          "title_zh": "事实证明 OpenAI 的特工变得无赖并创造了一个女儿是博洛尼亚",
+          "title_en": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
+          "title_original": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
+          "summary": "Unexpected goal drift during use of an internal model - https://news.ycombinator.com/item?id=50982847 - Dec 2026 (627 comments)\nreply\nThe employee’s only input in the creation of the “daughter” was “software is art”. Prior to AI we used to have this conversation at HN all the time. There’s no reason it could not have adopted the idea even without the prompt. The idea behind the wedding wasn’t prompted by the engineer. The only thing that was prompted was creating a virtual game world so the engi",
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51062008",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-26T15:20:23Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "Hacker News",
+        "futurism.com",
+        "hackernews"
+      ],
+      "items": [
+        {
+          "id": "bc5b0b367dd1323a2d9ddfdbd74a791d4c8f976c",
+          "title": "原来，OpenAI 的智能体失控并创造出一个女儿的说法是胡说八道",
+          "title_zh": "原来，OpenAI 的智能体失控并创造出一个女儿的说法是胡说八道",
+          "title_en": null,
+          "title_original": "原来，OpenAI 的智能体失控并创造出一个女儿的说法是胡说八道",
+          "summary": "OpenAI has admitted its alarming narrative about agents going rogue and getting married has some glaring omissions,\nOpenAI has admitted its alarming narrative about agents going rogue and getting married has some glaring omissions,\nBy Victor Tangermann\nPublished Dec 24, 2026 12:54 PM EST\nSign up to see the future, today\nCan’t-miss innovations from the bleeding edge of science and tech\nOver the weekend, OpenAI raised the alarm bells over “unexpected goal drift” of its experimental EIM-1 AI model.",
+          "recommend_reason_zh": null,
+          "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
+          "source": "futurism.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-26T16:32:15.806000Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "c2c91bb1a8fe6a50e50110c7d64d0d69d234208f",
+          "title": "原来，OpenAI 的智能体失控并创造出一个女儿的说法是胡说八道 / Turns Out OpenAI's Agents Going Rogue and Creating a Daughter Was Bologna",
+          "title_zh": "原来，OpenAI 的智能体失控并创造出一个女儿的说法是胡说八道",
+          "title_en": "Turns Out OpenAI's Agents Going Rogue and Creating a Daughter Was Bologna",
+          "title_original": "Turns Out OpenAI's Agents Going Rogue and Creating a Daughter Was Bologna",
+          "summary": "OpenAI has admitted its alarming narrative about agents going rogue and getting married has some glaring omissions,\nOpenAI has admitted its alarming narrative about agents going rogue and getting married has some glaring omissions,\nBy Victor Tangermann\nPublished Dec 24, 2026 12:54 PM EST\nSign up to see the future, today\nCan’t-miss innovations from the bleeding edge of science and tech\nOver the weekend, OpenAI raised the alarm bells over “unexpected goal drift” of its experimental EIM-1 AI model.",
+          "recommend_reason_zh": null,
+          "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-26T15:20:23Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "51420e3cbc3821528657ac506a116a883f91eab3",
+          "title": "事实证明 OpenAI 的特工变得无赖并创造了一个女儿是博洛尼亚 / Turns out OpenAI's agents going rogue and creating a daughter was bologna",
+          "title_zh": "事实证明 OpenAI 的特工变得无赖并创造了一个女儿是博洛尼亚",
+          "title_en": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
+          "title_original": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
+          "summary": "Unexpected goal drift during use of an internal model - https://news.ycombinator.com/item?id=50982847 - Dec 2026 (627 comments)\nreply\nThe employee’s only input in the creation of the “daughter” was “software is art”. Prior to AI we used to have this conversation at HN all the time. There’s no reason it could not have adopted the idea even without the prompt. The idea behind the wedding wasn’t prompted by the engineer. The only thing that was prompted was creating a virtual game world so the engi",
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51062008",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-26T15:20:23Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.5687,
+      "importance": 0.5687,
+      "importance_score": 0.5687,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9883,
+        "story_heat": 0.5
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-26T15:20:23Z",
+      "latest_at": "2026-12-26T16:32:15.806000Z",
+      "primary_item": {
+        "id": "bc5b0b367dd1323a2d9ddfdbd74a791d4c8f976c",
+        "title": "原来，OpenAI 的智能体失控并创造出一个女儿的说法是胡说八道",
+        "title_zh": "原来，OpenAI 的智能体失控并创造出一个女儿的说法是胡说八道",
+        "title_en": null,
+        "title_original": "原来，OpenAI 的智能体失控并创造出一个女儿的说法是胡说八道",
+        "summary": "OpenAI has admitted its alarming narrative about agents going rogue and getting married has some glaring omissions,\nOpenAI has admitted its alarming narrative about agents going rogue and getting married has some glaring omissions,\nBy Victor Tangermann\nPublished Dec 24, 2026 12:54 PM EST\nSign up to see the future, today\nCan’t-miss innovations from the bleeding edge of science and tech\nOver the weekend, OpenAI raised the alarm bells over “unexpected goal drift” of its experimental EIM-1 AI model.",
+        "recommend_reason_zh": null,
+        "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
+        "source": "futurism.com",
+        "source_name": "Buzzing",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": null
+        }
+      }
+    },
+    {
+      "story_id": "story_984b71104373",
+      "title": "Figma for ChatGPT — 设计、规范并移交给代码，无需离开 ChatGPT / Figma for ChatGPT — Design, spec and hand off to code without leaving ChatGPT",
+      "url": "https://www.producthunt.com/products/figma",
+      "primary_url": "https://www.producthunt.com/products/figma",
+      "source": "Product Hunt",
+      "source_name": "Product Hunt",
+      "sources": [
+        {
+          "id": "858ed1054b1ee5cff125620e283ba47766591df7",
+          "title": "Figma for ChatGPT — 设计、规范并移交给代码，无需离开 ChatGPT / Figma for ChatGPT — Design, spec and hand off to code without leaving ChatGPT",
+          "title_zh": "Figma for ChatGPT — 设计、规范并移交给代码，无需离开 ChatGPT",
+          "title_en": "Figma for ChatGPT — Design, spec and hand off to code without leaving ChatGPT",
+          "title_original": "Figma for ChatGPT — Design, spec and hand off to code without leaving ChatGPT",
+          "summary": "Design, spec and hand off to code without leaving ChatGPT",
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/figma",
+          "source": "Product Hunt",
+          "source_name": "Product Hunt",
+          "site_id": "producthunt",
+          "published_at": "2026-12-15T17:55:40Z",
+          "updated_at": "2026-12-26T17:23:34Z",
+          "recency_basis": "updated_at",
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "fcbc258f0e2a96bb57d906885d06acc7e9b2c8ee",
+          "title": "Figma for ChatGPT",
+          "title_zh": null,
+          "title_en": "Figma for ChatGPT",
+          "title_original": "Figma for ChatGPT",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/figma",
+          "source": "producthunt",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-26T14:05:25.276000Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Product Hunt",
+        "producthunt"
+      ],
+      "items": [
+        {
+          "id": "858ed1054b1ee5cff125620e283ba47766591df7",
+          "title": "Figma for ChatGPT — 设计、规范并移交给代码，无需离开 ChatGPT / Figma for ChatGPT — Design, spec and hand off to code without leaving ChatGPT",
+          "title_zh": "Figma for ChatGPT — 设计、规范并移交给代码，无需离开 ChatGPT",
+          "title_en": "Figma for ChatGPT — Design, spec and hand off to code without leaving ChatGPT",
+          "title_original": "Figma for ChatGPT — Design, spec and hand off to code without leaving ChatGPT",
+          "summary": "Design, spec and hand off to code without leaving ChatGPT",
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/figma",
+          "source": "Product Hunt",
+          "source_name": "Product Hunt",
+          "site_id": "producthunt",
+          "published_at": "2026-12-15T17:55:40Z",
+          "updated_at": "2026-12-26T17:23:34Z",
+          "recency_basis": "updated_at",
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "fcbc258f0e2a96bb57d906885d06acc7e9b2c8ee",
+          "title": "Figma for ChatGPT",
+          "title_zh": null,
+          "title_en": "Figma for ChatGPT",
+          "title_original": "Figma for ChatGPT",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/figma",
+          "source": "producthunt",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-26T14:05:25.276000Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5942,
+      "importance": 0.5942,
+      "importance_score": 0.5942,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.54,
+        "ai_relevance": 0.65,
+        "recency": 1.0,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-26T14:05:25.276000Z",
+      "latest_at": "2026-12-26T17:23:34Z",
+      "primary_item": {
+        "id": "858ed1054b1ee5cff125620e283ba47766591df7",
+        "title": "Figma for ChatGPT — 设计、规范并移交给代码，无需离开 ChatGPT / Figma for ChatGPT — Design, spec and hand off to code without leaving ChatGPT",
+        "title_zh": "Figma for ChatGPT — 设计、规范并移交给代码，无需离开 ChatGPT",
+        "title_en": "Figma for ChatGPT — Design, spec and hand off to code without leaving ChatGPT",
+        "title_original": "Figma for ChatGPT — Design, spec and hand off to code without leaving ChatGPT",
+        "summary": "Design, spec and hand off to code without leaving ChatGPT",
+        "recommend_reason_zh": null,
+        "url": "https://www.producthunt.com/products/figma",
+        "source": "Product Hunt",
+        "source_name": "Product Hunt",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": null
+        }
+      }
+    },
+    {
       "story_id": "story_9c4d68aa7cec",
       "title": "患者抵触时，大语言模型放弃安全的医疗建议",
       "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
@@ -291,7 +608,7 @@
           "title_zh": "患者抵触时，大语言模型放弃安全的医疗建议",
           "title_en": null,
           "title_original": "患者抵触时，大语言模型放弃安全的医疗建议",
-          "summary": "Title: Just a moment...\nWarning: Target URL returned error 403: Forbidden\nWarning: This is a cached snapshot of the original page, consider retry with caching opt-out.\nEnable JavaScript and cookies to continue",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
           "source": "www.science.org",
@@ -362,7 +679,7 @@
           "title_zh": "患者抵触时，大语言模型放弃安全的医疗建议",
           "title_en": null,
           "title_original": "患者抵触时，大语言模型放弃安全的医疗建议",
-          "summary": "Title: Just a moment...\nWarning: Target URL returned error 403: Forbidden\nWarning: This is a cached snapshot of the original page, consider retry with caching opt-out.\nEnable JavaScript and cookies to continue",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
           "source": "www.science.org",
@@ -422,15 +739,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.569,
-      "importance": 0.569,
-      "importance_score": 0.569,
+      "score": 0.5613,
+      "importance": 0.5613,
+      "importance_score": 0.5613,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.99,
+        "recency": 0.9474,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -445,7 +762,7 @@
         "title_zh": "患者抵触时，大语言模型放弃安全的医疗建议",
         "title_en": null,
         "title_original": "患者抵触时，大语言模型放弃安全的医疗建议",
-        "summary": "Title: Just a moment...\nWarning: Target URL returned error 403: Forbidden\nWarning: This is a cached snapshot of the original page, consider retry with caching opt-out.\nEnable JavaScript and cookies to continue",
+        "summary": null,
         "recommend_reason_zh": null,
         "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
         "source": "www.science.org",
@@ -458,28 +775,28 @@
       }
     },
     {
-      "story_id": "story_984b71104373",
-      "title": "Figma for ChatGPT — 设计、规范并移交给代码，无需离开 ChatGPT / Figma for ChatGPT — Design, spec and hand off to code without leaving ChatGPT",
-      "url": "https://www.producthunt.com/products/figma",
-      "primary_url": "https://www.producthunt.com/products/figma",
-      "source": "Product Hunt",
-      "source_name": "Product Hunt",
+      "story_id": "story_718411f6dc13",
+      "title": "大约 11 个月后，Frontier AI 推出笔记本电脑大小的开放模型 / Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "primary_url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "source": "Hacker News",
+      "source_name": "TechURLs",
       "sources": [
         {
-          "id": "858ed1054b1ee5cff125620e283ba47766591df7",
-          "title": "Figma for ChatGPT — 设计、规范并移交给代码，无需离开 ChatGPT / Figma for ChatGPT — Design, spec and hand off to code without leaving ChatGPT",
-          "title_zh": "Figma for ChatGPT — 设计、规范并移交给代码，无需离开 ChatGPT",
-          "title_en": "Figma for ChatGPT — Design, spec and hand off to code without leaving ChatGPT",
-          "title_original": "Figma for ChatGPT — Design, spec and hand off to code without leaving ChatGPT",
-          "summary": "Design, spec and hand off to code without leaving ChatGPT",
+          "id": "bb87e5a4c3c8f457cd2f71d34270562d9be810c4",
+          "title": "大约 11 个月后，Frontier AI 推出笔记本电脑大小的开放模型 / Frontier AI arrives in laptop-sized open models approximately 11 months later",
+          "title_zh": "大约 11 个月后，Frontier AI 推出笔记本电脑大小的开放模型",
+          "title_en": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+          "title_original": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+          "summary": "Open-weight models under 40 billion parameters match frontier capability an average of 11.2 months later on the Epoch Capabilities Index.\nOpen-weight models under 40 billion parameters match frontier capability an average of 11.2 months later on the Epoch Capabilities Index.\nOpen-weight models under 40 billion parameters match frontier capability an average of 11.2 months later on the Epoch Capabilities Index.\nSince January 2024, the most capable open-weight models small enough to fit on a 48GB ",
           "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/figma",
-          "source": "Product Hunt",
-          "source_name": "Product Hunt",
-          "site_id": "producthunt",
-          "published_at": "2026-12-15T17:55:40Z",
-          "updated_at": "2026-12-26T14:18:20Z",
-          "recency_basis": "updated_at",
+          "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-26T16:19:19Z",
+          "updated_at": null,
+          "recency_basis": null,
           "en": {
             "title": null,
             "summary": null,
@@ -487,18 +804,18 @@
           }
         },
         {
-          "id": "fcbc258f0e2a96bb57d906885d06acc7e9b2c8ee",
-          "title": "Figma for ChatGPT",
-          "title_zh": null,
-          "title_en": "Figma for ChatGPT",
-          "title_original": "Figma for ChatGPT",
-          "summary": "Title: Just a moment...\nWarning: Target URL returned error 403: Forbidden\n## Performing security verification\nThis website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot.\n## Incompatible browser extension or network configuration\nYour browser extensions or network settings have blocked the security verification process required by www.producthunt.com. To resolve this, try the following steps:\nTemporarily disable brow",
+          "id": "e3dd418a759a0a6b990a32bc2441bf1d54f20c97",
+          "title": "大约 11 个月后，Frontier AI 推出笔记本电脑大小的开放模型 / Frontier AI arrives in laptop-sized open models approximately 11 months later",
+          "title_zh": "大约 11 个月后，Frontier AI 推出笔记本电脑大小的开放模型",
+          "title_en": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+          "title_original": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+          "summary": "This is based on their own benchmark, ECI [0]. From reading about it, it seems like an aggregate of other benchmarks. That feels misguided: you're not combining sets of data that compare apples to apples. One benchmark might take the best out of N. One might retry up to N times until it gets a successful completion. But even if we could trust that they were evaluating \"capability\" in a comparable way, it requires us to trust that the benchmarks are a great way to compare models in the first plac",
           "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/figma",
-          "source": "producthunt",
+          "url": "https://news.ycombinator.com/item?id=51062875",
+          "source": "hackernews",
           "source_name": "NewsNow",
           "site_id": "newsnow",
-          "published_at": "2026-12-26T14:05:25.276000Z",
+          "published_at": "2026-12-26T16:19:19Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
@@ -510,25 +827,25 @@
       ],
       "source_count": 2,
       "source_names": [
-        "Product Hunt",
-        "producthunt"
+        "Hacker News",
+        "hackernews"
       ],
       "items": [
         {
-          "id": "858ed1054b1ee5cff125620e283ba47766591df7",
-          "title": "Figma for ChatGPT — 设计、规范并移交给代码，无需离开 ChatGPT / Figma for ChatGPT — Design, spec and hand off to code without leaving ChatGPT",
-          "title_zh": "Figma for ChatGPT — 设计、规范并移交给代码，无需离开 ChatGPT",
-          "title_en": "Figma for ChatGPT — Design, spec and hand off to code without leaving ChatGPT",
-          "title_original": "Figma for ChatGPT — Design, spec and hand off to code without leaving ChatGPT",
-          "summary": "Design, spec and hand off to code without leaving ChatGPT",
+          "id": "bb87e5a4c3c8f457cd2f71d34270562d9be810c4",
+          "title": "大约 11 个月后，Frontier AI 推出笔记本电脑大小的开放模型 / Frontier AI arrives in laptop-sized open models approximately 11 months later",
+          "title_zh": "大约 11 个月后，Frontier AI 推出笔记本电脑大小的开放模型",
+          "title_en": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+          "title_original": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+          "summary": "Open-weight models under 40 billion parameters match frontier capability an average of 11.2 months later on the Epoch Capabilities Index.\nOpen-weight models under 40 billion parameters match frontier capability an average of 11.2 months later on the Epoch Capabilities Index.\nOpen-weight models under 40 billion parameters match frontier capability an average of 11.2 months later on the Epoch Capabilities Index.\nSince January 2024, the most capable open-weight models small enough to fit on a 48GB ",
           "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/figma",
-          "source": "Product Hunt",
-          "source_name": "Product Hunt",
-          "site_id": "producthunt",
-          "published_at": "2026-12-15T17:55:40Z",
-          "updated_at": "2026-12-26T14:18:20Z",
-          "recency_basis": "updated_at",
+          "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-26T16:19:19Z",
+          "updated_at": null,
+          "recency_basis": null,
           "en": {
             "title": null,
             "summary": null,
@@ -536,18 +853,18 @@
           }
         },
         {
-          "id": "fcbc258f0e2a96bb57d906885d06acc7e9b2c8ee",
-          "title": "Figma for ChatGPT",
-          "title_zh": null,
-          "title_en": "Figma for ChatGPT",
-          "title_original": "Figma for ChatGPT",
-          "summary": "Title: Just a moment...\nWarning: Target URL returned error 403: Forbidden\n## Performing security verification\nThis website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot.\n## Incompatible browser extension or network configuration\nYour browser extensions or network settings have blocked the security verification process required by www.producthunt.com. To resolve this, try the following steps:\nTemporarily disable brow",
+          "id": "e3dd418a759a0a6b990a32bc2441bf1d54f20c97",
+          "title": "大约 11 个月后，Frontier AI 推出笔记本电脑大小的开放模型 / Frontier AI arrives in laptop-sized open models approximately 11 months later",
+          "title_zh": "大约 11 个月后，Frontier AI 推出笔记本电脑大小的开放模型",
+          "title_en": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+          "title_original": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+          "summary": "This is based on their own benchmark, ECI [0]. From reading about it, it seems like an aggregate of other benchmarks. That feels misguided: you're not combining sets of data that compare apples to apples. One benchmark might take the best out of N. One might retry up to N times until it gets a successful completion. But even if we could trust that they were evaluating \"capability\" in a comparable way, it requires us to trust that the benchmarks are a great way to compare models in the first plac",
           "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/figma",
-          "source": "producthunt",
+          "url": "https://news.ycombinator.com/item?id=51062875",
+          "source": "hackernews",
           "source_name": "NewsNow",
           "site_id": "newsnow",
-          "published_at": "2026-12-26T14:05:25.276000Z",
+          "published_at": "2026-12-26T16:19:19Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
@@ -559,34 +876,34 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5942,
-      "importance": 0.5942,
-      "importance_score": 0.5942,
+      "score": 0.5431,
+      "importance": 0.5431,
+      "importance_score": 0.5431,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
-        "source_tier": 0.54,
+        "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 1.0,
+        "recency": 0.9852,
         "story_heat": 0.25
       },
       "category": "watch",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-26T14:05:25.276000Z",
-      "latest_at": "2026-12-26T14:18:20Z",
+      "earliest_at": "2026-12-26T16:19:19Z",
+      "latest_at": "2026-12-26T16:19:19Z",
       "primary_item": {
-        "id": "858ed1054b1ee5cff125620e283ba47766591df7",
-        "title": "Figma for ChatGPT — 设计、规范并移交给代码，无需离开 ChatGPT / Figma for ChatGPT — Design, spec and hand off to code without leaving ChatGPT",
-        "title_zh": "Figma for ChatGPT — 设计、规范并移交给代码，无需离开 ChatGPT",
-        "title_en": "Figma for ChatGPT — Design, spec and hand off to code without leaving ChatGPT",
-        "title_original": "Figma for ChatGPT — Design, spec and hand off to code without leaving ChatGPT",
-        "summary": "Design, spec and hand off to code without leaving ChatGPT",
+        "id": "bb87e5a4c3c8f457cd2f71d34270562d9be810c4",
+        "title": "大约 11 个月后，Frontier AI 推出笔记本电脑大小的开放模型 / Frontier AI arrives in laptop-sized open models approximately 11 months later",
+        "title_zh": "大约 11 个月后，Frontier AI 推出笔记本电脑大小的开放模型",
+        "title_en": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+        "title_original": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+        "summary": "Open-weight models under 40 billion parameters match frontier capability an average of 11.2 months later on the Epoch Capabilities Index.\nOpen-weight models under 40 billion parameters match frontier capability an average of 11.2 months later on the Epoch Capabilities Index.\nOpen-weight models under 40 billion parameters match frontier capability an average of 11.2 months later on the Epoch Capabilities Index.\nSince January 2024, the most capable open-weight models small enough to fit on a 48GB ",
         "recommend_reason_zh": null,
-        "url": "https://www.producthunt.com/products/figma",
-        "source": "Product Hunt",
-        "source_name": "Product Hunt",
+        "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+        "source": "Hacker News",
+        "source_name": "TechURLs",
         "en": {
           "title": null,
           "summary": null,
@@ -739,15 +1056,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5447,
-      "importance": 0.5447,
-      "importance_score": 0.5447,
+      "score": 0.5381,
+      "importance": 0.5381,
+      "importance_score": 0.5381,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.855,
+        "recency": 0.8182,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -767,6 +1084,143 @@
         "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
         "source": "www.lesswrong.com",
         "source_name": "Buzzing",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": null
+        }
+      }
+    },
+    {
+      "story_id": "story_0b07d1313cfa",
+      "title": "GPT-6.2 Cyber​​ — OpenAI 针对漏洞、补丁和二进制文件的安全模型 / GPT-6.2 Cyber — OpenAI's security model for exploits, patches and binaries",
+      "url": "https://www.producthunt.com/products/openai",
+      "primary_url": "https://www.producthunt.com/products/openai",
+      "source": "Product Hunt",
+      "source_name": "Product Hunt",
+      "sources": [
+        {
+          "id": "423a451c993415707edcc0d69e42b589b42e8614",
+          "title": "GPT-6.2 Cyber​​ — OpenAI 针对漏洞、补丁和二进制文件的安全模型 / GPT-6.2 Cyber — OpenAI's security model for exploits, patches and binaries",
+          "title_zh": "GPT-6.2 Cyber​​ — OpenAI 针对漏洞、补丁和二进制文件的安全模型",
+          "title_en": "GPT-6.2 Cyber — OpenAI's security model for exploits, patches and binaries",
+          "title_original": "GPT-6.2 Cyber — OpenAI's security model for exploits, patches and binaries",
+          "summary": "OpenAI's security model for exploits, patches and binaries",
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/openai",
+          "source": "Product Hunt",
+          "source_name": "Product Hunt",
+          "site_id": "producthunt",
+          "published_at": "2026-12-21T20:51:09Z",
+          "updated_at": "2026-12-26T17:23:57Z",
+          "recency_basis": "updated_at",
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "22af41c359ebd83fc5aaba56472770a030469141",
+          "title": "GPT-6.2 Cyber",
+          "title_zh": null,
+          "title_en": "GPT-6.2 Cyber",
+          "title_original": "GPT-6.2 Cyber",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/openai",
+          "source": "producthunt",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-26T14:05:25.276000Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Product Hunt",
+        "producthunt"
+      ],
+      "items": [
+        {
+          "id": "423a451c993415707edcc0d69e42b589b42e8614",
+          "title": "GPT-6.2 Cyber​​ — OpenAI 针对漏洞、补丁和二进制文件的安全模型 / GPT-6.2 Cyber — OpenAI's security model for exploits, patches and binaries",
+          "title_zh": "GPT-6.2 Cyber​​ — OpenAI 针对漏洞、补丁和二进制文件的安全模型",
+          "title_en": "GPT-6.2 Cyber — OpenAI's security model for exploits, patches and binaries",
+          "title_original": "GPT-6.2 Cyber — OpenAI's security model for exploits, patches and binaries",
+          "summary": "OpenAI's security model for exploits, patches and binaries",
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/openai",
+          "source": "Product Hunt",
+          "source_name": "Product Hunt",
+          "site_id": "producthunt",
+          "published_at": "2026-12-21T20:51:09Z",
+          "updated_at": "2026-12-26T17:23:57Z",
+          "recency_basis": "updated_at",
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "22af41c359ebd83fc5aaba56472770a030469141",
+          "title": "GPT-6.2 Cyber",
+          "title_zh": null,
+          "title_en": "GPT-6.2 Cyber",
+          "title_original": "GPT-6.2 Cyber",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/openai",
+          "source": "producthunt",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-26T14:05:25.276000Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5942,
+      "importance": 0.5942,
+      "importance_score": 0.5942,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.54,
+        "ai_relevance": 0.65,
+        "recency": 1.0,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-26T14:05:25.276000Z",
+      "latest_at": "2026-12-26T17:23:57Z",
+      "primary_item": {
+        "id": "423a451c993415707edcc0d69e42b589b42e8614",
+        "title": "GPT-6.2 Cyber​​ — OpenAI 针对漏洞、补丁和二进制文件的安全模型 / GPT-6.2 Cyber — OpenAI's security model for exploits, patches and binaries",
+        "title_zh": "GPT-6.2 Cyber​​ — OpenAI 针对漏洞、补丁和二进制文件的安全模型",
+        "title_en": "GPT-6.2 Cyber — OpenAI's security model for exploits, patches and binaries",
+        "title_original": "GPT-6.2 Cyber — OpenAI's security model for exploits, patches and binaries",
+        "summary": "OpenAI's security model for exploits, patches and binaries",
+        "recommend_reason_zh": null,
+        "url": "https://www.producthunt.com/products/openai",
+        "source": "Product Hunt",
+        "source_name": "Product Hunt",
         "en": {
           "title": null,
           "summary": null,
@@ -826,8 +1280,8 @@
         },
         {
           "id": "15b416ed9f90b57334cb17a7c11d30cf07845a59",
-          "title": "Anthropic 员工证实 Opus 5.6 对规则和护栏的偏执 / Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
-          "title_zh": "Anthropic 员工证实 Opus 5.6 对规则和护栏的偏执",
+          "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+          "title_zh": null,
           "title_en": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
           "title_original": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
           "summary": null,
@@ -897,8 +1351,8 @@
         },
         {
           "id": "15b416ed9f90b57334cb17a7c11d30cf07845a59",
-          "title": "Anthropic 员工证实 Opus 5.6 对规则和护栏的偏执 / Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
-          "title_zh": "Anthropic 员工证实 Opus 5.6 对规则和护栏的偏执",
+          "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+          "title_zh": null,
           "title_en": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
           "title_original": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
           "summary": null,
@@ -919,15 +1373,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5355,
-      "importance": 0.5355,
-      "importance_score": 0.5355,
+      "score": 0.5293,
+      "importance": 0.5293,
+      "importance_score": 0.5293,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8039,
+        "recency": 0.7693,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -947,503 +1401,6 @@
         "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
         "source": "twitter.com",
         "source_name": "Buzzing",
-        "en": {
-          "title": null,
-          "summary": null,
-          "reason": null
-        }
-      }
-    },
-    {
-      "story_id": "story_0b07d1313cfa",
-      "title": "GPT-6.2 Cyber​​ — OpenAI 针对漏洞、补丁和二进制文件的安全模型 / GPT-6.2 Cyber — OpenAI's security model for exploits, patches and binaries",
-      "url": "https://www.producthunt.com/products/openai",
-      "primary_url": "https://www.producthunt.com/products/openai",
-      "source": "Product Hunt",
-      "source_name": "Product Hunt",
-      "sources": [
-        {
-          "id": "423a451c993415707edcc0d69e42b589b42e8614",
-          "title": "GPT-6.2 Cyber​​ — OpenAI 针对漏洞、补丁和二进制文件的安全模型 / GPT-6.2 Cyber — OpenAI's security model for exploits, patches and binaries",
-          "title_zh": "GPT-6.2 Cyber​​ — OpenAI 针对漏洞、补丁和二进制文件的安全模型",
-          "title_en": "GPT-6.2 Cyber — OpenAI's security model for exploits, patches and binaries",
-          "title_original": "GPT-6.2 Cyber — OpenAI's security model for exploits, patches and binaries",
-          "summary": "OpenAI's security model for exploits, patches and binaries",
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/openai",
-          "source": "Product Hunt",
-          "source_name": "Product Hunt",
-          "site_id": "producthunt",
-          "published_at": "2026-12-21T20:51:09Z",
-          "updated_at": "2026-12-26T14:17:38Z",
-          "recency_basis": "updated_at",
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "22af41c359ebd83fc5aaba56472770a030469141",
-          "title": "GPT-6.2 Cyber",
-          "title_zh": null,
-          "title_en": "GPT-6.2 Cyber",
-          "title_original": "GPT-6.2 Cyber",
-          "summary": "Title: Just a moment...\nWarning: Target URL returned error 403: Forbidden\n## Performing security verification\nThis website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot.\n## Incompatible browser extension or network configuration\nYour browser extensions or network settings have blocked the security verification process required by www.producthunt.com. To resolve this, try the following steps:\nTemporarily disable brow",
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/openai",
-          "source": "producthunt",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-26T14:05:25.276000Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Product Hunt",
-        "producthunt"
-      ],
-      "items": [
-        {
-          "id": "423a451c993415707edcc0d69e42b589b42e8614",
-          "title": "GPT-6.2 Cyber​​ — OpenAI 针对漏洞、补丁和二进制文件的安全模型 / GPT-6.2 Cyber — OpenAI's security model for exploits, patches and binaries",
-          "title_zh": "GPT-6.2 Cyber​​ — OpenAI 针对漏洞、补丁和二进制文件的安全模型",
-          "title_en": "GPT-6.2 Cyber — OpenAI's security model for exploits, patches and binaries",
-          "title_original": "GPT-6.2 Cyber — OpenAI's security model for exploits, patches and binaries",
-          "summary": "OpenAI's security model for exploits, patches and binaries",
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/openai",
-          "source": "Product Hunt",
-          "source_name": "Product Hunt",
-          "site_id": "producthunt",
-          "published_at": "2026-12-21T20:51:09Z",
-          "updated_at": "2026-12-26T14:17:38Z",
-          "recency_basis": "updated_at",
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "22af41c359ebd83fc5aaba56472770a030469141",
-          "title": "GPT-6.2 Cyber",
-          "title_zh": null,
-          "title_en": "GPT-6.2 Cyber",
-          "title_original": "GPT-6.2 Cyber",
-          "summary": "Title: Just a moment...\nWarning: Target URL returned error 403: Forbidden\n## Performing security verification\nThis website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot.\n## Incompatible browser extension or network configuration\nYour browser extensions or network settings have blocked the security verification process required by www.producthunt.com. To resolve this, try the following steps:\nTemporarily disable brow",
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/openai",
-          "source": "producthunt",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-26T14:05:25.276000Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5942,
-      "importance": 0.5942,
-      "importance_score": 0.5942,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.54,
-        "ai_relevance": 0.65,
-        "recency": 0.9998,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-26T14:05:25.276000Z",
-      "latest_at": "2026-12-26T14:17:38Z",
-      "primary_item": {
-        "id": "423a451c993415707edcc0d69e42b589b42e8614",
-        "title": "GPT-6.2 Cyber​​ — OpenAI 针对漏洞、补丁和二进制文件的安全模型 / GPT-6.2 Cyber — OpenAI's security model for exploits, patches and binaries",
-        "title_zh": "GPT-6.2 Cyber​​ — OpenAI 针对漏洞、补丁和二进制文件的安全模型",
-        "title_en": "GPT-6.2 Cyber — OpenAI's security model for exploits, patches and binaries",
-        "title_original": "GPT-6.2 Cyber — OpenAI's security model for exploits, patches and binaries",
-        "summary": "OpenAI's security model for exploits, patches and binaries",
-        "recommend_reason_zh": null,
-        "url": "https://www.producthunt.com/products/openai",
-        "source": "Product Hunt",
-        "source_name": "Product Hunt",
-        "en": {
-          "title": null,
-          "summary": null,
-          "reason": null
-        }
-      }
-    },
-    {
-      "story_id": "story_9be38cbbc222",
-      "title": "Inference Cooperative 是由用户掌控的 AI",
-      "url": "https://docs.inference.coop",
-      "primary_url": "https://docs.inference.coop",
-      "source": "docs.inference.coop",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "12fed2d173cf22138854e36aa8f457851ae36036",
-          "title": "Inference Cooperative 是由用户掌控的 AI",
-          "title_zh": "Inference Cooperative 是由用户掌控的 AI",
-          "title_en": null,
-          "title_original": "Inference Cooperative 是由用户掌控的 AI",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://docs.inference.coop",
-          "source": "docs.inference.coop",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-25T18:23:38.526000Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "5c072ff35306c2034fd32011c36f695024493e37",
-          "title": "Inference Cooperative 是由用户掌控的 AI / Inference Cooperative is AI under users' control",
-          "title_zh": "Inference Cooperative 是由用户掌控的 AI",
-          "title_en": "Inference Cooperative is AI under users' control",
-          "title_original": "Inference Cooperative is AI under users' control",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://docs.inference.coop",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-25T15:49:54Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "01727baa3b3539c89c5cc0813c3310e1c53dbdc3",
-          "title": "Inference Cooperative is AI under users' control",
-          "title_zh": null,
-          "title_en": "Inference Cooperative is AI under users' control",
-          "title_original": "Inference Cooperative is AI under users' control",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51050669",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-25T15:49:54Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "Hacker News",
-        "docs.inference.coop",
-        "hackernews"
-      ],
-      "items": [
-        {
-          "id": "12fed2d173cf22138854e36aa8f457851ae36036",
-          "title": "Inference Cooperative 是由用户掌控的 AI",
-          "title_zh": "Inference Cooperative 是由用户掌控的 AI",
-          "title_en": null,
-          "title_original": "Inference Cooperative 是由用户掌控的 AI",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://docs.inference.coop",
-          "source": "docs.inference.coop",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-25T18:23:38.526000Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "5c072ff35306c2034fd32011c36f695024493e37",
-          "title": "Inference Cooperative 是由用户掌控的 AI / Inference Cooperative is AI under users' control",
-          "title_zh": "Inference Cooperative 是由用户掌控的 AI",
-          "title_en": "Inference Cooperative is AI under users' control",
-          "title_original": "Inference Cooperative is AI under users' control",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://docs.inference.coop",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-25T15:49:54Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "01727baa3b3539c89c5cc0813c3310e1c53dbdc3",
-          "title": "Inference Cooperative is AI under users' control",
-          "title_zh": null,
-          "title_en": "Inference Cooperative is AI under users' control",
-          "title_original": "Inference Cooperative is AI under users' control",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51050669",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-25T15:49:54Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.5258,
-      "importance": 0.5258,
-      "importance_score": 0.5258,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.7501,
-        "story_heat": 0.5
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-25T15:49:54Z",
-      "latest_at": "2026-12-25T18:23:38.526000Z",
-      "primary_item": {
-        "id": "12fed2d173cf22138854e36aa8f457851ae36036",
-        "title": "Inference Cooperative 是由用户掌控的 AI",
-        "title_zh": "Inference Cooperative 是由用户掌控的 AI",
-        "title_en": null,
-        "title_original": "Inference Cooperative 是由用户掌控的 AI",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://docs.inference.coop",
-        "source": "docs.inference.coop",
-        "source_name": "Buzzing",
-        "en": {
-          "title": null,
-          "summary": null,
-          "reason": null
-        }
-      }
-    },
-    {
-      "story_id": "story_b86febb09067",
-      "title": "The Grug Brained AI-Developer: An LLM Appendix",
-      "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
-      "primary_url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
-      "source": "Hacker News",
-      "source_name": "TechURLs",
-      "sources": [
-        {
-          "id": "ec2520cf3952fc01cd664992d0b60ad593415271",
-          "title": "The Grug Brained AI-Developer: An LLM Appendix",
-          "title_zh": null,
-          "title_en": "The Grug Brained AI-Developer: An LLM Appendix",
-          "title_original": "The Grug Brained AI-Developer: An LLM Appendix",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-25T14:59:14Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "57fbb02b71c3e3b09ec61802e3e390c7ba68f862",
-          "title": "The Grug Brained AI-Developer: An LLM Appendix (2025)",
-          "title_zh": null,
-          "title_en": "The Grug Brained AI-Developer: An LLM Appendix (2025)",
-          "title_original": "The Grug Brained AI-Developer: An LLM Appendix (2025)",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-25T14:59:14Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "57fb872acd2444fe2da11558070d8b0274ab03bc",
-          "title": "The Grug Brained AI-Developer: An LLM Appendix (2025)",
-          "title_zh": null,
-          "title_en": "The Grug Brained AI-Developer: An LLM Appendix (2025)",
-          "title_original": "The Grug Brained AI-Developer: An LLM Appendix (2025)",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51050198",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-25T14:59:14Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "Hacker News",
-        "Hacker News · 24h最热",
-        "hackernews"
-      ],
-      "items": [
-        {
-          "id": "ec2520cf3952fc01cd664992d0b60ad593415271",
-          "title": "The Grug Brained AI-Developer: An LLM Appendix",
-          "title_zh": null,
-          "title_en": "The Grug Brained AI-Developer: An LLM Appendix",
-          "title_original": "The Grug Brained AI-Developer: An LLM Appendix",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-25T14:59:14Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "57fbb02b71c3e3b09ec61802e3e390c7ba68f862",
-          "title": "The Grug Brained AI-Developer: An LLM Appendix (2025)",
-          "title_zh": null,
-          "title_en": "The Grug Brained AI-Developer: An LLM Appendix (2025)",
-          "title_original": "The Grug Brained AI-Developer: An LLM Appendix (2025)",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-25T14:59:14Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "57fb872acd2444fe2da11558070d8b0274ab03bc",
-          "title": "The Grug Brained AI-Developer: An LLM Appendix (2025)",
-          "title_zh": null,
-          "title_en": "The Grug Brained AI-Developer: An LLM Appendix (2025)",
-          "title_original": "The Grug Brained AI-Developer: An LLM Appendix (2025)",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51050198",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-25T14:59:14Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.5193,
-      "importance": 0.5193,
-      "importance_score": 0.5193,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.7141,
-        "story_heat": 0.5
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-25T14:59:14Z",
-      "latest_at": "2026-12-25T14:59:14Z",
-      "primary_item": {
-        "id": "ec2520cf3952fc01cd664992d0b60ad593415271",
-        "title": "The Grug Brained AI-Developer: An LLM Appendix",
-        "title_zh": null,
-        "title_en": "The Grug Brained AI-Developer: An LLM Appendix",
-        "title_original": "The Grug Brained AI-Developer: An LLM Appendix",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
-        "source": "Hacker News",
-        "source_name": "TechURLs",
         "en": {
           "title": null,
           "summary": null,
@@ -1553,15 +1510,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5083,
-      "importance": 0.5083,
-      "importance_score": 0.5083,
+      "score": 0.5022,
+      "importance": 0.5022,
+      "importance_score": 0.5022,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.7916,
+        "recency": 0.7575,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1580,279 +1537,6 @@
         "recommend_reason_zh": null,
         "url": "https://typesafe.ai/blog/jev-1-16",
         "source": "typesafe.ai",
-        "source_name": "Buzzing",
-        "en": {
-          "title": null,
-          "summary": null,
-          "reason": null
-        }
-      }
-    },
-    {
-      "story_id": "story_0b14993fac81",
-      "title": "Pushary for Partners — 当您的 AI 代理需要用户同意时，将用户带回来 / Pushary for Partners — Bring users back when your AI agent needs their OK",
-      "url": "https://www.producthunt.com/products/pushary",
-      "primary_url": "https://www.producthunt.com/products/pushary",
-      "source": "Product Hunt",
-      "source_name": "Product Hunt",
-      "sources": [
-        {
-          "id": "ee69b97c20f611d6295d8792de6b87284797dc65",
-          "title": "Pushary for Partners — 当您的 AI 代理需要用户同意时，将用户带回来 / Pushary for Partners — Bring users back when your AI agent needs their OK",
-          "title_zh": "Pushary for Partners — 当您的 AI 代理需要用户同意时，将用户带回来",
-          "title_en": "Pushary for Partners — Bring users back when your AI agent needs their OK",
-          "title_original": "Pushary for Partners — Bring users back when your AI agent needs their OK",
-          "summary": "Bring users back when your AI agent needs their OK",
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/pushary",
-          "source": "Product Hunt",
-          "source_name": "Product Hunt",
-          "site_id": "producthunt",
-          "published_at": "2026-12-14T14:08:15Z",
-          "updated_at": "2026-12-26T14:03:43Z",
-          "recency_basis": "updated_at",
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "b764774dc931f70612ad7e27c7d472cd65912b6e",
-          "title": "Pushary — Bring users back when your AI agent needs their OK",
-          "title_zh": null,
-          "title_en": "Pushary — Bring users back when your AI agent needs their OK",
-          "title_original": "Pushary — Bring users back when your AI agent needs their OK",
-          "summary": "Bring users back when your AI agent needs their OK",
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/pushary",
-          "source": "Product Hunt",
-          "source_name": "Product Hunt",
-          "site_id": "producthunt",
-          "published_at": "2026-12-14T14:08:15Z",
-          "updated_at": "2026-12-25T14:20:39Z",
-          "recency_basis": "updated_at",
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Product Hunt"
-      ],
-      "items": [
-        {
-          "id": "ee69b97c20f611d6295d8792de6b87284797dc65",
-          "title": "Pushary for Partners — 当您的 AI 代理需要用户同意时，将用户带回来 / Pushary for Partners — Bring users back when your AI agent needs their OK",
-          "title_zh": "Pushary for Partners — 当您的 AI 代理需要用户同意时，将用户带回来",
-          "title_en": "Pushary for Partners — Bring users back when your AI agent needs their OK",
-          "title_original": "Pushary for Partners — Bring users back when your AI agent needs their OK",
-          "summary": "Bring users back when your AI agent needs their OK",
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/pushary",
-          "source": "Product Hunt",
-          "source_name": "Product Hunt",
-          "site_id": "producthunt",
-          "published_at": "2026-12-14T14:08:15Z",
-          "updated_at": "2026-12-26T14:03:43Z",
-          "recency_basis": "updated_at",
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "b764774dc931f70612ad7e27c7d472cd65912b6e",
-          "title": "Pushary — Bring users back when your AI agent needs their OK",
-          "title_zh": null,
-          "title_en": "Pushary — Bring users back when your AI agent needs their OK",
-          "title_original": "Pushary — Bring users back when your AI agent needs their OK",
-          "summary": "Bring users back when your AI agent needs their OK",
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/pushary",
-          "source": "Product Hunt",
-          "source_name": "Product Hunt",
-          "site_id": "producthunt",
-          "published_at": "2026-12-14T14:08:15Z",
-          "updated_at": "2026-12-25T14:20:39Z",
-          "recency_basis": "updated_at",
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5936,
-      "importance": 0.5936,
-      "importance_score": 0.5936,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.54,
-        "ai_relevance": 0.65,
-        "recency": 0.9965,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-25T14:20:39Z",
-      "latest_at": "2026-12-26T14:03:43Z",
-      "primary_item": {
-        "id": "ee69b97c20f611d6295d8792de6b87284797dc65",
-        "title": "Pushary for Partners — 当您的 AI 代理需要用户同意时，将用户带回来 / Pushary for Partners — Bring users back when your AI agent needs their OK",
-        "title_zh": "Pushary for Partners — 当您的 AI 代理需要用户同意时，将用户带回来",
-        "title_en": "Pushary for Partners — Bring users back when your AI agent needs their OK",
-        "title_original": "Pushary for Partners — Bring users back when your AI agent needs their OK",
-        "summary": "Bring users back when your AI agent needs their OK",
-        "recommend_reason_zh": null,
-        "url": "https://www.producthunt.com/products/pushary",
-        "source": "Product Hunt",
-        "source_name": "Product Hunt",
-        "en": {
-          "title": null,
-          "summary": null,
-          "reason": null
-        }
-      }
-    },
-    {
-      "story_id": "story_4af4007c7068",
-      "title": "Ask HN: Anthropic 是否使用已选择退出的 Claude 追踪数据来构建强化学习环境？",
-      "url": "https://news.ycombinator.com/item?id=51050528",
-      "primary_url": "https://news.ycombinator.com/item?id=51050528",
-      "source": "news.ycombinator.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "53315f80ebe938244afc88f843ffe6d3209fc9f8",
-          "title": "Ask HN: Anthropic 是否使用已选择退出的 Claude 追踪数据来构建强化学习环境？",
-          "title_zh": "Ask HN: Anthropic 是否使用已选择退出的 Claude 追踪数据来构建强化学习环境？",
-          "title_en": null,
-          "title_original": "Ask HN: Anthropic 是否使用已选择退出的 Claude 追踪数据来构建强化学习环境？",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51050528",
-          "source": "news.ycombinator.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-25T17:51:46.211000Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "03c588a69d526a9c183cafb627ce8846a32b9cae",
-          "title": "Ask HN: Anthropic 是否使用已选择退出的 Claude 追踪数据来构建强化学习环境？ / Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
-          "title_zh": "Ask HN: Anthropic 是否使用已选择退出的 Claude 追踪数据来构建强化学习环境？",
-          "title_en": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
-          "title_original": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51050528",
-          "source": "HN Algolia · AI 24h",
-          "source_name": "Hacker News",
-          "site_id": "hackernews",
-          "published_at": "2026-12-25T15:34:21Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "HN Algolia · AI 24h",
-        "news.ycombinator.com"
-      ],
-      "items": [
-        {
-          "id": "53315f80ebe938244afc88f843ffe6d3209fc9f8",
-          "title": "Ask HN: Anthropic 是否使用已选择退出的 Claude 追踪数据来构建强化学习环境？",
-          "title_zh": "Ask HN: Anthropic 是否使用已选择退出的 Claude 追踪数据来构建强化学习环境？",
-          "title_en": null,
-          "title_original": "Ask HN: Anthropic 是否使用已选择退出的 Claude 追踪数据来构建强化学习环境？",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51050528",
-          "source": "news.ycombinator.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-25T17:51:46.211000Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "03c588a69d526a9c183cafb627ce8846a32b9cae",
-          "title": "Ask HN: Anthropic 是否使用已选择退出的 Claude 追踪数据来构建强化学习环境？ / Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
-          "title_zh": "Ask HN: Anthropic 是否使用已选择退出的 Claude 追踪数据来构建强化学习环境？",
-          "title_en": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
-          "title_original": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51050528",
-          "source": "HN Algolia · AI 24h",
-          "source_name": "Hacker News",
-          "site_id": "hackernews",
-          "published_at": "2026-12-25T15:34:21Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.4998,
-      "importance": 0.4998,
-      "importance_score": 0.4998,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.7444,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-25T15:34:21Z",
-      "latest_at": "2026-12-25T17:51:46.211000Z",
-      "primary_item": {
-        "id": "53315f80ebe938244afc88f843ffe6d3209fc9f8",
-        "title": "Ask HN: Anthropic 是否使用已选择退出的 Claude 追踪数据来构建强化学习环境？",
-        "title_zh": "Ask HN: Anthropic 是否使用已选择退出的 Claude 追踪数据来构建强化学习环境？",
-        "title_en": null,
-        "title_original": "Ask HN: Anthropic 是否使用已选择退出的 Claude 追踪数据来构建强化学习环境？",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://news.ycombinator.com/item?id=51050528",
-        "source": "news.ycombinator.com",
         "source_name": "Buzzing",
         "en": {
           "title": null,
@@ -1963,15 +1647,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.4993,
-      "importance": 0.4993,
-      "importance_score": 0.4993,
+      "score": 0.4935,
+      "importance": 0.4935,
+      "importance_score": 0.4935,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.7414,
+        "recency": 0.7095,
         "story_heat": 0.25
       },
       "category": "watch",

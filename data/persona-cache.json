@@ -1,48 +1,6 @@
 {
   "version": 1,
   "entries": {
-    "story_34401ce6f496|pragmatic|0a5c5b24": {
-      "score": 63,
-      "review": "想让 AI 助手按权限访问密钥的可以试，但小团队新货，先看文档和安全性再上。",
-      "title_hash": "d3e917a1",
-      "scored_at": "2026-12-05T14:33:59.629495Z"
-    },
-    "story_e9a136ad91f2|pragmatic|0a5c5b24": {
-      "score": 64,
-      "review": "能马上 clone 试用，但白嫖额度多半踩服务条款，小号试水，别接到正式项目上。",
-      "title_hash": "f506d979",
-      "scored_at": "2026-12-05T14:34:01.572129Z"
-    },
-    "story_3d9f904603f2|pragmatic|0a5c5b24": {
-      "score": 74,
-      "review": "想让 AI 直接读 Figma 稿子写前端的话，照这份指南配一遍就能跑，省得自己摸 OAuth 和工具清单。",
-      "title_hash": "4e46d2ab",
-      "scored_at": "2026-12-05T14:34:03.117270Z"
-    },
-    "story_5ba44b193437|pragmatic|0a5c5b24": {
-      "score": 44,
-      "review": "TinyStories 上的架构小实验，克隆下来看思路可以，别急着往生产模型上套。",
-      "title_hash": "a7ef565c",
-      "scored_at": "2026-12-05T14:34:04.961082Z"
-    },
-    "story_97aad7b875d4|pragmatic|0a5c5b24": {
-      "score": 27,
-      "review": "法学随笔，讨论归责不给方案；写免责条款时想起它就行，今天不用动手。",
-      "title_hash": "99ebd082",
-      "scored_at": "2026-12-05T14:34:06.156633Z"
-    },
-    "story_3d9f904603f2|cynic|f4237a62": {
-      "score": 58,
-      "review": "文档齐全，但教人怎么连接 MCP 服务器就能登上热门榜，靠的是热度不是文档内容。",
-      "title_hash": "4e46d2ab",
-      "scored_at": "2026-12-05T14:34:07.540214Z"
-    },
-    "story_3d9f904603f2|paper-police|966065bf": {
-      "score": 58,
-      "review": "仓库公开可查，但只是使用指南，无论文无基准，能用但不算实证。",
-      "title_hash": "4e46d2ab",
-      "scored_at": "2026-12-05T14:34:09.535983Z"
-    },
     "story_744a5f079271|pragmatic|0a5c5b24": {
       "score": 32,
       "review": "联合声明没代码没接口，除非你搞模型安全，否则扫一眼就过。",
