@@ -903,6 +903,10 @@
     "at": "2026-12-15T07:25:48.158945Z",
     "text": ""
   },
+  "en1|summary|7398716f28d4ae23e665dc9f805dc571cbf7c33d": {
+    "at": "2026-12-26T14:18:25.491127Z",
+    "text": ""
+  },
   "en1|summary|74494b165d4204247138159a210c6f6ad4a1b5c1": {
     "at": "2026-12-13T19:56:03.610828Z",
     "text": ""
@@ -1311,6 +1315,10 @@
     "at": "2026-12-22T09:20:36.817110Z",
     "text": ""
   },
+  "en1|summary|ade67161b9f8f1fdd85981c946bc2f03f8bfe8a9": {
+    "at": "2026-12-26T14:18:25.491127Z",
+    "text": ""
+  },
   "en1|summary|aef0b86e83f271370f8fbbbcac76b0ef32d4b7cc": {
     "at": "2026-12-16T02:20:45.609789Z",
     "text": ""
@@ -1358,6 +1366,10 @@
   "en1|summary|b73bbcfa56cc1c745b500962ec6060a8ed2c1d84": {
     "at": "2026-12-07T16:59:57.054160Z",
     "text": "Intro Rankings Event Impact circle 🥇 Top story Google releases Gemini 4 Live, starts speaking in 0.39 seconds Voice AI 🥈 Second story Apple Intelligence makes China debut, integrates Qwen iOS 📈 News brief\nOn December 2, Google officially released two real-time voice models: Gemini 4 Live and Gemini 4 Live Translate.\nAfter you say your last word, the AI starts replying 0.39 seconds later—more than 3x faster than the previous generation Gemini 3.8 Live's 1 second-plus.\nBuilt on Gemini 3.8 Live.\nVoice AI has long faced a classic dilemma: fast models aren't smart enough, and smart models answer too slowly.\nGemini 4 Live's solution is to decouple \"thinking\" and \"speaking\": the model can first reply instantly in low-thinking mode while running complex reasoning in the background in high-thinking mode. Google's benchmark data: under high thinking level, Tau Voice v2 score is 79.6%, up from 65.1% for the previous generation—a 14.5 percentage point gain. Google says it sits on the Pareto frontier of speed and reasoning quality.\nDevelopers can now in Google AI Studio and Gemini Live AP"
+  },
+  "en1|summary|b7a229925d31f959ac053e50790846354fa534a0": {
+    "at": "2026-12-26T14:18:25.491127Z",
+    "text": ""
   },
   "en1|summary|b81bdb214506c8a1348279535204a0267b776f5d": {
     "at": "2026-12-12T08:46:48.101808Z",
@@ -1733,6 +1745,10 @@
   },
   "en1|summary|eafeb64f6b7c127a9086cd732ca59fea6c4972f9": {
     "at": "2026-12-23T17:21:09.511995Z",
+    "text": ""
+  },
+  "en1|summary|ec1766f6c0a38bf067a5412cee0290b924da23b5": {
+    "at": "2026-12-26T14:18:25.491127Z",
     "text": ""
   },
   "en1|summary|ec1becf3e75326b770427a24cff7d9eca7cfefd3": {
@@ -2122,6 +2138,10 @@
   "en1|title|091cc435fcb13e0edae00e00daae3d76289593b7": {
     "at": "2026-12-12T16:53:07.750094Z",
     "text": "From infinite loops to duplicate refunds: how do Java engineers build a safety net when multi-agent systems go to production?"
+  },
+  "en1|title|092153dc3684b1d8fb0b929f70b2c524fa223b94": {
+    "at": "2026-12-26T14:18:25.491127Z",
+    "text": ""
   },
   "en1|title|09e17a3422a278122e6dcc6a2324005a5da9db19": {
     "at": "2026-12-13T15:57:21.969913Z",
@@ -4419,6 +4439,10 @@
     "at": "2026-12-13T06:51:19.265159Z",
     "text": "OpenAI releases GPT-6.3 As"
   },
+  "en1|title|7f6b1a409638369a106d93a59ece0c5cca331879": {
+    "at": "2026-12-26T14:18:25.491127Z",
+    "text": ""
+  },
   "en1|title|7fa0d131f3f3975e70385fae77506ea452dbd90a": {
     "at": "2026-12-11T12:01:53.842037Z",
     "text": "Like Sabine Hossenfelder, I’m also being paid to tell you AI will destroy us"
@@ -4607,6 +4631,10 @@
     "at": "2026-12-25T05:18:49.768940Z",
     "text": ""
   },
+  "en1|title|8ae15ede0d530e9df9c20103cdb3ea8dd1dbb857": {
+    "at": "2026-12-26T14:18:25.491127Z",
+    "text": ""
+  },
   "en1|title|8ae89cc71ec39baab78cbd616be85c06fcd367fe": {
     "at": "2026-12-07T09:53:42.242501Z",
     "text": "Fearing AI Encryption-Breaking Risks, 'Rich Dad Poor Dad' Author Sells Off All His Crypto"
@@ -4654,6 +4682,10 @@
   "en1|title|8e00bec328d95965a05a42338e45e6aecf144248": {
     "at": "2026-12-09T02:38:40.748138Z",
     "text": "Anthropic updates its Claude usage policy to ban all use for cracking widely used encryption"
+  },
+  "en1|title|8e6c6576f9533d6435257942f4a087b6761bfb4a": {
+    "at": "2026-12-26T14:18:25.491127Z",
+    "text": ""
   },
   "en1|title|8e7dfa3bffd0ef0589236b6d12609cf135a80227": {
     "at": "2026-12-07T04:16:38.785146Z",
@@ -4857,6 +4889,10 @@
   },
   "en1|title|9696c87c7db30168e37ef71483badb91daf6d8ac": {
     "at": "2026-12-22T02:22:19.714991Z",
+    "text": ""
+  },
+  "en1|title|9697aff924f075bd687b4a0a4dc26bdc33179661": {
+    "at": "2026-12-26T14:18:25.491127Z",
     "text": ""
   },
   "en1|title|96b3dfbe9d62506ebacc1cdecc6aa474de574d9e": {
