@@ -7,6 +7,10 @@
     "at": "2026-12-16T17:21:17.887305Z",
     "text": ""
   },
+  "en1|summary|01a9953176d6c4c0438a7e4ce91a45e3fb9208f4": {
+    "at": "2026-12-26T21:21:13.922587Z",
+    "text": ""
+  },
   "en1|summary|0247a10eff2d6b2514963a215f64242120fa0113": {
     "at": "2026-12-21T08:25:15.408137Z",
     "text": ""
@@ -133,6 +137,10 @@
   },
   "en1|summary|0f1079214703c163dd86188b1240ee70b31e0018": {
     "at": "2026-12-17T07:19:23.607025Z",
+    "text": ""
+  },
+  "en1|summary|0f282e517586f1302d4f8613285a29997a6ad4b7": {
+    "at": "2026-12-26T21:21:13.922587Z",
     "text": ""
   },
   "en1|summary|0f96bb82f8b7d8d28ced77c13dda5f522e58e708": {
@@ -386,6 +394,10 @@
   "en1|summary|2b6bf2fea9530ebfaacf47707d26a572f8ab75cf": {
     "at": "2026-12-12T16:53:07.750094Z",
     "text": "Have you ever watched an AI Agent on a long task keep reopening the same files and lose track of what it already checked? The article walks through hands-on tests to explain why deleting aggressively can actually raise costs. Next time a long task falls apart, start by deciding which information should stay in plain sight and which can be pulled back on demand, then work out how to compress."
+  },
+  "en1|summary|2c07a2d6160785014ca5af8231b162a7535e0ce7": {
+    "at": "2026-12-26T21:21:13.922587Z",
+    "text": ""
   },
   "en1|summary|2d1ee0d5450052d7fc87c2ca34f6630db6f88fab": {
     "at": "2026-12-20T11:18:42.867872Z",
@@ -1227,6 +1239,10 @@
     "at": "2026-12-12T08:46:48.101808Z",
     "text": "This is just a note to self, saved for easy reference. The naming scheme is essentially a configuration combo built for different use cases. Some tasks call for slow, careful work — concentrating the strongest single-agent compute on tightly coupled hard problems. Others call for speed: cut clean boundaries and hand them to multiple parallel lanes to push throughput.\n\nThis is just a note to self, saved for easy reference. The naming scheme is essentially a configuration combo built for different use cases.\n\nHonestly, the naming is pretty vivid — you can guess the positioning from the name alone: model codenames are ordered by celestial body size — Astra > Sol > Terra > Luna — with scale decreasing at each step; execution modes are ordered by compute intensity — from Ultra, which maxes out concurrency, to Max, which grinds it out solo, all the way down to High / Medium / Low. One glance at the name tells you how much compute this run is about to spend.\n\nWhen using Codex for AI programming day to day, many developers run into the same confusion: faced with a string of celestial codenames like Astra, Sol and Luna, plus six execution modes — Low, Medium, High, Extra High, Max, Ultra — which one exactly you should"
   },
+  "en1|summary|9e786d3f6d5467e696596e060a4acd0b0e3abd83": {
+    "at": "2026-12-26T21:21:13.922587Z",
+    "text": ""
+  },
   "en1|summary|9ec3bcca504b73cd7db221c332c9aad23b8fee87": {
     "at": "2026-12-25T11:18:37.648546Z",
     "text": ""
@@ -1301,6 +1317,10 @@
   },
   "en1|summary|ad587a895b7088a88fd45831d6e380d9d5ee8249": {
     "at": "2026-12-22T09:20:36.817110Z",
+    "text": ""
+  },
+  "en1|summary|ad9e960ad1d27cce8fa4ec4a31afcb45859a3aa3": {
+    "at": "2026-12-26T21:21:13.922587Z",
     "text": ""
   },
   "en1|summary|ade67161b9f8f1fdd85981c946bc2f03f8bfe8a9": {
@@ -2159,6 +2179,10 @@
     "at": "2026-12-08T11:54:01.288835Z",
     "text": ""
   },
+  "en1|title|0be6815b925b1e881d84dd3317ac6f8f3186bd2e": {
+    "at": "2026-12-26T21:21:13.922587Z",
+    "text": ""
+  },
   "en1|title|0c82e9f2fadf354bfd76c2ce0c0d4941d1f6daae": {
     "at": "2026-12-20T14:21:11.330546Z",
     "text": ""
@@ -2731,6 +2755,10 @@
     "at": "2026-12-25T09:19:30.503197Z",
     "text": ""
   },
+  "en1|title|271a37f5df43d47d5e7446af0b8d308ed33983ec": {
+    "at": "2026-12-26T21:21:13.922587Z",
+    "text": ""
+  },
   "en1|title|275ec8d98da5ce814cf96ea6b798da61c8e6d9e5": {
     "at": "2026-12-24T21:21:14.978485Z",
     "text": ""
@@ -2773,6 +2801,10 @@
   },
   "en1|title|28e046d711a01da4f6b171ed205e709021f9b2ca": {
     "at": "2026-12-21T17:21:45.877287Z",
+    "text": ""
+  },
+  "en1|title|28f2584ef5a120a24124eb70a923ac6b5e34753a": {
+    "at": "2026-12-26T21:21:13.922587Z",
     "text": ""
   },
   "en1|title|2912c5a4faf54c0a7b236dbabc8c3297f5cc0f6f": {
@@ -3235,6 +3267,10 @@
     "at": "2026-12-15T11:22:31.283630Z",
     "text": ""
   },
+  "en1|title|443c8272f5cd7000a7f78cee0646022291705c45": {
+    "at": "2026-12-26T21:21:13.922587Z",
+    "text": ""
+  },
   "en1|title|444368899d9f4a81f2be2a628cf32eb3519e7893": {
     "at": "2026-12-25T09:19:30.503197Z",
     "text": ""
@@ -3597,6 +3633,10 @@
   },
   "en1|title|57a967ce867209d0d6b283b3ebbe039d6ad85c46": {
     "at": "2026-12-24T09:19:12.715794Z",
+    "text": ""
+  },
+  "en1|title|57ec418656e88a8510443933ca886294c864fbbd": {
+    "at": "2026-12-26T21:21:13.922587Z",
     "text": ""
   },
   "en1|title|57f6c98a213e475773c6bd39a7e66588818c0b47": {
@@ -5459,6 +5499,10 @@
     "at": "2026-12-11T12:01:53.842037Z",
     "text": "Claude tries to hide its thinking process using a fictional language."
   },
+  "en1|title|b56c7810b54dc0db19bb1784ab4efe4c68c177c0": {
+    "at": "2026-12-26T21:21:13.922587Z",
+    "text": ""
+  },
   "en1|title|b59c8f3de70790ca063b43d4fcfde44fec5bc19c": {
     "at": "2026-12-11T08:32:39.011849Z",
     "text": "Hong Kong to launch 18-month free AI skills training program for all residents in April next year"
@@ -5925,6 +5969,10 @@
   },
   "en1|title|cddba844f4dacdb98ee5bf7a33fcff71f6f1a19d": {
     "at": "2026-12-20T08:22:19.034691Z",
+    "text": ""
+  },
+  "en1|title|ce7c004b2e5eb79afcf3cf6ccd66e1cc58affbd7": {
+    "at": "2026-12-26T21:21:13.922587Z",
     "text": ""
   },
   "en1|title|ce94d461de78064e67f5787a24452f716dd8658e": {
@@ -6549,6 +6597,10 @@
   },
   "en1|title|f57425dc5053bd899fec86dd4e5567680b07e3c3": {
     "at": "2026-12-25T01:19:03.725300Z",
+    "text": ""
+  },
+  "en1|title|f5acd70a213affc3eaf08672eec55d2929e4a0ed": {
+    "at": "2026-12-26T21:21:13.922587Z",
     "text": ""
   },
   "en1|title|f5bd52e1915f601bd04b93801009e60f15b5b0b7": {
