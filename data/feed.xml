@@ -5,7 +5,7 @@
 <link>https://news.learnprompt.pro</link>
 <description>24 小时 AI 更新雷达的策展精选：官方发布、模型上新、高信号讨论。</description>
 <language>zh-cn</language>
-<lastBuildDate>Sun, 27 Dec 2026 05:18:32 +0000</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 08:22:40 +0000</lastBuildDate>
 <atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" type="application/rss+xml" href="https://news.learnprompt.pro/data/feed.xml"/>
 <item>
 <title>秘密扫描增加了 Anthropic 和 Baseten 探测器 / Secret scanning adds Anthropic and Baseten detectors</title>
@@ -19,36 +19,9 @@
 <title>何夕2077 AI 深度信号周报 2026 W52：长上下文成本、动作监督与主动感知</title>
 <link>https://hex2077.dev/zh-CN/blog/weekly/2026-12-27-ai-deep-signals-weekly-2026-w52</link>
 <guid isPermaLink="true">https://hex2077.dev/zh-CN/blog/weekly/2026-12-27-ai-deep-signals-weekly-2026-w52</guid>
-<description>本期AI资讯周报：覆盖2026年12月21日至27日，聚焦长上下文推理成本、智能体动作监督与机器人主动感知。
-本期AI资讯周报：覆盖2026年12月21日至27日，聚焦长上下文推理成本、智能体动作监督与机器人主动感知。
-本期AI资讯周报：覆盖2026年12月21日至27日，聚焦长上下文推理成本、智能体动作监督与机器人主动感知。
-本期AI资讯围绕“长上下文成本、动作监督与主动感知”展开，梳理重要产品进展、行业趋势与风险信号。
-期刊. 2026年 W52 • 2026/12/27
-本周关键词 ：长上下文成本 / 动作监督 / 主动感知
-主编寄语 ：推理系统要知道哪些信息值得留在显存，智能体要知道哪些动作值得交给人，机器人则要知道什么时候该再看一眼。
-覆盖周期：2026年12月21日—27日（北京时间）。 本期以七期日报为索引，合并重复报道，并核对入选论文、产品公告与项目仓库。周内收录不等于周内首发；预印本及厂商测试的数据仅适用于各自设置。
-「RAPID++」在两套长上下文评测中把 KV 缓存压至原来的二十分之一；相较完整缓存，四个受测模型中三个最多低1分，另一个最多低2.3分。容量收益有前（Daily Digest）</description>
+<description>Daily Digest</description>
 <category>行业动态</category>
 <pubDate>Sun, 27 Dec 2026 03:33:35 +0000</pubDate>
-</item>
-<item>
-<title>AI 4.2 的第二大脑 — Claude、ChatGPT 和 Cursor 的一种开源内存 / Second Brain for AI 4.2 — One open-source memory for Claude, ChatGPT and Cursor</title>
-<link>https://www.producthunt.com/products/second-brain-cloudflare</link>
-<guid isPermaLink="true">https://www.producthunt.com/products/second-brain-cloudflare</guid>
-<description>One open-source memory for Claude, ChatGPT and Cursor（Product Hunt）</description>
-<category>值得关注</category>
-<pubDate>Sun, 27 Dec 2026 05:11:58 +0000</pubDate>
-</item>
-<item>
-<title>美国法案拟要求下载某些AI模型时进行身份核验</title>
-<link>https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models</link>
-<guid isPermaLink="true">https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models</guid>
-<description>The proposed TRACE Act would require AI distribution platforms to collect and retain identity information from users accessing certain AI models.
-The proposed TRACE Act would require AI distribution platforms to collect and retain identity information from users accessing certain AI models.
-The proposed TRACE Act would require AI distribution platforms to collect and retain identity information from users accessing certain AI models.
-A bipartisan House bill would require online platforms such as（www.biometricupdate.com）</description>
-<category>多源热议</category>
-<pubDate>Sun, 27 Dec 2026 02:55:38 +0000</pubDate>
 </item>
 <item>
 <title>GPT-6.2 Cyber​​ — OpenAI 针对漏洞、补丁和二进制文件的安全模型 / GPT-6.2 Cyber — OpenAI's security model for exploits, patches and binaries</title>
@@ -56,15 +29,42 @@ A bipartisan House bill would require online platforms such as（www.biometricup
 <guid isPermaLink="true">https://www.producthunt.com/products/openai</guid>
 <description>OpenAI's security model for exploits, patches and binaries（Product Hunt）</description>
 <category>值得关注</category>
-<pubDate>Sun, 27 Dec 2026 05:11:58 +0000</pubDate>
+<pubDate>Sun, 27 Dec 2026 08:24:57 +0000</pubDate>
 </item>
 <item>
-<title>人类学/Claude代码行动 / anthropics/claude-code-action</title>
+<title>AI 4.2 的第二大脑 — Claude、ChatGPT 和 Cursor 的一种开源内存 / Second Brain for AI 4.2 — One open-source memory for Claude, ChatGPT and Cursor</title>
+<link>https://www.producthunt.com/products/second-brain-cloudflare</link>
+<guid isPermaLink="true">https://www.producthunt.com/products/second-brain-cloudflare</guid>
+<description>One open-source memory for Claude, ChatGPT and Cursor（Product Hunt）</description>
+<category>值得关注</category>
+<pubDate>Sun, 27 Dec 2026 08:06:41 +0000</pubDate>
+</item>
+<item>
+<title>美国法案拟要求下载某些AI模型时进行身份核验</title>
+<link>https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models</link>
+<guid isPermaLink="true">https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models</guid>
+<description>www.biometricupdate.com</description>
+<category>多源热议</category>
+<pubDate>Sun, 27 Dec 2026 02:55:38 +0000</pubDate>
+</item>
+<item>
+<title>anthropics/claude-code-action</title>
 <link>https://github.com/anthropics/claude-code-action</link>
 <guid isPermaLink="true">https://github.com/anthropics/claude-code-action</guid>
 <description>GitHub Trending</description>
 <category>值得关注</category>
 <pubDate>Sat, 26 Dec 2026 11:22:03 +0000</pubDate>
+</item>
+<item>
+<title>OSAI Defense：由你掌控的 AI，而不是掌控你的 AI</title>
+<link>https://osaidefense.org</link>
+<guid isPermaLink="true">https://osaidefense.org</guid>
+<description>OSAI Defense defends open-weight AI, open-source software, fair competition and every American’s ability to build with and benefit from artificial intelligence.
+OSAI Defense defends open-weight AI, open-source software, fair competition and every American’s ability to build with and benefit from artificial intelligence.
+OSAI Defense defends open-weight AI, open-source software, fair competition and every American’s ability to build with and benefit from artificial intelligence.
+Open source. Open（osaidefense.org）</description>
+<category>值得关注</category>
+<pubDate>Sun, 27 Dec 2026 07:43:21 +0000</pubDate>
 </item>
 <item>
 <title>Ask HN: 你希望如何在人工智能时代创业？</title>
@@ -73,6 +73,18 @@ A bipartisan House bill would require online platforms such as（www.biometricup
 <description>news.ycombinator.com</description>
 <category>多源热议</category>
 <pubDate>Sat, 26 Dec 2026 20:47:43 +0000</pubDate>
+</item>
+<item>
+<title>英特尔 GPU D270：为不断发展的 AI 模型做好软件准备 / Intel GPU D270: Software Ready for Evolving AI Models</title>
+<link>https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html</link>
+<guid isPermaLink="true">https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html</guid>
+<description>Title: Intel GPU D270: Software Ready for Evolving AI Models
+Published Time: 2026-12-23T08:00:00Z
+## Intel® GPU D270: Software Ready for Evolving AI Models
+The pace of innovation in generative and agentic AI continues to accelerate. Emerging models are introducing increasingly sophisticated architectures and capabilities, creating new opportunities for developers while placing greater demands on AI infrastructure.
+Keeping pace with this innovation requires more than powerful hardware. It require（Hacker News）</description>
+<category>值得关注</category>
+<pubDate>Sun, 27 Dec 2026 04:46:00 +0000</pubDate>
 </item>
 <item>
 <title>约11个月后，前沿AI以笔记本电脑大小的开放模型形式问世</title>
@@ -91,20 +103,12 @@ A bipartisan House bill would require online platforms such as（www.biometricup
 <pubDate>Sat, 26 Dec 2026 16:32:15 +0000</pubDate>
 </item>
 <item>
-<title>患者抵触时，大语言模型放弃安全的医疗建议</title>
-<link>https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F</link>
-<guid isPermaLink="true">https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F</guid>
-<description>www.science.org</description>
-<category>多源热议</category>
-<pubDate>Sat, 26 Dec 2026 13:36:49 +0000</pubDate>
-</item>
-<item>
 <title>Figma for ChatGPT — 设计、规范并移交给代码，无需离开 ChatGPT / Figma for ChatGPT — Design, spec and hand off to code without leaving ChatGPT</title>
 <link>https://www.producthunt.com/products/figma</link>
 <guid isPermaLink="true">https://www.producthunt.com/products/figma</guid>
 <description>Design, spec and hand off to code without leaving ChatGPT（Product Hunt）</description>
 <category>值得关注</category>
-<pubDate>Sun, 27 Dec 2026 04:59:45 +0000</pubDate>
+<pubDate>Sun, 27 Dec 2026 08:00:37 +0000</pubDate>
 </item>
 </channel>
 </rss>
