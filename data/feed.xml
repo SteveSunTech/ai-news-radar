@@ -5,7 +5,7 @@
 <link>https://news.learnprompt.pro</link>
 <description>24 小时 AI 更新雷达的策展精选：官方发布、模型上新、高信号讨论。</description>
 <language>zh-cn</language>
-<lastBuildDate>Sun, 27 Dec 2026 02:24:22 +0000</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 05:18:32 +0000</lastBuildDate>
 <atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" type="application/rss+xml" href="https://news.learnprompt.pro/data/feed.xml"/>
 <item>
 <title>秘密扫描增加了 Anthropic 和 Baseten 探测器 / Secret scanning adds Anthropic and Baseten detectors</title>
@@ -16,12 +16,39 @@
 <pubDate>Sat, 26 Dec 2026 20:43:11 +0000</pubDate>
 </item>
 <item>
+<title>何夕2077 AI 深度信号周报 2026 W52：长上下文成本、动作监督与主动感知</title>
+<link>https://hex2077.dev/zh-CN/blog/weekly/2026-12-27-ai-deep-signals-weekly-2026-w52</link>
+<guid isPermaLink="true">https://hex2077.dev/zh-CN/blog/weekly/2026-12-27-ai-deep-signals-weekly-2026-w52</guid>
+<description>本期AI资讯周报：覆盖2026年12月21日至27日，聚焦长上下文推理成本、智能体动作监督与机器人主动感知。
+本期AI资讯周报：覆盖2026年12月21日至27日，聚焦长上下文推理成本、智能体动作监督与机器人主动感知。
+本期AI资讯周报：覆盖2026年12月21日至27日，聚焦长上下文推理成本、智能体动作监督与机器人主动感知。
+本期AI资讯围绕“长上下文成本、动作监督与主动感知”展开，梳理重要产品进展、行业趋势与风险信号。
+期刊. 2026年 W52 • 2026/12/27
+本周关键词 ：长上下文成本 / 动作监督 / 主动感知
+主编寄语 ：推理系统要知道哪些信息值得留在显存，智能体要知道哪些动作值得交给人，机器人则要知道什么时候该再看一眼。
+覆盖周期：2026年12月21日—27日（北京时间）。 本期以七期日报为索引，合并重复报道，并核对入选论文、产品公告与项目仓库。周内收录不等于周内首发；预印本及厂商测试的数据仅适用于各自设置。
+「RAPID++」在两套长上下文评测中把 KV 缓存压至原来的二十分之一；相较完整缓存，四个受测模型中三个最多低1分，另一个最多低2.3分。容量收益有前（Daily Digest）</description>
+<category>行业动态</category>
+<pubDate>Sun, 27 Dec 2026 03:33:35 +0000</pubDate>
+</item>
+<item>
 <title>AI 4.2 的第二大脑 — Claude、ChatGPT 和 Cursor 的一种开源内存 / Second Brain for AI 4.2 — One open-source memory for Claude, ChatGPT and Cursor</title>
 <link>https://www.producthunt.com/products/second-brain-cloudflare</link>
 <guid isPermaLink="true">https://www.producthunt.com/products/second-brain-cloudflare</guid>
 <description>One open-source memory for Claude, ChatGPT and Cursor（Product Hunt）</description>
 <category>值得关注</category>
-<pubDate>Sun, 27 Dec 2026 02:21:13 +0000</pubDate>
+<pubDate>Sun, 27 Dec 2026 05:11:58 +0000</pubDate>
+</item>
+<item>
+<title>美国法案拟要求下载某些AI模型时进行身份核验</title>
+<link>https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models</link>
+<guid isPermaLink="true">https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models</guid>
+<description>The proposed TRACE Act would require AI distribution platforms to collect and retain identity information from users accessing certain AI models.
+The proposed TRACE Act would require AI distribution platforms to collect and retain identity information from users accessing certain AI models.
+The proposed TRACE Act would require AI distribution platforms to collect and retain identity information from users accessing certain AI models.
+A bipartisan House bill would require online platforms such as（www.biometricupdate.com）</description>
+<category>多源热议</category>
+<pubDate>Sun, 27 Dec 2026 02:55:38 +0000</pubDate>
 </item>
 <item>
 <title>GPT-6.2 Cyber​​ — OpenAI 针对漏洞、补丁和二进制文件的安全模型 / GPT-6.2 Cyber — OpenAI's security model for exploits, patches and binaries</title>
@@ -29,7 +56,7 @@
 <guid isPermaLink="true">https://www.producthunt.com/products/openai</guid>
 <description>OpenAI's security model for exploits, patches and binaries（Product Hunt）</description>
 <category>值得关注</category>
-<pubDate>Sun, 27 Dec 2026 02:14:32 +0000</pubDate>
+<pubDate>Sun, 27 Dec 2026 05:11:58 +0000</pubDate>
 </item>
 <item>
 <title>人类学/Claude代码行动 / anthropics/claude-code-action</title>
@@ -72,23 +99,12 @@
 <pubDate>Sat, 26 Dec 2026 13:36:49 +0000</pubDate>
 </item>
 <item>
-<title>美国法案将要求身份检查才能下载某些人工智能模型 / US bill would require identity checks to download certain AI models</title>
-<link>https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models</link>
-<guid isPermaLink="true">https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models</guid>
-<description>The proposed TRACE Act would require AI distribution platforms to collect and retain identity information from users accessing certain AI models.
-The proposed TRACE Act would require AI distribution platforms to collect and retain identity information from users accessing certain AI models.
-The proposed TRACE Act would require AI distribution platforms to collect and retain identity information from users accessing certain AI models.
-A bipartisan House bill would require online platforms such as（Hacker News）</description>
-<category>值得关注</category>
-<pubDate>Sat, 26 Dec 2026 23:38:35 +0000</pubDate>
-</item>
-<item>
 <title>Figma for ChatGPT — 设计、规范并移交给代码，无需离开 ChatGPT / Figma for ChatGPT — Design, spec and hand off to code without leaving ChatGPT</title>
 <link>https://www.producthunt.com/products/figma</link>
 <guid isPermaLink="true">https://www.producthunt.com/products/figma</guid>
 <description>Design, spec and hand off to code without leaving ChatGPT（Product Hunt）</description>
 <category>值得关注</category>
-<pubDate>Sun, 27 Dec 2026 01:32:06 +0000</pubDate>
+<pubDate>Sun, 27 Dec 2026 04:59:45 +0000</pubDate>
 </item>
 </channel>
 </rss>
