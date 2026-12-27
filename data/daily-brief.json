@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-27T17:20:56.507161Z",
+  "generated_at": "2026-12-27T21:21:36.326705Z",
   "window_hours": 24,
-  "total_items": 11,
+  "total_items": 10,
   "items": [
     {
       "story_id": "story_e829d3f7d9d4",
-      "title": "Gemini 的专用密码分析保护措施 / Dedicated cryptanalysis safeguards for Gemini",
+      "title": "Gemini 专用密码分析防护措施 / Dedicated cryptanalysis safeguards for Gemini",
       "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
       "primary_url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
       "source": "Google DeepMind",
@@ -13,11 +13,11 @@
       "sources": [
         {
           "id": "8818a7bdbdc3d786cdcf916c4f4b010fe8e03e34",
-          "title": "Gemini 的专用密码分析保护措施 / Dedicated cryptanalysis safeguards for Gemini",
-          "title_zh": "Gemini 的专用密码分析保护措施",
+          "title": "Gemini 专用密码分析防护措施 / Dedicated cryptanalysis safeguards for Gemini",
+          "title_zh": "Gemini 专用密码分析防护措施",
           "title_en": "Dedicated cryptanalysis safeguards for Gemini",
           "title_original": "Dedicated cryptanalysis safeguards for Gemini",
-          "summary": "Preventing the use of Gemini for breaking widely used cryptographic schemes\nPreventing the use of Gemini for breaking widely used cryptographic schemes\nPreventing the use of Gemini for breaking widely used cryptographic schemes\nPreventing the use of Gemini for breaking widely used cryptographic schemes\nModern cryptography underpins the security of the internet, protecting everything from private communications and financial systems to software updates and cloud infrastructure. However, recent pr",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
           "source": "Google DeepMind",
@@ -33,12 +33,33 @@
           }
         },
         {
+          "id": "b31c6a6de439108baebb4590a57add33f63086ef",
+          "title": "Gemini 专用密码分析防护措施",
+          "title_zh": "Gemini 专用密码分析防护措施",
+          "title_en": null,
+          "title_original": "Gemini 专用密码分析防护措施",
+          "summary": "Preventing the use of Gemini for breaking widely used cryptographic schemes\nPreventing the use of Gemini for breaking widely used cryptographic schemes\nPreventing the use of Gemini for breaking widely used cryptographic schemes\nPreventing the use of Gemini for breaking widely used cryptographic schemes\nModern cryptography underpins the security of the internet, protecting everything from private communications and financial systems to software updates and cloud infrastructure. However, recent pr",
+          "recommend_reason_zh": null,
+          "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
+          "source": "deepmind.google",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-27T17:36:01.156000Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
           "id": "61bb5a38e239b6e9aa48f7ebfe6b37629a7d45b2",
-          "title": "Gemini 的专用密码分析保护措施 / Dedicated Cryptanalysis Safeguards for Gemini",
-          "title_zh": "Gemini 的专用密码分析保护措施",
+          "title": "Dedicated Cryptanalysis Safeguards for Gemini",
+          "title_zh": null,
           "title_en": "Dedicated Cryptanalysis Safeguards for Gemini",
           "title_original": "Dedicated Cryptanalysis Safeguards for Gemini",
-          "summary": "So using it to strengthen cryptography is okay? Because that's what I think cryptography research is doing when they try to break existing schemes. The math behind it never changes so either it was weak from the start and people just didn't know or it was strong. If anything figuring out which of the two it is, strengthens cryptography use around the world, at least long-term. At best forbidding people from using models for this delays the innevitable.\nThe math behind it never changes so either ",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://news.ycombinator.com/item?id=51074534",
           "source": "hackernews",
@@ -54,19 +75,20 @@
           }
         }
       ],
-      "source_count": 2,
+      "source_count": 3,
       "source_names": [
         "Google DeepMind",
+        "deepmind.google",
         "hackernews"
       ],
       "items": [
         {
           "id": "8818a7bdbdc3d786cdcf916c4f4b010fe8e03e34",
-          "title": "Gemini 的专用密码分析保护措施 / Dedicated cryptanalysis safeguards for Gemini",
-          "title_zh": "Gemini 的专用密码分析保护措施",
+          "title": "Gemini 专用密码分析防护措施 / Dedicated cryptanalysis safeguards for Gemini",
+          "title_zh": "Gemini 专用密码分析防护措施",
           "title_en": "Dedicated cryptanalysis safeguards for Gemini",
           "title_original": "Dedicated cryptanalysis safeguards for Gemini",
-          "summary": "Preventing the use of Gemini for breaking widely used cryptographic schemes\nPreventing the use of Gemini for breaking widely used cryptographic schemes\nPreventing the use of Gemini for breaking widely used cryptographic schemes\nPreventing the use of Gemini for breaking widely used cryptographic schemes\nModern cryptography underpins the security of the internet, protecting everything from private communications and financial systems to software updates and cloud infrastructure. However, recent pr",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
           "source": "Google DeepMind",
@@ -82,12 +104,33 @@
           }
         },
         {
+          "id": "b31c6a6de439108baebb4590a57add33f63086ef",
+          "title": "Gemini 专用密码分析防护措施",
+          "title_zh": "Gemini 专用密码分析防护措施",
+          "title_en": null,
+          "title_original": "Gemini 专用密码分析防护措施",
+          "summary": "Preventing the use of Gemini for breaking widely used cryptographic schemes\nPreventing the use of Gemini for breaking widely used cryptographic schemes\nPreventing the use of Gemini for breaking widely used cryptographic schemes\nPreventing the use of Gemini for breaking widely used cryptographic schemes\nModern cryptography underpins the security of the internet, protecting everything from private communications and financial systems to software updates and cloud infrastructure. However, recent pr",
+          "recommend_reason_zh": null,
+          "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
+          "source": "deepmind.google",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-27T17:36:01.156000Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
           "id": "61bb5a38e239b6e9aa48f7ebfe6b37629a7d45b2",
-          "title": "Gemini 的专用密码分析保护措施 / Dedicated Cryptanalysis Safeguards for Gemini",
-          "title_zh": "Gemini 的专用密码分析保护措施",
+          "title": "Dedicated Cryptanalysis Safeguards for Gemini",
+          "title_zh": null,
           "title_en": "Dedicated Cryptanalysis Safeguards for Gemini",
           "title_original": "Dedicated Cryptanalysis Safeguards for Gemini",
-          "summary": "So using it to strengthen cryptography is okay? Because that's what I think cryptography research is doing when they try to break existing schemes. The math behind it never changes so either it was weak from the start and people just didn't know or it was strong. If anything figuring out which of the two it is, strengthens cryptography use around the world, at least long-term. At best forbidding people from using models for this delays the innevitable.\nThe math behind it never changes so either ",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://news.ycombinator.com/item?id=51074534",
           "source": "hackernews",
@@ -103,18 +146,18 @@
           }
         }
       ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.8706,
-      "importance": 0.8706,
-      "importance_score": 0.8706,
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.8858,
+      "importance": 0.8858,
+      "importance_score": 0.8858,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.9644,
-        "story_heat": 0.25
+        "recency": 0.9102,
+        "story_heat": 0.5
       },
       "category": "official",
       "reasons": [
@@ -124,113 +167,17 @@
         "high_importance"
       ],
       "earliest_at": "2026-12-27T14:50:31Z",
-      "latest_at": "2026-12-27T15:01:07Z",
+      "latest_at": "2026-12-27T17:36:01.156000Z",
       "primary_item": {
         "id": "8818a7bdbdc3d786cdcf916c4f4b010fe8e03e34",
-        "title": "Gemini 的专用密码分析保护措施 / Dedicated cryptanalysis safeguards for Gemini",
-        "title_zh": "Gemini 的专用密码分析保护措施",
+        "title": "Gemini 专用密码分析防护措施 / Dedicated cryptanalysis safeguards for Gemini",
+        "title_zh": "Gemini 专用密码分析防护措施",
         "title_en": "Dedicated cryptanalysis safeguards for Gemini",
         "title_original": "Dedicated cryptanalysis safeguards for Gemini",
-        "summary": "Preventing the use of Gemini for breaking widely used cryptographic schemes\nPreventing the use of Gemini for breaking widely used cryptographic schemes\nPreventing the use of Gemini for breaking widely used cryptographic schemes\nPreventing the use of Gemini for breaking widely used cryptographic schemes\nModern cryptography underpins the security of the internet, protecting everything from private communications and financial systems to software updates and cloud infrastructure. However, recent pr",
+        "summary": null,
         "recommend_reason_zh": null,
         "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
         "source": "Google DeepMind",
-        "source_name": "Official AI Updates",
-        "en": {
-          "title": null,
-          "summary": null,
-          "reason": null
-        }
-      }
-    },
-    {
-      "story_id": "story_62ace855bc18",
-      "title": "秘密扫描增加了 Anthropic 和 Baseten 探测器 / Secret scanning adds Anthropic and Baseten detectors",
-      "url": "https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors",
-      "primary_url": "https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors",
-      "source": "GitHub Changelog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "a851f868d527b1314e0620cf6d1c0ea25c30caed",
-          "title": "秘密扫描增加了 Anthropic 和 Baseten 探测器 / Secret scanning adds Anthropic and Baseten detectors",
-          "title_zh": "秘密扫描增加了 Anthropic 和 Baseten 探测器",
-          "title_en": "Secret scanning adds Anthropic and Baseten detectors",
-          "title_original": "Secret scanning adds Anthropic and Baseten detectors",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-26T20:43:11Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "GitHub Changelog"
-      ],
-      "items": [
-        {
-          "id": "a851f868d527b1314e0620cf6d1c0ea25c30caed",
-          "title": "秘密扫描增加了 Anthropic 和 Baseten 探测器 / Secret scanning adds Anthropic and Baseten detectors",
-          "title_zh": "秘密扫描增加了 Anthropic 和 Baseten 探测器",
-          "title_en": "Secret scanning adds Anthropic and Baseten detectors",
-          "title_original": "Secret scanning adds Anthropic and Baseten detectors",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-26T20:43:11Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8056,
-      "importance": 0.8056,
-      "importance_score": 0.8056,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.91,
-        "recency": 0.7424,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-26T20:43:11Z",
-      "latest_at": "2026-12-26T20:43:11Z",
-      "primary_item": {
-        "id": "a851f868d527b1314e0620cf6d1c0ea25c30caed",
-        "title": "秘密扫描增加了 Anthropic 和 Baseten 探测器 / Secret scanning adds Anthropic and Baseten detectors",
-        "title_zh": "秘密扫描增加了 Anthropic 和 Baseten 探测器",
-        "title_en": "Secret scanning adds Anthropic and Baseten detectors",
-        "title_original": "Secret scanning adds Anthropic and Baseten detectors",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors",
-        "source": "GitHub Changelog",
         "source_name": "Official AI Updates",
         "en": {
           "title": null,
@@ -298,15 +245,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7351,
-      "importance": 0.7351,
-      "importance_score": 0.7351,
+      "score": 0.7268,
+      "importance": 0.7268,
+      "importance_score": 0.7268,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8194,
+        "recency": 0.7733,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -335,7 +282,7 @@
     },
     {
       "story_id": "story_dc76ee4e1b97",
-      "title": "lusor-ai/lusor — 将代理带入移动设备。在云中大规模部署真实的 iPhone 和 Android 设备。 / lusor-ai/lusor — Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
+      "title": "lusor-ai/lusor — Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
       "url": "https://github.com/lusor-ai/lusor",
       "primary_url": "https://github.com/lusor-ai/lusor",
       "source": "GitHub Trending",
@@ -343,8 +290,8 @@
       "sources": [
         {
           "id": "1f6b936d63d1a3a32e81d17374643ede6bbaf1ea",
-          "title": "lusor-ai/lusor — 将代理带入移动设备。在云中大规模部署真实的 iPhone 和 Android 设备。 / lusor-ai/lusor — Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
-          "title_zh": "lusor-ai/lusor — 将代理带入移动设备。在云中大规模部署真实的 iPhone 和 Android 设备。",
+          "title": "lusor-ai/lusor — Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
+          "title_zh": null,
           "title_en": "lusor-ai/lusor — Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
           "title_original": "lusor-ai/lusor — Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
           "summary": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
@@ -392,8 +339,8 @@
       "items": [
         {
           "id": "1f6b936d63d1a3a32e81d17374643ede6bbaf1ea",
-          "title": "lusor-ai/lusor — 将代理带入移动设备。在云中大规模部署真实的 iPhone 和 Android 设备。 / lusor-ai/lusor — Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
-          "title_zh": "lusor-ai/lusor — 将代理带入移动设备。在云中大规模部署真实的 iPhone 和 Android 设备。",
+          "title": "lusor-ai/lusor — Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
+          "title_zh": null,
           "title_en": "lusor-ai/lusor — Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
           "title_original": "lusor-ai/lusor — Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
           "summary": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
@@ -435,15 +382,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5792,
-      "importance": 0.5792,
-      "importance_score": 0.5792,
+      "score": 0.5699,
+      "importance": 0.5699,
+      "importance_score": 0.5699,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.54,
         "ai_relevance": 0.65,
-        "recency": 0.9166,
+        "recency": 0.865,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -454,8 +401,8 @@
       "latest_at": "2026-12-27T11:22:29.180000Z",
       "primary_item": {
         "id": "1f6b936d63d1a3a32e81d17374643ede6bbaf1ea",
-        "title": "lusor-ai/lusor — 将代理带入移动设备。在云中大规模部署真实的 iPhone 和 Android 设备。 / lusor-ai/lusor — Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
-        "title_zh": "lusor-ai/lusor — 将代理带入移动设备。在云中大规模部署真实的 iPhone 和 Android 设备。",
+        "title": "lusor-ai/lusor — Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
+        "title_zh": null,
         "title_en": "lusor-ai/lusor — Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
         "title_original": "lusor-ai/lusor — Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
         "summary": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
@@ -484,7 +431,7 @@
           "title_zh": "Intel GPU D270：软件已准备好适应不断演进的 AI 模型",
           "title_en": null,
           "title_original": "Intel GPU D270：软件已准备好适应不断演进的 AI 模型",
-          "summary": "Title: Intel GPU D270: Software Ready for Evolving AI Models\nPublished Time: 2026-12-23T08:00:00Z\n## Intel® GPU D270: Software Ready for Evolving AI Models\nThe pace of innovation in generative and agentic AI continues to accelerate. Emerging models are introducing increasingly sophisticated architectures and capabilities, creating new opportunities for developers while placing greater demands on AI infrastructure.\nKeeping pace with this innovation requires more than powerful hardware. It require",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
           "source": "www.intel.com",
@@ -500,7 +447,7 @@
           }
         },
         {
-          "id": "034e92f8f772451b80eb3cb9ec4e811770f56d2f",
+          "id": "be1f1b13f8f658957f612c7fd7cc0a6807d98439",
           "title": "Intel GPU D270：软件已准备好适应不断演进的 AI 模型 / Intel GPU D270: Software Ready for Evolving AI Models",
           "title_zh": "Intel GPU D270：软件已准备好适应不断演进的 AI 模型",
           "title_en": "Intel GPU D270: Software Ready for Evolving AI Models",
@@ -508,9 +455,9 @@
           "summary": null,
           "recommend_reason_zh": null,
           "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
           "published_at": "2026-12-27T04:46:00Z",
           "updated_at": null,
           "recency_basis": null,
@@ -522,8 +469,8 @@
         },
         {
           "id": "a0462be254ef483e360ee64af7a2174e3b030967",
-          "title": "英特尔 GPU D270：为不断发展的 AI 模型做好软件准备 / Intel GPU D270: Software Ready for Evolving AI Models",
-          "title_zh": "英特尔 GPU D270：为不断发展的 AI 模型做好软件准备",
+          "title": "Intel GPU D270: Software Ready for Evolving AI Models",
+          "title_zh": null,
           "title_en": "Intel GPU D270: Software Ready for Evolving AI Models",
           "title_original": "Intel GPU D270: Software Ready for Evolving AI Models",
           "summary": null,
@@ -544,7 +491,7 @@
       ],
       "source_count": 3,
       "source_names": [
-        "Hacker News",
+        "Hacker News · 24h最热",
         "hackernews",
         "www.intel.com"
       ],
@@ -555,7 +502,7 @@
           "title_zh": "Intel GPU D270：软件已准备好适应不断演进的 AI 模型",
           "title_en": null,
           "title_original": "Intel GPU D270：软件已准备好适应不断演进的 AI 模型",
-          "summary": "Title: Intel GPU D270: Software Ready for Evolving AI Models\nPublished Time: 2026-12-23T08:00:00Z\n## Intel® GPU D270: Software Ready for Evolving AI Models\nThe pace of innovation in generative and agentic AI continues to accelerate. Emerging models are introducing increasingly sophisticated architectures and capabilities, creating new opportunities for developers while placing greater demands on AI infrastructure.\nKeeping pace with this innovation requires more than powerful hardware. It require",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
           "source": "www.intel.com",
@@ -571,7 +518,7 @@
           }
         },
         {
-          "id": "034e92f8f772451b80eb3cb9ec4e811770f56d2f",
+          "id": "be1f1b13f8f658957f612c7fd7cc0a6807d98439",
           "title": "Intel GPU D270：软件已准备好适应不断演进的 AI 模型 / Intel GPU D270: Software Ready for Evolving AI Models",
           "title_zh": "Intel GPU D270：软件已准备好适应不断演进的 AI 模型",
           "title_en": "Intel GPU D270: Software Ready for Evolving AI Models",
@@ -579,9 +526,9 @@
           "summary": null,
           "recommend_reason_zh": null,
           "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
           "published_at": "2026-12-27T04:46:00Z",
           "updated_at": null,
           "recency_basis": null,
@@ -593,8 +540,8 @@
         },
         {
           "id": "a0462be254ef483e360ee64af7a2174e3b030967",
-          "title": "英特尔 GPU D270：为不断发展的 AI 模型做好软件准备 / Intel GPU D270: Software Ready for Evolving AI Models",
-          "title_zh": "英特尔 GPU D270：为不断发展的 AI 模型做好软件准备",
+          "title": "Intel GPU D270: Software Ready for Evolving AI Models",
+          "title_zh": null,
           "title_en": "Intel GPU D270: Software Ready for Evolving AI Models",
           "title_original": "Intel GPU D270: Software Ready for Evolving AI Models",
           "summary": null,
@@ -615,15 +562,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5687,
-      "importance": 0.5687,
-      "importance_score": 0.5687,
+      "score": 0.5587,
+      "importance": 0.5587,
+      "importance_score": 0.5587,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9883,
+        "recency": 0.9327,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -638,7 +585,7 @@
         "title_zh": "Intel GPU D270：软件已准备好适应不断演进的 AI 模型",
         "title_en": null,
         "title_original": "Intel GPU D270：软件已准备好适应不断演进的 AI 模型",
-        "summary": "Title: Intel GPU D270: Software Ready for Evolving AI Models\nPublished Time: 2026-12-23T08:00:00Z\n## Intel® GPU D270: Software Ready for Evolving AI Models\nThe pace of innovation in generative and agentic AI continues to accelerate. Emerging models are introducing increasingly sophisticated architectures and capabilities, creating new opportunities for developers while placing greater demands on AI infrastructure.\nKeeping pace with this innovation requires more than powerful hardware. It require",
+        "summary": null,
         "recommend_reason_zh": null,
         "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
         "source": "www.intel.com",
@@ -664,7 +611,7 @@
           "title_zh": "Nvidia的AI芯片占用全球EUV产能的6%至9%，高于2023年的1%",
           "title_en": null,
           "title_original": "Nvidia的AI芯片占用全球EUV产能的6%至9%，高于2023年的1%",
-          "summary": "Nvidia's AI chips used an estimated 6–9% of the world's extreme ultraviolet (EUV) lithography capacity in 2026, up from about 1% in 2023.\nNvidia's AI chips used an estimated 6–9% of the world's extreme ultraviolet (EUV) lithography capacity in 2026, up from about 1% in 2023.\nNvidia's AI chips used an estimated 6–9% of the world's extreme ultraviolet (EUV) lithography capacity in 2026, up from about 1% in 2023.\nExtreme ultraviolet (EUV) lithography machines, made only by the Dutch company ASML, a",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
           "source": "epoch.ai",
@@ -685,7 +632,7 @@
           "title_zh": "Nvidia的AI芯片占用全球EUV产能的6%至9%，高于2023年的1%",
           "title_en": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
           "title_original": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
-          "summary": "Nvidia's AI chips used an estimated 6–9% of the world's extreme ultraviolet (EUV) lithography capacity in 2026, up from about 1% in 2023.\nNvidia's AI chips used an estimated 6–9% of the world's extreme ultraviolet (EUV) lithography capacity in 2026, up from about 1% in 2023.\nNvidia's AI chips used an estimated 6–9% of the world's extreme ultraviolet (EUV) lithography capacity in 2026, up from about 1% in 2023.\nExtreme ultraviolet (EUV) lithography machines, made only by the Dutch company ASML, a",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
           "source": "Hacker News",
@@ -702,11 +649,11 @@
         },
         {
           "id": "d180792be3a4fa9de94d617e04cc021132ec6241",
-          "title": "Nvidia 的 AI 芯片使用全球 EUV 产能的 6-9%，高于 2023 年的 1% / Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
-          "title_zh": "Nvidia 的 AI 芯片使用全球 EUV 产能的 6-9%，高于 2023 年的 1%",
+          "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+          "title_zh": null,
           "title_en": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
           "title_original": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
-          "summary": "reply\nreply\nreply\nBut the machines won't be working well without maintenance. And not working well means yields go down which means it's no longer economic quickly\nreply\nTheir supply chain of critical components is Dutch German and American. Possibly the most important component the actual source of EUV light is built by Cymer in San Diego and the technology and manufacturing cannot be moved out of the us due to defense production laws. There's also rules about the optics but I don't know what t",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://news.ycombinator.com/item?id=51073598",
           "source": "hackernews",
@@ -735,7 +682,7 @@
           "title_zh": "Nvidia的AI芯片占用全球EUV产能的6%至9%，高于2023年的1%",
           "title_en": null,
           "title_original": "Nvidia的AI芯片占用全球EUV产能的6%至9%，高于2023年的1%",
-          "summary": "Nvidia's AI chips used an estimated 6–9% of the world's extreme ultraviolet (EUV) lithography capacity in 2026, up from about 1% in 2023.\nNvidia's AI chips used an estimated 6–9% of the world's extreme ultraviolet (EUV) lithography capacity in 2026, up from about 1% in 2023.\nNvidia's AI chips used an estimated 6–9% of the world's extreme ultraviolet (EUV) lithography capacity in 2026, up from about 1% in 2023.\nExtreme ultraviolet (EUV) lithography machines, made only by the Dutch company ASML, a",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
           "source": "epoch.ai",
@@ -756,7 +703,7 @@
           "title_zh": "Nvidia的AI芯片占用全球EUV产能的6%至9%，高于2023年的1%",
           "title_en": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
           "title_original": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
-          "summary": "Nvidia's AI chips used an estimated 6–9% of the world's extreme ultraviolet (EUV) lithography capacity in 2026, up from about 1% in 2023.\nNvidia's AI chips used an estimated 6–9% of the world's extreme ultraviolet (EUV) lithography capacity in 2026, up from about 1% in 2023.\nNvidia's AI chips used an estimated 6–9% of the world's extreme ultraviolet (EUV) lithography capacity in 2026, up from about 1% in 2023.\nExtreme ultraviolet (EUV) lithography machines, made only by the Dutch company ASML, a",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
           "source": "Hacker News",
@@ -773,11 +720,11 @@
         },
         {
           "id": "d180792be3a4fa9de94d617e04cc021132ec6241",
-          "title": "Nvidia 的 AI 芯片使用全球 EUV 产能的 6-9%，高于 2023 年的 1% / Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
-          "title_zh": "Nvidia 的 AI 芯片使用全球 EUV 产能的 6-9%，高于 2023 年的 1%",
+          "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+          "title_zh": null,
           "title_en": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
           "title_original": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
-          "summary": "reply\nreply\nreply\nBut the machines won't be working well without maintenance. And not working well means yields go down which means it's no longer economic quickly\nreply\nTheir supply chain of critical components is Dutch German and American. Possibly the most important component the actual source of EUV light is built by Cymer in San Diego and the technology and manufacturing cannot be moved out of the us due to defense production laws. There's also rules about the optics but I don't know what t",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://news.ycombinator.com/item?id=51073598",
           "source": "hackernews",
@@ -795,15 +742,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5687,
-      "importance": 0.5687,
-      "importance_score": 0.5687,
+      "score": 0.5587,
+      "importance": 0.5587,
+      "importance_score": 0.5587,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9883,
+        "recency": 0.9327,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -818,7 +765,7 @@
         "title_zh": "Nvidia的AI芯片占用全球EUV产能的6%至9%，高于2023年的1%",
         "title_en": null,
         "title_original": "Nvidia的AI芯片占用全球EUV产能的6%至9%，高于2023年的1%",
-        "summary": "Nvidia's AI chips used an estimated 6–9% of the world's extreme ultraviolet (EUV) lithography capacity in 2026, up from about 1% in 2023.\nNvidia's AI chips used an estimated 6–9% of the world's extreme ultraviolet (EUV) lithography capacity in 2026, up from about 1% in 2023.\nNvidia's AI chips used an estimated 6–9% of the world's extreme ultraviolet (EUV) lithography capacity in 2026, up from about 1% in 2023.\nExtreme ultraviolet (EUV) lithography machines, made only by the Dutch company ASML, a",
+        "summary": null,
         "recommend_reason_zh": null,
         "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
         "source": "epoch.ai",
@@ -860,7 +807,7 @@
           }
         },
         {
-          "id": "de77f755b62c1c231b6d9762f046a257971ee3e1",
+          "id": "6c7ad230a71a5e72a9db75a564f0234107deaf95",
           "title": "日本年度词汇是“gyurareru”，指因人工智能而失业 / Japan's word of the year is 'gyurareru', a term for losing your job to AI",
           "title_zh": "日本年度词汇是“gyurareru”，指因人工智能而失业",
           "title_en": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
@@ -868,9 +815,9 @@
           "summary": null,
           "recommend_reason_zh": null,
           "url": "https://www.nippon.com/en/articles/-/58275",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
           "published_at": "2026-12-27T09:16:39Z",
           "updated_at": null,
           "recency_basis": null,
@@ -882,8 +829,8 @@
         },
         {
           "id": "a549896d460b4ee58b4dd36d0f2216454628aaed",
-          "title": "日本年度词汇是“gyurareru”，意思是“因为人工智能而失去工作” / Japan's word of the year is 'gyurareru', a term for losing your job to AI",
-          "title_zh": "日本年度词汇是“gyurareru”，意思是“因为人工智能而失去工作”",
+          "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+          "title_zh": null,
           "title_en": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
           "title_original": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
           "summary": null,
@@ -904,7 +851,7 @@
       ],
       "source_count": 3,
       "source_names": [
-        "Hacker News",
+        "Hacker News · 24h最热",
         "hackernews",
         "www.nippon.com"
       ],
@@ -931,7 +878,7 @@
           }
         },
         {
-          "id": "de77f755b62c1c231b6d9762f046a257971ee3e1",
+          "id": "6c7ad230a71a5e72a9db75a564f0234107deaf95",
           "title": "日本年度词汇是“gyurareru”，指因人工智能而失业 / Japan's word of the year is 'gyurareru', a term for losing your job to AI",
           "title_zh": "日本年度词汇是“gyurareru”，指因人工智能而失业",
           "title_en": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
@@ -939,9 +886,9 @@
           "summary": null,
           "recommend_reason_zh": null,
           "url": "https://www.nippon.com/en/articles/-/58275",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
           "published_at": "2026-12-27T09:16:39Z",
           "updated_at": null,
           "recency_basis": null,
@@ -953,8 +900,8 @@
         },
         {
           "id": "a549896d460b4ee58b4dd36d0f2216454628aaed",
-          "title": "日本年度词汇是“gyurareru”，意思是“因为人工智能而失去工作” / Japan's word of the year is 'gyurareru', a term for losing your job to AI",
-          "title_zh": "日本年度词汇是“gyurareru”，意思是“因为人工智能而失去工作”",
+          "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+          "title_zh": null,
           "title_en": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
           "title_original": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
           "summary": null,
@@ -975,15 +922,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5561,
-      "importance": 0.5561,
-      "importance_score": 0.5561,
+      "score": 0.5468,
+      "importance": 0.5468,
+      "importance_score": 0.5468,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9185,
+        "recency": 0.8668,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1011,8 +958,145 @@
       }
     },
     {
+      "story_id": "story_e2ca9bfce766",
+      "title": "AI debt insurance cost surges to record level",
+      "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+      "primary_url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+      "source": "Hacker News",
+      "source_name": "TechURLs",
+      "sources": [
+        {
+          "id": "fd87df8ab8a232ea0c3f9e48a9cb5e667e393cd2",
+          "title": "AI debt insurance cost surges to record level",
+          "title_zh": null,
+          "title_en": "AI debt insurance cost surges to record level",
+          "title_original": "AI debt insurance cost surges to record level",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-27T19:28:49Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "b1e3ee9927b60233da2f88be5f065c5875308686",
+          "title": "AI debt insurance cost surges to record level",
+          "title_zh": null,
+          "title_en": "AI debt insurance cost surges to record level",
+          "title_original": "AI debt insurance cost surges to record level",
+          "summary": "https://som.yale.edu/sites/default/files/2022-01/CB2%2015_Ph...\nreply\nreply\nWe’ll see spectacular failures here while AI continues to transform the world much like the Internet did.\nreply\nreply\nI was expecting cost of insurance for liabilities caused by AI systems, vibe coding and the like. I wonder how would, e.g. insurance pricing against cyber threats look like in 2027.\nreply\nLet's not forget that the hyper scalers are currently paying more then 10x premium on everything because everyone want",
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51077249",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-27T19:28:49Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News",
+        "hackernews"
+      ],
+      "items": [
+        {
+          "id": "fd87df8ab8a232ea0c3f9e48a9cb5e667e393cd2",
+          "title": "AI debt insurance cost surges to record level",
+          "title_zh": null,
+          "title_en": "AI debt insurance cost surges to record level",
+          "title_original": "AI debt insurance cost surges to record level",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-27T19:28:49Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "b1e3ee9927b60233da2f88be5f065c5875308686",
+          "title": "AI debt insurance cost surges to record level",
+          "title_zh": null,
+          "title_en": "AI debt insurance cost surges to record level",
+          "title_original": "AI debt insurance cost surges to record level",
+          "summary": "https://som.yale.edu/sites/default/files/2022-01/CB2%2015_Ph...\nreply\nreply\nWe’ll see spectacular failures here while AI continues to transform the world much like the Internet did.\nreply\nreply\nI was expecting cost of insurance for liabilities caused by AI systems, vibe coding and the like. I wonder how would, e.g. insurance pricing against cyber threats look like in 2027.\nreply\nLet's not forget that the hyper scalers are currently paying more then 10x premium on everything because everyone want",
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51077249",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-27T19:28:49Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.541,
+      "importance": 0.541,
+      "importance_score": 0.541,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9732,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-27T19:28:49Z",
+      "latest_at": "2026-12-27T19:28:49Z",
+      "primary_item": {
+        "id": "fd87df8ab8a232ea0c3f9e48a9cb5e667e393cd2",
+        "title": "AI debt insurance cost surges to record level",
+        "title_zh": null,
+        "title_en": "AI debt insurance cost surges to record level",
+        "title_original": "AI debt insurance cost surges to record level",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+        "source": "Hacker News",
+        "source_name": "TechURLs",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": null
+        }
+      }
+    },
+    {
       "story_id": "story_0803ea6a2b9d",
-      "title": "openai/whisper — 通过大规模弱监督的鲁棒语音识别 / openai/whisper — Robust Speech Recognition via Large-Scale Weak Supervision",
+      "title": "openai/whisper — Robust Speech Recognition via Large-Scale Weak Supervision",
       "url": "https://github.com/openai/whisper",
       "primary_url": "https://github.com/openai/whisper",
       "source": "GitHub Trending",
@@ -1020,8 +1104,8 @@
       "sources": [
         {
           "id": "dfa12f3929dbc9a9296694e8eaaf0b361f9a254b",
-          "title": "openai/whisper — 通过大规模弱监督的鲁棒语音识别 / openai/whisper — Robust Speech Recognition via Large-Scale Weak Supervision",
-          "title_zh": "openai/whisper — 通过大规模弱监督的鲁棒语音识别",
+          "title": "openai/whisper — Robust Speech Recognition via Large-Scale Weak Supervision",
+          "title_zh": null,
           "title_en": "openai/whisper — Robust Speech Recognition via Large-Scale Weak Supervision",
           "title_original": "openai/whisper — Robust Speech Recognition via Large-Scale Weak Supervision",
           "summary": "Robust Speech Recognition via Large-Scale Weak Supervision",
@@ -1069,8 +1153,8 @@
       "items": [
         {
           "id": "dfa12f3929dbc9a9296694e8eaaf0b361f9a254b",
-          "title": "openai/whisper — 通过大规模弱监督的鲁棒语音识别 / openai/whisper — Robust Speech Recognition via Large-Scale Weak Supervision",
-          "title_zh": "openai/whisper — 通过大规模弱监督的鲁棒语音识别",
+          "title": "openai/whisper — Robust Speech Recognition via Large-Scale Weak Supervision",
+          "title_zh": null,
           "title_en": "openai/whisper — Robust Speech Recognition via Large-Scale Weak Supervision",
           "title_original": "openai/whisper — Robust Speech Recognition via Large-Scale Weak Supervision",
           "summary": "Robust Speech Recognition via Large-Scale Weak Supervision",
@@ -1112,15 +1196,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5792,
-      "importance": 0.5792,
-      "importance_score": 0.5792,
+      "score": 0.5699,
+      "importance": 0.5699,
+      "importance_score": 0.5699,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.54,
         "ai_relevance": 0.65,
-        "recency": 0.9166,
+        "recency": 0.865,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1131,8 +1215,8 @@
       "latest_at": "2026-12-27T11:22:29.180000Z",
       "primary_item": {
         "id": "dfa12f3929dbc9a9296694e8eaaf0b361f9a254b",
-        "title": "openai/whisper — 通过大规模弱监督的鲁棒语音识别 / openai/whisper — Robust Speech Recognition via Large-Scale Weak Supervision",
-        "title_zh": "openai/whisper — 通过大规模弱监督的鲁棒语音识别",
+        "title": "openai/whisper — Robust Speech Recognition via Large-Scale Weak Supervision",
+        "title_zh": null,
         "title_en": "openai/whisper — Robust Speech Recognition via Large-Scale Weak Supervision",
         "title_original": "openai/whisper — Robust Speech Recognition via Large-Scale Weak Supervision",
         "summary": "Robust Speech Recognition via Large-Scale Weak Supervision",
@@ -1199,8 +1283,8 @@
         },
         {
           "id": "e1730d392025077b338a8c87062a012d8e8fb99d",
-          "title": "美国法案将要求身份检查才能下载某些人工智能模型 / US bill would require identity checks to download certain AI models",
-          "title_zh": "美国法案将要求身份检查才能下载某些人工智能模型",
+          "title": "US bill would require identity checks to download certain AI models",
+          "title_zh": null,
           "title_en": "US bill would require identity checks to download certain AI models",
           "title_original": "US bill would require identity checks to download certain AI models",
           "summary": null,
@@ -1270,8 +1354,8 @@
         },
         {
           "id": "e1730d392025077b338a8c87062a012d8e8fb99d",
-          "title": "美国法案将要求身份检查才能下载某些人工智能模型 / US bill would require identity checks to download certain AI models",
-          "title_zh": "美国法案将要求身份检查才能下载某些人工智能模型",
+          "title": "US bill would require identity checks to download certain AI models",
+          "title_zh": null,
           "title_en": "US bill would require identity checks to download certain AI models",
           "title_original": "US bill would require identity checks to download certain AI models",
           "summary": null,
@@ -1292,15 +1376,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.537,
-      "importance": 0.537,
-      "importance_score": 0.537,
+      "score": 0.5287,
+      "importance": 0.5287,
+      "importance_score": 0.5287,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.812,
+        "recency": 0.7663,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1319,186 +1403,6 @@
         "recommend_reason_zh": null,
         "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
         "source": "www.biometricupdate.com",
-        "source_name": "Buzzing",
-        "en": {
-          "title": null,
-          "summary": null,
-          "reason": null
-        }
-      }
-    },
-    {
-      "story_id": "story_98ab8f987a61",
-      "title": "Ask HN: 你希望如何在人工智能时代创业？",
-      "url": "https://news.ycombinator.com/item?id=51063812",
-      "primary_url": "https://news.ycombinator.com/item?id=51063812",
-      "source": "news.ycombinator.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "cfaa0c3478fc4e03e95b1f8163e51737dd0298c5",
-          "title": "Ask HN: 你希望如何在人工智能时代创业？",
-          "title_zh": "Ask HN: 你希望如何在人工智能时代创业？",
-          "title_en": null,
-          "title_original": "Ask HN: 你希望如何在人工智能时代创业？",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51063812",
-          "source": "news.ycombinator.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-26T20:47:43.093000Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "f4f077c386713f3bc2fb39f49bb23d5566688a40",
-          "title": "Ask HN: 你希望如何在人工智能时代创业？ / Ask HN: How are you hoping build a business in the AI era?",
-          "title_zh": "Ask HN: 你希望如何在人工智能时代创业？",
-          "title_en": "Ask HN: How are you hoping build a business in the AI era?",
-          "title_original": "Ask HN: How are you hoping build a business in the AI era?",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51063812",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-26T17:23:59Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "04f8fa380016fbcb6f11d52c7069955b45c94941",
-          "title": "Ask HN: 你希望如何在人工智能时代创业？ / Ask HN: How are you hoping to build a business in the AI era?",
-          "title_zh": "Ask HN: 你希望如何在人工智能时代创业？",
-          "title_en": "Ask HN: How are you hoping to build a business in the AI era?",
-          "title_original": "Ask HN: How are you hoping to build a business in the AI era?",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51063812",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-26T17:23:59Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "Hacker News",
-        "hackernews",
-        "news.ycombinator.com"
-      ],
-      "items": [
-        {
-          "id": "cfaa0c3478fc4e03e95b1f8163e51737dd0298c5",
-          "title": "Ask HN: 你希望如何在人工智能时代创业？",
-          "title_zh": "Ask HN: 你希望如何在人工智能时代创业？",
-          "title_en": null,
-          "title_original": "Ask HN: 你希望如何在人工智能时代创业？",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51063812",
-          "source": "news.ycombinator.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-26T20:47:43.093000Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "f4f077c386713f3bc2fb39f49bb23d5566688a40",
-          "title": "Ask HN: 你希望如何在人工智能时代创业？ / Ask HN: How are you hoping build a business in the AI era?",
-          "title_zh": "Ask HN: 你希望如何在人工智能时代创业？",
-          "title_en": "Ask HN: How are you hoping build a business in the AI era?",
-          "title_original": "Ask HN: How are you hoping build a business in the AI era?",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51063812",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-26T17:23:59Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "04f8fa380016fbcb6f11d52c7069955b45c94941",
-          "title": "Ask HN: 你希望如何在人工智能时代创业？ / Ask HN: How are you hoping to build a business in the AI era?",
-          "title_zh": "Ask HN: 你希望如何在人工智能时代创业？",
-          "title_en": "Ask HN: How are you hoping to build a business in the AI era?",
-          "title_original": "Ask HN: How are you hoping to build a business in the AI era?",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51063812",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-26T17:23:59Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.5246,
-      "importance": 0.5246,
-      "importance_score": 0.5246,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.7432,
-        "story_heat": 0.5
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-26T17:23:59Z",
-      "latest_at": "2026-12-26T20:47:43.093000Z",
-      "primary_item": {
-        "id": "cfaa0c3478fc4e03e95b1f8163e51737dd0298c5",
-        "title": "Ask HN: 你希望如何在人工智能时代创业？",
-        "title_zh": "Ask HN: 你希望如何在人工智能时代创业？",
-        "title_en": null,
-        "title_original": "Ask HN: 你希望如何在人工智能时代创业？",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://news.ycombinator.com/item?id=51063812",
-        "source": "news.ycombinator.com",
         "source_name": "Buzzing",
         "en": {
           "title": null,
@@ -1609,15 +1513,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5224,
-      "importance": 0.5224,
-      "importance_score": 0.5224,
+      "score": 0.5136,
+      "importance": 0.5136,
+      "importance_score": 0.5136,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8702,
+        "recency": 0.8212,
         "story_heat": 0.25
       },
       "category": "watch",
