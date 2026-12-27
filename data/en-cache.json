@@ -371,6 +371,10 @@
     "at": "2026-12-13T19:56:03.610828Z",
     "text": "This time, WaytoAGI is at the World AI Conference (WAIC) in Hong Kong, joining guests from fashion design, film and TV production, and content going global to discuss what comes next for AI creation. From turning a design sketch into a product to taking a short film to overseas markets, here's how AI creators are getting past the hurdle between making something and making money from it."
   },
+  "en1|summary|26a94a61eb787a4a066e9ee367735977d60fc2c3": {
+    "at": "2026-12-27T02:24:22.087406Z",
+    "text": ""
+  },
   "en1|summary|281c9c831a9dfff2c71f1c381b54afe87343283e": {
     "at": "2026-12-07T16:59:57.054160Z",
     "text": "Microsoft Foundry adds an optimization loop for agents in production.\n\nWord count: 1,778 characters; reading time: about 6 minutes.\n\nMicrosoft has introduced continuous improvement capabilities for agents on the Foundry platform, using production traffic tracing, expert labeling, and multi-dimensional evaluations to drive closed-loop optimization. The optimizer can generate and rank candidate configurations (including system instructions, tool descriptions, etc.), supports model router cost reduction, and has measured savings of up to 65% in inference costs. Some capabilities are generally available; others are in preview.\n\nProduction insights automatically classify failures and rank remediation options; the optimizer supports configuration tuning for hosted agents based on the Responses protocol; the model router can dynamically select models, significantly reducing costs while safeguarding performance.\n\nIntended for AI platform engineers, agent architects, and MLOps engineers.\n\nAgents built on Microsoft Foundry can now learn from their own production traffic. At Ignite, Microsoft added continuous improvement capabilities to the platform, aggregating run traces, expert labels, and evaluation scores into an agent optimizer, which proposes changes for developer approval.\n\nTina Schuchman, Microsoft corporate vice president for Microsoft Foundry, announced this at Ignite."
@@ -549,6 +553,10 @@
   },
   "en1|summary|40a509dada4125171dd7020705545b7082540ecc": {
     "at": "2026-12-18T17:21:01.661549Z",
+    "text": ""
+  },
+  "en1|summary|40de8287e320be9729793cff21956f5cfa4b5768": {
+    "at": "2026-12-27T02:24:22.087406Z",
     "text": ""
   },
   "en1|summary|4138a81faae847a5a712a5df450e3a3568e99bb7": {
@@ -846,6 +854,10 @@
   "en1|summary|6f152153e9fe6317cecbe97ac45c7f353b060207": {
     "at": "2026-12-13T06:51:19.265159Z",
     "text": "Anyone who loves tinkering with coding agents has probably been tormented by the same problem. Their computer is loaded with a pile of tools: Claude Code, Codex, Antigravity CLI, OpenCode, DeepSeek Harness......... Each tool hides its config files in a different directory, JSON and TOML each do their own thing, and even the underlying API protocols don't interoperate—some only speak Anthropic Messages, others only OpenAI Responses. Even more annoying: the subscription plan or account you paid for is locked tightly to a single client. The moment you hit the 5-hour rate-limit window, work grinds to a halt halfway through, and you have to dig through config files yourself to change the Base URL and switch keys. A few days ago I came across an open-source gateway written in Go on GitHub called Magpie (repo yetone/magpie, website https://usemagpie.ai). The author is the same person who previously made avante.nvim"
+  },
+  "en1|summary|6f2ab508a1689223c1dfc8a5dbfdc9974cbc81d6": {
+    "at": "2026-12-27T02:24:22.087406Z",
+    "text": ""
   },
   "en1|summary|6f5bef3308f805ecbbdf792a7f5d89c504f24a57": {
     "at": "2026-12-09T02:38:40.748138Z",
@@ -1717,6 +1729,10 @@
   },
   "en1|summary|e78f327f941b7d625fb1b7c2ac9d03c3803dd06a": {
     "at": "2026-12-24T11:18:35.017742Z",
+    "text": ""
+  },
+  "en1|summary|e825364fb8d79fcb4604a59d766428586ee9e7d1": {
+    "at": "2026-12-27T02:24:22.087406Z",
     "text": ""
   },
   "en1|summary|e8566b5cd7d41e1b0938e0290447eb61d4f6face": {
@@ -3603,6 +3619,10 @@
     "at": "2026-12-16T09:20:02.799782Z",
     "text": ""
   },
+  "en1|title|56edf9ec9b0a81402feb9377b770315c556622d0": {
+    "at": "2026-12-27T02:24:22.087406Z",
+    "text": ""
+  },
   "en1|title|578135910af6ba12c039021498c79b3b1d788df4": {
     "at": "2026-12-10T01:29:53.694975Z",
     "text": "Reuters/Ipsos poll finds Americans souring on NVIDIA CEO Jensen Huang, growing skeptical of AI"
@@ -4887,6 +4907,10 @@
     "at": "2026-12-14T17:24:26.649216Z",
     "text": ""
   },
+  "en1|title|9751eba3531279e29fdc26ea7d0b0085ccc7ac3b": {
+    "at": "2026-12-27T02:24:22.087406Z",
+    "text": ""
+  },
   "en1|title|97824a0ad30bdda86c4a60d351bbcc53927168d4": {
     "at": "2026-12-23T08:22:02.921934Z",
     "text": ""
@@ -4939,6 +4963,10 @@
     "at": "2026-12-16T17:21:17.887305Z",
     "text": ""
   },
+  "en1|title|9a8bdb8727ead80f5814e85f20a075ab919a1abc": {
+    "at": "2026-12-27T02:24:22.087406Z",
+    "text": ""
+  },
   "en1|title|9adea2b1deee83b5fb7ddf60aa7879585d0b6bae": {
     "at": "2026-12-08T22:24:21.315752Z",
     "text": "Anthropic pays first installment of record £1.1bn settlement"
@@ -4954,6 +4982,10 @@
   "en1|title|9ba460626e47b4c293ba643048f6c145097e2cc4": {
     "at": "2026-12-08T08:12:01.540028Z",
     "text": "Ask HN: Are AI \"skills\" irrelevant?"
+  },
+  "en1|title|9c53cb25872635e0f14bc775c03e2b627c908c71": {
+    "at": "2026-12-27T02:24:22.087406Z",
+    "text": ""
   },
   "en1|title|9c6d01d2e07fa2d545c5ffecd7c385211c3aae41": {
     "at": "2026-12-18T05:18:27.263624Z",
