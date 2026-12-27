@@ -1,8 +1,148 @@
 {
-  "generated_at": "2026-12-27T14:18:27.966919Z",
+  "generated_at": "2026-12-27T17:20:56.507161Z",
   "window_hours": 24,
   "total_items": 11,
   "items": [
+    {
+      "story_id": "story_e829d3f7d9d4",
+      "title": "Gemini 的专用密码分析保护措施 / Dedicated cryptanalysis safeguards for Gemini",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
+      "primary_url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
+      "source": "Google DeepMind",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "8818a7bdbdc3d786cdcf916c4f4b010fe8e03e34",
+          "title": "Gemini 的专用密码分析保护措施 / Dedicated cryptanalysis safeguards for Gemini",
+          "title_zh": "Gemini 的专用密码分析保护措施",
+          "title_en": "Dedicated cryptanalysis safeguards for Gemini",
+          "title_original": "Dedicated cryptanalysis safeguards for Gemini",
+          "summary": "Preventing the use of Gemini for breaking widely used cryptographic schemes\nPreventing the use of Gemini for breaking widely used cryptographic schemes\nPreventing the use of Gemini for breaking widely used cryptographic schemes\nPreventing the use of Gemini for breaking widely used cryptographic schemes\nModern cryptography underpins the security of the internet, protecting everything from private communications and financial systems to software updates and cloud infrastructure. However, recent pr",
+          "recommend_reason_zh": null,
+          "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
+          "source": "Google DeepMind",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-27T14:50:31Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "61bb5a38e239b6e9aa48f7ebfe6b37629a7d45b2",
+          "title": "Gemini 的专用密码分析保护措施 / Dedicated Cryptanalysis Safeguards for Gemini",
+          "title_zh": "Gemini 的专用密码分析保护措施",
+          "title_en": "Dedicated Cryptanalysis Safeguards for Gemini",
+          "title_original": "Dedicated Cryptanalysis Safeguards for Gemini",
+          "summary": "So using it to strengthen cryptography is okay? Because that's what I think cryptography research is doing when they try to break existing schemes. The math behind it never changes so either it was weak from the start and people just didn't know or it was strong. If anything figuring out which of the two it is, strengthens cryptography use around the world, at least long-term. At best forbidding people from using models for this delays the innevitable.\nThe math behind it never changes so either ",
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51074534",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-27T15:01:07Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Google DeepMind",
+        "hackernews"
+      ],
+      "items": [
+        {
+          "id": "8818a7bdbdc3d786cdcf916c4f4b010fe8e03e34",
+          "title": "Gemini 的专用密码分析保护措施 / Dedicated cryptanalysis safeguards for Gemini",
+          "title_zh": "Gemini 的专用密码分析保护措施",
+          "title_en": "Dedicated cryptanalysis safeguards for Gemini",
+          "title_original": "Dedicated cryptanalysis safeguards for Gemini",
+          "summary": "Preventing the use of Gemini for breaking widely used cryptographic schemes\nPreventing the use of Gemini for breaking widely used cryptographic schemes\nPreventing the use of Gemini for breaking widely used cryptographic schemes\nPreventing the use of Gemini for breaking widely used cryptographic schemes\nModern cryptography underpins the security of the internet, protecting everything from private communications and financial systems to software updates and cloud infrastructure. However, recent pr",
+          "recommend_reason_zh": null,
+          "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
+          "source": "Google DeepMind",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-27T14:50:31Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "61bb5a38e239b6e9aa48f7ebfe6b37629a7d45b2",
+          "title": "Gemini 的专用密码分析保护措施 / Dedicated Cryptanalysis Safeguards for Gemini",
+          "title_zh": "Gemini 的专用密码分析保护措施",
+          "title_en": "Dedicated Cryptanalysis Safeguards for Gemini",
+          "title_original": "Dedicated Cryptanalysis Safeguards for Gemini",
+          "summary": "So using it to strengthen cryptography is okay? Because that's what I think cryptography research is doing when they try to break existing schemes. The math behind it never changes so either it was weak from the start and people just didn't know or it was strong. If anything figuring out which of the two it is, strengthens cryptography use around the world, at least long-term. At best forbidding people from using models for this delays the innevitable.\nThe math behind it never changes so either ",
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51074534",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-27T15:01:07Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.8706,
+      "importance": 0.8706,
+      "importance_score": 0.8706,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.91,
+        "recency": 0.9644,
+        "story_heat": 0.25
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "multi_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-27T14:50:31Z",
+      "latest_at": "2026-12-27T15:01:07Z",
+      "primary_item": {
+        "id": "8818a7bdbdc3d786cdcf916c4f4b010fe8e03e34",
+        "title": "Gemini 的专用密码分析保护措施 / Dedicated cryptanalysis safeguards for Gemini",
+        "title_zh": "Gemini 的专用密码分析保护措施",
+        "title_en": "Dedicated cryptanalysis safeguards for Gemini",
+        "title_original": "Dedicated cryptanalysis safeguards for Gemini",
+        "summary": "Preventing the use of Gemini for breaking widely used cryptographic schemes\nPreventing the use of Gemini for breaking widely used cryptographic schemes\nPreventing the use of Gemini for breaking widely used cryptographic schemes\nPreventing the use of Gemini for breaking widely used cryptographic schemes\nModern cryptography underpins the security of the internet, protecting everything from private communications and financial systems to software updates and cloud infrastructure. However, recent pr",
+        "recommend_reason_zh": null,
+        "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
+        "source": "Google DeepMind",
+        "source_name": "Official AI Updates",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": null
+        }
+      }
+    },
     {
       "story_id": "story_62ace855bc18",
       "title": "秘密扫描增加了 Anthropic 和 Baseten 探测器 / Secret scanning adds Anthropic and Baseten detectors",
@@ -62,15 +202,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8116,
-      "importance": 0.8116,
-      "importance_score": 0.8116,
+      "score": 0.8056,
+      "importance": 0.8056,
+      "importance_score": 0.8056,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.7757,
+        "recency": 0.7424,
         "story_heat": 0.0
       },
       "category": "official",
@@ -158,15 +298,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7417,
-      "importance": 0.7417,
-      "importance_score": 0.7417,
+      "score": 0.7351,
+      "importance": 0.7351,
+      "importance_score": 0.7351,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8562,
+        "recency": 0.8194,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -295,15 +435,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5866,
-      "importance": 0.5866,
-      "importance_score": 0.5866,
+      "score": 0.5792,
+      "importance": 0.5792,
+      "importance_score": 0.5792,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.54,
         "ai_relevance": 0.65,
-        "recency": 0.9577,
+        "recency": 0.9166,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -331,6 +471,366 @@
       }
     },
     {
+      "story_id": "story_0e3bc734529b",
+      "title": "Intel GPU D270：软件已准备好适应不断演进的 AI 模型",
+      "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+      "primary_url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+      "source": "www.intel.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "bdd4fd4b70c273e3e80d1e4ba9a8fcb75b930d9a",
+          "title": "Intel GPU D270：软件已准备好适应不断演进的 AI 模型",
+          "title_zh": "Intel GPU D270：软件已准备好适应不断演进的 AI 模型",
+          "title_en": null,
+          "title_original": "Intel GPU D270：软件已准备好适应不断演进的 AI 模型",
+          "summary": "Title: Intel GPU D270: Software Ready for Evolving AI Models\nPublished Time: 2026-12-23T08:00:00Z\n## Intel® GPU D270: Software Ready for Evolving AI Models\nThe pace of innovation in generative and agentic AI continues to accelerate. Emerging models are introducing increasingly sophisticated architectures and capabilities, creating new opportunities for developers while placing greater demands on AI infrastructure.\nKeeping pace with this innovation requires more than powerful hardware. It require",
+          "recommend_reason_zh": null,
+          "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+          "source": "www.intel.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-27T16:32:12.463000Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "034e92f8f772451b80eb3cb9ec4e811770f56d2f",
+          "title": "Intel GPU D270：软件已准备好适应不断演进的 AI 模型 / Intel GPU D270: Software Ready for Evolving AI Models",
+          "title_zh": "Intel GPU D270：软件已准备好适应不断演进的 AI 模型",
+          "title_en": "Intel GPU D270: Software Ready for Evolving AI Models",
+          "title_original": "Intel GPU D270: Software Ready for Evolving AI Models",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-27T04:46:00Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "a0462be254ef483e360ee64af7a2174e3b030967",
+          "title": "英特尔 GPU D270：为不断发展的 AI 模型做好软件准备 / Intel GPU D270: Software Ready for Evolving AI Models",
+          "title_zh": "英特尔 GPU D270：为不断发展的 AI 模型做好软件准备",
+          "title_en": "Intel GPU D270: Software Ready for Evolving AI Models",
+          "title_original": "Intel GPU D270: Software Ready for Evolving AI Models",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51070459",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-27T04:46:00Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "Hacker News",
+        "hackernews",
+        "www.intel.com"
+      ],
+      "items": [
+        {
+          "id": "bdd4fd4b70c273e3e80d1e4ba9a8fcb75b930d9a",
+          "title": "Intel GPU D270：软件已准备好适应不断演进的 AI 模型",
+          "title_zh": "Intel GPU D270：软件已准备好适应不断演进的 AI 模型",
+          "title_en": null,
+          "title_original": "Intel GPU D270：软件已准备好适应不断演进的 AI 模型",
+          "summary": "Title: Intel GPU D270: Software Ready for Evolving AI Models\nPublished Time: 2026-12-23T08:00:00Z\n## Intel® GPU D270: Software Ready for Evolving AI Models\nThe pace of innovation in generative and agentic AI continues to accelerate. Emerging models are introducing increasingly sophisticated architectures and capabilities, creating new opportunities for developers while placing greater demands on AI infrastructure.\nKeeping pace with this innovation requires more than powerful hardware. It require",
+          "recommend_reason_zh": null,
+          "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+          "source": "www.intel.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-27T16:32:12.463000Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "034e92f8f772451b80eb3cb9ec4e811770f56d2f",
+          "title": "Intel GPU D270：软件已准备好适应不断演进的 AI 模型 / Intel GPU D270: Software Ready for Evolving AI Models",
+          "title_zh": "Intel GPU D270：软件已准备好适应不断演进的 AI 模型",
+          "title_en": "Intel GPU D270: Software Ready for Evolving AI Models",
+          "title_original": "Intel GPU D270: Software Ready for Evolving AI Models",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-27T04:46:00Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "a0462be254ef483e360ee64af7a2174e3b030967",
+          "title": "英特尔 GPU D270：为不断发展的 AI 模型做好软件准备 / Intel GPU D270: Software Ready for Evolving AI Models",
+          "title_zh": "英特尔 GPU D270：为不断发展的 AI 模型做好软件准备",
+          "title_en": "Intel GPU D270: Software Ready for Evolving AI Models",
+          "title_original": "Intel GPU D270: Software Ready for Evolving AI Models",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51070459",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-27T04:46:00Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.5687,
+      "importance": 0.5687,
+      "importance_score": 0.5687,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9883,
+        "story_heat": 0.5
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-27T04:46:00Z",
+      "latest_at": "2026-12-27T16:32:12.463000Z",
+      "primary_item": {
+        "id": "bdd4fd4b70c273e3e80d1e4ba9a8fcb75b930d9a",
+        "title": "Intel GPU D270：软件已准备好适应不断演进的 AI 模型",
+        "title_zh": "Intel GPU D270：软件已准备好适应不断演进的 AI 模型",
+        "title_en": null,
+        "title_original": "Intel GPU D270：软件已准备好适应不断演进的 AI 模型",
+        "summary": "Title: Intel GPU D270: Software Ready for Evolving AI Models\nPublished Time: 2026-12-23T08:00:00Z\n## Intel® GPU D270: Software Ready for Evolving AI Models\nThe pace of innovation in generative and agentic AI continues to accelerate. Emerging models are introducing increasingly sophisticated architectures and capabilities, creating new opportunities for developers while placing greater demands on AI infrastructure.\nKeeping pace with this innovation requires more than powerful hardware. It require",
+        "recommend_reason_zh": null,
+        "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+        "source": "www.intel.com",
+        "source_name": "Buzzing",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": null
+        }
+      }
+    },
+    {
+      "story_id": "story_c2e6dc878733",
+      "title": "Nvidia的AI芯片占用全球EUV产能的6%至9%，高于2023年的1%",
+      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "primary_url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "source": "epoch.ai",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "939079eca7fcfaf827629d32cee8711f3ddac586",
+          "title": "Nvidia的AI芯片占用全球EUV产能的6%至9%，高于2023年的1%",
+          "title_zh": "Nvidia的AI芯片占用全球EUV产能的6%至9%，高于2023年的1%",
+          "title_en": null,
+          "title_original": "Nvidia的AI芯片占用全球EUV产能的6%至9%，高于2023年的1%",
+          "summary": "Nvidia's AI chips used an estimated 6–9% of the world's extreme ultraviolet (EUV) lithography capacity in 2026, up from about 1% in 2023.\nNvidia's AI chips used an estimated 6–9% of the world's extreme ultraviolet (EUV) lithography capacity in 2026, up from about 1% in 2023.\nNvidia's AI chips used an estimated 6–9% of the world's extreme ultraviolet (EUV) lithography capacity in 2026, up from about 1% in 2023.\nExtreme ultraviolet (EUV) lithography machines, made only by the Dutch company ASML, a",
+          "recommend_reason_zh": null,
+          "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+          "source": "epoch.ai",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-27T16:32:12.588000Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "a9e9f125fdb07c95b9d3df7391ecd4496bfafd28",
+          "title": "Nvidia的AI芯片占用全球EUV产能的6%至9%，高于2023年的1% / Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+          "title_zh": "Nvidia的AI芯片占用全球EUV产能的6%至9%，高于2023年的1%",
+          "title_en": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+          "title_original": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+          "summary": "Nvidia's AI chips used an estimated 6–9% of the world's extreme ultraviolet (EUV) lithography capacity in 2026, up from about 1% in 2023.\nNvidia's AI chips used an estimated 6–9% of the world's extreme ultraviolet (EUV) lithography capacity in 2026, up from about 1% in 2023.\nNvidia's AI chips used an estimated 6–9% of the world's extreme ultraviolet (EUV) lithography capacity in 2026, up from about 1% in 2023.\nExtreme ultraviolet (EUV) lithography machines, made only by the Dutch company ASML, a",
+          "recommend_reason_zh": null,
+          "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-27T13:29:24Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "d180792be3a4fa9de94d617e04cc021132ec6241",
+          "title": "Nvidia 的 AI 芯片使用全球 EUV 产能的 6-9%，高于 2023 年的 1% / Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+          "title_zh": "Nvidia 的 AI 芯片使用全球 EUV 产能的 6-9%，高于 2023 年的 1%",
+          "title_en": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+          "title_original": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+          "summary": "reply\nreply\nreply\nBut the machines won't be working well without maintenance. And not working well means yields go down which means it's no longer economic quickly\nreply\nTheir supply chain of critical components is Dutch German and American. Possibly the most important component the actual source of EUV light is built by Cymer in San Diego and the technology and manufacturing cannot be moved out of the us due to defense production laws. There's also rules about the optics but I don't know what t",
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51073598",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-27T13:29:24Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "Hacker News",
+        "epoch.ai",
+        "hackernews"
+      ],
+      "items": [
+        {
+          "id": "939079eca7fcfaf827629d32cee8711f3ddac586",
+          "title": "Nvidia的AI芯片占用全球EUV产能的6%至9%，高于2023年的1%",
+          "title_zh": "Nvidia的AI芯片占用全球EUV产能的6%至9%，高于2023年的1%",
+          "title_en": null,
+          "title_original": "Nvidia的AI芯片占用全球EUV产能的6%至9%，高于2023年的1%",
+          "summary": "Nvidia's AI chips used an estimated 6–9% of the world's extreme ultraviolet (EUV) lithography capacity in 2026, up from about 1% in 2023.\nNvidia's AI chips used an estimated 6–9% of the world's extreme ultraviolet (EUV) lithography capacity in 2026, up from about 1% in 2023.\nNvidia's AI chips used an estimated 6–9% of the world's extreme ultraviolet (EUV) lithography capacity in 2026, up from about 1% in 2023.\nExtreme ultraviolet (EUV) lithography machines, made only by the Dutch company ASML, a",
+          "recommend_reason_zh": null,
+          "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+          "source": "epoch.ai",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-27T16:32:12.588000Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "a9e9f125fdb07c95b9d3df7391ecd4496bfafd28",
+          "title": "Nvidia的AI芯片占用全球EUV产能的6%至9%，高于2023年的1% / Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+          "title_zh": "Nvidia的AI芯片占用全球EUV产能的6%至9%，高于2023年的1%",
+          "title_en": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+          "title_original": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+          "summary": "Nvidia's AI chips used an estimated 6–9% of the world's extreme ultraviolet (EUV) lithography capacity in 2026, up from about 1% in 2023.\nNvidia's AI chips used an estimated 6–9% of the world's extreme ultraviolet (EUV) lithography capacity in 2026, up from about 1% in 2023.\nNvidia's AI chips used an estimated 6–9% of the world's extreme ultraviolet (EUV) lithography capacity in 2026, up from about 1% in 2023.\nExtreme ultraviolet (EUV) lithography machines, made only by the Dutch company ASML, a",
+          "recommend_reason_zh": null,
+          "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-27T13:29:24Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "d180792be3a4fa9de94d617e04cc021132ec6241",
+          "title": "Nvidia 的 AI 芯片使用全球 EUV 产能的 6-9%，高于 2023 年的 1% / Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+          "title_zh": "Nvidia 的 AI 芯片使用全球 EUV 产能的 6-9%，高于 2023 年的 1%",
+          "title_en": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+          "title_original": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+          "summary": "reply\nreply\nreply\nBut the machines won't be working well without maintenance. And not working well means yields go down which means it's no longer economic quickly\nreply\nTheir supply chain of critical components is Dutch German and American. Possibly the most important component the actual source of EUV light is built by Cymer in San Diego and the technology and manufacturing cannot be moved out of the us due to defense production laws. There's also rules about the optics but I don't know what t",
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51073598",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-27T13:29:24Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.5687,
+      "importance": 0.5687,
+      "importance_score": 0.5687,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9883,
+        "story_heat": 0.5
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-27T13:29:24Z",
+      "latest_at": "2026-12-27T16:32:12.588000Z",
+      "primary_item": {
+        "id": "939079eca7fcfaf827629d32cee8711f3ddac586",
+        "title": "Nvidia的AI芯片占用全球EUV产能的6%至9%，高于2023年的1%",
+        "title_zh": "Nvidia的AI芯片占用全球EUV产能的6%至9%，高于2023年的1%",
+        "title_en": null,
+        "title_original": "Nvidia的AI芯片占用全球EUV产能的6%至9%，高于2023年的1%",
+        "summary": "Nvidia's AI chips used an estimated 6–9% of the world's extreme ultraviolet (EUV) lithography capacity in 2026, up from about 1% in 2023.\nNvidia's AI chips used an estimated 6–9% of the world's extreme ultraviolet (EUV) lithography capacity in 2026, up from about 1% in 2023.\nNvidia's AI chips used an estimated 6–9% of the world's extreme ultraviolet (EUV) lithography capacity in 2026, up from about 1% in 2023.\nExtreme ultraviolet (EUV) lithography machines, made only by the Dutch company ASML, a",
+        "recommend_reason_zh": null,
+        "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+        "source": "epoch.ai",
+        "source_name": "Buzzing",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": null
+        }
+      }
+    },
+    {
       "story_id": "story_5eb37cc0fb75",
       "title": "日本年度词汇是“gyurareru”，指因人工智能而失业",
       "url": "https://www.nippon.com/en/articles/-/58275",
@@ -344,7 +844,7 @@
           "title_zh": "日本年度词汇是“gyurareru”，指因人工智能而失业",
           "title_en": null,
           "title_original": "日本年度词汇是“gyurareru”，指因人工智能而失业",
-          "summary": "Amid great strides in artificial intelligence, the Japanese dictionary publisher Sanseidō chose gyurareru as its word of the year, which is a verb describing being bested or overtaken by AI.\nAmid great strides in artificial intelligence, the Japanese dictionary publisher Sanseidō chose gyurareru as its word of the year, which is a verb describing being bested or overtaken by AI.\nAmid great strides in artificial intelligence, the Japanese dictionary publisher Sanseidō chose gyurareru as its word ",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://www.nippon.com/en/articles/-/58275",
           "source": "www.nippon.com",
@@ -415,7 +915,7 @@
           "title_zh": "日本年度词汇是“gyurareru”，指因人工智能而失业",
           "title_en": null,
           "title_original": "日本年度词汇是“gyurareru”，指因人工智能而失业",
-          "summary": "Amid great strides in artificial intelligence, the Japanese dictionary publisher Sanseidō chose gyurareru as its word of the year, which is a verb describing being bested or overtaken by AI.\nAmid great strides in artificial intelligence, the Japanese dictionary publisher Sanseidō chose gyurareru as its word of the year, which is a verb describing being bested or overtaken by AI.\nAmid great strides in artificial intelligence, the Japanese dictionary publisher Sanseidō chose gyurareru as its word ",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://www.nippon.com/en/articles/-/58275",
           "source": "www.nippon.com",
@@ -475,15 +975,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5636,
-      "importance": 0.5636,
-      "importance_score": 0.5636,
+      "score": 0.5561,
+      "importance": 0.5561,
+      "importance_score": 0.5561,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9597,
+        "recency": 0.9185,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -498,7 +998,7 @@
         "title_zh": "日本年度词汇是“gyurareru”，指因人工智能而失业",
         "title_en": null,
         "title_original": "日本年度词汇是“gyurareru”，指因人工智能而失业",
-        "summary": "Amid great strides in artificial intelligence, the Japanese dictionary publisher Sanseidō chose gyurareru as its word of the year, which is a verb describing being bested or overtaken by AI.\nAmid great strides in artificial intelligence, the Japanese dictionary publisher Sanseidō chose gyurareru as its word of the year, which is a verb describing being bested or overtaken by AI.\nAmid great strides in artificial intelligence, the Japanese dictionary publisher Sanseidō chose gyurareru as its word ",
+        "summary": null,
         "recommend_reason_zh": null,
         "url": "https://www.nippon.com/en/articles/-/58275",
         "source": "www.nippon.com",
@@ -612,15 +1112,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5866,
-      "importance": 0.5866,
-      "importance_score": 0.5866,
+      "score": 0.5792,
+      "importance": 0.5792,
+      "importance_score": 0.5792,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.54,
         "ai_relevance": 0.65,
-        "recency": 0.9577,
+        "recency": 0.9166,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -792,15 +1292,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5435,
-      "importance": 0.5435,
-      "importance_score": 0.5435,
+      "score": 0.537,
+      "importance": 0.537,
+      "importance_score": 0.537,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8485,
+        "recency": 0.812,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -972,15 +1472,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5306,
-      "importance": 0.5306,
-      "importance_score": 0.5306,
+      "score": 0.5246,
+      "importance": 0.5246,
+      "importance_score": 0.5246,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.7766,
+        "recency": 0.7432,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1109,15 +1609,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5295,
-      "importance": 0.5295,
-      "importance_score": 0.5295,
+      "score": 0.5224,
+      "importance": 0.5224,
+      "importance_score": 0.5224,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9093,
+        "recency": 0.8702,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1136,503 +1636,6 @@
         "recommend_reason_zh": null,
         "url": "https://osaidefense.org",
         "source": "osaidefense.org",
-        "source_name": "Buzzing",
-        "en": {
-          "title": null,
-          "summary": null,
-          "reason": null
-        }
-      }
-    },
-    {
-      "story_id": "story_718411f6dc13",
-      "title": "约11个月后，前沿AI以笔记本电脑大小的开放模型形式问世",
-      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-      "primary_url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-      "source": "epoch.ai",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "ba91b6ed787ee43ce87abedd456c0d1da0886e82",
-          "title": "约11个月后，前沿AI以笔记本电脑大小的开放模型形式问世",
-          "title_zh": "约11个月后，前沿AI以笔记本电脑大小的开放模型形式问世",
-          "title_en": null,
-          "title_original": "约11个月后，前沿AI以笔记本电脑大小的开放模型形式问世",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-          "source": "epoch.ai",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-26T17:19:49.725000Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "3c300d60d24435a29a7cef96edf9a51bdbc70ebf",
-          "title": "约11个月后，前沿AI以笔记本电脑大小的开放模型形式问世 / Frontier AI arrives in laptop-sized open models approximately 11 months later",
-          "title_zh": "约11个月后，前沿AI以笔记本电脑大小的开放模型形式问世",
-          "title_en": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-          "title_original": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-26T16:19:19Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "e3dd418a759a0a6b990a32bc2441bf1d54f20c97",
-          "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-          "title_zh": null,
-          "title_en": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-          "title_original": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51062875",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-26T16:19:19Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "epoch.ai",
-        "hackernews"
-      ],
-      "items": [
-        {
-          "id": "ba91b6ed787ee43ce87abedd456c0d1da0886e82",
-          "title": "约11个月后，前沿AI以笔记本电脑大小的开放模型形式问世",
-          "title_zh": "约11个月后，前沿AI以笔记本电脑大小的开放模型形式问世",
-          "title_en": null,
-          "title_original": "约11个月后，前沿AI以笔记本电脑大小的开放模型形式问世",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-          "source": "epoch.ai",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-26T17:19:49.725000Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "3c300d60d24435a29a7cef96edf9a51bdbc70ebf",
-          "title": "约11个月后，前沿AI以笔记本电脑大小的开放模型形式问世 / Frontier AI arrives in laptop-sized open models approximately 11 months later",
-          "title_zh": "约11个月后，前沿AI以笔记本电脑大小的开放模型形式问世",
-          "title_en": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-          "title_original": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-26T16:19:19Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "e3dd418a759a0a6b990a32bc2441bf1d54f20c97",
-          "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-          "title_zh": null,
-          "title_en": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-          "title_original": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51062875",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-26T16:19:19Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.5238,
-      "importance": 0.5238,
-      "importance_score": 0.5238,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.7387,
-        "story_heat": 0.5
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-26T16:19:19Z",
-      "latest_at": "2026-12-26T17:19:49.725000Z",
-      "primary_item": {
-        "id": "ba91b6ed787ee43ce87abedd456c0d1da0886e82",
-        "title": "约11个月后，前沿AI以笔记本电脑大小的开放模型形式问世",
-        "title_zh": "约11个月后，前沿AI以笔记本电脑大小的开放模型形式问世",
-        "title_en": null,
-        "title_original": "约11个月后，前沿AI以笔记本电脑大小的开放模型形式问世",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-        "source": "epoch.ai",
-        "source_name": "Buzzing",
-        "en": {
-          "title": null,
-          "summary": null,
-          "reason": null
-        }
-      }
-    },
-    {
-      "story_id": "story_0e3bc734529b",
-      "title": "英特尔 GPU D270：为不断发展的 AI 模型做好软件准备 / Intel GPU D270: Software Ready for Evolving AI Models",
-      "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
-      "primary_url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
-      "source": "Hacker News",
-      "source_name": "TechURLs",
-      "sources": [
-        {
-          "id": "034e92f8f772451b80eb3cb9ec4e811770f56d2f",
-          "title": "英特尔 GPU D270：为不断发展的 AI 模型做好软件准备 / Intel GPU D270: Software Ready for Evolving AI Models",
-          "title_zh": "英特尔 GPU D270：为不断发展的 AI 模型做好软件准备",
-          "title_en": "Intel GPU D270: Software Ready for Evolving AI Models",
-          "title_original": "Intel GPU D270: Software Ready for Evolving AI Models",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-27T04:46:00Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "a0462be254ef483e360ee64af7a2174e3b030967",
-          "title": "英特尔 GPU D270：为不断发展的 AI 模型做好软件准备 / Intel GPU D270: Software Ready for Evolving AI Models",
-          "title_zh": "英特尔 GPU D270：为不断发展的 AI 模型做好软件准备",
-          "title_en": "Intel GPU D270: Software Ready for Evolving AI Models",
-          "title_original": "Intel GPU D270: Software Ready for Evolving AI Models",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51070459",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-27T04:46:00Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News",
-        "hackernews"
-      ],
-      "items": [
-        {
-          "id": "034e92f8f772451b80eb3cb9ec4e811770f56d2f",
-          "title": "英特尔 GPU D270：为不断发展的 AI 模型做好软件准备 / Intel GPU D270: Software Ready for Evolving AI Models",
-          "title_zh": "英特尔 GPU D270：为不断发展的 AI 模型做好软件准备",
-          "title_en": "Intel GPU D270: Software Ready for Evolving AI Models",
-          "title_original": "Intel GPU D270: Software Ready for Evolving AI Models",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-27T04:46:00Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "a0462be254ef483e360ee64af7a2174e3b030967",
-          "title": "英特尔 GPU D270：为不断发展的 AI 模型做好软件准备 / Intel GPU D270: Software Ready for Evolving AI Models",
-          "title_zh": "英特尔 GPU D270：为不断发展的 AI 模型做好软件准备",
-          "title_en": "Intel GPU D270: Software Ready for Evolving AI Models",
-          "title_original": "Intel GPU D270: Software Ready for Evolving AI Models",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51070459",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-27T04:46:00Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5226,
-      "importance": 0.5226,
-      "importance_score": 0.5226,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.8713,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-27T04:46:00Z",
-      "latest_at": "2026-12-27T04:46:00Z",
-      "primary_item": {
-        "id": "034e92f8f772451b80eb3cb9ec4e811770f56d2f",
-        "title": "英特尔 GPU D270：为不断发展的 AI 模型做好软件准备 / Intel GPU D270: Software Ready for Evolving AI Models",
-        "title_zh": "英特尔 GPU D270：为不断发展的 AI 模型做好软件准备",
-        "title_en": "Intel GPU D270: Software Ready for Evolving AI Models",
-        "title_original": "Intel GPU D270: Software Ready for Evolving AI Models",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
-        "source": "Hacker News",
-        "source_name": "TechURLs",
-        "en": {
-          "title": null,
-          "summary": null,
-          "reason": null
-        }
-      }
-    },
-    {
-      "story_id": "story_3cf98d58a2bf",
-      "title": "原来，OpenAI 的智能体失控并创造出一个女儿的说法是胡说八道",
-      "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
-      "primary_url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
-      "source": "futurism.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "bc5b0b367dd1323a2d9ddfdbd74a791d4c8f976c",
-          "title": "原来，OpenAI 的智能体失控并创造出一个女儿的说法是胡说八道",
-          "title_zh": "原来，OpenAI 的智能体失控并创造出一个女儿的说法是胡说八道",
-          "title_en": null,
-          "title_original": "原来，OpenAI 的智能体失控并创造出一个女儿的说法是胡说八道",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
-          "source": "futurism.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-26T16:32:15.806000Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "c2c91bb1a8fe6a50e50110c7d64d0d69d234208f",
-          "title": "原来，OpenAI 的智能体失控并创造出一个女儿的说法是胡说八道 / Turns Out OpenAI's Agents Going Rogue and Creating a Daughter Was Bologna",
-          "title_zh": "原来，OpenAI 的智能体失控并创造出一个女儿的说法是胡说八道",
-          "title_en": "Turns Out OpenAI's Agents Going Rogue and Creating a Daughter Was Bologna",
-          "title_original": "Turns Out OpenAI's Agents Going Rogue and Creating a Daughter Was Bologna",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-26T15:20:23Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "51420e3cbc3821528657ac506a116a883f91eab3",
-          "title": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
-          "title_zh": null,
-          "title_en": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
-          "title_original": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51062008",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-26T15:20:23Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "Hacker News",
-        "futurism.com",
-        "hackernews"
-      ],
-      "items": [
-        {
-          "id": "bc5b0b367dd1323a2d9ddfdbd74a791d4c8f976c",
-          "title": "原来，OpenAI 的智能体失控并创造出一个女儿的说法是胡说八道",
-          "title_zh": "原来，OpenAI 的智能体失控并创造出一个女儿的说法是胡说八道",
-          "title_en": null,
-          "title_original": "原来，OpenAI 的智能体失控并创造出一个女儿的说法是胡说八道",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
-          "source": "futurism.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-26T16:32:15.806000Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "c2c91bb1a8fe6a50e50110c7d64d0d69d234208f",
-          "title": "原来，OpenAI 的智能体失控并创造出一个女儿的说法是胡说八道 / Turns Out OpenAI's Agents Going Rogue and Creating a Daughter Was Bologna",
-          "title_zh": "原来，OpenAI 的智能体失控并创造出一个女儿的说法是胡说八道",
-          "title_en": "Turns Out OpenAI's Agents Going Rogue and Creating a Daughter Was Bologna",
-          "title_original": "Turns Out OpenAI's Agents Going Rogue and Creating a Daughter Was Bologna",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-26T15:20:23Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "51420e3cbc3821528657ac506a116a883f91eab3",
-          "title": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
-          "title_zh": null,
-          "title_en": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
-          "title_original": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51062008",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-26T15:20:23Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.5222,
-      "importance": 0.5222,
-      "importance_score": 0.5222,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.7302,
-        "story_heat": 0.5
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-26T15:20:23Z",
-      "latest_at": "2026-12-26T16:32:15.806000Z",
-      "primary_item": {
-        "id": "bc5b0b367dd1323a2d9ddfdbd74a791d4c8f976c",
-        "title": "原来，OpenAI 的智能体失控并创造出一个女儿的说法是胡说八道",
-        "title_zh": "原来，OpenAI 的智能体失控并创造出一个女儿的说法是胡说八道",
-        "title_en": null,
-        "title_original": "原来，OpenAI 的智能体失控并创造出一个女儿的说法是胡说八道",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
-        "source": "futurism.com",
         "source_name": "Buzzing",
         "en": {
           "title": null,
