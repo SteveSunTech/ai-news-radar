@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T06:34:48.086169Z",
+  "generated_at": "2026-12-28T07:21:56.598246Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
@@ -148,15 +148,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.8654,
-      "importance": 0.8654,
-      "importance_score": 0.8654,
+      "score": 0.8638,
+      "importance": 0.8638,
+      "importance_score": 0.8638,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.7967,
+        "recency": 0.7877,
         "story_heat": 0.5
       },
       "category": "official",
@@ -187,26 +187,26 @@
       }
     },
     {
-      "story_id": "story_c652b8848018",
-      "title": "AI 开发环境遭隐蔽木马盯上，后台偷挖矿还窃取账号凭据",
-      "url": "https://www.aibase.com/news/43134",
-      "primary_url": "https://www.aibase.com/news/43134",
+      "story_id": "story_ef27c8b25e0d",
+      "title": "告别慢吞吐!DM1.0-Flash开源上新，机器人单次任务耗时压缩至64秒",
+      "url": "https://www.aibase.com/news/43135",
+      "primary_url": "https://www.aibase.com/news/43135",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "a16c5d61211b0be7b8c5a758fb955f830140bdf9",
-          "title": "AI 开发环境遭隐蔽木马盯上，后台偷挖矿还窃取账号凭据",
-          "title_zh": "AI 开发环境遭隐蔽木马盯上，后台偷挖矿还窃取账号凭据",
+          "id": "369ce90fb4d303e0b4def5da8255a33eacaf079b",
+          "title": "告别慢吞吐!DM1.0-Flash开源上新，机器人单次任务耗时压缩至64秒",
+          "title_zh": "告别慢吞吐!DM1.0-Flash开源上新，机器人单次任务耗时压缩至64秒",
           "title_en": null,
-          "title_original": "AI 开发环境遭隐蔽木马盯上，后台偷挖矿还窃取账号凭据",
-          "summary": "Institutions such as the National Computer Virus Emergency Response Center have detected a Trojan virus in China that targets artificial intelligence developmen\nInstitutions such as the National Computer Virus Emergency Response Center have detected a Trojan virus in China that targets artificial intelligence developmen\nInstitutions such as the National Computer Virus Emergency Response Center have detected a Trojan virus in China that targets artificial intelligence developmen\nExplore AI Fronti",
+          "title_original": "告别慢吞吐!DM1.0-Flash开源上新，机器人单次任务耗时压缩至64秒",
+          "summary": "Recently, embodied AI company Dexmal officially released and open-sourced DM1.0-Flash, a 5-billion-parameter general-purpose robot foundation model. The model w\nRecently, embodied AI company Dexmal officially released and open-sourced DM1.0-Flash, a 5-billion-parameter general-purpose robot foundation model. The model w\nRecently, embodied AI company Dexmal officially released and open-sourced DM1.0-Flash, a 5-billion-parameter general-purpose robot foundation model. The model w\nExplore AI Fronti",
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/43134",
+          "url": "https://www.aibase.com/news/43135",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-28T06:34:48.086169Z",
+          "published_at": "2026-12-28T07:21:56.598246Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
@@ -222,18 +222,18 @@
       ],
       "items": [
         {
-          "id": "a16c5d61211b0be7b8c5a758fb955f830140bdf9",
-          "title": "AI 开发环境遭隐蔽木马盯上，后台偷挖矿还窃取账号凭据",
-          "title_zh": "AI 开发环境遭隐蔽木马盯上，后台偷挖矿还窃取账号凭据",
+          "id": "369ce90fb4d303e0b4def5da8255a33eacaf079b",
+          "title": "告别慢吞吐!DM1.0-Flash开源上新，机器人单次任务耗时压缩至64秒",
+          "title_zh": "告别慢吞吐!DM1.0-Flash开源上新，机器人单次任务耗时压缩至64秒",
           "title_en": null,
-          "title_original": "AI 开发环境遭隐蔽木马盯上，后台偷挖矿还窃取账号凭据",
-          "summary": "Institutions such as the National Computer Virus Emergency Response Center have detected a Trojan virus in China that targets artificial intelligence developmen\nInstitutions such as the National Computer Virus Emergency Response Center have detected a Trojan virus in China that targets artificial intelligence developmen\nInstitutions such as the National Computer Virus Emergency Response Center have detected a Trojan virus in China that targets artificial intelligence developmen\nExplore AI Fronti",
+          "title_original": "告别慢吞吐!DM1.0-Flash开源上新，机器人单次任务耗时压缩至64秒",
+          "summary": "Recently, embodied AI company Dexmal officially released and open-sourced DM1.0-Flash, a 5-billion-parameter general-purpose robot foundation model. The model w\nRecently, embodied AI company Dexmal officially released and open-sourced DM1.0-Flash, a 5-billion-parameter general-purpose robot foundation model. The model w\nRecently, embodied AI company Dexmal officially released and open-sourced DM1.0-Flash, a 5-billion-parameter general-purpose robot foundation model. The model w\nExplore AI Fronti",
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/43134",
+          "url": "https://www.aibase.com/news/43135",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-28T06:34:48.086169Z",
+          "published_at": "2026-12-28T07:21:56.598246Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
@@ -261,6 +261,101 @@
         "high_ai_relevance",
         "high_importance"
       ],
+      "earliest_at": "2026-12-28T07:21:56.598246Z",
+      "latest_at": "2026-12-28T07:21:56.598246Z",
+      "primary_item": {
+        "id": "369ce90fb4d303e0b4def5da8255a33eacaf079b",
+        "title": "告别慢吞吐!DM1.0-Flash开源上新，机器人单次任务耗时压缩至64秒",
+        "title_zh": "告别慢吞吐!DM1.0-Flash开源上新，机器人单次任务耗时压缩至64秒",
+        "title_en": null,
+        "title_original": "告别慢吞吐!DM1.0-Flash开源上新，机器人单次任务耗时压缩至64秒",
+        "summary": "Recently, embodied AI company Dexmal officially released and open-sourced DM1.0-Flash, a 5-billion-parameter general-purpose robot foundation model. The model w\nRecently, embodied AI company Dexmal officially released and open-sourced DM1.0-Flash, a 5-billion-parameter general-purpose robot foundation model. The model w\nRecently, embodied AI company Dexmal officially released and open-sourced DM1.0-Flash, a 5-billion-parameter general-purpose robot foundation model. The model w\nExplore AI Fronti",
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/43135",
+        "source": "AIbase",
+        "source_name": "AIbase",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": null
+        }
+      }
+    },
+    {
+      "story_id": "story_c652b8848018",
+      "title": "AI 开发环境遭隐蔽木马盯上，后台偷挖矿还窃取账号凭据",
+      "url": "https://www.aibase.com/news/43134",
+      "primary_url": "https://www.aibase.com/news/43134",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "a16c5d61211b0be7b8c5a758fb955f830140bdf9",
+          "title": "AI 开发环境遭隐蔽木马盯上，后台偷挖矿还窃取账号凭据",
+          "title_zh": "AI 开发环境遭隐蔽木马盯上，后台偷挖矿还窃取账号凭据",
+          "title_en": null,
+          "title_original": "AI 开发环境遭隐蔽木马盯上，后台偷挖矿还窃取账号凭据",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/43134",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-28T06:34:48.086169Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "a16c5d61211b0be7b8c5a758fb955f830140bdf9",
+          "title": "AI 开发环境遭隐蔽木马盯上，后台偷挖矿还窃取账号凭据",
+          "title_zh": "AI 开发环境遭隐蔽木马盯上，后台偷挖矿还窃取账号凭据",
+          "title_en": null,
+          "title_original": "AI 开发环境遭隐蔽木马盯上，后台偷挖矿还窃取账号凭据",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/43134",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-28T06:34:48.086169Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7656,
+      "importance": 0.7656,
+      "importance_score": 0.7656,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.9887,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
       "earliest_at": "2026-12-28T06:34:48.086169Z",
       "latest_at": "2026-12-28T06:34:48.086169Z",
       "primary_item": {
@@ -269,7 +364,7 @@
         "title_zh": "AI 开发环境遭隐蔽木马盯上，后台偷挖矿还窃取账号凭据",
         "title_en": null,
         "title_original": "AI 开发环境遭隐蔽木马盯上，后台偷挖矿还窃取账号凭据",
-        "summary": "Institutions such as the National Computer Virus Emergency Response Center have detected a Trojan virus in China that targets artificial intelligence developmen\nInstitutions such as the National Computer Virus Emergency Response Center have detected a Trojan virus in China that targets artificial intelligence developmen\nInstitutions such as the National Computer Virus Emergency Response Center have detected a Trojan virus in China that targets artificial intelligence developmen\nExplore AI Fronti",
+        "summary": null,
         "recommend_reason_zh": null,
         "url": "https://www.aibase.com/news/43134",
         "source": "AIbase",
@@ -340,15 +435,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7644,
-      "importance": 0.7644,
-      "importance_score": 0.7644,
+      "score": 0.7624,
+      "importance": 0.7624,
+      "importance_score": 0.7624,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9822,
+        "recency": 0.9711,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -435,15 +530,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7644,
-      "importance": 0.7644,
-      "importance_score": 0.7644,
+      "score": 0.7624,
+      "importance": 0.7624,
+      "importance_score": 0.7624,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9822,
+        "recency": 0.9711,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -530,15 +625,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7595,
-      "importance": 0.7595,
-      "importance_score": 0.7595,
+      "score": 0.7575,
+      "importance": 0.7575,
+      "importance_score": 0.7575,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9548,
+        "recency": 0.944,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -557,101 +652,6 @@
         "summary": null,
         "recommend_reason_zh": null,
         "url": "https://www.aibase.com/news/43131",
-        "source": "AIbase",
-        "source_name": "AIbase",
-        "en": {
-          "title": null,
-          "summary": null,
-          "reason": null
-        }
-      }
-    },
-    {
-      "story_id": "story_696c825f707b",
-      "title": "超50家支付机构遭AI辅助黑客攻击，个别账户被盗数百万元",
-      "url": "https://www.aibase.com/news/43130",
-      "primary_url": "https://www.aibase.com/news/43130",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "ffaa33a88a4218985d891c5db90f74feb5f5c848",
-          "title": "超50家支付机构遭AI辅助黑客攻击，个别账户被盗数百万元",
-          "title_zh": "超50家支付机构遭AI辅助黑客攻击，个别账户被盗数百万元",
-          "title_en": null,
-          "title_original": "超50家支付机构遭AI辅助黑客攻击，个别账户被盗数百万元",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/43130",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-28T03:22:42.433735Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "ffaa33a88a4218985d891c5db90f74feb5f5c848",
-          "title": "超50家支付机构遭AI辅助黑客攻击，个别账户被盗数百万元",
-          "title_zh": "超50家支付机构遭AI辅助黑客攻击，个别账户被盗数百万元",
-          "title_en": null,
-          "title_original": "超50家支付机构遭AI辅助黑客攻击，个别账户被盗数百万元",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/43130",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-28T03:22:42.433735Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7595,
-      "importance": 0.7595,
-      "importance_score": 0.7595,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.9548,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-28T03:22:42.433735Z",
-      "latest_at": "2026-12-28T03:22:42.433735Z",
-      "primary_item": {
-        "id": "ffaa33a88a4218985d891c5db90f74feb5f5c848",
-        "title": "超50家支付机构遭AI辅助黑客攻击，个别账户被盗数百万元",
-        "title_zh": "超50家支付机构遭AI辅助黑客攻击，个别账户被盗数百万元",
-        "title_en": null,
-        "title_original": "超50家支付机构遭AI辅助黑客攻击，个别账户被盗数百万元",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/43130",
         "source": "AIbase",
         "source_name": "AIbase",
         "en": {
@@ -763,15 +763,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.6347,
-      "importance": 0.6347,
-      "importance_score": 0.6347,
+      "score": 0.633,
+      "importance": 0.633,
+      "importance_score": 0.633,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.5688,
         "source_tier": 0.58,
         "ai_relevance": 0.79,
-        "recency": 0.8526,
+        "recency": 0.843,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -791,6 +791,101 @@
         "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
         "source": "TechCrunch AI",
         "source_name": "Curated Media",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": null
+        }
+      }
+    },
+    {
+      "story_id": "story_696c825f707b",
+      "title": "超50家支付机构遭AI辅助黑客攻击，个别账户被盗数百万元",
+      "url": "https://www.aibase.com/news/43130",
+      "primary_url": "https://www.aibase.com/news/43130",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "ffaa33a88a4218985d891c5db90f74feb5f5c848",
+          "title": "超50家支付机构遭AI辅助黑客攻击，个别账户被盗数百万元",
+          "title_zh": "超50家支付机构遭AI辅助黑客攻击，个别账户被盗数百万元",
+          "title_en": null,
+          "title_original": "超50家支付机构遭AI辅助黑客攻击，个别账户被盗数百万元",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/43130",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-28T03:22:42.433735Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "ffaa33a88a4218985d891c5db90f74feb5f5c848",
+          "title": "超50家支付机构遭AI辅助黑客攻击，个别账户被盗数百万元",
+          "title_zh": "超50家支付机构遭AI辅助黑客攻击，个别账户被盗数百万元",
+          "title_en": null,
+          "title_original": "超50家支付机构遭AI辅助黑客攻击，个别账户被盗数百万元",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/43130",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-28T03:22:42.433735Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7575,
+      "importance": 0.7575,
+      "importance_score": 0.7575,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.944,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-28T03:22:42.433735Z",
+      "latest_at": "2026-12-28T03:22:42.433735Z",
+      "primary_item": {
+        "id": "ffaa33a88a4218985d891c5db90f74feb5f5c848",
+        "title": "超50家支付机构遭AI辅助黑客攻击，个别账户被盗数百万元",
+        "title_zh": "超50家支付机构遭AI辅助黑客攻击，个别账户被盗数百万元",
+        "title_en": null,
+        "title_original": "超50家支付机构遭AI辅助黑客攻击，个别账户被盗数百万元",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/43130",
+        "source": "AIbase",
+        "source_name": "AIbase",
         "en": {
           "title": null,
           "summary": null,
@@ -857,15 +952,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7595,
-      "importance": 0.7595,
-      "importance_score": 0.7595,
+      "score": 0.7575,
+      "importance": 0.7575,
+      "importance_score": 0.7575,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9548,
+        "recency": 0.944,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -894,26 +989,68 @@
       }
     },
     {
-      "story_id": "story_98caaf248b10",
-      "title": "Anthropic遭遇反制，国内多家AI企业收紧技术资源使用权限",
-      "url": "https://www.aibase.com/news/43128",
-      "primary_url": "https://www.aibase.com/news/43128",
-      "source": "AIbase",
-      "source_name": "AIbase",
+      "story_id": "story_11300e5ee784",
+      "title": "2050年的AI：三大执念与一个乌托邦",
+      "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia",
+      "primary_url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia",
+      "source": "royalsociety.org",
+      "source_name": "Buzzing",
       "sources": [
         {
-          "id": "e3cd095b20bdffccdf74abe795462e5f12f60067",
-          "title": "Anthropic遭遇反制，国内多家AI企业收紧技术资源使用权限",
-          "title_zh": "Anthropic遭遇反制，国内多家AI企业收紧技术资源使用权限",
+          "id": "1e1df8b56b65504e621b50331cc7a73304c68edc",
+          "title": "2050年的AI：三大执念与一个乌托邦",
+          "title_zh": "2050年的AI：三大执念与一个乌托邦",
           "title_en": null,
-          "title_original": "Anthropic遭遇反制，国内多家AI企业收紧技术资源使用权限",
+          "title_original": "2050年的AI：三大执念与一个乌托邦",
+          "summary": "Professor Bernhard Schölkopf FRS looks to the future of AI.\nProfessor Bernhard Schölkopf FRS looks to the future of AI.\nProfessor Bernhard Schölkopf FRS looks to the future of AI.\nIt’s 2050, and AI has turned out to be exceptionally beneficial to society. How did we get here? I am 82 and still in good health – medicine has come a long way. Back in the mid-2020s things looked uncertain. AI systems were being trained to pursue goals rather than just continue text. To reach them, they quickly learn",
+          "recommend_reason_zh": null,
+          "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia",
+          "source": "royalsociety.org",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-28T06:55:25.521000Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "53f3a9dcba479134472a794d24a5d18beb34ebbb",
+          "title": "2050年的AI：三大执念与一个乌托邦 / AI in 2050: Three obsessions and a utopia",
+          "title_zh": "2050年的AI：三大执念与一个乌托邦",
+          "title_en": "AI in 2050: Three obsessions and a utopia",
+          "title_original": "AI in 2050: Three obsessions and a utopia",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/43128",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-28T02:24:03.389220Z",
+          "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-28T00:19:36Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "21980076477ef220209db36a814eb93a73a5d40e",
+          "title": "2050 年的人工智能：三个痴迷和一个乌托邦 / AI in 2050: Three obsessions and a utopia",
+          "title_zh": "2050 年的人工智能：三个痴迷和一个乌托邦",
+          "title_en": "AI in 2050: Three obsessions and a utopia",
+          "title_original": "AI in 2050: Three obsessions and a utopia",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51079804",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-28T00:19:36Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
@@ -923,24 +1060,68 @@
           }
         }
       ],
-      "source_count": 1,
+      "source_count": 3,
       "source_names": [
-        "AIbase"
+        "Hacker News · 24h最热",
+        "hackernews",
+        "royalsociety.org"
       ],
       "items": [
         {
-          "id": "e3cd095b20bdffccdf74abe795462e5f12f60067",
-          "title": "Anthropic遭遇反制，国内多家AI企业收紧技术资源使用权限",
-          "title_zh": "Anthropic遭遇反制，国内多家AI企业收紧技术资源使用权限",
+          "id": "1e1df8b56b65504e621b50331cc7a73304c68edc",
+          "title": "2050年的AI：三大执念与一个乌托邦",
+          "title_zh": "2050年的AI：三大执念与一个乌托邦",
           "title_en": null,
-          "title_original": "Anthropic遭遇反制，国内多家AI企业收紧技术资源使用权限",
+          "title_original": "2050年的AI：三大执念与一个乌托邦",
+          "summary": "Professor Bernhard Schölkopf FRS looks to the future of AI.\nProfessor Bernhard Schölkopf FRS looks to the future of AI.\nProfessor Bernhard Schölkopf FRS looks to the future of AI.\nIt’s 2050, and AI has turned out to be exceptionally beneficial to society. How did we get here? I am 82 and still in good health – medicine has come a long way. Back in the mid-2020s things looked uncertain. AI systems were being trained to pursue goals rather than just continue text. To reach them, they quickly learn",
+          "recommend_reason_zh": null,
+          "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia",
+          "source": "royalsociety.org",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-28T06:55:25.521000Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "53f3a9dcba479134472a794d24a5d18beb34ebbb",
+          "title": "2050年的AI：三大执念与一个乌托邦 / AI in 2050: Three obsessions and a utopia",
+          "title_zh": "2050年的AI：三大执念与一个乌托邦",
+          "title_en": "AI in 2050: Three obsessions and a utopia",
+          "title_original": "AI in 2050: Three obsessions and a utopia",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/43128",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-28T02:24:03.389220Z",
+          "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-28T00:19:36Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "21980076477ef220209db36a814eb93a73a5d40e",
+          "title": "2050 年的人工智能：三个痴迷和一个乌托邦 / AI in 2050: Three obsessions and a utopia",
+          "title_zh": "2050 年的人工智能：三个痴迷和一个乌托邦",
+          "title_en": "AI in 2050: Three obsessions and a utopia",
+          "title_original": "AI in 2050: Three obsessions and a utopia",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51079804",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-28T00:19:36Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
@@ -950,37 +1131,36 @@
           }
         }
       ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7571,
-      "importance": 0.7571,
-      "importance_score": 0.7571,
-      "importance_label": "行业动态",
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.5697,
+      "importance": 0.5697,
+      "importance_score": 0.5697,
+      "importance_label": "多源热议",
       "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.9414,
-        "story_heat": 0.0
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9936,
+        "story_heat": 0.5
       },
-      "category": "industry",
+      "category": "multi_source",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "multi_source"
       ],
-      "earliest_at": "2026-12-28T02:24:03.389220Z",
-      "latest_at": "2026-12-28T02:24:03.389220Z",
+      "earliest_at": "2026-12-28T00:19:36Z",
+      "latest_at": "2026-12-28T06:55:25.521000Z",
       "primary_item": {
-        "id": "e3cd095b20bdffccdf74abe795462e5f12f60067",
-        "title": "Anthropic遭遇反制，国内多家AI企业收紧技术资源使用权限",
-        "title_zh": "Anthropic遭遇反制，国内多家AI企业收紧技术资源使用权限",
+        "id": "1e1df8b56b65504e621b50331cc7a73304c68edc",
+        "title": "2050年的AI：三大执念与一个乌托邦",
+        "title_zh": "2050年的AI：三大执念与一个乌托邦",
         "title_en": null,
-        "title_original": "Anthropic遭遇反制，国内多家AI企业收紧技术资源使用权限",
-        "summary": null,
+        "title_original": "2050年的AI：三大执念与一个乌托邦",
+        "summary": "Professor Bernhard Schölkopf FRS looks to the future of AI.\nProfessor Bernhard Schölkopf FRS looks to the future of AI.\nProfessor Bernhard Schölkopf FRS looks to the future of AI.\nIt’s 2050, and AI has turned out to be exceptionally beneficial to society. How did we get here? I am 82 and still in good health – medicine has come a long way. Back in the mid-2020s things looked uncertain. AI systems were being trained to pursue goals rather than just continue text. To reach them, they quickly learn",
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/43128",
-        "source": "AIbase",
-        "source_name": "AIbase",
+        "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia",
+        "source": "royalsociety.org",
+        "source_name": "Buzzing",
         "en": {
           "title": null,
           "summary": null,
@@ -1133,15 +1313,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5629,
-      "importance": 0.5629,
-      "importance_score": 0.5629,
+      "score": 0.5609,
+      "importance": 0.5609,
+      "importance_score": 0.5609,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9559,
+        "recency": 0.9451,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1313,15 +1493,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5622,
-      "importance": 0.5622,
-      "importance_score": 0.5622,
+      "score": 0.5603,
+      "importance": 0.5603,
+      "importance_score": 0.5603,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9523,
+        "recency": 0.9416,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1341,6 +1521,143 @@
         "url": "https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes",
         "source": "www.zerohedge.com",
         "source_name": "Buzzing",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": null
+        }
+      }
+    },
+    {
+      "story_id": "story_dc76ee4e1b97",
+      "title": "lusor-ai/lusor — 将代理带入移动设备。在云中大规模部署真实的 iPhone 和 Android 设备。 / lusor-ai/lusor — Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
+      "url": "https://github.com/lusor-ai/lusor",
+      "primary_url": "https://github.com/lusor-ai/lusor",
+      "source": "GitHub Trending",
+      "source_name": "GitHub Trending",
+      "sources": [
+        {
+          "id": "1f6b936d63d1a3a32e81d17374643ede6bbaf1ea",
+          "title": "lusor-ai/lusor — 将代理带入移动设备。在云中大规模部署真实的 iPhone 和 Android 设备。 / lusor-ai/lusor — Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
+          "title_zh": "lusor-ai/lusor — 将代理带入移动设备。在云中大规模部署真实的 iPhone 和 Android 设备。",
+          "title_en": "lusor-ai/lusor — Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
+          "title_original": "lusor-ai/lusor — Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
+          "summary": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
+          "recommend_reason_zh": null,
+          "url": "https://github.com/lusor-ai/lusor",
+          "source": "GitHub Trending",
+          "source_name": "GitHub Trending",
+          "site_id": "github_trending",
+          "published_at": null,
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "2337fae74d511f035df7bfc6898e9744e2d7654c",
+          "title": "lusor-ai /      lusor",
+          "title_zh": null,
+          "title_en": "lusor-ai /      lusor",
+          "title_original": "lusor-ai /      lusor",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://github.com/lusor-ai/lusor",
+          "source": "github",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-27T11:22:29.180000Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "GitHub Trending",
+        "github"
+      ],
+      "items": [
+        {
+          "id": "1f6b936d63d1a3a32e81d17374643ede6bbaf1ea",
+          "title": "lusor-ai/lusor — 将代理带入移动设备。在云中大规模部署真实的 iPhone 和 Android 设备。 / lusor-ai/lusor — Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
+          "title_zh": "lusor-ai/lusor — 将代理带入移动设备。在云中大规模部署真实的 iPhone 和 Android 设备。",
+          "title_en": "lusor-ai/lusor — Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
+          "title_original": "lusor-ai/lusor — Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
+          "summary": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
+          "recommend_reason_zh": null,
+          "url": "https://github.com/lusor-ai/lusor",
+          "source": "GitHub Trending",
+          "source_name": "GitHub Trending",
+          "site_id": "github_trending",
+          "published_at": null,
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "2337fae74d511f035df7bfc6898e9744e2d7654c",
+          "title": "lusor-ai /      lusor",
+          "title_zh": null,
+          "title_en": "lusor-ai /      lusor",
+          "title_original": "lusor-ai /      lusor",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://github.com/lusor-ai/lusor",
+          "source": "github",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-27T11:22:29.180000Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.549,
+      "importance": 0.549,
+      "importance_score": 0.549,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.54,
+        "ai_relevance": 0.65,
+        "recency": 0.7486,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-27T11:18:59.002461Z",
+      "latest_at": "2026-12-27T11:22:29.180000Z",
+      "primary_item": {
+        "id": "1f6b936d63d1a3a32e81d17374643ede6bbaf1ea",
+        "title": "lusor-ai/lusor — 将代理带入移动设备。在云中大规模部署真实的 iPhone 和 Android 设备。 / lusor-ai/lusor — Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
+        "title_zh": "lusor-ai/lusor — 将代理带入移动设备。在云中大规模部署真实的 iPhone 和 Android 设备。",
+        "title_en": "lusor-ai/lusor — Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
+        "title_original": "lusor-ai/lusor — Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
+        "summary": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
+        "recommend_reason_zh": null,
+        "url": "https://github.com/lusor-ai/lusor",
+        "source": "GitHub Trending",
+        "source_name": "GitHub Trending",
         "en": {
           "title": null,
           "summary": null,
@@ -1493,15 +1810,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5507,
-      "importance": 0.5507,
-      "importance_score": 0.5507,
+      "score": 0.5489,
+      "importance": 0.5489,
+      "importance_score": 0.5489,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8885,
+        "recency": 0.8785,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1529,159 +1846,22 @@
       }
     },
     {
-      "story_id": "story_dc76ee4e1b97",
-      "title": "lusor-ai/lusor — Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
-      "url": "https://github.com/lusor-ai/lusor",
-      "primary_url": "https://github.com/lusor-ai/lusor",
-      "source": "GitHub Trending",
-      "source_name": "GitHub Trending",
-      "sources": [
-        {
-          "id": "1f6b936d63d1a3a32e81d17374643ede6bbaf1ea",
-          "title": "lusor-ai/lusor — Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
-          "title_zh": null,
-          "title_en": "lusor-ai/lusor — Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
-          "title_original": "lusor-ai/lusor — Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
-          "summary": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
-          "recommend_reason_zh": null,
-          "url": "https://github.com/lusor-ai/lusor",
-          "source": "GitHub Trending",
-          "source_name": "GitHub Trending",
-          "site_id": "github_trending",
-          "published_at": null,
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "2337fae74d511f035df7bfc6898e9744e2d7654c",
-          "title": "lusor-ai /      lusor",
-          "title_zh": null,
-          "title_en": "lusor-ai /      lusor",
-          "title_original": "lusor-ai /      lusor",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://github.com/lusor-ai/lusor",
-          "source": "github",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-27T11:22:29.180000Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "GitHub Trending",
-        "github"
-      ],
-      "items": [
-        {
-          "id": "1f6b936d63d1a3a32e81d17374643ede6bbaf1ea",
-          "title": "lusor-ai/lusor — Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
-          "title_zh": null,
-          "title_en": "lusor-ai/lusor — Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
-          "title_original": "lusor-ai/lusor — Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
-          "summary": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
-          "recommend_reason_zh": null,
-          "url": "https://github.com/lusor-ai/lusor",
-          "source": "GitHub Trending",
-          "source_name": "GitHub Trending",
-          "site_id": "github_trending",
-          "published_at": null,
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "2337fae74d511f035df7bfc6898e9744e2d7654c",
-          "title": "lusor-ai /      lusor",
-          "title_zh": null,
-          "title_en": "lusor-ai /      lusor",
-          "title_original": "lusor-ai /      lusor",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://github.com/lusor-ai/lusor",
-          "source": "github",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-27T11:22:29.180000Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5505,
-      "importance": 0.5505,
-      "importance_score": 0.5505,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.54,
-        "ai_relevance": 0.65,
-        "recency": 0.7572,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-27T11:18:59.002461Z",
-      "latest_at": "2026-12-27T11:22:29.180000Z",
-      "primary_item": {
-        "id": "1f6b936d63d1a3a32e81d17374643ede6bbaf1ea",
-        "title": "lusor-ai/lusor — Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
-        "title_zh": null,
-        "title_en": "lusor-ai/lusor — Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
-        "title_original": "lusor-ai/lusor — Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
-        "summary": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
-        "recommend_reason_zh": null,
-        "url": "https://github.com/lusor-ai/lusor",
-        "source": "GitHub Trending",
-        "source_name": "GitHub Trending",
-        "en": {
-          "title": null,
-          "summary": null,
-          "reason": null
-        }
-      }
-    },
-    {
-      "story_id": "story_48e3a20692e9",
-      "title": "Gmail 网页版将砍掉两项老功能，第三方邮箱收信得换法子了",
-      "url": "https://www.aibase.com/news/43127",
-      "primary_url": "https://www.aibase.com/news/43127",
+      "story_id": "story_98caaf248b10",
+      "title": "Anthropic遭遇反制，国内多家AI企业收紧技术资源使用权限",
+      "url": "https://www.aibase.com/news/43128",
+      "primary_url": "https://www.aibase.com/news/43128",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "36e10a0fc9a0d9212b83e8df77846df1919de122",
-          "title": "Gmail 网页版将砍掉两项老功能，第三方邮箱收信得换法子了",
-          "title_zh": "Gmail 网页版将砍掉两项老功能，第三方邮箱收信得换法子了",
+          "id": "e3cd095b20bdffccdf74abe795462e5f12f60067",
+          "title": "Anthropic遭遇反制，国内多家AI企业收紧技术资源使用权限",
+          "title_zh": "Anthropic遭遇反制，国内多家AI企业收紧技术资源使用权限",
           "title_en": null,
-          "title_original": "Gmail 网页版将砍掉两项老功能，第三方邮箱收信得换法子了",
+          "title_original": "Anthropic遭遇反制，国内多家AI企业收紧技术资源使用权限",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/43127",
+          "url": "https://www.aibase.com/news/43128",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
@@ -1701,14 +1881,14 @@
       ],
       "items": [
         {
-          "id": "36e10a0fc9a0d9212b83e8df77846df1919de122",
-          "title": "Gmail 网页版将砍掉两项老功能，第三方邮箱收信得换法子了",
-          "title_zh": "Gmail 网页版将砍掉两项老功能，第三方邮箱收信得换法子了",
+          "id": "e3cd095b20bdffccdf74abe795462e5f12f60067",
+          "title": "Anthropic遭遇反制，国内多家AI企业收紧技术资源使用权限",
+          "title_zh": "Anthropic遭遇反制，国内多家AI企业收紧技术资源使用权限",
           "title_en": null,
-          "title_original": "Gmail 网页版将砍掉两项老功能，第三方邮箱收信得换法子了",
+          "title_original": "Anthropic遭遇反制，国内多家AI企业收紧技术资源使用权限",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/43127",
+          "url": "https://www.aibase.com/news/43128",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
@@ -1724,15 +1904,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7571,
-      "importance": 0.7571,
-      "importance_score": 0.7571,
+      "score": 0.7551,
+      "importance": 0.7551,
+      "importance_score": 0.7551,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9414,
+        "recency": 0.9308,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1743,14 +1923,14 @@
       "earliest_at": "2026-12-28T02:24:03.389220Z",
       "latest_at": "2026-12-28T02:24:03.389220Z",
       "primary_item": {
-        "id": "36e10a0fc9a0d9212b83e8df77846df1919de122",
-        "title": "Gmail 网页版将砍掉两项老功能，第三方邮箱收信得换法子了",
-        "title_zh": "Gmail 网页版将砍掉两项老功能，第三方邮箱收信得换法子了",
+        "id": "e3cd095b20bdffccdf74abe795462e5f12f60067",
+        "title": "Anthropic遭遇反制，国内多家AI企业收紧技术资源使用权限",
+        "title_zh": "Anthropic遭遇反制，国内多家AI企业收紧技术资源使用权限",
         "title_en": null,
-        "title_original": "Gmail 网页版将砍掉两项老功能，第三方邮箱收信得换法子了",
+        "title_original": "Anthropic遭遇反制，国内多家AI企业收紧技术资源使用权限",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/43127",
+        "url": "https://www.aibase.com/news/43128",
         "source": "AIbase",
         "source_name": "AIbase",
         "en": {
@@ -1905,15 +2085,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5378,
-      "importance": 0.5378,
-      "importance_score": 0.5378,
+      "score": 0.5361,
+      "importance": 0.5361,
+      "importance_score": 0.5361,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8164,
+        "recency": 0.8072,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -2042,15 +2222,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5372,
-      "importance": 0.5372,
-      "importance_score": 0.5372,
+      "score": 0.5353,
+      "importance": 0.5353,
+      "importance_score": 0.5353,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9523,
+        "recency": 0.9416,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -2179,15 +2359,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5333,
-      "importance": 0.5333,
-      "importance_score": 0.5333,
+      "score": 0.5314,
+      "importance": 0.5314,
+      "importance_score": 0.5314,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9305,
+        "recency": 0.92,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -2316,15 +2496,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5327,
-      "importance": 0.5327,
-      "importance_score": 0.5327,
+      "score": 0.5308,
+      "importance": 0.5308,
+      "importance_score": 0.5308,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.927,
+        "recency": 0.9165,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -2407,7 +2587,7 @@
           "title_zh": "人类工程师：“在某些情况下应该允许Claude杀人”",
           "title_en": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
           "title_original": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
-          "summary": "It's just software. It just does things that we program it to do. In the same way we drive cars or guide rockets etc. There's nothing to argue here. If AI does what we want with sufficient alignment, we probably don't need to do anything other than hold the users of the software responsible; if it won't align we probably (aka doesn't stay on policy) need to be more careful. Edit: The moral and ethical arguments don't change because we are using LLMs somewhere in the stack. We already have to con",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://news.ycombinator.com/item?id=51079241",
           "source": "hackernews",
@@ -2478,7 +2658,7 @@
           "title_zh": "人类工程师：“在某些情况下应该允许Claude杀人”",
           "title_en": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
           "title_original": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
-          "summary": "It's just software. It just does things that we program it to do. In the same way we drive cars or guide rockets etc. There's nothing to argue here. If AI does what we want with sufficient alignment, we probably don't need to do anything other than hold the users of the software responsible; if it won't align we probably (aka doesn't stay on policy) need to be more careful. Edit: The moral and ethical arguments don't change because we are using LLMs somewhere in the stack. We already have to con",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://news.ycombinator.com/item?id=51079241",
           "source": "hackernews",
@@ -2496,15 +2676,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5622,
-      "importance": 0.5622,
-      "importance_score": 0.5622,
+      "score": 0.5603,
+      "importance": 0.5603,
+      "importance_score": 0.5603,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9523,
+        "recency": 0.9416,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -2524,143 +2704,6 @@
         "url": "https://twitter.com/nicodalporto/status/2137242152950452287",
         "source": "twitter.com",
         "source_name": "Buzzing",
-        "en": {
-          "title": null,
-          "summary": null,
-          "reason": null
-        }
-      }
-    },
-    {
-      "story_id": "story_11300e5ee784",
-      "title": "2050 年的人工智能：三个痴迷和一个乌托邦 / AI in 2050: Three obsessions and a utopia",
-      "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia",
-      "primary_url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia",
-      "source": "Hacker News · 24h最热",
-      "source_name": "Zeli",
-      "sources": [
-        {
-          "id": "53f3a9dcba479134472a794d24a5d18beb34ebbb",
-          "title": "2050 年的人工智能：三个痴迷和一个乌托邦 / AI in 2050: Three obsessions and a utopia",
-          "title_zh": "2050 年的人工智能：三个痴迷和一个乌托邦",
-          "title_en": "AI in 2050: Three obsessions and a utopia",
-          "title_original": "AI in 2050: Three obsessions and a utopia",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-28T00:19:36Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "21980076477ef220209db36a814eb93a73a5d40e",
-          "title": "2050 年的人工智能：三个痴迷和一个乌托邦 / AI in 2050: Three obsessions and a utopia",
-          "title_zh": "2050 年的人工智能：三个痴迷和一个乌托邦",
-          "title_en": "AI in 2050: Three obsessions and a utopia",
-          "title_original": "AI in 2050: Three obsessions and a utopia",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51079804",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-28T00:19:36Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "hackernews"
-      ],
-      "items": [
-        {
-          "id": "53f3a9dcba479134472a794d24a5d18beb34ebbb",
-          "title": "2050 年的人工智能：三个痴迷和一个乌托邦 / AI in 2050: Three obsessions and a utopia",
-          "title_zh": "2050 年的人工智能：三个痴迷和一个乌托邦",
-          "title_en": "AI in 2050: Three obsessions and a utopia",
-          "title_original": "AI in 2050: Three obsessions and a utopia",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-28T00:19:36Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "21980076477ef220209db36a814eb93a73a5d40e",
-          "title": "2050 年的人工智能：三个痴迷和一个乌托邦 / AI in 2050: Three obsessions and a utopia",
-          "title_zh": "2050 年的人工智能：三个痴迷和一个乌托邦",
-          "title_en": "AI in 2050: Three obsessions and a utopia",
-          "title_original": "AI in 2050: Three obsessions and a utopia",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51079804",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-28T00:19:36Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5303,
-      "importance": 0.5303,
-      "importance_score": 0.5303,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.9137,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-28T00:19:36Z",
-      "latest_at": "2026-12-28T00:19:36Z",
-      "primary_item": {
-        "id": "53f3a9dcba479134472a794d24a5d18beb34ebbb",
-        "title": "2050 年的人工智能：三个痴迷和一个乌托邦 / AI in 2050: Three obsessions and a utopia",
-        "title_zh": "2050 年的人工智能：三个痴迷和一个乌托邦",
-        "title_en": "AI in 2050: Three obsessions and a utopia",
-        "title_original": "AI in 2050: Three obsessions and a utopia",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia",
-        "source": "Hacker News · 24h最热",
-        "source_name": "Zeli",
         "en": {
           "title": null,
           "summary": null,
