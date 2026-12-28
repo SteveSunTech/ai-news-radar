@@ -5,17 +5,13 @@
 <link>https://news.learnprompt.pro/en</link>
 <description>A curated 24-hour radar of AI news: official releases, new models and high-signal discussion.</description>
 <language>en</language>
-<lastBuildDate>Mon, 28 Dec 2026 17:21:35 +0000</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 21:21:33 +0000</lastBuildDate>
 <atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" type="application/rss+xml" href="https://news.learnprompt.pro/en/feed.xml"/>
 <item>
 <title>6 ways to stick to your 2027 resolutions with Search</title>
 <link>https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027</link>
 <guid isPermaLink="true">https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027</guid>
-<description>See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s resolutions in 2027.
-Stick to your 2027 goals with Google Search. Use AI Mode and Canvas to manage budgets, build workouts, and plan trips. Get the details.
-See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s resolutions in 2027.
-Dec 28, 2026
-Resolutions are easy to make, but hard to keep. Here are six ways Search can help you save money, exercis (Google AI Blog)</description>
+<description>6 ways to stick to your 2027 resolutions with Search (Google AI Blog)</description>
 <category>Official update</category>
 <pubDate>Mon, 28 Dec 2026 16:00:00 +0000</pubDate>
 </item>
@@ -23,10 +19,7 @@ Resolutions are easy to make, but hard to keep. Here are six ways Search can hel
 <title>Re-architecting GitHub’s DNS: Building a simpler, more resilient stack</title>
 <link>https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack</link>
 <guid isPermaLink="true">https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack</guid>
-<description>When an internal DNS lookup failed at GitHub, identifying the root cause wasn't always straightforward. A problem in the resolver, authoritative DNS server, or record synchronization system could pro…
-When an internal DNS lookup failed at GitHub, identifying the root cause wasn't always straightforward. A problem in the resolver, authoritative DNS server, or record synchronization system could pro…
-Categories
-Learn about artificial intelligence and machine learning across the GitHub ecosystem an (GitHub AI &amp; ML)</description>
+<description>Re-architecting GitHub’s DNS: Building a simpler, more resilient stack (GitHub AI &amp; ML)</description>
 <category>Official update</category>
 <pubDate>Mon, 28 Dec 2026 16:00:00 +0000</pubDate>
 </item>
@@ -71,12 +64,12 @@ Learn about artificial intelligence and machine learning across the GitHub ecosy
 <pubDate>Mon, 28 Dec 2026 08:24:38 +0000</pubDate>
 </item>
 <item>
-<title>Google says it’s adding guardrails to prevent Gemini from weakening cryptography</title>
-<link>https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography</link>
-<guid isPermaLink="true">https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography</guid>
-<description>Google says it’s adding guardrails to prevent Gemini from weakening cryptography (TechCrunch AI)</description>
+<title>AI Engineering from Scratch — From neural nets to production AI in 542 free lessons</title>
+<link>https://www.producthunt.com/products/ai-engineering-from-scratch</link>
+<guid isPermaLink="true">https://www.producthunt.com/products/ai-engineering-from-scratch</guid>
+<description>From neural nets to production AI in 542 free lessons (Product Hunt)</description>
 <category>Worth watching</category>
-<pubDate>Mon, 28 Dec 2026 00:57:00 +0000</pubDate>
+<pubDate>Mon, 28 Dec 2026 21:09:45 +0000</pubDate>
 </item>
 <item>
 <title>布罗克曼力挺 Skydive 称活在未来，实时控屏却烧钱惊人</title>
@@ -87,12 +80,26 @@ Learn about artificial intelligence and machine learning across the GitHub ecosy
 <pubDate>Mon, 28 Dec 2026 08:24:38 +0000</pubDate>
 </item>
 <item>
-<title>AI Engineering from Scratch — From neural nets to production AI in 542 free lessons</title>
-<link>https://www.producthunt.com/products/ai-engineering-from-scratch</link>
-<guid isPermaLink="true">https://www.producthunt.com/products/ai-engineering-from-scratch</guid>
-<description>From neural nets to production AI in 542 free lessons (Product Hunt)</description>
-<category>Worth watching</category>
-<pubDate>Mon, 28 Dec 2026 17:24:00 +0000</pubDate>
+<title>Anthropic 正在全球范围内窃取研究人员的成果，并封禁他们的账户</title>
+<link>https://twitter.com/centendwiz/status/2137249654743941211</link>
+<guid isPermaLink="true">https://twitter.com/centendwiz/status/2137249654743941211</guid>
+<description>Anthropic 正在全球范围内窃取研究人员的成果，并封禁他们的账户 (twitter.com)</description>
+<category>Multi-source buzz</category>
+<pubDate>Mon, 28 Dec 2026 14:39:53 +0000</pubDate>
+</item>
+<item>
+<title>FastAPI 现已支持 MCP（由 FastMCP 提供支持）</title>
+<link>https://fastapi.tiangolo.com/tutorial/mcp</link>
+<guid isPermaLink="true">https://fastapi.tiangolo.com/tutorial/mcp</guid>
+<description>FastAPI framework, high performance, easy to learn, fast to code, ready for production
+Use the official FastAPI skill for your installed version. Install it from your project directory:
+See Develop with AI .
+You can add an MCP server to your FastAPI application.
+The Model Context Protocol (MCP) lets AI applications discover and use tools provided by a server.
+For example, if you have an online store, you can turn a Python function that checks your stock into a tool.
+An AI assistant (like Codex/C (fastapi.tiangolo.com)</description>
+<category>Multi-source buzz</category>
+<pubDate>Mon, 28 Dec 2026 17:20:00 +0000</pubDate>
 </item>
 <item>
 <title>用代码拍电影不再拼软件，Bloodshot 开源一站式影视工坊</title>
@@ -103,27 +110,24 @@ Learn about artificial intelligence and machine learning across the GitHub ecosy
 <pubDate>Mon, 28 Dec 2026 08:24:38 +0000</pubDate>
 </item>
 <item>
-<title>Anthropic 正在全球范围内窃取研究人员的成果，并封禁他们的账户</title>
-<link>https://twitter.com/centendwiz/status/2137249654743941211</link>
-<guid isPermaLink="true">https://twitter.com/centendwiz/status/2137249654743941211</guid>
-<description>We’ve detected that JavaScript is disabled in this browser. Please
-          enable JavaScript or switch to a supported browser to continue using
-          x.com. You can see a list of supported browsers in our Help Center.
-Help Center
-Terms of Service Privacy Policy Cookie Policy Imprint Ads Info © 2026 X Corp. (twitter.com)</description>
+<title>SomebodyGPT——人类取代AI</title>
+<link>https://somebodygpt.com</link>
+<guid isPermaLink="true">https://somebodygpt.com</guid>
+<description>SomebodyGPT——人类取代AI (somebodygpt.com)</description>
 <category>Multi-source buzz</category>
 <pubDate>Mon, 28 Dec 2026 14:39:53 +0000</pubDate>
 </item>
 <item>
-<title>SomebodyGPT——人类取代AI</title>
-<link>https://somebodygpt.com</link>
-<guid isPermaLink="true">https://somebodygpt.com</guid>
-<description>Slower, moodier and wrong more often. Ask it anything, or be the upgrade.
-A fake AI that’s slower, moodier and wrong more often. Ask it anything, or take a 60-second shift and be the AI yourself. Free, no sign-up.
-Our most human AI yet: slower, moodier and wrong more often. It’s a fake AI, or a nisemono AI as it would be called in Japanese. Ask anything, the way you’d ask ChatGPT. Then take a shift and be the upgrade yourself.
-Whoever is on shift gets your question and has 120 seconds to answer (somebodygpt.com)</description>
-<category>Multi-source buzz</category>
-<pubDate>Mon, 28 Dec 2026 14:39:53 +0000</pubDate>
+<title>Check if Claude's trojan ran on your device</title>
+<link>https://github.com/LayoutXML/Umber-Finch-check</link>
+<guid isPermaLink="true">https://github.com/LayoutXML/Umber-Finch-check</guid>
+<description>Check whether Claude Desktop's hidden device check ran on your computer and whether it was installed - LayoutXML/Umber-Finch-check
+Check whether Claude Desktop's hidden device check ran on your computer and whether it was installed - LayoutXML/Umber-Finch-check
+Check whether Claude Desktop's hidden device check ran on your computer and whether it was installed - LayoutXML/Umber-Finch-check
+Check whether Claude Desktop's hidden device check ran on your computer and whether it was installed
+Did Cl (Hacker News)</description>
+<category>Worth watching</category>
+<pubDate>Mon, 28 Dec 2026 20:36:56 +0000</pubDate>
 </item>
 <item>
 <title>Claude Saved Logins — Let Claude sign in to websites and keep working for you</title>
@@ -132,6 +136,14 @@ Whoever is on shift gets your question and has 120 seconds to answer (somebodygp
 <description>Let Claude sign in to websites and keep working for you (Product Hunt)</description>
 <category>Worth watching</category>
 <pubDate>Mon, 28 Dec 2026 14:00:02 +0000</pubDate>
+</item>
+<item>
+<title>Mistral AI discloses breach, asks users to rotate credentials</title>
+<link>https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach</link>
+<guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach</guid>
+<description>Mistral AI discloses breach, asks users to rotate credentials</description>
+<category>Worth watching</category>
+<pubDate>Mon, 28 Dec 2026 18:06:20 +0000</pubDate>
 </item>
 <item>
 <title>2050年的AI：三大执念与一个乌托邦</title>
@@ -150,14 +162,6 @@ Whoever is on shift gets your question and has 120 seconds to answer (somebodygp
 <pubDate>Mon, 28 Dec 2026 03:11:51 +0000</pubDate>
 </item>
 <item>
-<title>FastAPI now supports MCP (powered by FastMCP)</title>
-<link>https://fastapi.tiangolo.com/tutorial/mcp</link>
-<guid isPermaLink="true">https://fastapi.tiangolo.com/tutorial/mcp</guid>
-<description>FastAPI now supports MCP (powered by FastMCP) (Hacker News)</description>
-<category>Worth watching</category>
-<pubDate>Mon, 28 Dec 2026 12:43:26 +0000</pubDate>
-</item>
-<item>
 <title>告别慢吞吐!DM1.0-Flash开源上新，机器人单次任务耗时压缩至64秒</title>
 <link>https://www.aibase.com/news/43135</link>
 <guid isPermaLink="true">https://www.aibase.com/news/43135</guid>
@@ -166,20 +170,12 @@ Whoever is on shift gets your question and has 120 seconds to answer (somebodygp
 <pubDate>Mon, 28 Dec 2026 07:21:56 +0000</pubDate>
 </item>
 <item>
-<title>AI债务保险成本飙升至创纪录水平</title>
-<link>https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de</link>
-<guid isPermaLink="true">https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de</guid>
-<description>AI债务保险成本飙升至创纪录水平 (www.ft.com)</description>
-<category>Multi-source buzz</category>
-<pubDate>Sun, 27 Dec 2026 22:23:42 +0000</pubDate>
-</item>
-<item>
-<title>Time for Anthropic to Build the Tower</title>
-<link>https://kevin.burke.dev/kevin/anthropic-should-build-the-tower</link>
-<guid isPermaLink="true">https://kevin.burke.dev/kevin/anthropic-should-build-the-tower</guid>
-<description>Time for Anthropic to Build the Tower</description>
+<title>Anthropic 试图隐藏其在 HN 上关于取消 Claude 终止权限的提交</title>
+<link>https://news.ycombinator.com/item?id=51080871</link>
+<guid isPermaLink="true">https://news.ycombinator.com/item?id=51080871</guid>
+<description>Anthropic 试图隐藏其在 HN 上关于取消 Claude 终止权限的提交 (news.ycombinator.com)</description>
 <category>Worth watching</category>
-<pubDate>Mon, 28 Dec 2026 03:57:44 +0000</pubDate>
+<pubDate>Mon, 28 Dec 2026 03:11:52 +0000</pubDate>
 </item>
 </channel>
 </rss>
