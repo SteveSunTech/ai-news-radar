@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T08:28:17.147756Z",
+  "generated_at": "2026-12-28T09:26:48.265330Z",
   "date": "2026-12-28",
   "total_items": 4,
   "items": [
@@ -15,7 +15,7 @@
       "published_at": null,
       "updated_at": null,
       "recency_basis": null,
-      "observed_at": "2026-12-28T08:24:38.370367Z"
+      "observed_at": "2026-12-28T09:23:09.710219Z"
     },
     {
       "id": "project_1ebc4c0d4535",
@@ -27,9 +27,9 @@
       "recommend_reason_zh": "体验它主打的「Stress-test your store checkout with AI agents before launch」，看看是否解决你当前的问题。",
       "recommend_reason_en": "Try what it promises (\"Stress-test your store checkout with AI agents before launch\") and see whether it solves a problem you have right now.",
       "published_at": "2026-12-17T14:44:32Z",
-      "updated_at": "2026-12-28T08:27:10Z",
+      "updated_at": "2026-12-28T09:24:00Z",
       "recency_basis": "updated_at",
-      "observed_at": "2026-12-28T08:28:06.429166Z"
+      "observed_at": "2026-12-28T09:26:38.557439Z"
     },
     {
       "id": "project_89c956ab1bb3",
@@ -43,21 +43,21 @@
       "published_at": null,
       "updated_at": null,
       "recency_basis": null,
-      "observed_at": "2026-12-28T08:24:38.370367Z"
+      "observed_at": "2026-12-28T09:23:09.710219Z"
     },
     {
-      "id": "project_fee4945e384c",
-      "project_name": "AI Engineering from Scratch",
-      "url": "https://www.producthunt.com/products/ai-engineering-from-scratch",
-      "summary": "From neural nets to production AI in 542 free lessons",
+      "id": "project_359be97eb696",
+      "project_name": "Lanes by Polylane",
+      "url": "https://www.producthunt.com/products/polylane",
+      "summary": "Autonomous agents that continually improve your software",
       "site_id": "producthunt",
       "site_name": "Product Hunt",
-      "recommend_reason_zh": "体验它主打的「From neural nets to production AI in 542 free lessons」，看看是否解决你当前的问题。",
-      "recommend_reason_en": "Try what it promises (\"From neural nets to production AI in 542 free lessons\") and see whether it solves a problem you have right now.",
-      "published_at": "2026-12-18T12:41:32Z",
-      "updated_at": "2026-12-28T08:24:29Z",
+      "recommend_reason_zh": "体验它主打的「Autonomous agents that continually improve your software」，看看是否解决你当前的问题。",
+      "recommend_reason_en": "Try what it promises (\"Autonomous agents that continually improve your software\") and see whether it solves a problem you have right now.",
+      "published_at": "2026-12-21T21:16:29Z",
+      "updated_at": "2026-12-28T09:23:59Z",
       "recency_basis": "updated_at",
-      "observed_at": "2026-12-28T08:28:06.429166Z"
+      "observed_at": "2026-12-28T09:26:38.557439Z"
     }
   ],
   "sources": [
@@ -65,8 +65,8 @@
       "site_id": "github_trending",
       "site_name": "GitHub Trending",
       "ok": true,
-      "item_count": 13,
-      "duration_ms": 97,
+      "item_count": 12,
+      "duration_ms": 114,
       "error": null
     },
     {
@@ -74,7 +74,7 @@
       "site_name": "Product Hunt",
       "ok": true,
       "item_count": 46,
-      "duration_ms": 97,
+      "duration_ms": 98,
       "error": null
     }
   ]
