@@ -1,71 +1,11 @@
 {
   "version": 1,
   "entries": {
-    "story_9c8706e1c43f|pragmatic|0a5c5b24": {
-      "score": 45,
-      "review": "研究博客，没放代码和权重，思路可记，现在动手没东西可用。",
-      "title_hash": "5e0cac30",
-      "scored_at": "2026-12-06T23:36:57.797735Z"
-    },
-    "story_50cd37774f7a|pragmatic|0a5c5b24": {
-      "score": 62,
-      "review": "做 LLM 产品前端可以对照查漏，纯聊天壳子的团队用不上。",
-      "title_hash": "b73d45f5",
-      "scored_at": "2026-12-06T23:36:58.359235Z"
-    },
-    "story_fe071da43fc5|pragmatic|0a5c5b24": {
-      "score": 50,
-      "review": "又一个学习工具聚合站，对开发者没直接用处，除非你要抄它的产品思路。",
-      "title_hash": "a70cfcba",
-      "scored_at": "2026-12-06T23:36:59.273974Z"
-    },
     "story_d9db15d46091|pragmatic|0a5c5b24": {
       "score": 58,
       "review": "做面向公网的 LLM 服务的可以看看攻击套路，纯阅读，无工具可拉。",
       "title_hash": "57def059",
       "scored_at": "2026-12-07T10:08:01.803328Z"
-    },
-    "story_0c88124d548b|pragmatic|0a5c5b24": {
-      "score": 26,
-      "review": "单日数据吹成年化营收，纯口径游戏；对你选型和接口无半点影响，别拿这数当论据。",
-      "title_hash": "963d3da5",
-      "scored_at": "2026-12-06T23:37:01.732408Z"
-    },
-    "story_2172ab55af45|pragmatic|0a5c5b24": {
-      "score": 45,
-      "review": "证明开源权重模型能做数学推理，但没放代码和方法细节，看完只能等报告。",
-      "title_hash": "13cb8ff4",
-      "scored_at": "2026-12-06T23:37:02.881262Z"
-    },
-    "story_8d4895ad4a84|pragmatic|0a5c5b24": {
-      "score": 80,
-      "review": "做多轮 Agent 的现在就能用，中途换人设或收紧权限不用重开 session。",
-      "title_hash": "4d9df875",
-      "scored_at": "2026-12-06T23:37:03.842896Z"
-    },
-    "story_8d4895ad4a84|cynic|f4237a62": {
-      "score": 67,
-      "review": "参数级更新，确实省一次重建上下文；但别把 API 小改动包装成范式转移。",
-      "title_hash": "4d9df875",
-      "scored_at": "2026-12-06T23:37:05.638435Z"
-    },
-    "story_8d4895ad4a84|paper-police|966065bf": {
-      "score": 44,
-      "review": "只见官方博客和HN转帖，API变更无独立实测，先自己跑通再说。",
-      "title_hash": "4d9df875",
-      "scored_at": "2026-12-06T23:37:07.098402Z"
-    },
-    "story_50cd37774f7a|cynic|f4237a62": {
-      "score": 70,
-      "review": "反模式清单人人会列，缺截图缺用户测试，全凭作者一张嘴。",
-      "title_hash": "b73d45f5",
-      "scored_at": "2026-12-06T23:37:08.212853Z"
-    },
-    "story_50cd37774f7a|paper-police|966065bf": {
-      "score": 40,
-      "review": "gist 有具体细节但纯观点，无评测无基准，只能算经验贴不是证据。",
-      "title_hash": "b73d45f5",
-      "scored_at": "2026-12-06T23:37:09.490765Z"
     },
     "story_9b36bb47647c|pragmatic|0a5c5b24": {
       "score": 18,

@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-27T23:18:29.961303Z",
+  "generated_at": "2026-12-28T01:19:39.474810Z",
   "window_hours": 24,
-  "total_items": 11,
+  "total_items": 13,
   "items": [
     {
       "story_id": "story_e829d3f7d9d4",
@@ -55,8 +55,8 @@
         },
         {
           "id": "61bb5a38e239b6e9aa48f7ebfe6b37629a7d45b2",
-          "title": "Gemini 的专用密码分析保护措施 / Dedicated Cryptanalysis Safeguards for Gemini",
-          "title_zh": "Gemini 的专用密码分析保护措施",
+          "title": "Dedicated Cryptanalysis Safeguards for Gemini",
+          "title_zh": null,
           "title_en": "Dedicated Cryptanalysis Safeguards for Gemini",
           "title_original": "Dedicated Cryptanalysis Safeguards for Gemini",
           "summary": null,
@@ -126,8 +126,8 @@
         },
         {
           "id": "61bb5a38e239b6e9aa48f7ebfe6b37629a7d45b2",
-          "title": "Gemini 的专用密码分析保护措施 / Dedicated Cryptanalysis Safeguards for Gemini",
-          "title_zh": "Gemini 的专用密码分析保护措施",
+          "title": "Dedicated Cryptanalysis Safeguards for Gemini",
+          "title_zh": null,
           "title_en": "Dedicated Cryptanalysis Safeguards for Gemini",
           "title_original": "Dedicated Cryptanalysis Safeguards for Gemini",
           "summary": null,
@@ -148,15 +148,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.8813,
-      "importance": 0.8813,
-      "importance_score": 0.8813,
+      "score": 0.8767,
+      "importance": 0.8767,
+      "importance_score": 0.8767,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.8849,
+        "recency": 0.8595,
         "story_heat": 0.5
       },
       "category": "official",
@@ -187,26 +187,26 @@
       }
     },
     {
-      "story_id": "story_692eb2783766",
-      "title": "何夕2077 AI 深度信号周报 2026 W52：长上下文成本、动作监督与主动感知",
-      "url": "https://hex2077.dev/zh-CN/blog/weekly/2026-12-27-ai-deep-signals-weekly-2026-w52",
-      "primary_url": "https://hex2077.dev/zh-CN/blog/weekly/2026-12-27-ai-deep-signals-weekly-2026-w52",
-      "source": "Daily Digest",
-      "source_name": "AI HubToday",
+      "story_id": "story_a00d04f47c3b",
+      "title": "Mercor 测试显示 GPT-6.2Astra 在《纽约客》配文大赛中74% 败给人类，AI 评委却高度认可",
+      "url": "https://www.aibase.com/news/43123",
+      "primary_url": "https://www.aibase.com/news/43123",
+      "source": "AIbase",
+      "source_name": "AIbase",
       "sources": [
         {
-          "id": "6d94c48327d82ef5b4a81c3d024418ae0e46279d",
-          "title": "何夕2077 AI 深度信号周报 2026 W52：长上下文成本、动作监督与主动感知",
-          "title_zh": "何夕2077 AI 深度信号周报 2026 W52：长上下文成本、动作监督与主动感知",
+          "id": "65f41884b494e36e94ae6184d9c5c7ebb3cde70c",
+          "title": "Mercor 测试显示 GPT-6.2Astra 在《纽约客》配文大赛中74% 败给人类，AI 评委却高度认可",
+          "title_zh": "Mercor 测试显示 GPT-6.2Astra 在《纽约客》配文大赛中74% 败给人类，AI 评委却高度认可",
           "title_en": null,
-          "title_original": "何夕2077 AI 深度信号周报 2026 W52：长上下文成本、动作监督与主动感知",
-          "summary": null,
+          "title_original": "Mercor 测试显示 GPT-6.2Astra 在《纽约客》配文大赛中74% 败给人类，AI 评委却高度认可",
+          "summary": "According to The Decoder, researchers at Mercor recently evaluated GPT-6.2Astra based on The New Yorker's weekly cartoon caption contest (about 4,000 submission\nAccording to The Decoder, researchers at Mercor recently evaluated GPT-6.2Astra based on The New Yorker's weekly cartoon caption contest (about 4,000 submission\nAccording to The Decoder, researchers at Mercor recently evaluated GPT-6.2Astra based on The New Yorker's weekly cartoon caption contest (about 4,000 submission\nExplore AI Fronti",
           "recommend_reason_zh": null,
-          "url": "https://hex2077.dev/zh-CN/blog/weekly/2026-12-27-ai-deep-signals-weekly-2026-w52",
-          "source": "Daily Digest",
-          "source_name": "AI HubToday",
-          "site_id": "aihubtoday",
-          "published_at": "2026-12-27T03:33:35Z",
+          "url": "https://www.aibase.com/news/43123",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-28T01:19:39.474810Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
@@ -218,22 +218,22 @@
       ],
       "source_count": 1,
       "source_names": [
-        "Daily Digest"
+        "AIbase"
       ],
       "items": [
         {
-          "id": "6d94c48327d82ef5b4a81c3d024418ae0e46279d",
-          "title": "何夕2077 AI 深度信号周报 2026 W52：长上下文成本、动作监督与主动感知",
-          "title_zh": "何夕2077 AI 深度信号周报 2026 W52：长上下文成本、动作监督与主动感知",
+          "id": "65f41884b494e36e94ae6184d9c5c7ebb3cde70c",
+          "title": "Mercor 测试显示 GPT-6.2Astra 在《纽约客》配文大赛中74% 败给人类，AI 评委却高度认可",
+          "title_zh": "Mercor 测试显示 GPT-6.2Astra 在《纽约客》配文大赛中74% 败给人类，AI 评委却高度认可",
           "title_en": null,
-          "title_original": "何夕2077 AI 深度信号周报 2026 W52：长上下文成本、动作监督与主动感知",
-          "summary": null,
+          "title_original": "Mercor 测试显示 GPT-6.2Astra 在《纽约客》配文大赛中74% 败给人类，AI 评委却高度认可",
+          "summary": "According to The Decoder, researchers at Mercor recently evaluated GPT-6.2Astra based on The New Yorker's weekly cartoon caption contest (about 4,000 submission\nAccording to The Decoder, researchers at Mercor recently evaluated GPT-6.2Astra based on The New Yorker's weekly cartoon caption contest (about 4,000 submission\nAccording to The Decoder, researchers at Mercor recently evaluated GPT-6.2Astra based on The New Yorker's weekly cartoon caption contest (about 4,000 submission\nExplore AI Fronti",
           "recommend_reason_zh": null,
-          "url": "https://hex2077.dev/zh-CN/blog/weekly/2026-12-27-ai-deep-signals-weekly-2026-w52",
-          "source": "Daily Digest",
-          "source_name": "AI HubToday",
-          "site_id": "aihubtoday",
-          "published_at": "2026-12-27T03:33:35Z",
+          "url": "https://www.aibase.com/news/43123",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-28T01:19:39.474810Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
@@ -245,34 +245,225 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7229,
-      "importance": 0.7229,
-      "importance_score": 0.7229,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.7519,
+        "recency": 1.0,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance"
+        "high_ai_relevance",
+        "high_importance"
       ],
-      "earliest_at": "2026-12-27T03:33:35Z",
-      "latest_at": "2026-12-27T03:33:35Z",
+      "earliest_at": "2026-12-28T01:19:39.474810Z",
+      "latest_at": "2026-12-28T01:19:39.474810Z",
       "primary_item": {
-        "id": "6d94c48327d82ef5b4a81c3d024418ae0e46279d",
-        "title": "何夕2077 AI 深度信号周报 2026 W52：长上下文成本、动作监督与主动感知",
-        "title_zh": "何夕2077 AI 深度信号周报 2026 W52：长上下文成本、动作监督与主动感知",
+        "id": "65f41884b494e36e94ae6184d9c5c7ebb3cde70c",
+        "title": "Mercor 测试显示 GPT-6.2Astra 在《纽约客》配文大赛中74% 败给人类，AI 评委却高度认可",
+        "title_zh": "Mercor 测试显示 GPT-6.2Astra 在《纽约客》配文大赛中74% 败给人类，AI 评委却高度认可",
         "title_en": null,
-        "title_original": "何夕2077 AI 深度信号周报 2026 W52：长上下文成本、动作监督与主动感知",
-        "summary": null,
+        "title_original": "Mercor 测试显示 GPT-6.2Astra 在《纽约客》配文大赛中74% 败给人类，AI 评委却高度认可",
+        "summary": "According to The Decoder, researchers at Mercor recently evaluated GPT-6.2Astra based on The New Yorker's weekly cartoon caption contest (about 4,000 submission\nAccording to The Decoder, researchers at Mercor recently evaluated GPT-6.2Astra based on The New Yorker's weekly cartoon caption contest (about 4,000 submission\nAccording to The Decoder, researchers at Mercor recently evaluated GPT-6.2Astra based on The New Yorker's weekly cartoon caption contest (about 4,000 submission\nExplore AI Fronti",
         "recommend_reason_zh": null,
-        "url": "https://hex2077.dev/zh-CN/blog/weekly/2026-12-27-ai-deep-signals-weekly-2026-w52",
-        "source": "Daily Digest",
-        "source_name": "AI HubToday",
+        "url": "https://www.aibase.com/news/43123",
+        "source": "AIbase",
+        "source_name": "AIbase",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": null
+        }
+      }
+    },
+    {
+      "story_id": "story_c2f1e52aef5f",
+      "title": "Mistral AI 遭网络攻击，Vibe 沙盒环境疑现泄露风险",
+      "url": "https://www.aibase.com/news/43124",
+      "primary_url": "https://www.aibase.com/news/43124",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "9202f741144636d53fe27b8604468159975b46e7",
+          "title": "Mistral AI 遭网络攻击，Vibe 沙盒环境疑现泄露风险",
+          "title_zh": "Mistral AI 遭网络攻击，Vibe 沙盒环境疑现泄露风险",
+          "title_en": null,
+          "title_original": "Mistral AI 遭网络攻击，Vibe 沙盒环境疑现泄露风险",
+          "summary": "French AI company Mistral AI recently confirmed that its cloud infrastructure suffered a cyberattack, with some sandbox environments for its Vibe assistant acce\nFrench AI company Mistral AI recently confirmed that its cloud infrastructure suffered a cyberattack, with some sandbox environments for its Vibe assistant acce\nFrench AI company Mistral AI recently confirmed that its cloud infrastructure suffered a cyberattack, with some sandbox environments for its Vibe assistant acce\nExplore AI Fronti",
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/43124",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-28T01:19:39.474810Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "9202f741144636d53fe27b8604468159975b46e7",
+          "title": "Mistral AI 遭网络攻击，Vibe 沙盒环境疑现泄露风险",
+          "title_zh": "Mistral AI 遭网络攻击，Vibe 沙盒环境疑现泄露风险",
+          "title_en": null,
+          "title_original": "Mistral AI 遭网络攻击，Vibe 沙盒环境疑现泄露风险",
+          "summary": "French AI company Mistral AI recently confirmed that its cloud infrastructure suffered a cyberattack, with some sandbox environments for its Vibe assistant acce\nFrench AI company Mistral AI recently confirmed that its cloud infrastructure suffered a cyberattack, with some sandbox environments for its Vibe assistant acce\nFrench AI company Mistral AI recently confirmed that its cloud infrastructure suffered a cyberattack, with some sandbox environments for its Vibe assistant acce\nExplore AI Fronti",
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/43124",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-28T01:19:39.474810Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-28T01:19:39.474810Z",
+      "latest_at": "2026-12-28T01:19:39.474810Z",
+      "primary_item": {
+        "id": "9202f741144636d53fe27b8604468159975b46e7",
+        "title": "Mistral AI 遭网络攻击，Vibe 沙盒环境疑现泄露风险",
+        "title_zh": "Mistral AI 遭网络攻击，Vibe 沙盒环境疑现泄露风险",
+        "title_en": null,
+        "title_original": "Mistral AI 遭网络攻击，Vibe 沙盒环境疑现泄露风险",
+        "summary": "French AI company Mistral AI recently confirmed that its cloud infrastructure suffered a cyberattack, with some sandbox environments for its Vibe assistant acce\nFrench AI company Mistral AI recently confirmed that its cloud infrastructure suffered a cyberattack, with some sandbox environments for its Vibe assistant acce\nFrench AI company Mistral AI recently confirmed that its cloud infrastructure suffered a cyberattack, with some sandbox environments for its Vibe assistant acce\nExplore AI Fronti",
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/43124",
+        "source": "AIbase",
+        "source_name": "AIbase",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": null
+        }
+      }
+    },
+    {
+      "story_id": "story_6da9f9f51ff4",
+      "title": "谷歌 DeepMind 为 Carbon 与 Neon 推出新防护，限制 Gemini 协助破解加密",
+      "url": "https://www.aibase.com/news/43122",
+      "primary_url": "https://www.aibase.com/news/43122",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "ebb5935fd08d224a63cc63e7813b61402c2aeea0",
+          "title": "谷歌 DeepMind 为 Carbon 与 Neon 推出新防护，限制 Gemini 协助破解加密",
+          "title_zh": "谷歌 DeepMind 为 Carbon 与 Neon 推出新防护，限制 Gemini 协助破解加密",
+          "title_en": null,
+          "title_original": "谷歌 DeepMind 为 Carbon 与 Neon 推出新防护，限制 Gemini 协助破解加密",
+          "summary": "Google-owned DeepMind announced new safety guardrails that restrict Gemini from assisting in cracking encryption technologies. The measures have already been ro\nGoogle-owned DeepMind announced new safety guardrails that restrict Gemini from assisting in cracking encryption technologies. The measures have already been ro\nGoogle-owned DeepMind announced new safety guardrails that restrict Gemini from assisting in cracking encryption technologies. The measures have already been ro\nExplore AI Fronti",
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/43122",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-28T01:19:39.474810Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "ebb5935fd08d224a63cc63e7813b61402c2aeea0",
+          "title": "谷歌 DeepMind 为 Carbon 与 Neon 推出新防护，限制 Gemini 协助破解加密",
+          "title_zh": "谷歌 DeepMind 为 Carbon 与 Neon 推出新防护，限制 Gemini 协助破解加密",
+          "title_en": null,
+          "title_original": "谷歌 DeepMind 为 Carbon 与 Neon 推出新防护，限制 Gemini 协助破解加密",
+          "summary": "Google-owned DeepMind announced new safety guardrails that restrict Gemini from assisting in cracking encryption technologies. The measures have already been ro\nGoogle-owned DeepMind announced new safety guardrails that restrict Gemini from assisting in cracking encryption technologies. The measures have already been ro\nGoogle-owned DeepMind announced new safety guardrails that restrict Gemini from assisting in cracking encryption technologies. The measures have already been ro\nExplore AI Fronti",
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/43122",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-28T01:19:39.474810Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-28T01:19:39.474810Z",
+      "latest_at": "2026-12-28T01:19:39.474810Z",
+      "primary_item": {
+        "id": "ebb5935fd08d224a63cc63e7813b61402c2aeea0",
+        "title": "谷歌 DeepMind 为 Carbon 与 Neon 推出新防护，限制 Gemini 协助破解加密",
+        "title_zh": "谷歌 DeepMind 为 Carbon 与 Neon 推出新防护，限制 Gemini 协助破解加密",
+        "title_en": null,
+        "title_original": "谷歌 DeepMind 为 Carbon 与 Neon 推出新防护，限制 Gemini 协助破解加密",
+        "summary": "Google-owned DeepMind announced new safety guardrails that restrict Gemini from assisting in cracking encryption technologies. The measures have already been ro\nGoogle-owned DeepMind announced new safety guardrails that restrict Gemini from assisting in cracking encryption technologies. The measures have already been ro\nGoogle-owned DeepMind announced new safety guardrails that restrict Gemini from assisting in cracking encryption technologies. The measures have already been ro\nExplore AI Fronti",
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/43122",
+        "source": "AIbase",
+        "source_name": "AIbase",
         "en": {
           "title": null,
           "summary": null,
@@ -294,7 +485,7 @@
           "title_zh": "AI债务保险成本飙升至创纪录水平",
           "title_en": null,
           "title_original": "AI债务保险成本飙升至创纪录水平",
-          "summary": "Title: AI debt insurance cost surges to record level\nPublished Time: 2026-12-27T17:00:00.748Z\nSearch the FT Search Close search bar Close\nSearch the FT Search Close search bar Close\n# > AI debt insurance cost surges to record level\nSubscribe to unlock this article\n## Try unlimited access\nThen $75 per month. Complete digital access to quality FT journalism on any device. Cancel anytime during your trial.\n*   Global news & analysis\n*   FT App on Android & iOS\n*   First FT: the day’s biggest storie",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
           "source": "www.ft.com",
@@ -332,8 +523,8 @@
         },
         {
           "id": "b1e3ee9927b60233da2f88be5f065c5875308686",
-          "title": "AI债务保险成本飙升至创纪录水平 / AI debt insurance cost surges to record level",
-          "title_zh": "AI债务保险成本飙升至创纪录水平",
+          "title": "AI debt insurance cost surges to record level",
+          "title_zh": null,
           "title_en": "AI debt insurance cost surges to record level",
           "title_original": "AI debt insurance cost surges to record level",
           "summary": null,
@@ -365,7 +556,7 @@
           "title_zh": "AI债务保险成本飙升至创纪录水平",
           "title_en": null,
           "title_original": "AI债务保险成本飙升至创纪录水平",
-          "summary": "Title: AI debt insurance cost surges to record level\nPublished Time: 2026-12-27T17:00:00.748Z\nSearch the FT Search Close search bar Close\nSearch the FT Search Close search bar Close\n# > AI debt insurance cost surges to record level\nSubscribe to unlock this article\n## Try unlimited access\nThen $75 per month. Complete digital access to quality FT journalism on any device. Cancel anytime during your trial.\n*   Global news & analysis\n*   FT App on Android & iOS\n*   First FT: the day’s biggest storie",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
           "source": "www.ft.com",
@@ -403,8 +594,8 @@
         },
         {
           "id": "b1e3ee9927b60233da2f88be5f065c5875308686",
-          "title": "AI债务保险成本飙升至创纪录水平 / AI debt insurance cost surges to record level",
-          "title_zh": "AI债务保险成本飙升至创纪录水平",
+          "title": "AI debt insurance cost surges to record level",
+          "title_zh": null,
           "title_en": "AI debt insurance cost surges to record level",
           "title_original": "AI debt insurance cost surges to record level",
           "summary": null,
@@ -425,15 +616,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5684,
-      "importance": 0.5684,
-      "importance_score": 0.5684,
+      "score": 0.5633,
+      "importance": 0.5633,
+      "importance_score": 0.5633,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9869,
+        "recency": 0.9585,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -448,7 +639,7 @@
         "title_zh": "AI债务保险成本飙升至创纪录水平",
         "title_en": null,
         "title_original": "AI债务保险成本飙升至创纪录水平",
-        "summary": "Title: AI debt insurance cost surges to record level\nPublished Time: 2026-12-27T17:00:00.748Z\nSearch the FT Search Close search bar Close\nSearch the FT Search Close search bar Close\n# > AI debt insurance cost surges to record level\nSubscribe to unlock this article\n## Try unlimited access\nThen $75 per month. Complete digital access to quality FT journalism on any device. Cancel anytime during your trial.\n*   Global news & analysis\n*   FT App on Android & iOS\n*   First FT: the day’s biggest storie",
+        "summary": null,
         "recommend_reason_zh": null,
         "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
         "source": "www.ft.com",
@@ -462,7 +653,7 @@
     },
     {
       "story_id": "story_dc76ee4e1b97",
-      "title": "lusor-ai/lusor — 将代理带入移动设备。在云中大规模部署真实的 iPhone 和 Android 设备。 / lusor-ai/lusor — Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
+      "title": "lusor-ai/lusor — Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
       "url": "https://github.com/lusor-ai/lusor",
       "primary_url": "https://github.com/lusor-ai/lusor",
       "source": "GitHub Trending",
@@ -470,8 +661,8 @@
       "sources": [
         {
           "id": "1f6b936d63d1a3a32e81d17374643ede6bbaf1ea",
-          "title": "lusor-ai/lusor — 将代理带入移动设备。在云中大规模部署真实的 iPhone 和 Android 设备。 / lusor-ai/lusor — Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
-          "title_zh": "lusor-ai/lusor — 将代理带入移动设备。在云中大规模部署真实的 iPhone 和 Android 设备。",
+          "title": "lusor-ai/lusor — Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
+          "title_zh": null,
           "title_en": "lusor-ai/lusor — Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
           "title_original": "lusor-ai/lusor — Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
           "summary": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
@@ -519,8 +710,8 @@
       "items": [
         {
           "id": "1f6b936d63d1a3a32e81d17374643ede6bbaf1ea",
-          "title": "lusor-ai/lusor — 将代理带入移动设备。在云中大规模部署真实的 iPhone 和 Android 设备。 / lusor-ai/lusor — Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
-          "title_zh": "lusor-ai/lusor — 将代理带入移动设备。在云中大规模部署真实的 iPhone 和 Android 设备。",
+          "title": "lusor-ai/lusor — Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
+          "title_zh": null,
           "title_en": "lusor-ai/lusor — Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
           "title_original": "lusor-ai/lusor — Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
           "summary": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
@@ -562,15 +753,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5656,
-      "importance": 0.5656,
-      "importance_score": 0.5656,
+      "score": 0.5612,
+      "importance": 0.5612,
+      "importance_score": 0.5612,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.54,
         "ai_relevance": 0.65,
-        "recency": 0.841,
+        "recency": 0.8168,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -581,8 +772,8 @@
       "latest_at": "2026-12-27T11:22:29.180000Z",
       "primary_item": {
         "id": "1f6b936d63d1a3a32e81d17374643ede6bbaf1ea",
-        "title": "lusor-ai/lusor — 将代理带入移动设备。在云中大规模部署真实的 iPhone 和 Android 设备。 / lusor-ai/lusor — Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
-        "title_zh": "lusor-ai/lusor — 将代理带入移动设备。在云中大规模部署真实的 iPhone 和 Android 设备。",
+        "title": "lusor-ai/lusor — Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
+        "title_zh": null,
         "title_en": "lusor-ai/lusor — Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
         "title_original": "lusor-ai/lusor — Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
         "summary": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
@@ -742,15 +933,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.554,
-      "importance": 0.554,
-      "importance_score": 0.554,
+      "score": 0.5493,
+      "importance": 0.5493,
+      "importance_score": 0.5493,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9068,
+        "recency": 0.8808,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -829,8 +1020,8 @@
         },
         {
           "id": "d180792be3a4fa9de94d617e04cc021132ec6241",
-          "title": "Nvidia 的 AI 芯片使用全球 EUV 产能的 6-9%，高于 2023 年的 1% / Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
-          "title_zh": "Nvidia 的 AI 芯片使用全球 EUV 产能的 6-9%，高于 2023 年的 1%",
+          "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+          "title_zh": null,
           "title_en": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
           "title_original": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
           "summary": null,
@@ -900,8 +1091,8 @@
         },
         {
           "id": "d180792be3a4fa9de94d617e04cc021132ec6241",
-          "title": "Nvidia 的 AI 芯片使用全球 EUV 产能的 6-9%，高于 2023 年的 1% / Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
-          "title_zh": "Nvidia 的 AI 芯片使用全球 EUV 产能的 6-9%，高于 2023 年的 1%",
+          "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+          "title_zh": null,
           "title_en": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
           "title_original": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
           "summary": null,
@@ -922,15 +1113,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.554,
-      "importance": 0.554,
-      "importance_score": 0.554,
+      "score": 0.5493,
+      "importance": 0.5493,
+      "importance_score": 0.5493,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9068,
+        "recency": 0.8808,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -950,6 +1141,143 @@
         "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
         "source": "epoch.ai",
         "source_name": "Buzzing",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": null
+        }
+      }
+    },
+    {
+      "story_id": "story_3d132f910ad9",
+      "title": "Anthropic engineer argues Claude should have conditional lethal authority",
+      "url": "https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes",
+      "primary_url": "https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes",
+      "source": "Hacker News · 24h最热",
+      "source_name": "Zeli",
+      "sources": [
+        {
+          "id": "66223106485d26d23cfda24c6d28443ee3211db7",
+          "title": "Anthropic engineer argues Claude should have conditional lethal authority",
+          "title_zh": null,
+          "title_en": "Anthropic engineer argues Claude should have conditional lethal authority",
+          "title_original": "Anthropic engineer argues Claude should have conditional lethal authority",
+          "summary": "\"The elite who are in control do not need to be human...\"\n\"The elite who are in control do not need to be human...\"\n\"The elite who are in control do not need to be human...\"\nOn Monday, Anthropic updated Claude's constitution, instructing its AI never to kill or disempower \"a large fraction of humanity.\" That left University of Toronto math professor Daniel Litt with a question about smaller fractions - and on Tuesday, one of the engineers who trains Claude was kind enough to weigh in.\n\"I believe",
+          "recommend_reason_zh": null,
+          "url": "https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-28T00:07:54Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "66a7e778f6c63b7bb87d0ed7c2fc3be61c2d0152",
+          "title": "Anthropic engineer argues Claude should have conditional lethal authority",
+          "title_zh": null,
+          "title_en": "Anthropic engineer argues Claude should have conditional lethal authority",
+          "title_original": "Anthropic engineer argues Claude should have conditional lethal authority",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://x.com/nicodalporto/status/2137242152950452287?Dk=A8h1U4g3ClTyuvbKEsk&s=20",
+          "source": "HN Algolia · AI 24h",
+          "source_name": "Hacker News",
+          "site_id": "hackernews",
+          "published_at": "2026-12-27T23:05:55Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "HN Algolia · AI 24h",
+        "Hacker News · 24h最热"
+      ],
+      "items": [
+        {
+          "id": "66223106485d26d23cfda24c6d28443ee3211db7",
+          "title": "Anthropic engineer argues Claude should have conditional lethal authority",
+          "title_zh": null,
+          "title_en": "Anthropic engineer argues Claude should have conditional lethal authority",
+          "title_original": "Anthropic engineer argues Claude should have conditional lethal authority",
+          "summary": "\"The elite who are in control do not need to be human...\"\n\"The elite who are in control do not need to be human...\"\n\"The elite who are in control do not need to be human...\"\nOn Monday, Anthropic updated Claude's constitution, instructing its AI never to kill or disempower \"a large fraction of humanity.\" That left University of Toronto math professor Daniel Litt with a question about smaller fractions - and on Tuesday, one of the engineers who trains Claude was kind enough to weigh in.\n\"I believe",
+          "recommend_reason_zh": null,
+          "url": "https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-28T00:07:54Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "66a7e778f6c63b7bb87d0ed7c2fc3be61c2d0152",
+          "title": "Anthropic engineer argues Claude should have conditional lethal authority",
+          "title_zh": null,
+          "title_en": "Anthropic engineer argues Claude should have conditional lethal authority",
+          "title_original": "Anthropic engineer argues Claude should have conditional lethal authority",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://x.com/nicodalporto/status/2137242152950452287?Dk=A8h1U4g3ClTyuvbKEsk&s=20",
+          "source": "HN Algolia · AI 24h",
+          "source_name": "Hacker News",
+          "site_id": "hackernews",
+          "published_at": "2026-12-27T23:05:55Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5427,
+      "importance": 0.5427,
+      "importance_score": 0.5427,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9829,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-27T23:05:55Z",
+      "latest_at": "2026-12-28T00:07:54Z",
+      "primary_item": {
+        "id": "66223106485d26d23cfda24c6d28443ee3211db7",
+        "title": "Anthropic engineer argues Claude should have conditional lethal authority",
+        "title_zh": null,
+        "title_en": "Anthropic engineer argues Claude should have conditional lethal authority",
+        "title_original": "Anthropic engineer argues Claude should have conditional lethal authority",
+        "summary": "\"The elite who are in control do not need to be human...\"\n\"The elite who are in control do not need to be human...\"\n\"The elite who are in control do not need to be human...\"\nOn Monday, Anthropic updated Claude's constitution, instructing its AI never to kill or disempower \"a large fraction of humanity.\" That left University of Toronto math professor Daniel Litt with a question about smaller fractions - and on Tuesday, one of the engineers who trains Claude was kind enough to weigh in.\n\"I believe",
+        "recommend_reason_zh": null,
+        "url": "https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes",
+        "source": "Hacker News · 24h最热",
+        "source_name": "Zeli",
         "en": {
           "title": null,
           "summary": null,
@@ -1009,8 +1337,8 @@
         },
         {
           "id": "a549896d460b4ee58b4dd36d0f2216454628aaed",
-          "title": "日本年度词汇是“gyurareru”，意思是“因为人工智能而失去工作” / Japan's word of the year is 'gyurareru', a term for losing your job to AI",
-          "title_zh": "日本年度词汇是“gyurareru”，意思是“因为人工智能而失去工作”",
+          "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+          "title_zh": null,
           "title_en": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
           "title_original": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
           "summary": null,
@@ -1080,8 +1408,8 @@
         },
         {
           "id": "a549896d460b4ee58b4dd36d0f2216454628aaed",
-          "title": "日本年度词汇是“gyurareru”，意思是“因为人工智能而失去工作” / Japan's word of the year is 'gyurareru', a term for losing your job to AI",
-          "title_zh": "日本年度词汇是“gyurareru”，意思是“因为人工智能而失去工作”",
+          "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+          "title_zh": null,
           "title_en": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
           "title_original": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
           "summary": null,
@@ -1102,15 +1430,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5425,
-      "importance": 0.5425,
-      "importance_score": 0.5425,
+      "score": 0.5381,
+      "importance": 0.5381,
+      "importance_score": 0.5381,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8428,
+        "recency": 0.8185,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1139,7 +1467,7 @@
     },
     {
       "story_id": "story_27a90c9c6021",
-      "title": "到 2028 年，美国人工智能计算量将增加五倍以上 / US AI Compute to More Than Quintuple by 2028",
+      "title": "US AI Compute to More Than Quintuple by 2028",
       "url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028",
       "primary_url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028",
       "source": "Hacker News",
@@ -1147,11 +1475,11 @@
       "sources": [
         {
           "id": "708dec86bd4e12e7e20193fce8c2cae999d36608",
-          "title": "到 2028 年，美国人工智能计算量将增加五倍以上 / US AI Compute to More Than Quintuple by 2028",
-          "title_zh": "到 2028 年，美国人工智能计算量将增加五倍以上",
+          "title": "US AI Compute to More Than Quintuple by 2028",
+          "title_zh": null,
           "title_en": "US AI Compute to More Than Quintuple by 2028",
           "title_original": "US AI Compute to More Than Quintuple by 2028",
-          "summary": "Projections point to a fivefold increase in the cumulative amount of compute delivered, see chart below. Subscribe for daily updates.\nProjections point to a fivefold increase in the cumulative amount of compute delivered, see chart below. Subscribe for daily updates.\nProjections point to a fivefold increase in the cumulative amount of compute delivered, see chart below. Subscribe for daily updates.\nExplore our investment strategies, solutions, and products designed to support diverse financial g",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028",
           "source": "Hacker News",
@@ -1168,11 +1496,11 @@
         },
         {
           "id": "bf5af0fca00fdf53bf26baa849f7fe9ec8240c31",
-          "title": "到 2028 年，美国人工智能计算量将增加五倍以上 / US AI Compute to More Than Quintuple by 2028",
-          "title_zh": "到 2028 年，美国人工智能计算量将增加五倍以上",
+          "title": "US AI Compute to More Than Quintuple by 2028",
+          "title_zh": null,
           "title_en": "US AI Compute to More Than Quintuple by 2028",
           "title_original": "US AI Compute to More Than Quintuple by 2028",
-          "summary": "It seems unlikely given these. Even 1 of 3 could make it unlikely to reach such heights, in my opinion.\nreply\nreply\nreply\nCombined with little additional information, I have a feeling this graph is nothing more than hopeful speculation on someone (or some organization's) part.\nreply\nreply\nreply\nreply\nIf AI computer grows this much, what is the downside? There must be. Cultural upheaval? Runaway energy expenditure? Interesting times. Printing press → propaganda & religious wars Oil & electrificat",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://news.ycombinator.com/item?id=51078365",
           "source": "hackernews",
@@ -1196,11 +1524,11 @@
       "items": [
         {
           "id": "708dec86bd4e12e7e20193fce8c2cae999d36608",
-          "title": "到 2028 年，美国人工智能计算量将增加五倍以上 / US AI Compute to More Than Quintuple by 2028",
-          "title_zh": "到 2028 年，美国人工智能计算量将增加五倍以上",
+          "title": "US AI Compute to More Than Quintuple by 2028",
+          "title_zh": null,
           "title_en": "US AI Compute to More Than Quintuple by 2028",
           "title_original": "US AI Compute to More Than Quintuple by 2028",
-          "summary": "Projections point to a fivefold increase in the cumulative amount of compute delivered, see chart below. Subscribe for daily updates.\nProjections point to a fivefold increase in the cumulative amount of compute delivered, see chart below. Subscribe for daily updates.\nProjections point to a fivefold increase in the cumulative amount of compute delivered, see chart below. Subscribe for daily updates.\nExplore our investment strategies, solutions, and products designed to support diverse financial g",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028",
           "source": "Hacker News",
@@ -1217,11 +1545,11 @@
         },
         {
           "id": "bf5af0fca00fdf53bf26baa849f7fe9ec8240c31",
-          "title": "到 2028 年，美国人工智能计算量将增加五倍以上 / US AI Compute to More Than Quintuple by 2028",
-          "title_zh": "到 2028 年，美国人工智能计算量将增加五倍以上",
+          "title": "US AI Compute to More Than Quintuple by 2028",
+          "title_zh": null,
           "title_en": "US AI Compute to More Than Quintuple by 2028",
           "title_original": "US AI Compute to More Than Quintuple by 2028",
-          "summary": "It seems unlikely given these. Even 1 of 3 could make it unlikely to reach such heights, in my opinion.\nreply\nreply\nreply\nCombined with little additional information, I have a feeling this graph is nothing more than hopeful speculation on someone (or some organization's) part.\nreply\nreply\nreply\nreply\nIf AI computer grows this much, what is the downside? There must be. Cultural upheaval? Runaway energy expenditure? Interesting times. Printing press → propaganda & religious wars Oil & electrificat",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://news.ycombinator.com/item?id=51078365",
           "source": "hackernews",
@@ -1239,15 +1567,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5409,
-      "importance": 0.5409,
-      "importance_score": 0.5409,
+      "score": 0.5359,
+      "importance": 0.5359,
+      "importance_score": 0.5359,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9729,
+        "recency": 0.945,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1258,11 +1586,11 @@
       "latest_at": "2026-12-27T21:24:28Z",
       "primary_item": {
         "id": "708dec86bd4e12e7e20193fce8c2cae999d36608",
-        "title": "到 2028 年，美国人工智能计算量将增加五倍以上 / US AI Compute to More Than Quintuple by 2028",
-        "title_zh": "到 2028 年，美国人工智能计算量将增加五倍以上",
+        "title": "US AI Compute to More Than Quintuple by 2028",
+        "title_zh": null,
         "title_en": "US AI Compute to More Than Quintuple by 2028",
         "title_original": "US AI Compute to More Than Quintuple by 2028",
-        "summary": "Projections point to a fivefold increase in the cumulative amount of compute delivered, see chart below. Subscribe for daily updates.\nProjections point to a fivefold increase in the cumulative amount of compute delivered, see chart below. Subscribe for daily updates.\nProjections point to a fivefold increase in the cumulative amount of compute delivered, see chart below. Subscribe for daily updates.\nExplore our investment strategies, solutions, and products designed to support diverse financial g",
+        "summary": null,
         "recommend_reason_zh": null,
         "url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028",
         "source": "Hacker News",
@@ -1276,7 +1604,7 @@
     },
     {
       "story_id": "story_0803ea6a2b9d",
-      "title": "openai/whisper — 通过大规模弱监督的鲁棒语音识别 / openai/whisper — Robust Speech Recognition via Large-Scale Weak Supervision",
+      "title": "openai/whisper — Robust Speech Recognition via Large-Scale Weak Supervision",
       "url": "https://github.com/openai/whisper",
       "primary_url": "https://github.com/openai/whisper",
       "source": "GitHub Trending",
@@ -1284,8 +1612,8 @@
       "sources": [
         {
           "id": "dfa12f3929dbc9a9296694e8eaaf0b361f9a254b",
-          "title": "openai/whisper — 通过大规模弱监督的鲁棒语音识别 / openai/whisper — Robust Speech Recognition via Large-Scale Weak Supervision",
-          "title_zh": "openai/whisper — 通过大规模弱监督的鲁棒语音识别",
+          "title": "openai/whisper — Robust Speech Recognition via Large-Scale Weak Supervision",
+          "title_zh": null,
           "title_en": "openai/whisper — Robust Speech Recognition via Large-Scale Weak Supervision",
           "title_original": "openai/whisper — Robust Speech Recognition via Large-Scale Weak Supervision",
           "summary": "Robust Speech Recognition via Large-Scale Weak Supervision",
@@ -1333,8 +1661,8 @@
       "items": [
         {
           "id": "dfa12f3929dbc9a9296694e8eaaf0b361f9a254b",
-          "title": "openai/whisper — 通过大规模弱监督的鲁棒语音识别 / openai/whisper — Robust Speech Recognition via Large-Scale Weak Supervision",
-          "title_zh": "openai/whisper — 通过大规模弱监督的鲁棒语音识别",
+          "title": "openai/whisper — Robust Speech Recognition via Large-Scale Weak Supervision",
+          "title_zh": null,
           "title_en": "openai/whisper — Robust Speech Recognition via Large-Scale Weak Supervision",
           "title_original": "openai/whisper — Robust Speech Recognition via Large-Scale Weak Supervision",
           "summary": "Robust Speech Recognition via Large-Scale Weak Supervision",
@@ -1376,15 +1704,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5656,
-      "importance": 0.5656,
-      "importance_score": 0.5656,
+      "score": 0.5612,
+      "importance": 0.5612,
+      "importance_score": 0.5612,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.54,
         "ai_relevance": 0.65,
-        "recency": 0.841,
+        "recency": 0.8168,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1395,8 +1723,8 @@
       "latest_at": "2026-12-27T11:22:29.180000Z",
       "primary_item": {
         "id": "dfa12f3929dbc9a9296694e8eaaf0b361f9a254b",
-        "title": "openai/whisper — 通过大规模弱监督的鲁棒语音识别 / openai/whisper — Robust Speech Recognition via Large-Scale Weak Supervision",
-        "title_zh": "openai/whisper — 通过大规模弱监督的鲁棒语音识别",
+        "title": "openai/whisper — Robust Speech Recognition via Large-Scale Weak Supervision",
+        "title_zh": null,
         "title_en": "openai/whisper — Robust Speech Recognition via Large-Scale Weak Supervision",
         "title_original": "openai/whisper — Robust Speech Recognition via Large-Scale Weak Supervision",
         "summary": "Robust Speech Recognition via Large-Scale Weak Supervision",
@@ -1404,186 +1732,6 @@
         "url": "https://github.com/openai/whisper",
         "source": "GitHub Trending",
         "source_name": "GitHub Trending",
-        "en": {
-          "title": null,
-          "summary": null,
-          "reason": null
-        }
-      }
-    },
-    {
-      "story_id": "story_375f5e3f9318",
-      "title": "美国法案拟要求下载某些AI模型时进行身份核验",
-      "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
-      "primary_url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
-      "source": "www.biometricupdate.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "b79e922b8294402b2e506f6209d0b9ab9655f289",
-          "title": "美国法案拟要求下载某些AI模型时进行身份核验",
-          "title_zh": "美国法案拟要求下载某些AI模型时进行身份核验",
-          "title_en": null,
-          "title_original": "美国法案拟要求下载某些AI模型时进行身份核验",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
-          "source": "www.biometricupdate.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-27T02:55:38.352000Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "64c886522cd02f22ff46bc055d19538efb8fc88b",
-          "title": "美国法案拟要求下载某些AI模型时进行身份核验 / US bill would require identity checks to download certain AI models",
-          "title_zh": "美国法案拟要求下载某些AI模型时进行身份核验",
-          "title_en": "US bill would require identity checks to download certain AI models",
-          "title_original": "US bill would require identity checks to download certain AI models",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-26T23:38:35Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "e1730d392025077b338a8c87062a012d8e8fb99d",
-          "title": "US bill would require identity checks to download certain AI models",
-          "title_zh": null,
-          "title_en": "US bill would require identity checks to download certain AI models",
-          "title_original": "US bill would require identity checks to download certain AI models",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51068225",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-26T23:38:35Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "hackernews",
-        "www.biometricupdate.com"
-      ],
-      "items": [
-        {
-          "id": "b79e922b8294402b2e506f6209d0b9ab9655f289",
-          "title": "美国法案拟要求下载某些AI模型时进行身份核验",
-          "title_zh": "美国法案拟要求下载某些AI模型时进行身份核验",
-          "title_en": null,
-          "title_original": "美国法案拟要求下载某些AI模型时进行身份核验",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
-          "source": "www.biometricupdate.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-27T02:55:38.352000Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "64c886522cd02f22ff46bc055d19538efb8fc88b",
-          "title": "美国法案拟要求下载某些AI模型时进行身份核验 / US bill would require identity checks to download certain AI models",
-          "title_zh": "美国法案拟要求下载某些AI模型时进行身份核验",
-          "title_en": "US bill would require identity checks to download certain AI models",
-          "title_original": "US bill would require identity checks to download certain AI models",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-26T23:38:35Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "e1730d392025077b338a8c87062a012d8e8fb99d",
-          "title": "US bill would require identity checks to download certain AI models",
-          "title_zh": null,
-          "title_en": "US bill would require identity checks to download certain AI models",
-          "title_original": "US bill would require identity checks to download certain AI models",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51068225",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-26T23:38:35Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.5249,
-      "importance": 0.5249,
-      "importance_score": 0.5249,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.745,
-        "story_heat": 0.5
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-26T23:38:35Z",
-      "latest_at": "2026-12-27T02:55:38.352000Z",
-      "primary_item": {
-        "id": "b79e922b8294402b2e506f6209d0b9ab9655f289",
-        "title": "美国法案拟要求下载某些AI模型时进行身份核验",
-        "title_zh": "美国法案拟要求下载某些AI模型时进行身份核验",
-        "title_en": null,
-        "title_original": "美国法案拟要求下载某些AI模型时进行身份核验",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
-        "source": "www.biometricupdate.com",
-        "source_name": "Buzzing",
         "en": {
           "title": null,
           "summary": null,
@@ -1693,15 +1841,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5095,
-      "importance": 0.5095,
-      "importance_score": 0.5095,
+      "score": 0.5054,
+      "importance": 0.5054,
+      "importance_score": 0.5054,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.7985,
+        "recency": 0.7755,
         "story_heat": 0.25
       },
       "category": "watch",
