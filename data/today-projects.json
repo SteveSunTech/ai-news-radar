@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T07:25:43.898909Z",
+  "generated_at": "2026-12-28T08:28:17.147756Z",
   "date": "2026-12-28",
   "total_items": 4,
   "items": [
@@ -15,21 +15,21 @@
       "published_at": null,
       "updated_at": null,
       "recency_basis": null,
-      "observed_at": "2026-12-28T07:21:56.598246Z"
+      "observed_at": "2026-12-28T08:24:38.370367Z"
     },
     {
-      "id": "project_648b2a3795e6",
-      "project_name": "Canva Dream Lab",
-      "url": "https://www.producthunt.com/products/canva",
-      "summary": "Canva's rebuilt AI studio for image, video and audio",
+      "id": "project_1ebc4c0d4535",
+      "project_name": "World Model for Agentic Commerce",
+      "url": "https://www.producthunt.com/products/gordon-world-model",
+      "summary": "Stress-test your store checkout with AI agents before launch",
       "site_id": "producthunt",
       "site_name": "Product Hunt",
-      "recommend_reason_zh": "体验它主打的「Canva's rebuilt AI studio for image, video and audio」，看看是否解决你当前的问题。",
-      "recommend_reason_en": "Try what it promises (\"Canva's rebuilt AI studio for image, video and audio\") and see whether it solves a problem you have right now.",
-      "published_at": "2026-12-15T14:40:36Z",
-      "updated_at": "2026-12-28T07:19:46Z",
+      "recommend_reason_zh": "体验它主打的「Stress-test your store checkout with AI agents before launch」，看看是否解决你当前的问题。",
+      "recommend_reason_en": "Try what it promises (\"Stress-test your store checkout with AI agents before launch\") and see whether it solves a problem you have right now.",
+      "published_at": "2026-12-17T14:44:32Z",
+      "updated_at": "2026-12-28T08:27:10Z",
       "recency_basis": "updated_at",
-      "observed_at": "2026-12-28T07:25:32.196643Z"
+      "observed_at": "2026-12-28T08:28:06.429166Z"
     },
     {
       "id": "project_89c956ab1bb3",
@@ -43,21 +43,21 @@
       "published_at": null,
       "updated_at": null,
       "recency_basis": null,
-      "observed_at": "2026-12-28T07:21:56.598246Z"
+      "observed_at": "2026-12-28T08:24:38.370367Z"
     },
     {
-      "id": "project_5a57d4c1fa06",
-      "project_name": "KineForge Walker",
-      "url": "https://www.producthunt.com/products/kineforge-walker",
-      "summary": "Watch a small robot learn to walk, live in your browser",
+      "id": "project_fee4945e384c",
+      "project_name": "AI Engineering from Scratch",
+      "url": "https://www.producthunt.com/products/ai-engineering-from-scratch",
+      "summary": "From neural nets to production AI in 542 free lessons",
       "site_id": "producthunt",
       "site_name": "Product Hunt",
-      "recommend_reason_zh": "体验它主打的「Watch a small robot learn to walk, live in your browser」，看看是否解决你当前的问题。",
-      "recommend_reason_en": "Try what it promises (\"Watch a small robot learn to walk, live in your browser\") and see whether it solves a problem you have right now.",
-      "published_at": "2026-12-26T08:33:41Z",
-      "updated_at": "2026-12-28T07:21:33Z",
+      "recommend_reason_zh": "体验它主打的「From neural nets to production AI in 542 free lessons」，看看是否解决你当前的问题。",
+      "recommend_reason_en": "Try what it promises (\"From neural nets to production AI in 542 free lessons\") and see whether it solves a problem you have right now.",
+      "published_at": "2026-12-18T12:41:32Z",
+      "updated_at": "2026-12-28T08:24:29Z",
       "recency_basis": "updated_at",
-      "observed_at": "2026-12-28T07:25:32.196643Z"
+      "observed_at": "2026-12-28T08:28:06.429166Z"
     }
   ],
   "sources": [
@@ -66,15 +66,15 @@
       "site_name": "GitHub Trending",
       "ok": true,
       "item_count": 13,
-      "duration_ms": 1130,
+      "duration_ms": 97,
       "error": null
     },
     {
       "site_id": "producthunt",
       "site_name": "Product Hunt",
       "ok": true,
-      "item_count": 43,
-      "duration_ms": 120,
+      "item_count": 46,
+      "duration_ms": 97,
       "error": null
     }
   ]
