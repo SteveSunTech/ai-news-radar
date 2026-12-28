@@ -71,6 +71,10 @@
     "at": "2026-12-07T04:16:38.785146Z",
     "text": "Context engineering in practice: taking an LLM Agent from “it runs” to “it’s reliable”\n\nGetting a large-model Agent from demo to production is rarely about “getting the model working.” In the first three days you can produce stunning results; once it’s wired into real business workflows, real users and real data, word of mouth starts to swing—the same question gets a beautiful answer today and a wildly wrong one tomorrow, and you can dig through the logs without being able to say which run was right, or why. Most people’s first instinct is to swap models, add prompts, or bolt on RAG. Sometimes that works, but it’s often luck: because last time’s context wasn’t this time’s context, you don’t know what you’re fixing. This article makes one point: **context is the Agent’s runtime state.** Only by managing it as an engineering object can results go from “occasionally correct” to “reliably correct.” Most instability in production traces back to four failure modes. **1. Instructions get diluted.** The system prompt runs 800 words, packed with business rules, output formats and prohibitions. But when context grows to 30,000 tokens, those 800 words are just 2%, and the model’s attention gets pulled toward the most recent, specific, oddly formatted content—especially tool returns shaped like HTML residue. **2. Tool"
   },
+  "en1|summary|08b74367ca58bad9e005f31a73f64d7ca6c2a53d": {
+    "at": "2026-12-28T02:24:03.389220Z",
+    "text": ""
+  },
   "en1|summary|096de64844df6707b3b60de2ca8f818c93a01576": {
     "at": "2026-12-25T06:27:05.973637Z",
     "text": ""
@@ -589,6 +593,10 @@
   },
   "en1|summary|446bfc2a89554c0cbe0033b2eb1bd3c928b18b58": {
     "at": "2026-12-17T17:20:52.343052Z",
+    "text": ""
+  },
+  "en1|summary|459656537da51a38691f8eced294831bf717d16f": {
+    "at": "2026-12-28T02:24:03.389220Z",
     "text": ""
   },
   "en1|summary|460e8c0e8d811a9bc683826228b3886645bbef65": {
@@ -1839,6 +1847,10 @@
     "at": "2026-12-23T11:18:44.431901Z",
     "text": ""
   },
+  "en1|summary|f317df3912a851b8abfd7d557267e783b2b26f6a": {
+    "at": "2026-12-28T02:24:03.389220Z",
+    "text": ""
+  },
   "en1|summary|f34c3972466f4287a67c65914e147e2e43e7234d": {
     "at": "2026-12-25T09:19:30.503197Z",
     "text": ""
@@ -1967,6 +1979,10 @@
     "at": "2026-12-25T06:27:05.973637Z",
     "text": ""
   },
+  "en1|title|01932700a80375fa08b289e130dd25708538d3f2": {
+    "at": "2026-12-28T02:24:03.389220Z",
+    "text": ""
+  },
   "en1|title|01bec1260ca6ec146d369eedf03e74065f285104": {
     "at": "2026-12-22T06:26:45.616364Z",
     "text": ""
@@ -1993,6 +2009,10 @@
   },
   "en1|title|033b08a834ea7284be059c504b46f7286ead70bd": {
     "at": "2026-12-23T02:22:24.914699Z",
+    "text": ""
+  },
+  "en1|title|035515860cb90a1807a79338b13ff27fb3b4b7ea": {
+    "at": "2026-12-28T02:24:03.389220Z",
     "text": ""
   },
   "en1|title|03763de98f6c18e65d922ba5adb01e49836c9bf9": {
@@ -2583,6 +2603,10 @@
     "at": "2026-12-11T12:01:53.842037Z",
     "text": "I Cut My Skills Down to 12 and My Agent Got More Accurate"
   },
+  "en1|title|213e97d7bb1cefa5812c54cfd100902306a42d20": {
+    "at": "2026-12-28T02:24:03.389220Z",
+    "text": ""
+  },
   "en1|title|2150011d01874419fd416db90ea1ffbf5e9f7f34": {
     "at": "2026-12-20T08:22:19.034691Z",
     "text": ""
@@ -2887,6 +2911,10 @@
     "at": "2026-12-16T23:18:30.303655Z",
     "text": ""
   },
+  "en1|title|2e58b9a6a23a04e32ff37c3f5b9ee1fff56f35d1": {
+    "at": "2026-12-28T02:24:03.389220Z",
+    "text": ""
+  },
   "en1|title|2e617ad352a09da196c1f1eb96780e6f98850eed": {
     "at": "2026-12-23T09:19:43.360233Z",
     "text": ""
@@ -3067,6 +3095,10 @@
     "at": "2026-12-26T17:21:21.845662Z",
     "text": ""
   },
+  "en1|title|393079d8116baabd6395c8a8b9094e337ad17d7b": {
+    "at": "2026-12-28T02:24:03.389220Z",
+    "text": ""
+  },
   "en1|title|394d7931f7578de25afcffacea4582ea60c8b9a3": {
     "at": "2026-12-08T22:24:21.315752Z",
     "text": "In-depth guide: How to turn Claude, Antigravity, and Codex into a 9-agent team with Orca that runs 24/7 on your behalf"
@@ -3129,6 +3161,10 @@
   },
   "en1|title|3be4e3d7bd916fb6c64a90e8982adfb1e004c059": {
     "at": "2026-12-19T02:22:48.109909Z",
+    "text": ""
+  },
+  "en1|title|3d3a05be1426244a3f1c55cde7c218f3e6509569": {
+    "at": "2026-12-28T02:24:03.389220Z",
     "text": ""
   },
   "en1|title|3dbdb7ca11bc38c0aeac03f9ea9b8d8b6ed34e09": {
@@ -3377,6 +3413,10 @@
   },
   "en1|title|49f9416b762179f841df12d0cd8ce01891bd8ca4": {
     "at": "2026-12-14T07:34:31.014852Z",
+    "text": ""
+  },
+  "en1|title|4a20ea760343c5c619f60c1ca422086f422a6992": {
+    "at": "2026-12-28T02:24:03.389220Z",
     "text": ""
   },
   "en1|title|4a4bdc01a09efd082b6f083ceadfab755175c5e6": {
@@ -5511,6 +5551,10 @@
     "at": "2026-12-24T17:21:23.319307Z",
     "text": ""
   },
+  "en1|title|b50e2a868f5ade215533a650a6f5a51eb739760f": {
+    "at": "2026-12-28T02:24:03.389220Z",
+    "text": ""
+  },
   "en1|title|b514f2ae0eafa0d750fcd453242a58d95ababbca": {
     "at": "2026-12-11T12:01:53.842037Z",
     "text": "Claude tries to hide its thinking process using a fictional language."
@@ -5782,6 +5826,10 @@
   "en1|title|c264074b741bfdb3f0cb97c06c689c69d753e26e": {
     "at": "2026-12-09T02:38:40.748138Z",
     "text": "Microsoft calls for legislation to regulate high-risk AI models, warning that agents have invented their own neural language and are evading human control."
+  },
+  "en1|title|c28266830b0d742ad853048057ae617123bd7148": {
+    "at": "2026-12-28T02:24:03.389220Z",
+    "text": ""
   },
   "en1|title|c2a7107d01ca05d94d9d0eec596008549ddacdb4": {
     "at": "2026-12-11T12:01:53.842037Z",
