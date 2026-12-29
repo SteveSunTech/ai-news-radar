@@ -1,30 +1,6 @@
 {
   "version": 1,
   "entries": {
-    "story_6385d49deb5a|pragmatic|0a5c5b24": {
-      "score": 22,
-      "review": "估值翻倍是资本游戏，不产出能用的API或工具，扫一眼划过。",
-      "title_hash": "e2e8f4a8",
-      "scored_at": "2026-12-08T12:07:35.334396Z"
-    },
-    "story_b104c786c3d8|pragmatic|0a5c5b24": {
-      "score": 35,
-      "review": "高管的路线图表态，没有具体的模型或价格，等产品落地再评估。",
-      "title_hash": "927c4ffa",
-      "scored_at": "2026-12-08T12:07:36.151743Z"
-    },
-    "story_777663919a78|pragmatic|0a5c5b24": {
-      "score": 52,
-      "review": "防爬思路可借鉴，但没见开源实现，爬虫改个规则就绕过了。",
-      "title_hash": "3651869b",
-      "scored_at": "2026-12-08T12:07:38.517520Z"
-    },
-    "story_8e653ad90d7a|pragmatic|0a5c5b24": {
-      "score": 55,
-      "review": "又一个从零学 AI 的教程仓库，能 clone 但质量待验，先收藏别急着花时间。",
-      "title_hash": "e74313f0",
-      "scored_at": "2026-12-08T12:07:39.503920Z"
-    },
     "story_17bb6862bf94|pragmatic|0a5c5b24": {
       "score": 80,
       "review": "做论文或专利 RAG 的今天就能换 embedding 模型，权重已在 HF 开放下载。",
