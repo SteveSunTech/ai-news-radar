@@ -5,7 +5,7 @@
 <link>https://news.learnprompt.pro</link>
 <description>24 小时 AI 更新雷达的策展精选：官方发布、模型上新、高信号讨论。</description>
 <language>zh-cn</language>
-<lastBuildDate>Tue, 29 Dec 2026 21:21:32 +0000</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 23:18:32 +0000</lastBuildDate>
 <atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" type="application/rss+xml" href="https://news.learnprompt.pro/data/feed.xml"/>
 <item>
 <title>Niels Provos 谈 bcrypt、蜜罐、AI 代理，以及想象事情如何出错 / Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong</title>
@@ -19,14 +19,7 @@
 <title>2026 年我们发布的 60 项重大公告 / 60 of our biggest announcements in 2026</title>
 <link>https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026</link>
 <guid isPermaLink="true">https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026</guid>
-<description>A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.
-Catch up on 60 major Google launches from 2026 month by month. See what's new in the full timeline.
-A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.
-Dec 29, 2026
-Catch up on our 2026 highlights month by month.
-News from Google Team
-Your browser does not support the audio element.
-January 2026 brought（Google AI Blog）</description>
+<description>Google AI Blog</description>
 <category>官方更新</category>
 <pubDate>Tue, 29 Dec 2026 15:00:00 +0000</pubDate>
 </item>
@@ -34,14 +27,7 @@ January 2026 brought（Google AI Blog）</description>
 <title>我们于 2026 年 12 月公布的最新 AI 新闻 / The latest AI news we announced in December 2026</title>
 <link>https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026</link>
 <guid isPermaLink="true">https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026</guid>
-<description>Here are Google’s latest AI updates from December 2026
-Read Google's December 2026 AI news, featuring the efficient Gemini Helium model and Gemini Titanium cyber defense. See what's new.
-Here are Google’s latest AI updates from December 2026
-Dec 29, 2026
-Here’s a recap of some of our biggest updates from December, including Gemini Helium, Gemini Titanium, and Nano Banana 3.
-News from Google Team
-Your browser does not support the audio element.
-For more than 20 years, we’ve invested in machine le（Google AI Blog）</description>
+<description>Google AI Blog</description>
 <category>官方更新</category>
 <pubDate>Tue, 29 Dec 2026 15:00:00 +0000</pubDate>
 </item>
@@ -97,12 +83,7 @@ For more than 20 years, we’ve invested in machine le（Google AI Blog）</desc
 <title>Anthropic：糟糕透顶、一无是处的坏公司</title>
 <link>https://osano.ai/words/anthropic-is-evil</link>
 <guid isPermaLink="true">https://osano.ai/words/anthropic-is-evil</guid>
-<description>Anthropic: The Terrible, Horrible, No Good, Very Bad Company - It's time to #declaude
-Anthropic: The Terrible, Horrible, No Good, Very Bad Company - It's time to #declaude
-Anthropic: The Terrible, Horrible, No Good, Very Bad Company - It's time to #declaude
-Arlo Gilbert · December 28, 2026
-On Christmas Day a tiny Australian startup called Little Mochi Scrubs paid Anthropic $264 for a Claude Team account. The company was getting ready to launch a line of scrubs for nurses, carers and vets.
-They u（osano.ai）</description>
+<description>osano.ai</description>
 <category>多源热议</category>
 <pubDate>Tue, 29 Dec 2026 19:27:42 +0000</pubDate>
 </item>
@@ -126,7 +107,9 @@ They u（osano.ai）</description>
 <title>什么是“Glistening Summit”？Claude 内部存在更多指纹识别的证据</title>
 <link>https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening</link>
 <guid isPermaLink="true">https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening</guid>
-<description>www.reddit.com</description>
+<description>Title: So, Umber Finch is gone, but what is "Glistening Summit"? I found evidence of another device fingerprinting mechanism inside Claude Desktop. : r/ClaudeAI
+Final URL: https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/?solution=1233dc71fc7e9d961233dc71fc7e9d96&amp;js_challenge=1&amp;jsc_token=2824be10929bdc604753c70a67a1c33156ea16f57ac1c307afbb30d9b82e976a&amp;jsc_orig_r=
+[Skip to main content](https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_fin（www.reddit.com）</description>
 <category>多源热议</category>
 <pubDate>Tue, 29 Dec 2026 18:07:49 +0000</pubDate>
 </item>
@@ -158,7 +141,8 @@ They u（osano.ai）</description>
 <title>Google称攻击者复制了Gemini 4 Hydrogen和Carbon代码</title>
 <link>https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment</link>
 <guid isPermaLink="true">https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment</guid>
-<description>blog.google</description>
+<description>Security teams recently identified unauthorized external access to a standalone testing environment. Here's what we know.
+On December 24 and 25, 2026, Google experienced a cyber intrusion into a standalone cloud testing environment hosting Gemini models. The attacker exploited a vulnerability involving an employee credential to obtain copies of code from versions of two widely available AI models — Gemini 4 Hydrogen and Gemini 4 Carbon.Our security teams blocked the attacker’s access to the test（blog.google）</description>
 <category>多源热议</category>
 <pubDate>Tue, 29 Dec 2026 14:55:56 +0000</pubDate>
 </item>
