@@ -1555,6 +1555,10 @@
     "at": "2026-12-13T06:51:19.265159Z",
     "text": "Two commands I used to type back to back every time, so I merged them into one: first ask one question at a time until there's no ambiguity, then a four-step interrogation that changes only the smallest single line. Includes the full instruction text, routing table, three fixes for cross-talk, and a verification script — paste into Trae and it works.\n\nI have a fixed habit when I work: first have the AI clarify the requirement, then let it act — and touch only what needs touching. These were originally two commands, and I'd almost always type them twice in a row. So I merged them into one: hit a single slash, and it asks what needs asking first, then changes just that one line.\n\nThe previous post, AI33, covered how to block a single patch — if one sentence can explain it, don't write three layers of validation; first work out whether the program is missing a fact or a judgment. This post goes one level further: writing \"who to ask first, when to stop\" into a single fixed command. The five forms of over-engineering and the \"rule or code\" test from AI33 won't be repeated here.\n\nFirst, the source: the requirement-clarification section borrows from Matt Pocock's grill-me approach — have the AI interview you instead, asking until both sides agree on what's meant (grill-me). I adapted it to one question at a time for how I use Trae, then merged it with the original \"don't change things you shouldn't\" instruction into one. What follows runs in this order: what each of the two halves handles → how to split them → why they can be merged → where they cross wires → putting it into Trae → having the AI write it for you → when not to use it → how to verify it. Full instructions at the end."
   },
+  "en1|summary|cc9002a17686a924d7506e0bfce061cec811114c": {
+    "at": "2026-12-29T11:18:32.358915Z",
+    "text": ""
+  },
   "en1|summary|cc9dad674c887afe4d04c6aca9f5ebf465b5b477": {
     "at": "2026-12-16T14:18:56.914377Z",
     "text": ""
@@ -4731,6 +4735,10 @@
     "at": "2026-12-18T17:21:01.661549Z",
     "text": ""
   },
+  "en1|title|8edfb47f106f1ee9cf143e36f3c8472084df1830": {
+    "at": "2026-12-29T11:18:32.358915Z",
+    "text": ""
+  },
   "en1|title|8eecefe66910f4320cec4c300ca75330d5a2b9c3": {
     "at": "2026-12-27T21:21:36.326705Z",
     "text": ""
@@ -5333,6 +5341,10 @@
   },
   "en1|title|ab83edeb038f81af065b9804537a559c1373569e": {
     "at": "2026-12-29T02:33:34.162033Z",
+    "text": ""
+  },
+  "en1|title|ab9635c68ad21c0e2ce0a1b54d31f06e20033970": {
+    "at": "2026-12-29T11:18:32.358915Z",
     "text": ""
   },
   "en1|title|ac16302304cc91db3e6fe1080cda9b51b6d97b2f": {
@@ -6875,6 +6887,10 @@
     "at": "2026-12-29T07:20:22.271114Z",
     "text": ""
   },
+  "en1|title|ffd70a96d0c364ec51c1b11f4a5efe33743bd260": {
+    "at": "2026-12-29T11:18:32.358915Z",
+    "text": ""
+  },
   "en2|reason|013115134459c0fb4738e857367bf670dbe12ede": {
     "at": "2026-12-11T08:32:39.011849Z",
     "text": "Meta is adding Adobe, Airtable and Gusto integrations to its AI agent Muse so small businesses can retrieve data across platforms, testing up to 20-person collaboration in its Meta One professional subscription starting at $14.99/month."
@@ -6885,6 +6901,10 @@
   },
   "en2|reason|033cab5cc969a852deb73a99bd31576d2e3d9448": {
     "at": "2026-12-24T11:18:35.017742Z",
+    "text": ""
+  },
+  "en2|reason|033e7cf8a732807c0167c0dc71f8a74c3c841431": {
+    "at": "2026-12-29T11:18:32.358915Z",
     "text": ""
   },
   "en2|reason|037016754ddc63d974e85750ea285cf35867146a": {
