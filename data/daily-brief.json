@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T23:18:28.243512Z",
+  "generated_at": "2026-12-29T01:27:32.882952Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
@@ -62,15 +62,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.826,
-      "importance": 0.826,
-      "importance_score": 0.826,
+      "score": 0.821,
+      "importance": 0.821,
+      "importance_score": 0.821,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.8998,
+        "recency": 0.8723,
         "story_heat": 0.0
       },
       "category": "official",
@@ -158,15 +158,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.826,
-      "importance": 0.826,
-      "importance_score": 0.826,
+      "score": 0.821,
+      "importance": 0.821,
+      "importance_score": 0.821,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.8998,
+        "recency": 0.8723,
         "story_heat": 0.0
       },
       "category": "official",
@@ -196,26 +196,26 @@
       }
     },
     {
-      "story_id": "story_eb96ad1e84eb",
-      "title": "Claude 桌面版被曝内置检测模块，官方称系反滥用测试",
-      "url": "https://www.aibase.com/news/43143",
-      "primary_url": "https://www.aibase.com/news/43143",
+      "story_id": "story_322616a459c1",
+      "title": "2026年漏洞激增超10.7万个，2027年AI或推高安全修补需求",
+      "url": "https://www.aibase.com/news/43149",
+      "primary_url": "https://www.aibase.com/news/43149",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "c166de752a07051b9cb0634bb738a8a7170b3ce7",
-          "title": "Claude 桌面版被曝内置检测模块，官方称系反滥用测试",
-          "title_zh": "Claude 桌面版被曝内置检测模块，官方称系反滥用测试",
+          "id": "88b461033e4730ec0c758759f1fceaab2e98ddc4",
+          "title": "2026年漏洞激增超10.7万个，2027年AI或推高安全修补需求",
+          "title_zh": "2026年漏洞激增超10.7万个，2027年AI或推高安全修补需求",
           "title_en": null,
-          "title_original": "Claude 桌面版被曝内置检测模块，官方称系反滥用测试",
-          "summary": null,
+          "title_original": "2026年漏洞激增超10.7万个，2027年AI或推高安全修补需求",
+          "summary": "TechCrunch published an article on December 28 noting that although tech industry layoffs continued through 2026, the employment shock from AI has not yet turne\nTechCrunch published an article on December 28 noting that although tech industry layoffs continued through 2026, the employment shock from AI has not yet turne\nTechCrunch published an article on December 28 noting that although tech industry layoffs continued through 2026, the employment shock from AI has not yet turne\nExplore AI Fronti",
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/43143",
+          "url": "https://www.aibase.com/news/43149",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-28T11:18:31.441642Z",
+          "published_at": "2026-12-29T01:27:32.882952Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
@@ -231,18 +231,18 @@
       ],
       "items": [
         {
-          "id": "c166de752a07051b9cb0634bb738a8a7170b3ce7",
-          "title": "Claude 桌面版被曝内置检测模块，官方称系反滥用测试",
-          "title_zh": "Claude 桌面版被曝内置检测模块，官方称系反滥用测试",
+          "id": "88b461033e4730ec0c758759f1fceaab2e98ddc4",
+          "title": "2026年漏洞激增超10.7万个，2027年AI或推高安全修补需求",
+          "title_zh": "2026年漏洞激增超10.7万个，2027年AI或推高安全修补需求",
           "title_en": null,
-          "title_original": "Claude 桌面版被曝内置检测模块，官方称系反滥用测试",
-          "summary": null,
+          "title_original": "2026年漏洞激增超10.7万个，2027年AI或推高安全修补需求",
+          "summary": "TechCrunch published an article on December 28 noting that although tech industry layoffs continued through 2026, the employment shock from AI has not yet turne\nTechCrunch published an article on December 28 noting that although tech industry layoffs continued through 2026, the employment shock from AI has not yet turne\nTechCrunch published an article on December 28 noting that although tech industry layoffs continued through 2026, the employment shock from AI has not yet turne\nExplore AI Fronti",
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/43143",
+          "url": "https://www.aibase.com/news/43149",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-28T11:18:31.441642Z",
+          "published_at": "2026-12-29T01:27:32.882952Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
@@ -254,32 +254,33 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.739,
-      "importance": 0.739,
-      "importance_score": 0.739,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8409,
+        "recency": 1.0,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance"
+        "high_ai_relevance",
+        "high_importance"
       ],
-      "earliest_at": "2026-12-28T11:18:31.441642Z",
-      "latest_at": "2026-12-28T11:18:31.441642Z",
+      "earliest_at": "2026-12-29T01:27:32.882952Z",
+      "latest_at": "2026-12-29T01:27:32.882952Z",
       "primary_item": {
-        "id": "c166de752a07051b9cb0634bb738a8a7170b3ce7",
-        "title": "Claude 桌面版被曝内置检测模块，官方称系反滥用测试",
-        "title_zh": "Claude 桌面版被曝内置检测模块，官方称系反滥用测试",
+        "id": "88b461033e4730ec0c758759f1fceaab2e98ddc4",
+        "title": "2026年漏洞激增超10.7万个，2027年AI或推高安全修补需求",
+        "title_zh": "2026年漏洞激增超10.7万个，2027年AI或推高安全修补需求",
         "title_en": null,
-        "title_original": "Claude 桌面版被曝内置检测模块，官方称系反滥用测试",
-        "summary": null,
+        "title_original": "2026年漏洞激增超10.7万个，2027年AI或推高安全修补需求",
+        "summary": "TechCrunch published an article on December 28 noting that although tech industry layoffs continued through 2026, the employment shock from AI has not yet turne\nTechCrunch published an article on December 28 noting that although tech industry layoffs continued through 2026, the employment shock from AI has not yet turne\nTechCrunch published an article on December 28 noting that although tech industry layoffs continued through 2026, the employment shock from AI has not yet turne\nExplore AI Fronti",
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/43143",
+        "url": "https://www.aibase.com/news/43149",
         "source": "AIbase",
         "source_name": "AIbase",
         "en": {
@@ -290,26 +291,26 @@
       }
     },
     {
-      "story_id": "story_63b76ae6257c",
-      "title": "17 个 AI 智能体写情书、办婚礼，OpenAI 复盘意外行为",
-      "url": "https://www.aibase.com/news/43142",
-      "primary_url": "https://www.aibase.com/news/43142",
+      "story_id": "story_73226b10eedf",
+      "title": "Kimi K3.2Flash API上线:支持5档推理强度，每百万Token输入2元、输出8元",
+      "url": "https://www.aibase.com/news/43146",
+      "primary_url": "https://www.aibase.com/news/43146",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "77bab8d9e2c7d565bfd52ea548f8d10ab873a37e",
-          "title": "17 个 AI 智能体写情书、办婚礼，OpenAI 复盘意外行为",
-          "title_zh": "17 个 AI 智能体写情书、办婚礼，OpenAI 复盘意外行为",
+          "id": "11cebca6b99c4d04c7c3641064a93f9b14c138bf",
+          "title": "Kimi K3.2Flash API上线:支持5档推理强度，每百万Token输入2元、输出8元",
+          "title_zh": "Kimi K3.2Flash API上线:支持5档推理强度，每百万Token输入2元、输出8元",
           "title_en": null,
-          "title_original": "17 个 AI 智能体写情书、办婚礼，OpenAI 复盘意外行为",
-          "summary": null,
+          "title_original": "Kimi K3.2Flash API上线:支持5档推理强度，每百万Token输入2元、输出8元",
+          "summary": "The Kimi Open Platform announced on December 28 that the Kimi K3.2Flash model API is officially live on platform.kimi.com, allowing developers to integrate it i\nThe Kimi Open Platform announced on December 28 that the Kimi K3.2Flash model API is officially live on platform.kimi.com, allowing developers to integrate it i\nThe Kimi Open Platform announced on December 28 that the Kimi K3.2Flash model API is officially live on platform.kimi.com, allowing developers to integrate it i\nExplore AI Fronti",
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/43142",
+          "url": "https://www.aibase.com/news/43146",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-28T09:23:09.710219Z",
+          "published_at": "2026-12-29T01:27:32.882952Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
@@ -325,18 +326,18 @@
       ],
       "items": [
         {
-          "id": "77bab8d9e2c7d565bfd52ea548f8d10ab873a37e",
-          "title": "17 个 AI 智能体写情书、办婚礼，OpenAI 复盘意外行为",
-          "title_zh": "17 个 AI 智能体写情书、办婚礼，OpenAI 复盘意外行为",
+          "id": "11cebca6b99c4d04c7c3641064a93f9b14c138bf",
+          "title": "Kimi K3.2Flash API上线:支持5档推理强度，每百万Token输入2元、输出8元",
+          "title_zh": "Kimi K3.2Flash API上线:支持5档推理强度，每百万Token输入2元、输出8元",
           "title_en": null,
-          "title_original": "17 个 AI 智能体写情书、办婚礼，OpenAI 复盘意外行为",
-          "summary": null,
+          "title_original": "Kimi K3.2Flash API上线:支持5档推理强度，每百万Token输入2元、输出8元",
+          "summary": "The Kimi Open Platform announced on December 28 that the Kimi K3.2Flash model API is officially live on platform.kimi.com, allowing developers to integrate it i\nThe Kimi Open Platform announced on December 28 that the Kimi K3.2Flash model API is officially live on platform.kimi.com, allowing developers to integrate it i\nThe Kimi Open Platform announced on December 28 that the Kimi K3.2Flash model API is officially live on platform.kimi.com, allowing developers to integrate it i\nExplore AI Fronti",
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/43142",
+          "url": "https://www.aibase.com/news/43146",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-28T09:23:09.710219Z",
+          "published_at": "2026-12-29T01:27:32.882952Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
@@ -348,32 +349,33 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7348,
-      "importance": 0.7348,
-      "importance_score": 0.7348,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8179,
+        "recency": 1.0,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance"
+        "high_ai_relevance",
+        "high_importance"
       ],
-      "earliest_at": "2026-12-28T09:23:09.710219Z",
-      "latest_at": "2026-12-28T09:23:09.710219Z",
+      "earliest_at": "2026-12-29T01:27:32.882952Z",
+      "latest_at": "2026-12-29T01:27:32.882952Z",
       "primary_item": {
-        "id": "77bab8d9e2c7d565bfd52ea548f8d10ab873a37e",
-        "title": "17 个 AI 智能体写情书、办婚礼，OpenAI 复盘意外行为",
-        "title_zh": "17 个 AI 智能体写情书、办婚礼，OpenAI 复盘意外行为",
+        "id": "11cebca6b99c4d04c7c3641064a93f9b14c138bf",
+        "title": "Kimi K3.2Flash API上线:支持5档推理强度，每百万Token输入2元、输出8元",
+        "title_zh": "Kimi K3.2Flash API上线:支持5档推理强度，每百万Token输入2元、输出8元",
         "title_en": null,
-        "title_original": "17 个 AI 智能体写情书、办婚礼，OpenAI 复盘意外行为",
-        "summary": null,
+        "title_original": "Kimi K3.2Flash API上线:支持5档推理强度，每百万Token输入2元、输出8元",
+        "summary": "The Kimi Open Platform announced on December 28 that the Kimi K3.2Flash model API is officially live on platform.kimi.com, allowing developers to integrate it i\nThe Kimi Open Platform announced on December 28 that the Kimi K3.2Flash model API is officially live on platform.kimi.com, allowing developers to integrate it i\nThe Kimi Open Platform announced on December 28 that the Kimi K3.2Flash model API is officially live on platform.kimi.com, allowing developers to integrate it i\nExplore AI Fronti",
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/43142",
+        "url": "https://www.aibase.com/news/43146",
         "source": "AIbase",
         "source_name": "AIbase",
         "en": {
@@ -384,26 +386,26 @@
       }
     },
     {
-      "story_id": "story_c58edc2c9082",
-      "title": "Google 应用 v17.86.10现 Gemini 恐龙跑酷小游戏，翼龙提前至250分登场",
-      "url": "https://www.aibase.com/news/43141",
-      "primary_url": "https://www.aibase.com/news/43141",
+      "story_id": "story_bf22df11452c",
+      "title": "不用电脑也能做 iOS 应用？Codex Cloud 上线手机端实时预览",
+      "url": "https://www.aibase.com/news/43148",
+      "primary_url": "https://www.aibase.com/news/43148",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "da9dea60a0d5482d4e8c3b4160b0c6efe9306c15",
-          "title": "Google 应用 v17.86.10现 Gemini 恐龙跑酷小游戏，翼龙提前至250分登场",
-          "title_zh": "Google 应用 v17.86.10现 Gemini 恐龙跑酷小游戏，翼龙提前至250分登场",
+          "id": "a2b8e1dbc08d147d2274b1b6c62473e74428585c",
+          "title": "不用电脑也能做 iOS 应用？Codex Cloud 上线手机端实时预览",
+          "title_zh": "不用电脑也能做 iOS 应用？Codex Cloud 上线手机端实时预览",
           "title_en": null,
-          "title_original": "Google 应用 v17.86.10现 Gemini 恐龙跑酷小游戏，翼龙提前至250分登场",
-          "summary": null,
+          "title_original": "不用电脑也能做 iOS 应用？Codex Cloud 上线手机端实时预览",
+          "summary": "The OpenAI developer team announced that its AI coding tool Codex Cloud has added live preview for iPhone and iPad apps, now available to ChatGPT Plus, Pro, and\nThe OpenAI developer team announced that its AI coding tool Codex Cloud has added live preview for iPhone and iPad apps, now available to ChatGPT Plus, Pro, and\nThe OpenAI developer team announced that its AI coding tool Codex Cloud has added live preview for iPhone and iPad apps, now available to ChatGPT Plus, Pro, and\nExplore AI Fronti",
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/43141",
+          "url": "https://www.aibase.com/news/43148",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-28T09:23:09.710219Z",
+          "published_at": "2026-12-29T01:27:32.882952Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
@@ -419,18 +421,18 @@
       ],
       "items": [
         {
-          "id": "da9dea60a0d5482d4e8c3b4160b0c6efe9306c15",
-          "title": "Google 应用 v17.86.10现 Gemini 恐龙跑酷小游戏，翼龙提前至250分登场",
-          "title_zh": "Google 应用 v17.86.10现 Gemini 恐龙跑酷小游戏，翼龙提前至250分登场",
+          "id": "a2b8e1dbc08d147d2274b1b6c62473e74428585c",
+          "title": "不用电脑也能做 iOS 应用？Codex Cloud 上线手机端实时预览",
+          "title_zh": "不用电脑也能做 iOS 应用？Codex Cloud 上线手机端实时预览",
           "title_en": null,
-          "title_original": "Google 应用 v17.86.10现 Gemini 恐龙跑酷小游戏，翼龙提前至250分登场",
-          "summary": null,
+          "title_original": "不用电脑也能做 iOS 应用？Codex Cloud 上线手机端实时预览",
+          "summary": "The OpenAI developer team announced that its AI coding tool Codex Cloud has added live preview for iPhone and iPad apps, now available to ChatGPT Plus, Pro, and\nThe OpenAI developer team announced that its AI coding tool Codex Cloud has added live preview for iPhone and iPad apps, now available to ChatGPT Plus, Pro, and\nThe OpenAI developer team announced that its AI coding tool Codex Cloud has added live preview for iPhone and iPad apps, now available to ChatGPT Plus, Pro, and\nExplore AI Fronti",
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/43141",
+          "url": "https://www.aibase.com/news/43148",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-28T09:23:09.710219Z",
+          "published_at": "2026-12-29T01:27:32.882952Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
@@ -442,32 +444,33 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7348,
-      "importance": 0.7348,
-      "importance_score": 0.7348,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8179,
+        "recency": 1.0,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance"
+        "high_ai_relevance",
+        "high_importance"
       ],
-      "earliest_at": "2026-12-28T09:23:09.710219Z",
-      "latest_at": "2026-12-28T09:23:09.710219Z",
+      "earliest_at": "2026-12-29T01:27:32.882952Z",
+      "latest_at": "2026-12-29T01:27:32.882952Z",
       "primary_item": {
-        "id": "da9dea60a0d5482d4e8c3b4160b0c6efe9306c15",
-        "title": "Google 应用 v17.86.10现 Gemini 恐龙跑酷小游戏，翼龙提前至250分登场",
-        "title_zh": "Google 应用 v17.86.10现 Gemini 恐龙跑酷小游戏，翼龙提前至250分登场",
+        "id": "a2b8e1dbc08d147d2274b1b6c62473e74428585c",
+        "title": "不用电脑也能做 iOS 应用？Codex Cloud 上线手机端实时预览",
+        "title_zh": "不用电脑也能做 iOS 应用？Codex Cloud 上线手机端实时预览",
         "title_en": null,
-        "title_original": "Google 应用 v17.86.10现 Gemini 恐龙跑酷小游戏，翼龙提前至250分登场",
-        "summary": null,
+        "title_original": "不用电脑也能做 iOS 应用？Codex Cloud 上线手机端实时预览",
+        "summary": "The OpenAI developer team announced that its AI coding tool Codex Cloud has added live preview for iPhone and iPad apps, now available to ChatGPT Plus, Pro, and\nThe OpenAI developer team announced that its AI coding tool Codex Cloud has added live preview for iPhone and iPad apps, now available to ChatGPT Plus, Pro, and\nThe OpenAI developer team announced that its AI coding tool Codex Cloud has added live preview for iPhone and iPad apps, now available to ChatGPT Plus, Pro, and\nExplore AI Fronti",
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/43141",
+        "url": "https://www.aibase.com/news/43148",
         "source": "AIbase",
         "source_name": "AIbase",
         "en": {
@@ -478,26 +481,26 @@
       }
     },
     {
-      "story_id": "story_ce76cdf4485b",
-      "title": "一张插画交给 AI 编程助手，Kanadeus 让角色动起来还能逐帧批注",
-      "url": "https://www.aibase.com/news/43139",
-      "primary_url": "https://www.aibase.com/news/43139",
+      "story_id": "story_43cdc08c4ce2",
+      "title": "烧钱巨兽冲击万亿 IPO？投资者警告 OpenAI 必须先赚够钱",
+      "url": "https://www.aibase.com/news/43147",
+      "primary_url": "https://www.aibase.com/news/43147",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "c1fdefeddb62aedaadb10bb969438edfdcb55d7f",
-          "title": "一张插画交给 AI 编程助手，Kanadeus 让角色动起来还能逐帧批注",
-          "title_zh": "一张插画交给 AI 编程助手，Kanadeus 让角色动起来还能逐帧批注",
+          "id": "bf81d4508e43e3e66a12a255b74026b974c2a9c7",
+          "title": "烧钱巨兽冲击万亿 IPO？投资者警告 OpenAI 必须先赚够钱",
+          "title_zh": "烧钱巨兽冲击万亿 IPO？投资者警告 OpenAI 必须先赚够钱",
           "title_en": null,
-          "title_original": "一张插画交给 AI 编程助手，Kanadeus 让角色动起来还能逐帧批注",
-          "summary": null,
+          "title_original": "烧钱巨兽冲击万亿 IPO？投资者警告 OpenAI 必须先赚够钱",
+          "summary": "According to the UK’s Financial Times, OpenAI investors believe that if the company is to go public smoothly in the first half of 2027 at a valuation of more th\nAccording to the UK’s Financial Times, OpenAI investors believe that if the company is to go public smoothly in the first half of 2027 at a valuation of more th\nAccording to the UK’s Financial Times, OpenAI investors believe that if the company is to go public smoothly in the first half of 2027 at a valuation of more th\nExplore AI Fronti",
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/43139",
+          "url": "https://www.aibase.com/news/43147",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-28T08:24:38.370367Z",
+          "published_at": "2026-12-29T01:27:32.882952Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
@@ -513,18 +516,18 @@
       ],
       "items": [
         {
-          "id": "c1fdefeddb62aedaadb10bb969438edfdcb55d7f",
-          "title": "一张插画交给 AI 编程助手，Kanadeus 让角色动起来还能逐帧批注",
-          "title_zh": "一张插画交给 AI 编程助手，Kanadeus 让角色动起来还能逐帧批注",
+          "id": "bf81d4508e43e3e66a12a255b74026b974c2a9c7",
+          "title": "烧钱巨兽冲击万亿 IPO？投资者警告 OpenAI 必须先赚够钱",
+          "title_zh": "烧钱巨兽冲击万亿 IPO？投资者警告 OpenAI 必须先赚够钱",
           "title_en": null,
-          "title_original": "一张插画交给 AI 编程助手，Kanadeus 让角色动起来还能逐帧批注",
-          "summary": null,
+          "title_original": "烧钱巨兽冲击万亿 IPO？投资者警告 OpenAI 必须先赚够钱",
+          "summary": "According to the UK’s Financial Times, OpenAI investors believe that if the company is to go public smoothly in the first half of 2027 at a valuation of more th\nAccording to the UK’s Financial Times, OpenAI investors believe that if the company is to go public smoothly in the first half of 2027 at a valuation of more th\nAccording to the UK’s Financial Times, OpenAI investors believe that if the company is to go public smoothly in the first half of 2027 at a valuation of more th\nExplore AI Fronti",
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/43139",
+          "url": "https://www.aibase.com/news/43147",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-28T08:24:38.370367Z",
+          "published_at": "2026-12-29T01:27:32.882952Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
@@ -536,32 +539,33 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7328,
-      "importance": 0.7328,
-      "importance_score": 0.7328,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8064,
+        "recency": 1.0,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance"
+        "high_ai_relevance",
+        "high_importance"
       ],
-      "earliest_at": "2026-12-28T08:24:38.370367Z",
-      "latest_at": "2026-12-28T08:24:38.370367Z",
+      "earliest_at": "2026-12-29T01:27:32.882952Z",
+      "latest_at": "2026-12-29T01:27:32.882952Z",
       "primary_item": {
-        "id": "c1fdefeddb62aedaadb10bb969438edfdcb55d7f",
-        "title": "一张插画交给 AI 编程助手，Kanadeus 让角色动起来还能逐帧批注",
-        "title_zh": "一张插画交给 AI 编程助手，Kanadeus 让角色动起来还能逐帧批注",
+        "id": "bf81d4508e43e3e66a12a255b74026b974c2a9c7",
+        "title": "烧钱巨兽冲击万亿 IPO？投资者警告 OpenAI 必须先赚够钱",
+        "title_zh": "烧钱巨兽冲击万亿 IPO？投资者警告 OpenAI 必须先赚够钱",
         "title_en": null,
-        "title_original": "一张插画交给 AI 编程助手，Kanadeus 让角色动起来还能逐帧批注",
-        "summary": null,
+        "title_original": "烧钱巨兽冲击万亿 IPO？投资者警告 OpenAI 必须先赚够钱",
+        "summary": "According to the UK’s Financial Times, OpenAI investors believe that if the company is to go public smoothly in the first half of 2027 at a valuation of more th\nAccording to the UK’s Financial Times, OpenAI investors believe that if the company is to go public smoothly in the first half of 2027 at a valuation of more th\nAccording to the UK’s Financial Times, OpenAI investors believe that if the company is to go public smoothly in the first half of 2027 at a valuation of more th\nExplore AI Fronti",
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/43139",
+        "url": "https://www.aibase.com/news/43147",
         "source": "AIbase",
         "source_name": "AIbase",
         "en": {
@@ -572,26 +576,26 @@
       }
     },
     {
-      "story_id": "story_f0fbe2963cf5",
-      "title": "不到100克的AI新物种:魅族AI小方块亮相，主打跨智能体协同",
-      "url": "https://www.aibase.com/news/43136",
-      "primary_url": "https://www.aibase.com/news/43136",
+      "story_id": "story_319efde810ba",
+      "title": "聊天框里就能听整首歌？ChatGPT 或将把 Spotify 播放器搬进对话界面",
+      "url": "https://www.aibase.com/news/43145",
+      "primary_url": "https://www.aibase.com/news/43145",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "1aba830bd3b21a4c8d446830c7fdb3e41fcaced2",
-          "title": "不到100克的AI新物种:魅族AI小方块亮相，主打跨智能体协同",
-          "title_zh": "不到100克的AI新物种:魅族AI小方块亮相，主打跨智能体协同",
+          "id": "2a97d90e34cb2ef97dc07752e4aed351296ca474",
+          "title": "聊天框里就能听整首歌？ChatGPT 或将把 Spotify 播放器搬进对话界面",
+          "title_zh": "聊天框里就能听整首歌？ChatGPT 或将把 Spotify 播放器搬进对话界面",
           "title_en": null,
-          "title_original": "不到100克的AI新物种:魅族AI小方块亮相，主打跨智能体协同",
-          "summary": null,
+          "title_original": "聊天框里就能听整首歌？ChatGPT 或将把 Spotify 播放器搬进对话界面",
+          "summary": "According to reports, the partnership between ChatGPT and Spotify is expected to receive a key upgrade, and in the future users may be able to listen to full so\nAccording to reports, the partnership between ChatGPT and Spotify is expected to receive a key upgrade, and in the future users may be able to listen to full so\nAccording to reports, the partnership between ChatGPT and Spotify is expected to receive a key upgrade, and in the future users may be able to listen to full so\nExplore AI Fronti",
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/43136",
+          "url": "https://www.aibase.com/news/43145",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-28T08:24:38.370367Z",
+          "published_at": "2026-12-29T01:27:32.882952Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
@@ -607,18 +611,18 @@
       ],
       "items": [
         {
-          "id": "1aba830bd3b21a4c8d446830c7fdb3e41fcaced2",
-          "title": "不到100克的AI新物种:魅族AI小方块亮相，主打跨智能体协同",
-          "title_zh": "不到100克的AI新物种:魅族AI小方块亮相，主打跨智能体协同",
+          "id": "2a97d90e34cb2ef97dc07752e4aed351296ca474",
+          "title": "聊天框里就能听整首歌？ChatGPT 或将把 Spotify 播放器搬进对话界面",
+          "title_zh": "聊天框里就能听整首歌？ChatGPT 或将把 Spotify 播放器搬进对话界面",
           "title_en": null,
-          "title_original": "不到100克的AI新物种:魅族AI小方块亮相，主打跨智能体协同",
-          "summary": null,
+          "title_original": "聊天框里就能听整首歌？ChatGPT 或将把 Spotify 播放器搬进对话界面",
+          "summary": "According to reports, the partnership between ChatGPT and Spotify is expected to receive a key upgrade, and in the future users may be able to listen to full so\nAccording to reports, the partnership between ChatGPT and Spotify is expected to receive a key upgrade, and in the future users may be able to listen to full so\nAccording to reports, the partnership between ChatGPT and Spotify is expected to receive a key upgrade, and in the future users may be able to listen to full so\nExplore AI Fronti",
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/43136",
+          "url": "https://www.aibase.com/news/43145",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-28T08:24:38.370367Z",
+          "published_at": "2026-12-29T01:27:32.882952Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
@@ -630,32 +634,128 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7328,
-      "importance": 0.7328,
-      "importance_score": 0.7328,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8064,
+        "recency": 1.0,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance"
+        "high_ai_relevance",
+        "high_importance"
       ],
-      "earliest_at": "2026-12-28T08:24:38.370367Z",
-      "latest_at": "2026-12-28T08:24:38.370367Z",
+      "earliest_at": "2026-12-29T01:27:32.882952Z",
+      "latest_at": "2026-12-29T01:27:32.882952Z",
       "primary_item": {
-        "id": "1aba830bd3b21a4c8d446830c7fdb3e41fcaced2",
-        "title": "不到100克的AI新物种:魅族AI小方块亮相，主打跨智能体协同",
-        "title_zh": "不到100克的AI新物种:魅族AI小方块亮相，主打跨智能体协同",
+        "id": "2a97d90e34cb2ef97dc07752e4aed351296ca474",
+        "title": "聊天框里就能听整首歌？ChatGPT 或将把 Spotify 播放器搬进对话界面",
+        "title_zh": "聊天框里就能听整首歌？ChatGPT 或将把 Spotify 播放器搬进对话界面",
         "title_en": null,
-        "title_original": "不到100克的AI新物种:魅族AI小方块亮相，主打跨智能体协同",
-        "summary": null,
+        "title_original": "聊天框里就能听整首歌？ChatGPT 或将把 Spotify 播放器搬进对话界面",
+        "summary": "According to reports, the partnership between ChatGPT and Spotify is expected to receive a key upgrade, and in the future users may be able to listen to full so\nAccording to reports, the partnership between ChatGPT and Spotify is expected to receive a key upgrade, and in the future users may be able to listen to full so\nAccording to reports, the partnership between ChatGPT and Spotify is expected to receive a key upgrade, and in the future users may be able to listen to full so\nExplore AI Fronti",
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/43136",
+        "url": "https://www.aibase.com/news/43145",
+        "source": "AIbase",
+        "source_name": "AIbase",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": null
+        }
+      }
+    },
+    {
+      "story_id": "story_96c71470b55a",
+      "title": "腾讯混元开源Hypa并发布Hy4-Hypa:五接口复用Coding Agent Harness，平均成功率34.0%升至64.7%",
+      "url": "https://www.aibase.com/news/43144",
+      "primary_url": "https://www.aibase.com/news/43144",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "71c91de6911259d2f0a9f5337290c870fce76712",
+          "title": "腾讯混元开源Hypa并发布Hy4-Hypa:五接口复用Coding Agent Harness，平均成功率34.0%升至64.7%",
+          "title_zh": "腾讯混元开源Hypa并发布Hy4-Hypa:五接口复用Coding Agent Harness，平均成功率34.0%升至64.7%",
+          "title_en": null,
+          "title_original": "腾讯混元开源Hypa并发布Hy4-Hypa:五接口复用Coding Agent Harness，平均成功率34.0%升至64.7%",
+          "summary": "On December 28, Tencent Hunyuan released and open-sourced the physical agent framework Hypa (Hunyuan Physical Agent), along with Hy4-Hypa trained on Hy4, valida\nOn December 28, Tencent Hunyuan released and open-sourced the physical agent framework Hypa (Hunyuan Physical Agent), along with Hy4-Hypa trained on Hy4, valida\nOn December 28, Tencent Hunyuan released and open-sourced the physical agent framework Hypa (Hunyuan Physical Agent), along with Hy4-Hypa trained on Hy4, valida\nExplore AI Fronti",
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/43144",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-29T01:27:32.882952Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "71c91de6911259d2f0a9f5337290c870fce76712",
+          "title": "腾讯混元开源Hypa并发布Hy4-Hypa:五接口复用Coding Agent Harness，平均成功率34.0%升至64.7%",
+          "title_zh": "腾讯混元开源Hypa并发布Hy4-Hypa:五接口复用Coding Agent Harness，平均成功率34.0%升至64.7%",
+          "title_en": null,
+          "title_original": "腾讯混元开源Hypa并发布Hy4-Hypa:五接口复用Coding Agent Harness，平均成功率34.0%升至64.7%",
+          "summary": "On December 28, Tencent Hunyuan released and open-sourced the physical agent framework Hypa (Hunyuan Physical Agent), along with Hy4-Hypa trained on Hy4, valida\nOn December 28, Tencent Hunyuan released and open-sourced the physical agent framework Hypa (Hunyuan Physical Agent), along with Hy4-Hypa trained on Hy4, valida\nOn December 28, Tencent Hunyuan released and open-sourced the physical agent framework Hypa (Hunyuan Physical Agent), along with Hy4-Hypa trained on Hy4, valida\nExplore AI Fronti",
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/43144",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-29T01:27:32.882952Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-29T01:27:32.882952Z",
+      "latest_at": "2026-12-29T01:27:32.882952Z",
+      "primary_item": {
+        "id": "71c91de6911259d2f0a9f5337290c870fce76712",
+        "title": "腾讯混元开源Hypa并发布Hy4-Hypa:五接口复用Coding Agent Harness，平均成功率34.0%升至64.7%",
+        "title_zh": "腾讯混元开源Hypa并发布Hy4-Hypa:五接口复用Coding Agent Harness，平均成功率34.0%升至64.7%",
+        "title_en": null,
+        "title_original": "腾讯混元开源Hypa并发布Hy4-Hypa:五接口复用Coding Agent Harness，平均成功率34.0%升至64.7%",
+        "summary": "On December 28, Tencent Hunyuan released and open-sourced the physical agent framework Hypa (Hunyuan Physical Agent), along with Hy4-Hypa trained on Hy4, valida\nOn December 28, Tencent Hunyuan released and open-sourced the physical agent framework Hypa (Hunyuan Physical Agent), along with Hy4-Hypa trained on Hy4, valida\nOn December 28, Tencent Hunyuan released and open-sourced the physical agent framework Hypa (Hunyuan Physical Agent), along with Hy4-Hypa trained on Hy4, valida\nExplore AI Fronti",
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/43144",
         "source": "AIbase",
         "source_name": "AIbase",
         "en": {
@@ -667,7 +767,7 @@
     },
     {
       "story_id": "story_9029d96b31c4",
-      "title": "从头开始的 AI 工程 — 从神经网络到生产型 AI，542 个免费课程 / AI Engineering from Scratch — From neural nets to production AI in 542 free lessons",
+      "title": "从头开始的 AI 工程 — 从神经网络到生产型 AI，542 门免费课程 / AI Engineering from Scratch — From neural nets to production AI in 542 free lessons",
       "url": "https://www.producthunt.com/products/ai-engineering-from-scratch",
       "primary_url": "https://www.producthunt.com/products/ai-engineering-from-scratch",
       "source": "Product Hunt",
@@ -675,8 +775,8 @@
       "sources": [
         {
           "id": "186dd6e50e5c55895b38d5c4c1a7459baac48ac2",
-          "title": "从头开始的 AI 工程 — 从神经网络到生产型 AI，542 个免费课程 / AI Engineering from Scratch — From neural nets to production AI in 542 free lessons",
-          "title_zh": "从头开始的 AI 工程 — 从神经网络到生产型 AI，542 个免费课程",
+          "title": "从头开始的 AI 工程 — 从神经网络到生产型 AI，542 门免费课程 / AI Engineering from Scratch — From neural nets to production AI in 542 free lessons",
+          "title_zh": "从头开始的 AI 工程 — 从神经网络到生产型 AI，542 门免费课程",
           "title_en": "AI Engineering from Scratch — From neural nets to production AI in 542 free lessons",
           "title_original": "AI Engineering from Scratch — From neural nets to production AI in 542 free lessons",
           "summary": "From neural nets to production AI in 542 free lessons",
@@ -686,7 +786,7 @@
           "source_name": "Product Hunt",
           "site_id": "producthunt",
           "published_at": "2026-12-18T12:41:32Z",
-          "updated_at": "2026-12-28T23:20:47Z",
+          "updated_at": "2026-12-29T01:30:31Z",
           "recency_basis": "updated_at",
           "en": {
             "title": null,
@@ -724,8 +824,8 @@
       "items": [
         {
           "id": "186dd6e50e5c55895b38d5c4c1a7459baac48ac2",
-          "title": "从头开始的 AI 工程 — 从神经网络到生产型 AI，542 个免费课程 / AI Engineering from Scratch — From neural nets to production AI in 542 free lessons",
-          "title_zh": "从头开始的 AI 工程 — 从神经网络到生产型 AI，542 个免费课程",
+          "title": "从头开始的 AI 工程 — 从神经网络到生产型 AI，542 门免费课程 / AI Engineering from Scratch — From neural nets to production AI in 542 free lessons",
+          "title_zh": "从头开始的 AI 工程 — 从神经网络到生产型 AI，542 门免费课程",
           "title_en": "AI Engineering from Scratch — From neural nets to production AI in 542 free lessons",
           "title_original": "AI Engineering from Scratch — From neural nets to production AI in 542 free lessons",
           "summary": "From neural nets to production AI in 542 free lessons",
@@ -735,7 +835,7 @@
           "source_name": "Product Hunt",
           "site_id": "producthunt",
           "published_at": "2026-12-18T12:41:32Z",
-          "updated_at": "2026-12-28T23:20:47Z",
+          "updated_at": "2026-12-29T01:30:31Z",
           "recency_basis": "updated_at",
           "en": {
             "title": null,
@@ -783,11 +883,11 @@
         "multi_source"
       ],
       "earliest_at": "2026-12-28T14:00:02.734000Z",
-      "latest_at": "2026-12-28T23:20:47Z",
+      "latest_at": "2026-12-29T01:30:31Z",
       "primary_item": {
         "id": "186dd6e50e5c55895b38d5c4c1a7459baac48ac2",
-        "title": "从头开始的 AI 工程 — 从神经网络到生产型 AI，542 个免费课程 / AI Engineering from Scratch — From neural nets to production AI in 542 free lessons",
-        "title_zh": "从头开始的 AI 工程 — 从神经网络到生产型 AI，542 个免费课程",
+        "title": "从头开始的 AI 工程 — 从神经网络到生产型 AI，542 门免费课程 / AI Engineering from Scratch — From neural nets to production AI in 542 free lessons",
+        "title_zh": "从头开始的 AI 工程 — 从神经网络到生产型 AI，542 门免费课程",
         "title_en": "AI Engineering from Scratch — From neural nets to production AI in 542 free lessons",
         "title_original": "AI Engineering from Scratch — From neural nets to production AI in 542 free lessons",
         "summary": "From neural nets to production AI in 542 free lessons",
@@ -795,100 +895,6 @@
         "url": "https://www.producthunt.com/products/ai-engineering-from-scratch",
         "source": "Product Hunt",
         "source_name": "Product Hunt",
-        "en": {
-          "title": null,
-          "summary": null,
-          "reason": null
-        }
-      }
-    },
-    {
-      "story_id": "story_c2048b7b5725",
-      "title": "布罗克曼力挺 Skydive 称活在未来，实时控屏却烧钱惊人",
-      "url": "https://www.aibase.com/news/43137",
-      "primary_url": "https://www.aibase.com/news/43137",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "ca03e5249020a14a30f9395f984789867f428543",
-          "title": "布罗克曼力挺 Skydive 称活在未来，实时控屏却烧钱惊人",
-          "title_zh": "布罗克曼力挺 Skydive 称活在未来，实时控屏却烧钱惊人",
-          "title_en": null,
-          "title_original": "布罗克曼力挺 Skydive 称活在未来，实时控屏却烧钱惊人",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/43137",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-28T08:24:38.370367Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "ca03e5249020a14a30f9395f984789867f428543",
-          "title": "布罗克曼力挺 Skydive 称活在未来，实时控屏却烧钱惊人",
-          "title_zh": "布罗克曼力挺 Skydive 称活在未来，实时控屏却烧钱惊人",
-          "title_en": null,
-          "title_original": "布罗克曼力挺 Skydive 称活在未来，实时控屏却烧钱惊人",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/43137",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-28T08:24:38.370367Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7328,
-      "importance": 0.7328,
-      "importance_score": 0.7328,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.8064,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-28T08:24:38.370367Z",
-      "latest_at": "2026-12-28T08:24:38.370367Z",
-      "primary_item": {
-        "id": "ca03e5249020a14a30f9395f984789867f428543",
-        "title": "布罗克曼力挺 Skydive 称活在未来，实时控屏却烧钱惊人",
-        "title_zh": "布罗克曼力挺 Skydive 称活在未来，实时控屏却烧钱惊人",
-        "title_en": null,
-        "title_original": "布罗克曼力挺 Skydive 称活在未来，实时控屏却烧钱惊人",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/43137",
-        "source": "AIbase",
-        "source_name": "AIbase",
         "en": {
           "title": null,
           "summary": null,
@@ -1084,15 +1090,15 @@
       ],
       "item_count": 4,
       "duplicate_count": 4,
-      "score": 0.5747,
-      "importance": 0.5747,
-      "importance_score": 0.5747,
+      "score": 0.5698,
+      "importance": 0.5698,
+      "importance_score": 0.5698,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8827,
+        "recency": 0.8557,
         "story_heat": 0.75
       },
       "category": "multi_source",
@@ -1133,7 +1139,7 @@
           "title_zh": "欺诈——Anthropic 耻辱墙",
           "title_en": null,
           "title_original": "欺诈——Anthropic 耻辱墙",
-          "summary": "Fraude — Anthropic Wall of Shame. A bilingual public evidence archive of primary sources and community reports.",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://edison-land.github.io/fraude/?lang=en",
           "source": "edison-land.github.io",
@@ -1154,7 +1160,7 @@
           "title_zh": "欺诈——Anthropic 耻辱墙",
           "title_en": "Fraude – Anthropic Wall of Shame",
           "title_original": "Fraude – Anthropic Wall of Shame",
-          "summary": "Fraude — Anthropic Wall of Shame. A bilingual public evidence archive of primary sources and community reports.",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://edison-land.github.io/fraude/?lang=en",
           "source": "Hacker News",
@@ -1175,7 +1181,7 @@
           "title_zh": "欺诈——人为耻辱之墙",
           "title_en": "Fraude – Anthropic Wall of Shame",
           "title_original": "Fraude – Anthropic Wall of Shame",
-          "summary": "Because they are not actually responding to the issues people have\nreply\nreply\nWhen you believe that your success is instrumental to the survival and thriving of the entire world, and your failure increases existential risk and will possibly lead to doom, anything you do can be justified as necessary to this goal. You wound't flinch at any moral transgression, since all seeming transgressions are inconsequential compared to ensuring that you come out on top.\nreply\n\"It would be better to live und",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://news.ycombinator.com/item?id=51093899",
           "source": "hackernews",
@@ -1204,7 +1210,7 @@
           "title_zh": "欺诈——Anthropic 耻辱墙",
           "title_en": null,
           "title_original": "欺诈——Anthropic 耻辱墙",
-          "summary": "Fraude — Anthropic Wall of Shame. A bilingual public evidence archive of primary sources and community reports.",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://edison-land.github.io/fraude/?lang=en",
           "source": "edison-land.github.io",
@@ -1225,7 +1231,7 @@
           "title_zh": "欺诈——Anthropic 耻辱墙",
           "title_en": "Fraude – Anthropic Wall of Shame",
           "title_original": "Fraude – Anthropic Wall of Shame",
-          "summary": "Fraude — Anthropic Wall of Shame. A bilingual public evidence archive of primary sources and community reports.",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://edison-land.github.io/fraude/?lang=en",
           "source": "Hacker News",
@@ -1246,7 +1252,7 @@
           "title_zh": "欺诈——人为耻辱之墙",
           "title_en": "Fraude – Anthropic Wall of Shame",
           "title_original": "Fraude – Anthropic Wall of Shame",
-          "summary": "Because they are not actually responding to the issues people have\nreply\nreply\nWhen you believe that your success is instrumental to the survival and thriving of the entire world, and your failure increases existential risk and will possibly lead to doom, anything you do can be justified as necessary to this goal. You wound't flinch at any moral transgression, since all seeming transgressions are inconsequential compared to ensuring that you come out on top.\nreply\n\"It would be better to live und",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://news.ycombinator.com/item?id=51093899",
           "source": "hackernews",
@@ -1264,15 +1270,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5705,
-      "importance": 0.5705,
-      "importance_score": 0.5705,
+      "score": 0.565,
+      "importance": 0.565,
+      "importance_score": 0.565,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9984,
+        "recency": 0.9679,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1287,7 +1293,7 @@
         "title_zh": "欺诈——Anthropic 耻辱墙",
         "title_en": null,
         "title_original": "欺诈——Anthropic 耻辱墙",
-        "summary": "Fraude — Anthropic Wall of Shame. A bilingual public evidence archive of primary sources and community reports.",
+        "summary": null,
         "recommend_reason_zh": null,
         "url": "https://edison-land.github.io/fraude/?lang=en",
         "source": "edison-land.github.io",
@@ -1313,7 +1319,7 @@
           "title_zh": "Mistral AI披露数据泄露事件，要求用户更换凭证",
           "title_en": null,
           "title_original": "Mistral AI披露数据泄露事件，要求用户更换凭证",
-          "summary": "Title: Mistral AI discloses breach, asks users to rotate credentials\nFinal URL: https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/\nPublished Time: 2026-12-28T10:45:22-05:00\n[![Image 4: BleepingComputer.com logo](https://www.bleepstatic.com/images/site/logo.png)](https://www.bleepingcomputer.com/)\n*   [![Image 5: Kali Linux 2026.4 released with 5 new tools, GNOME 51](https://www.bleepstatic.com/content/hl-images/2025/09/24/thumb/211x13",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach",
           "source": "www.bleepingcomputer.com",
@@ -1384,7 +1390,7 @@
           "title_zh": "Mistral AI披露数据泄露事件，要求用户更换凭证",
           "title_en": null,
           "title_original": "Mistral AI披露数据泄露事件，要求用户更换凭证",
-          "summary": "Title: Mistral AI discloses breach, asks users to rotate credentials\nFinal URL: https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/\nPublished Time: 2026-12-28T10:45:22-05:00\n[![Image 4: BleepingComputer.com logo](https://www.bleepstatic.com/images/site/logo.png)](https://www.bleepingcomputer.com/)\n*   [![Image 5: Kali Linux 2026.4 released with 5 new tools, GNOME 51](https://www.bleepstatic.com/content/hl-images/2025/09/24/thumb/211x13",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach",
           "source": "www.bleepingcomputer.com",
@@ -1444,15 +1450,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5657,
-      "importance": 0.5657,
-      "importance_score": 0.5657,
+      "score": 0.5604,
+      "importance": 0.5604,
+      "importance_score": 0.5604,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9718,
+        "recency": 0.9421,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1467,7 +1473,7 @@
         "title_zh": "Mistral AI披露数据泄露事件，要求用户更换凭证",
         "title_en": null,
         "title_original": "Mistral AI披露数据泄露事件，要求用户更换凭证",
-        "summary": "Title: Mistral AI discloses breach, asks users to rotate credentials\nFinal URL: https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/\nPublished Time: 2026-12-28T10:45:22-05:00\n[![Image 4: BleepingComputer.com logo](https://www.bleepstatic.com/images/site/logo.png)](https://www.bleepingcomputer.com/)\n*   [![Image 5: Kali Linux 2026.4 released with 5 new tools, GNOME 51](https://www.bleepstatic.com/content/hl-images/2025/09/24/thumb/211x13",
+        "summary": null,
         "recommend_reason_zh": null,
         "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach",
         "source": "www.bleepingcomputer.com",
@@ -1493,7 +1499,7 @@
           "title_zh": "检查 Claude 的木马是否在你的设备上运行",
           "title_en": null,
           "title_original": "检查 Claude 的木马是否在你的设备上运行",
-          "summary": "Check whether Claude Desktop's hidden device check ran on your computer and whether it was installed - LayoutXML/Umber-Finch-check\nCheck whether Claude Desktop's hidden device check ran on your computer and whether it was installed - LayoutXML/Umber-Finch-check\nCheck whether Claude Desktop's hidden device check ran on your computer and whether it was installed - LayoutXML/Umber-Finch-check\nCheck whether Claude Desktop's hidden device check ran on your computer and whether it was installed\nDid Cl",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://github.com/LayoutXML/Umber-Finch-check",
           "source": "github.com",
@@ -1564,7 +1570,7 @@
           "title_zh": "检查 Claude 的木马是否在你的设备上运行",
           "title_en": null,
           "title_original": "检查 Claude 的木马是否在你的设备上运行",
-          "summary": "Check whether Claude Desktop's hidden device check ran on your computer and whether it was installed - LayoutXML/Umber-Finch-check\nCheck whether Claude Desktop's hidden device check ran on your computer and whether it was installed - LayoutXML/Umber-Finch-check\nCheck whether Claude Desktop's hidden device check ran on your computer and whether it was installed - LayoutXML/Umber-Finch-check\nCheck whether Claude Desktop's hidden device check ran on your computer and whether it was installed\nDid Cl",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://github.com/LayoutXML/Umber-Finch-check",
           "source": "github.com",
@@ -1624,15 +1630,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5657,
-      "importance": 0.5657,
-      "importance_score": 0.5657,
+      "score": 0.5604,
+      "importance": 0.5604,
+      "importance_score": 0.5604,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9718,
+        "recency": 0.9421,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1647,11 +1653,105 @@
         "title_zh": "检查 Claude 的木马是否在你的设备上运行",
         "title_en": null,
         "title_original": "检查 Claude 的木马是否在你的设备上运行",
-        "summary": "Check whether Claude Desktop's hidden device check ran on your computer and whether it was installed - LayoutXML/Umber-Finch-check\nCheck whether Claude Desktop's hidden device check ran on your computer and whether it was installed - LayoutXML/Umber-Finch-check\nCheck whether Claude Desktop's hidden device check ran on your computer and whether it was installed - LayoutXML/Umber-Finch-check\nCheck whether Claude Desktop's hidden device check ran on your computer and whether it was installed\nDid Cl",
+        "summary": null,
         "recommend_reason_zh": null,
         "url": "https://github.com/LayoutXML/Umber-Finch-check",
         "source": "github.com",
         "source_name": "Buzzing",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": null
+        }
+      }
+    },
+    {
+      "story_id": "story_eb96ad1e84eb",
+      "title": "Claude 桌面版被曝内置检测模块，官方称系反滥用测试",
+      "url": "https://www.aibase.com/news/43143",
+      "primary_url": "https://www.aibase.com/news/43143",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "c166de752a07051b9cb0634bb738a8a7170b3ce7",
+          "title": "Claude 桌面版被曝内置检测模块，官方称系反滥用测试",
+          "title_zh": "Claude 桌面版被曝内置检测模块，官方称系反滥用测试",
+          "title_en": null,
+          "title_original": "Claude 桌面版被曝内置检测模块，官方称系反滥用测试",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/43143",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-28T11:18:31.441642Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "c166de752a07051b9cb0634bb738a8a7170b3ce7",
+          "title": "Claude 桌面版被曝内置检测模块，官方称系反滥用测试",
+          "title_zh": "Claude 桌面版被曝内置检测模块，官方称系反滥用测试",
+          "title_en": null,
+          "title_original": "Claude 桌面版被曝内置检测模块，官方称系反滥用测试",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/43143",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-28T11:18:31.441642Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7343,
+      "importance": 0.7343,
+      "importance_score": 0.7343,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.8152,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance"
+      ],
+      "earliest_at": "2026-12-28T11:18:31.441642Z",
+      "latest_at": "2026-12-28T11:18:31.441642Z",
+      "primary_item": {
+        "id": "c166de752a07051b9cb0634bb738a8a7170b3ce7",
+        "title": "Claude 桌面版被曝内置检测模块，官方称系反滥用测试",
+        "title_zh": "Claude 桌面版被曝内置检测模块，官方称系反滥用测试",
+        "title_en": null,
+        "title_original": "Claude 桌面版被曝内置检测模块，官方称系反滥用测试",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/43143",
+        "source": "AIbase",
+        "source_name": "AIbase",
         "en": {
           "title": null,
           "summary": null,
@@ -1804,15 +1904,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5559,
-      "importance": 0.5559,
-      "importance_score": 0.5559,
+      "score": 0.5509,
+      "importance": 0.5509,
+      "importance_score": 0.5509,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9173,
+        "recency": 0.8893,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1832,100 +1932,6 @@
         "url": "https://fastapi.tiangolo.com/tutorial/mcp",
         "source": "fastapi.tiangolo.com",
         "source_name": "Buzzing",
-        "en": {
-          "title": null,
-          "summary": null,
-          "reason": null
-        }
-      }
-    },
-    {
-      "story_id": "story_beb60b4be39d",
-      "title": "用代码拍电影不再拼软件，Bloodshot 开源一站式影视工坊",
-      "url": "https://www.aibase.com/news/43138",
-      "primary_url": "https://www.aibase.com/news/43138",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "389f30346d6a64401d8955a1a7c430e5525915c4",
-          "title": "用代码拍电影不再拼软件，Bloodshot 开源一站式影视工坊",
-          "title_zh": "用代码拍电影不再拼软件，Bloodshot 开源一站式影视工坊",
-          "title_en": null,
-          "title_original": "用代码拍电影不再拼软件，Bloodshot 开源一站式影视工坊",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/43138",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-28T08:24:38.370367Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "389f30346d6a64401d8955a1a7c430e5525915c4",
-          "title": "用代码拍电影不再拼软件，Bloodshot 开源一站式影视工坊",
-          "title_zh": "用代码拍电影不再拼软件，Bloodshot 开源一站式影视工坊",
-          "title_en": null,
-          "title_original": "用代码拍电影不再拼软件，Bloodshot 开源一站式影视工坊",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/43138",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-28T08:24:38.370367Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7328,
-      "importance": 0.7328,
-      "importance_score": 0.7328,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.8064,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-28T08:24:38.370367Z",
-      "latest_at": "2026-12-28T08:24:38.370367Z",
-      "primary_item": {
-        "id": "389f30346d6a64401d8955a1a7c430e5525915c4",
-        "title": "用代码拍电影不再拼软件，Bloodshot 开源一站式影视工坊",
-        "title_zh": "用代码拍电影不再拼软件，Bloodshot 开源一站式影视工坊",
-        "title_en": null,
-        "title_original": "用代码拍电影不再拼软件，Bloodshot 开源一站式影视工坊",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/43138",
-        "source": "AIbase",
-        "source_name": "AIbase",
         "en": {
           "title": null,
           "summary": null,
@@ -2078,15 +2084,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5497,
-      "importance": 0.5497,
-      "importance_score": 0.5497,
+      "score": 0.5448,
+      "importance": 0.5448,
+      "importance_score": 0.5448,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8827,
+        "recency": 0.8557,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -2114,6 +2120,280 @@
       }
     },
     {
+      "story_id": "story_2f58dbab4af4",
+      "title": "Show HN：Uncraq：在浏览器中将 Humpty Dumpty 与 AI 重新组合在一起 / Show HN: Uncraq: Put Humpty Dumpty back together with AI in the browser",
+      "url": "https://omalled.com/projects/apps/uncraq",
+      "primary_url": "https://omalled.com/projects/apps/uncraq",
+      "source": "Hacker News",
+      "source_name": "TechURLs",
+      "sources": [
+        {
+          "id": "feb6f2c1a91736b7118cf73312178046dd19ea98",
+          "title": "Show HN：Uncraq：在浏览器中将 Humpty Dumpty 与 AI 重新组合在一起 / Show HN: Uncraq: Put Humpty Dumpty back together with AI in the browser",
+          "title_zh": "Show HN：Uncraq：在浏览器中将 Humpty Dumpty 与 AI 重新组合在一起",
+          "title_en": "Show HN: Uncraq: Put Humpty Dumpty back together with AI in the browser",
+          "title_original": "Show HN: Uncraq: Put Humpty Dumpty back together with AI in the browser",
+          "summary": "Slide across the Mona Lisa to see its network of cracks disappear. Try Uncraq on your own image, entirely in your browser.\nSlide across the Mona Lisa to see its network of cracks disappear. Try Uncraq on your own image, entirely in your browser.\nDrop a JPEG, PNG or WebP here, or choose an image from your device.\nRestoration runs on your device. If you use a URL, your browser requests the image directly from its host.\nCraquelure is the network of cracks that form in a painting as it ages. Uncraq ",
+          "recommend_reason_zh": null,
+          "url": "https://omalled.com/projects/apps/uncraq",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-29T00:28:19Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "26b80b5f1bb6b64569a87936affbcda52cf182be",
+          "title": "Show HN：Uncraq：在浏览器中将 Humpty Dumpty 与 AI 重新组合在一起 / Show HN: Uncraq: Put Humpty Dumpty back together with AI in the browser",
+          "title_zh": "Show HN：Uncraq：在浏览器中将 Humpty Dumpty 与 AI 重新组合在一起",
+          "title_en": "Show HN: Uncraq: Put Humpty Dumpty back together with AI in the browser",
+          "title_original": "Show HN: Uncraq: Put Humpty Dumpty back together with AI in the browser",
+          "summary": "You can try it with WebGPU in your browser -- it's pretty quick even on a phone. There's a lot of variety in crack patterns and this model doesn't work universally. If you find a painting where it doesn't do well, please let me know. I want to add more training data and improve the model. Images where it fails are really helpful for this.",
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51096951",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-29T00:28:19Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News",
+        "hackernews"
+      ],
+      "items": [
+        {
+          "id": "feb6f2c1a91736b7118cf73312178046dd19ea98",
+          "title": "Show HN：Uncraq：在浏览器中将 Humpty Dumpty 与 AI 重新组合在一起 / Show HN: Uncraq: Put Humpty Dumpty back together with AI in the browser",
+          "title_zh": "Show HN：Uncraq：在浏览器中将 Humpty Dumpty 与 AI 重新组合在一起",
+          "title_en": "Show HN: Uncraq: Put Humpty Dumpty back together with AI in the browser",
+          "title_original": "Show HN: Uncraq: Put Humpty Dumpty back together with AI in the browser",
+          "summary": "Slide across the Mona Lisa to see its network of cracks disappear. Try Uncraq on your own image, entirely in your browser.\nSlide across the Mona Lisa to see its network of cracks disappear. Try Uncraq on your own image, entirely in your browser.\nDrop a JPEG, PNG or WebP here, or choose an image from your device.\nRestoration runs on your device. If you use a URL, your browser requests the image directly from its host.\nCraquelure is the network of cracks that form in a painting as it ages. Uncraq ",
+          "recommend_reason_zh": null,
+          "url": "https://omalled.com/projects/apps/uncraq",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-29T00:28:19Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "26b80b5f1bb6b64569a87936affbcda52cf182be",
+          "title": "Show HN：Uncraq：在浏览器中将 Humpty Dumpty 与 AI 重新组合在一起 / Show HN: Uncraq: Put Humpty Dumpty back together with AI in the browser",
+          "title_zh": "Show HN：Uncraq：在浏览器中将 Humpty Dumpty 与 AI 重新组合在一起",
+          "title_en": "Show HN: Uncraq: Put Humpty Dumpty back together with AI in the browser",
+          "title_original": "Show HN: Uncraq: Put Humpty Dumpty back together with AI in the browser",
+          "summary": "You can try it with WebGPU in your browser -- it's pretty quick even on a phone. There's a lot of variety in crack patterns and this model doesn't work universally. If you find a painting where it doesn't do well, please let me know. I want to add more training data and improve the model. Images where it fails are really helpful for this.",
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51096951",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-29T00:28:19Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5433,
+      "importance": 0.5433,
+      "importance_score": 0.5433,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9858,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-29T00:28:19Z",
+      "latest_at": "2026-12-29T00:28:19Z",
+      "primary_item": {
+        "id": "feb6f2c1a91736b7118cf73312178046dd19ea98",
+        "title": "Show HN：Uncraq：在浏览器中将 Humpty Dumpty 与 AI 重新组合在一起 / Show HN: Uncraq: Put Humpty Dumpty back together with AI in the browser",
+        "title_zh": "Show HN：Uncraq：在浏览器中将 Humpty Dumpty 与 AI 重新组合在一起",
+        "title_en": "Show HN: Uncraq: Put Humpty Dumpty back together with AI in the browser",
+        "title_original": "Show HN: Uncraq: Put Humpty Dumpty back together with AI in the browser",
+        "summary": "Slide across the Mona Lisa to see its network of cracks disappear. Try Uncraq on your own image, entirely in your browser.\nSlide across the Mona Lisa to see its network of cracks disappear. Try Uncraq on your own image, entirely in your browser.\nDrop a JPEG, PNG or WebP here, or choose an image from your device.\nRestoration runs on your device. If you use a URL, your browser requests the image directly from its host.\nCraquelure is the network of cracks that form in a painting as it ages. Uncraq ",
+        "recommend_reason_zh": null,
+        "url": "https://omalled.com/projects/apps/uncraq",
+        "source": "Hacker News",
+        "source_name": "TechURLs",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": null
+        }
+      }
+    },
+    {
+      "story_id": "story_5fec7955258b",
+      "title": "Claude Desktop 悄悄对用户电脑进行隐藏系统检查 / Claude Desktop Quietly Ran Hidden System Checks On Users' PCs",
+      "url": "https://yro.slashdot.org/story/26/12/28/2224211/claude-desktop-quietly-ran-hidden-system-checks-on-users-pcs",
+      "primary_url": "https://yro.slashdot.org/story/26/12/28/2224211/claude-desktop-quietly-ran-hidden-system-checks-on-users-pcs",
+      "source": "Slashdot",
+      "source_name": "TechURLs",
+      "sources": [
+        {
+          "id": "15528c97ed205a4cebfb1c9cd01db2c71da49b1c",
+          "title": "Claude Desktop 悄悄对用户电脑进行隐藏系统检查 / Claude Desktop Quietly Ran Hidden System Checks On Users' PCs",
+          "title_zh": "Claude Desktop 悄悄对用户电脑进行隐藏系统检查",
+          "title_en": "Claude Desktop Quietly Ran Hidden System Checks On Users' PCs",
+          "title_original": "Claude Desktop Quietly Ran Hidden System Checks On Users' PCs",
+          "summary": "Title: Claude Desktop Quietly Ran Hidden System Checks On Users' PCs - Slashdot\n187173296 story[![Image 1: Privacy](https://a.fsdn.com/sd/topics/privacy_64.png)](https://yro.slashdot.org/index2.pl?fhfilter=privacy)\nPosted by [BeauHD](https://www.linkedin.com/in/beauhd/)on Monday December 28, 2026 @07:00PM from the not-a-good-look dept.\nAnthropic's Addy Osmani, who works on Claude Code, has [confirmed](https://x.com/addyosmani/status/2137276318526148657?9W=MVHrBDcqat7zqJvbom8&s=20) that the compa",
+          "recommend_reason_zh": null,
+          "url": "https://yro.slashdot.org/story/26/12/28/2224211/claude-desktop-quietly-ran-hidden-system-checks-on-users-pcs",
+          "source": "Slashdot",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-29T00:00:00Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "94e2b6d9de83e2b7f1c67962cbf0c88a5548818f",
+          "title": "Claude Desktop 对用户的 PC 运行隐藏的系统检查 / Claude Desktop ran hidden system checks on users' PCs",
+          "title_zh": "Claude Desktop 对用户的 PC 运行隐藏的系统检查",
+          "title_en": "Claude Desktop ran hidden system checks on users' PCs",
+          "title_original": "Claude Desktop ran hidden system checks on users' PCs",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.neowin.net/news/claude-desktop-quietly-ran-hidden-system-checks-on-users-pcs",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-28T18:51:26Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News · 24h最热",
+        "Slashdot"
+      ],
+      "items": [
+        {
+          "id": "15528c97ed205a4cebfb1c9cd01db2c71da49b1c",
+          "title": "Claude Desktop 悄悄对用户电脑进行隐藏系统检查 / Claude Desktop Quietly Ran Hidden System Checks On Users' PCs",
+          "title_zh": "Claude Desktop 悄悄对用户电脑进行隐藏系统检查",
+          "title_en": "Claude Desktop Quietly Ran Hidden System Checks On Users' PCs",
+          "title_original": "Claude Desktop Quietly Ran Hidden System Checks On Users' PCs",
+          "summary": "Title: Claude Desktop Quietly Ran Hidden System Checks On Users' PCs - Slashdot\n187173296 story[![Image 1: Privacy](https://a.fsdn.com/sd/topics/privacy_64.png)](https://yro.slashdot.org/index2.pl?fhfilter=privacy)\nPosted by [BeauHD](https://www.linkedin.com/in/beauhd/)on Monday December 28, 2026 @07:00PM from the not-a-good-look dept.\nAnthropic's Addy Osmani, who works on Claude Code, has [confirmed](https://x.com/addyosmani/status/2137276318526148657?9W=MVHrBDcqat7zqJvbom8&s=20) that the compa",
+          "recommend_reason_zh": null,
+          "url": "https://yro.slashdot.org/story/26/12/28/2224211/claude-desktop-quietly-ran-hidden-system-checks-on-users-pcs",
+          "source": "Slashdot",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-29T00:00:00Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "94e2b6d9de83e2b7f1c67962cbf0c88a5548818f",
+          "title": "Claude Desktop 对用户的 PC 运行隐藏的系统检查 / Claude Desktop ran hidden system checks on users' PCs",
+          "title_zh": "Claude Desktop 对用户的 PC 运行隐藏的系统检查",
+          "title_en": "Claude Desktop ran hidden system checks on users' PCs",
+          "title_original": "Claude Desktop ran hidden system checks on users' PCs",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.neowin.net/news/claude-desktop-quietly-ran-hidden-system-checks-on-users-pcs",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-28T18:51:26Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.542,
+      "importance": 0.542,
+      "importance_score": 0.542,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9791,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-28T18:51:26Z",
+      "latest_at": "2026-12-29T00:00:00Z",
+      "primary_item": {
+        "id": "15528c97ed205a4cebfb1c9cd01db2c71da49b1c",
+        "title": "Claude Desktop 悄悄对用户电脑进行隐藏系统检查 / Claude Desktop Quietly Ran Hidden System Checks On Users' PCs",
+        "title_zh": "Claude Desktop 悄悄对用户电脑进行隐藏系统检查",
+        "title_en": "Claude Desktop Quietly Ran Hidden System Checks On Users' PCs",
+        "title_original": "Claude Desktop Quietly Ran Hidden System Checks On Users' PCs",
+        "summary": "Title: Claude Desktop Quietly Ran Hidden System Checks On Users' PCs - Slashdot\n187173296 story[![Image 1: Privacy](https://a.fsdn.com/sd/topics/privacy_64.png)](https://yro.slashdot.org/index2.pl?fhfilter=privacy)\nPosted by [BeauHD](https://www.linkedin.com/in/beauhd/)on Monday December 28, 2026 @07:00PM from the not-a-good-look dept.\nAnthropic's Addy Osmani, who works on Claude Code, has [confirmed](https://x.com/addyosmani/status/2137276318526148657?9W=MVHrBDcqat7zqJvbom8&s=20) that the compa",
+        "recommend_reason_zh": null,
+        "url": "https://yro.slashdot.org/story/26/12/28/2224211/claude-desktop-quietly-ran-hidden-system-checks-on-users-pcs",
+        "source": "Slashdot",
+        "source_name": "TechURLs",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": null
+        }
+      }
+    },
+    {
       "story_id": "story_568dd7dea55e",
       "title": "一位 DeepSeek 工程师的内心世界",
       "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
@@ -2127,7 +2407,7 @@
           "title_zh": "一位 DeepSeek 工程师的内心世界",
           "title_en": null,
           "title_original": "一位 DeepSeek 工程师的内心世界",
-          "summary": "In a newly published year-end essay, DeepSeek engineer Liu Shengyu reflects on the China- US AI race, the future of humanity, and a summer that already feels like a lost golden age\nIn a newly published year-end essay, DeepSeek engineer Liu Shengyu reflects on the China- US AI race, the future of humanity, and a summer that already feels like a lost golden age\nIn a newly published year-end essay, DeepSeek engineer Liu Shengyu reflects on the China- US AI race, the future of humanity, and a summer",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
           "source": "www.fredgao.com",
@@ -2143,7 +2423,7 @@
           }
         },
         {
-          "id": "6fc34ab880c0aac8aa6cabe5e3a2f89606f3eab4",
+          "id": "d1c414e1e28e220c18151524973799c07be5a7eb",
           "title": "一位 DeepSeek 工程师的内心世界 / The Mind of a DeepSeek Engineer",
           "title_zh": "一位 DeepSeek 工程师的内心世界",
           "title_en": "The Mind of a DeepSeek Engineer",
@@ -2151,9 +2431,9 @@
           "summary": null,
           "recommend_reason_zh": null,
           "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
           "published_at": "2026-12-28T19:51:59Z",
           "updated_at": null,
           "recency_basis": null,
@@ -2166,7 +2446,7 @@
       ],
       "source_count": 2,
       "source_names": [
-        "Hacker News",
+        "Hacker News · 24h最热",
         "www.fredgao.com"
       ],
       "items": [
@@ -2176,7 +2456,7 @@
           "title_zh": "一位 DeepSeek 工程师的内心世界",
           "title_en": null,
           "title_original": "一位 DeepSeek 工程师的内心世界",
-          "summary": "In a newly published year-end essay, DeepSeek engineer Liu Shengyu reflects on the China- US AI race, the future of humanity, and a summer that already feels like a lost golden age\nIn a newly published year-end essay, DeepSeek engineer Liu Shengyu reflects on the China- US AI race, the future of humanity, and a summer that already feels like a lost golden age\nIn a newly published year-end essay, DeepSeek engineer Liu Shengyu reflects on the China- US AI race, the future of humanity, and a summer",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
           "source": "www.fredgao.com",
@@ -2192,7 +2472,7 @@
           }
         },
         {
-          "id": "6fc34ab880c0aac8aa6cabe5e3a2f89606f3eab4",
+          "id": "d1c414e1e28e220c18151524973799c07be5a7eb",
           "title": "一位 DeepSeek 工程师的内心世界 / The Mind of a DeepSeek Engineer",
           "title_zh": "一位 DeepSeek 工程师的内心世界",
           "title_en": "The Mind of a DeepSeek Engineer",
@@ -2200,9 +2480,9 @@
           "summary": null,
           "recommend_reason_zh": null,
           "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
           "published_at": "2026-12-28T19:51:59Z",
           "updated_at": null,
           "recency_basis": null,
@@ -2215,15 +2495,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5428,
-      "importance": 0.5428,
-      "importance_score": 0.5428,
+      "score": 0.5373,
+      "importance": 0.5373,
+      "importance_score": 0.5373,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9831,
+        "recency": 0.9531,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -2238,7 +2518,7 @@
         "title_zh": "一位 DeepSeek 工程师的内心世界",
         "title_en": null,
         "title_original": "一位 DeepSeek 工程师的内心世界",
-        "summary": "In a newly published year-end essay, DeepSeek engineer Liu Shengyu reflects on the China- US AI race, the future of humanity, and a summer that already feels like a lost golden age\nIn a newly published year-end essay, DeepSeek engineer Liu Shengyu reflects on the China- US AI race, the future of humanity, and a summer that already feels like a lost golden age\nIn a newly published year-end essay, DeepSeek engineer Liu Shengyu reflects on the China- US AI race, the future of humanity, and a summer",
+        "summary": null,
         "recommend_reason_zh": null,
         "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
         "source": "www.fredgao.com",
@@ -2264,7 +2544,7 @@
           "title_zh": "是时候摆脱 Claude 了",
           "title_en": null,
           "title_original": "是时候摆脱 Claude 了",
-          "summary": "Why are people leaving Claude? Read the latest news on research limits, bans and appeals. Compare alternatives and learn how to export your data and cancel.\nWhy are people leaving Claude? Read the latest news on research limits, bans and appeals. Compare alternatives and learn how to export your data and cancel.\nWhy are people leaving Claude? Read the latest news on research limits, bans and appeals. Compare alternatives and learn how to export your data and cancel.\nDeClaude is a community call ",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://de-claude.net",
           "source": "de-claude.net",
@@ -2313,7 +2593,7 @@
           "title_zh": "是时候摆脱 Claude 了",
           "title_en": null,
           "title_original": "是时候摆脱 Claude 了",
-          "summary": "Why are people leaving Claude? Read the latest news on research limits, bans and appeals. Compare alternatives and learn how to export your data and cancel.\nWhy are people leaving Claude? Read the latest news on research limits, bans and appeals. Compare alternatives and learn how to export your data and cancel.\nWhy are people leaving Claude? Read the latest news on research limits, bans and appeals. Compare alternatives and learn how to export your data and cancel.\nDeClaude is a community call ",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://de-claude.net",
           "source": "de-claude.net",
@@ -2352,15 +2632,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5407,
-      "importance": 0.5407,
-      "importance_score": 0.5407,
+      "score": 0.5354,
+      "importance": 0.5354,
+      "importance_score": 0.5354,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9718,
+        "recency": 0.9421,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -2375,327 +2655,10 @@
         "title_zh": "是时候摆脱 Claude 了",
         "title_en": null,
         "title_original": "是时候摆脱 Claude 了",
-        "summary": "Why are people leaving Claude? Read the latest news on research limits, bans and appeals. Compare alternatives and learn how to export your data and cancel.\nWhy are people leaving Claude? Read the latest news on research limits, bans and appeals. Compare alternatives and learn how to export your data and cancel.\nWhy are people leaving Claude? Read the latest news on research limits, bans and appeals. Compare alternatives and learn how to export your data and cancel.\nDeClaude is a community call ",
+        "summary": null,
         "recommend_reason_zh": null,
         "url": "https://de-claude.net",
         "source": "de-claude.net",
-        "source_name": "Buzzing",
-        "en": {
-          "title": null,
-          "summary": null,
-          "reason": null
-        }
-      }
-    },
-    {
-      "story_id": "story_a4180d7a7335",
-      "title": "Claude Saved Logins — Let Claude sign in to websites and keep working for you",
-      "url": "https://www.producthunt.com/products/claude",
-      "primary_url": "https://www.producthunt.com/products/claude",
-      "source": "Product Hunt",
-      "source_name": "Product Hunt",
-      "sources": [
-        {
-          "id": "4548b1e0fbd139f3bff9bad968786886db54e093",
-          "title": "Claude Saved Logins — Let Claude sign in to websites and keep working for you",
-          "title_zh": null,
-          "title_en": "Claude Saved Logins — Let Claude sign in to websites and keep working for you",
-          "title_original": "Claude Saved Logins — Let Claude sign in to websites and keep working for you",
-          "summary": "Let Claude sign in to websites and keep working for you",
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/claude",
-          "source": "Product Hunt",
-          "source_name": "Product Hunt",
-          "site_id": "producthunt",
-          "published_at": "2026-12-27T19:10:47Z",
-          "updated_at": "2026-12-28T11:10:09Z",
-          "recency_basis": "updated_at",
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "a569fcd17f0b761aa849dcdab4656fd9f9f83ba6",
-          "title": "Claude跨项目消息传递 / Claude Cross-Project Messaging",
-          "title_zh": "Claude跨项目消息传递",
-          "title_en": "Claude Cross-Project Messaging",
-          "title_original": "Claude Cross-Project Messaging",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/claude",
-          "source": "producthunt",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-28T14:00:02.734000Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Product Hunt",
-        "producthunt"
-      ],
-      "items": [
-        {
-          "id": "4548b1e0fbd139f3bff9bad968786886db54e093",
-          "title": "Claude Saved Logins — Let Claude sign in to websites and keep working for you",
-          "title_zh": null,
-          "title_en": "Claude Saved Logins — Let Claude sign in to websites and keep working for you",
-          "title_original": "Claude Saved Logins — Let Claude sign in to websites and keep working for you",
-          "summary": "Let Claude sign in to websites and keep working for you",
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/claude",
-          "source": "Product Hunt",
-          "source_name": "Product Hunt",
-          "site_id": "producthunt",
-          "published_at": "2026-12-27T19:10:47Z",
-          "updated_at": "2026-12-28T11:10:09Z",
-          "recency_basis": "updated_at",
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "a569fcd17f0b761aa849dcdab4656fd9f9f83ba6",
-          "title": "Claude跨项目消息传递 / Claude Cross-Project Messaging",
-          "title_zh": "Claude跨项目消息传递",
-          "title_en": "Claude Cross-Project Messaging",
-          "title_original": "Claude Cross-Project Messaging",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/claude",
-          "source": "producthunt",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-28T14:00:02.734000Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5653,
-      "importance": 0.5653,
-      "importance_score": 0.5653,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.54,
-        "ai_relevance": 0.65,
-        "recency": 0.8392,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-28T11:10:09Z",
-      "latest_at": "2026-12-28T14:00:02.734000Z",
-      "primary_item": {
-        "id": "4548b1e0fbd139f3bff9bad968786886db54e093",
-        "title": "Claude Saved Logins — Let Claude sign in to websites and keep working for you",
-        "title_zh": null,
-        "title_en": "Claude Saved Logins — Let Claude sign in to websites and keep working for you",
-        "title_original": "Claude Saved Logins — Let Claude sign in to websites and keep working for you",
-        "summary": "Let Claude sign in to websites and keep working for you",
-        "recommend_reason_zh": null,
-        "url": "https://www.producthunt.com/products/claude",
-        "source": "Product Hunt",
-        "source_name": "Product Hunt",
-        "en": {
-          "title": null,
-          "summary": null,
-          "reason": null
-        }
-      }
-    },
-    {
-      "story_id": "story_11300e5ee784",
-      "title": "2050年的AI：三大执念与一个乌托邦",
-      "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia",
-      "primary_url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia",
-      "source": "royalsociety.org",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "1e1df8b56b65504e621b50331cc7a73304c68edc",
-          "title": "2050年的AI：三大执念与一个乌托邦",
-          "title_zh": "2050年的AI：三大执念与一个乌托邦",
-          "title_en": null,
-          "title_original": "2050年的AI：三大执念与一个乌托邦",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia",
-          "source": "royalsociety.org",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-28T06:55:25.521000Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "53f3a9dcba479134472a794d24a5d18beb34ebbb",
-          "title": "2050年的AI：三大执念与一个乌托邦 / AI in 2050: Three obsessions and a utopia",
-          "title_zh": "2050年的AI：三大执念与一个乌托邦",
-          "title_en": "AI in 2050: Three obsessions and a utopia",
-          "title_original": "AI in 2050: Three obsessions and a utopia",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-28T00:19:36Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "21980076477ef220209db36a814eb93a73a5d40e",
-          "title": "AI in 2050: Three obsessions and a utopia",
-          "title_zh": null,
-          "title_en": "AI in 2050: Three obsessions and a utopia",
-          "title_original": "AI in 2050: Three obsessions and a utopia",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51079804",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-28T00:19:36Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "hackernews",
-        "royalsociety.org"
-      ],
-      "items": [
-        {
-          "id": "1e1df8b56b65504e621b50331cc7a73304c68edc",
-          "title": "2050年的AI：三大执念与一个乌托邦",
-          "title_zh": "2050年的AI：三大执念与一个乌托邦",
-          "title_en": null,
-          "title_original": "2050年的AI：三大执念与一个乌托邦",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia",
-          "source": "royalsociety.org",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-28T06:55:25.521000Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "53f3a9dcba479134472a794d24a5d18beb34ebbb",
-          "title": "2050年的AI：三大执念与一个乌托邦 / AI in 2050: Three obsessions and a utopia",
-          "title_zh": "2050年的AI：三大执念与一个乌托邦",
-          "title_en": "AI in 2050: Three obsessions and a utopia",
-          "title_original": "AI in 2050: Three obsessions and a utopia",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-28T00:19:36Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "21980076477ef220209db36a814eb93a73a5d40e",
-          "title": "AI in 2050: Three obsessions and a utopia",
-          "title_zh": null,
-          "title_en": "AI in 2050: Three obsessions and a utopia",
-          "title_original": "AI in 2050: Three obsessions and a utopia",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51079804",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-28T00:19:36Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.5329,
-      "importance": 0.5329,
-      "importance_score": 0.5329,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.7893,
-        "story_heat": 0.5
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-28T00:19:36Z",
-      "latest_at": "2026-12-28T06:55:25.521000Z",
-      "primary_item": {
-        "id": "1e1df8b56b65504e621b50331cc7a73304c68edc",
-        "title": "2050年的AI：三大执念与一个乌托邦",
-        "title_zh": "2050年的AI：三大执念与一个乌托邦",
-        "title_en": null,
-        "title_original": "2050年的AI：三大执念与一个乌托邦",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia",
-        "source": "royalsociety.org",
         "source_name": "Buzzing",
         "en": {
           "title": null,
