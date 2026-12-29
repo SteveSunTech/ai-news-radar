@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T17:21:32.325809Z",
+  "generated_at": "2026-12-29T21:21:32.900813Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
@@ -17,13 +17,153 @@
           "title_zh": "Niels Provos 谈 bcrypt、蜜罐、AI 代理，以及想象事情如何出错",
           "title_en": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
           "title_original": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
-          "summary": "The co-creator of bcrypt talks about writing crypto code in Canada, the alleged birth of the hackathon, Google Safe Browsing, securing AI agents, cybersecurity EDM, and the forge.\nThe co-creator of bcrypt talks about writing crypto code in Canada, the alleged birth of the hackathon, Google Safe Browsing, securing AI agents, cybersecurity EDM, and the forge.\nCategories\nLearn about artificial intelligence and machine learning across the GitHub ecosystem and the wider industry.\nLearn how to build w",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong",
           "source": "GitHub AI & ML",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
           "published_at": "2026-12-29T16:00:00Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "4e1845328c6aa34e0059cde23acbc0cd6dbcf9bb",
+          "title": "Niels Provos 谈 bcrypt、蜜罐、AI 代理，以及想象事情如何出错 / Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+          "title_zh": "Niels Provos 谈 bcrypt、蜜罐、AI 代理，以及想象事情如何出错",
+          "title_en": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+          "title_original": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51106096",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-29T16:35:56Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "GitHub AI & ML",
+        "hackernews"
+      ],
+      "items": [
+        {
+          "id": "eaa7f87309b19e36ccceccba8ade49c04657d06d",
+          "title": "Niels Provos 谈 bcrypt、蜜罐、AI 代理，以及想象事情如何出错 / Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+          "title_zh": "Niels Provos 谈 bcrypt、蜜罐、AI 代理，以及想象事情如何出错",
+          "title_en": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+          "title_original": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong",
+          "source": "GitHub AI & ML",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-29T16:00:00Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "4e1845328c6aa34e0059cde23acbc0cd6dbcf9bb",
+          "title": "Niels Provos 谈 bcrypt、蜜罐、AI 代理，以及想象事情如何出错 / Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+          "title_zh": "Niels Provos 谈 bcrypt、蜜罐、AI 代理，以及想象事情如何出错",
+          "title_en": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+          "title_original": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51106096",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-29T16:35:56Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.8556,
+      "importance": 0.8556,
+      "importance_score": 0.8556,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.87,
+        "recency": 0.9255,
+        "story_heat": 0.25
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "multi_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-29T16:00:00Z",
+      "latest_at": "2026-12-29T16:35:56Z",
+      "primary_item": {
+        "id": "eaa7f87309b19e36ccceccba8ade49c04657d06d",
+        "title": "Niels Provos 谈 bcrypt、蜜罐、AI 代理，以及想象事情如何出错 / Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+        "title_zh": "Niels Provos 谈 bcrypt、蜜罐、AI 代理，以及想象事情如何出错",
+        "title_en": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+        "title_original": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong",
+        "source": "GitHub AI & ML",
+        "source_name": "Official AI Updates",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": null
+        }
+      }
+    },
+    {
+      "story_id": "story_bb28ca6ef473",
+      "title": "2026 年我们发布的 60 项重大公告 / 60 of our biggest announcements in 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026",
+      "primary_url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026",
+      "source": "Google AI Blog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "b496e3a3fb77c14292b3a92fdc67f5a5f40c3029",
+          "title": "2026 年我们发布的 60 项重大公告 / 60 of our biggest announcements in 2026",
+          "title_zh": "2026 年我们发布的 60 项重大公告",
+          "title_en": "60 of our biggest announcements in 2026",
+          "title_original": "60 of our biggest announcements in 2026",
+          "summary": "A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.\nCatch up on 60 major Google launches from 2026 month by month. See what's new in the full timeline.\nA month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.\nDec 29, 2026\nCatch up on our 2026 highlights month by month.\nNews from Google Team\nYour browser does not support the audio element.\nJanuary 2026 brought",
+          "recommend_reason_zh": null,
+          "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026",
+          "source": "Google AI Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-29T15:00:00Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
@@ -35,22 +175,22 @@
       ],
       "source_count": 1,
       "source_names": [
-        "GitHub AI & ML"
+        "Google AI Blog"
       ],
       "items": [
         {
-          "id": "eaa7f87309b19e36ccceccba8ade49c04657d06d",
-          "title": "Niels Provos 谈 bcrypt、蜜罐、AI 代理，以及想象事情如何出错 / Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
-          "title_zh": "Niels Provos 谈 bcrypt、蜜罐、AI 代理，以及想象事情如何出错",
-          "title_en": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
-          "title_original": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
-          "summary": "The co-creator of bcrypt talks about writing crypto code in Canada, the alleged birth of the hackathon, Google Safe Browsing, securing AI agents, cybersecurity EDM, and the forge.\nThe co-creator of bcrypt talks about writing crypto code in Canada, the alleged birth of the hackathon, Google Safe Browsing, securing AI agents, cybersecurity EDM, and the forge.\nCategories\nLearn about artificial intelligence and machine learning across the GitHub ecosystem and the wider industry.\nLearn how to build w",
+          "id": "b496e3a3fb77c14292b3a92fdc67f5a5f40c3029",
+          "title": "2026 年我们发布的 60 项重大公告 / 60 of our biggest announcements in 2026",
+          "title_zh": "2026 年我们发布的 60 项重大公告",
+          "title_en": "60 of our biggest announcements in 2026",
+          "title_original": "60 of our biggest announcements in 2026",
+          "summary": "A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.\nCatch up on 60 major Google launches from 2026 month by month. See what's new in the full timeline.\nA month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.\nDec 29, 2026\nCatch up on our 2026 highlights month by month.\nNews from Google Team\nYour browser does not support the audio element.\nJanuary 2026 brought",
           "recommend_reason_zh": null,
-          "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong",
-          "source": "GitHub AI & ML",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026",
+          "source": "Google AI Blog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-29T16:00:00Z",
+          "published_at": "2026-12-29T15:00:00Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
@@ -62,15 +202,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8405,
-      "importance": 0.8405,
-      "importance_score": 0.8405,
+      "score": 0.8282,
+      "importance": 0.8282,
+      "importance_score": 0.8282,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.9806,
+        "recency": 0.9123,
         "story_heat": 0.0
       },
       "category": "official",
@@ -79,18 +219,114 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-29T16:00:00Z",
-      "latest_at": "2026-12-29T16:00:00Z",
+      "earliest_at": "2026-12-29T15:00:00Z",
+      "latest_at": "2026-12-29T15:00:00Z",
       "primary_item": {
-        "id": "eaa7f87309b19e36ccceccba8ade49c04657d06d",
-        "title": "Niels Provos 谈 bcrypt、蜜罐、AI 代理，以及想象事情如何出错 / Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
-        "title_zh": "Niels Provos 谈 bcrypt、蜜罐、AI 代理，以及想象事情如何出错",
-        "title_en": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
-        "title_original": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
-        "summary": "The co-creator of bcrypt talks about writing crypto code in Canada, the alleged birth of the hackathon, Google Safe Browsing, securing AI agents, cybersecurity EDM, and the forge.\nThe co-creator of bcrypt talks about writing crypto code in Canada, the alleged birth of the hackathon, Google Safe Browsing, securing AI agents, cybersecurity EDM, and the forge.\nCategories\nLearn about artificial intelligence and machine learning across the GitHub ecosystem and the wider industry.\nLearn how to build w",
+        "id": "b496e3a3fb77c14292b3a92fdc67f5a5f40c3029",
+        "title": "2026 年我们发布的 60 项重大公告 / 60 of our biggest announcements in 2026",
+        "title_zh": "2026 年我们发布的 60 项重大公告",
+        "title_en": "60 of our biggest announcements in 2026",
+        "title_original": "60 of our biggest announcements in 2026",
+        "summary": "A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.\nCatch up on 60 major Google launches from 2026 month by month. See what's new in the full timeline.\nA month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.\nDec 29, 2026\nCatch up on our 2026 highlights month by month.\nNews from Google Team\nYour browser does not support the audio element.\nJanuary 2026 brought",
         "recommend_reason_zh": null,
-        "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong",
-        "source": "GitHub AI & ML",
+        "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026",
+        "source": "Google AI Blog",
+        "source_name": "Official AI Updates",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": null
+        }
+      }
+    },
+    {
+      "story_id": "story_6160ee37d4d1",
+      "title": "我们于 2026 年 12 月公布的最新 AI 新闻 / The latest AI news we announced in December 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026",
+      "primary_url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026",
+      "source": "Google AI Blog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "6946c12acfff7005534553c474d813b147b6ec3b",
+          "title": "我们于 2026 年 12 月公布的最新 AI 新闻 / The latest AI news we announced in December 2026",
+          "title_zh": "我们于 2026 年 12 月公布的最新 AI 新闻",
+          "title_en": "The latest AI news we announced in December 2026",
+          "title_original": "The latest AI news we announced in December 2026",
+          "summary": "Here are Google’s latest AI updates from December 2026\nRead Google's December 2026 AI news, featuring the efficient Gemini Helium model and Gemini Titanium cyber defense. See what's new.\nHere are Google’s latest AI updates from December 2026\nDec 29, 2026\nHere’s a recap of some of our biggest updates from December, including Gemini Helium, Gemini Titanium, and Nano Banana 3.\nNews from Google Team\nYour browser does not support the audio element.\nFor more than 20 years, we’ve invested in machine le",
+          "recommend_reason_zh": null,
+          "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026",
+          "source": "Google AI Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-29T15:00:00Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Google AI Blog"
+      ],
+      "items": [
+        {
+          "id": "6946c12acfff7005534553c474d813b147b6ec3b",
+          "title": "我们于 2026 年 12 月公布的最新 AI 新闻 / The latest AI news we announced in December 2026",
+          "title_zh": "我们于 2026 年 12 月公布的最新 AI 新闻",
+          "title_en": "The latest AI news we announced in December 2026",
+          "title_original": "The latest AI news we announced in December 2026",
+          "summary": "Here are Google’s latest AI updates from December 2026\nRead Google's December 2026 AI news, featuring the efficient Gemini Helium model and Gemini Titanium cyber defense. See what's new.\nHere are Google’s latest AI updates from December 2026\nDec 29, 2026\nHere’s a recap of some of our biggest updates from December, including Gemini Helium, Gemini Titanium, and Nano Banana 3.\nNews from Google Team\nYour browser does not support the audio element.\nFor more than 20 years, we’ve invested in machine le",
+          "recommend_reason_zh": null,
+          "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026",
+          "source": "Google AI Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-29T15:00:00Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8282,
+      "importance": 0.8282,
+      "importance_score": 0.8282,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.87,
+        "recency": 0.9123,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-29T15:00:00Z",
+      "latest_at": "2026-12-29T15:00:00Z",
+      "primary_item": {
+        "id": "6946c12acfff7005534553c474d813b147b6ec3b",
+        "title": "我们于 2026 年 12 月公布的最新 AI 新闻 / The latest AI news we announced in December 2026",
+        "title_zh": "我们于 2026 年 12 月公布的最新 AI 新闻",
+        "title_en": "The latest AI news we announced in December 2026",
+        "title_original": "The latest AI news we announced in December 2026",
+        "summary": "Here are Google’s latest AI updates from December 2026\nRead Google's December 2026 AI news, featuring the efficient Gemini Helium model and Gemini Titanium cyber defense. See what's new.\nHere are Google’s latest AI updates from December 2026\nDec 29, 2026\nHere’s a recap of some of our biggest updates from December, including Gemini Helium, Gemini Titanium, and Nano Banana 3.\nNews from Google Team\nYour browser does not support the audio element.\nFor more than 20 years, we’ve invested in machine le",
+        "recommend_reason_zh": null,
+        "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026",
+        "source": "Google AI Blog",
         "source_name": "Official AI Updates",
         "en": {
           "title": null,
@@ -158,21 +394,20 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7525,
-      "importance": 0.7525,
-      "importance_score": 0.7525,
+      "score": 0.7433,
+      "importance": 0.7433,
+      "importance_score": 0.7433,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9163,
+        "recency": 0.8649,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-29T11:18:32.358915Z",
       "latest_at": "2026-12-29T11:18:32.358915Z",
@@ -253,21 +488,20 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7525,
-      "importance": 0.7525,
-      "importance_score": 0.7525,
+      "score": 0.7433,
+      "importance": 0.7433,
+      "importance_score": 0.7433,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9163,
+        "recency": 0.8649,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-29T11:18:32.358915Z",
       "latest_at": "2026-12-29T11:18:32.358915Z",
@@ -348,15 +582,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7479,
-      "importance": 0.7479,
-      "importance_score": 0.7479,
+      "score": 0.7389,
+      "importance": 0.7389,
+      "importance_score": 0.7389,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8906,
+        "recency": 0.8406,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -442,15 +676,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7457,
-      "importance": 0.7457,
-      "importance_score": 0.7457,
+      "score": 0.7368,
+      "importance": 0.7368,
+      "importance_score": 0.7368,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8784,
+        "recency": 0.8291,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -529,8 +763,8 @@
         },
         {
           "id": "b06ce9ceb71098fec0052b14f42deb04b8d7bd5a",
-          "title": "Anthropic 删除了 Claude 静默扫描您设备的功能 / Anthropic removes Claude feature that silently scanned your devices",
-          "title_zh": "Anthropic 删除了 Claude 静默扫描您设备的功能",
+          "title": "Anthropic removes Claude feature that silently scanned your devices",
+          "title_zh": null,
           "title_en": "Anthropic removes Claude feature that silently scanned your devices",
           "title_original": "Anthropic removes Claude feature that silently scanned your devices",
           "summary": null,
@@ -600,8 +834,8 @@
         },
         {
           "id": "b06ce9ceb71098fec0052b14f42deb04b8d7bd5a",
-          "title": "Anthropic 删除了 Claude 静默扫描您设备的功能 / Anthropic removes Claude feature that silently scanned your devices",
-          "title_zh": "Anthropic 删除了 Claude 静默扫描您设备的功能",
+          "title": "Anthropic removes Claude feature that silently scanned your devices",
+          "title_zh": null,
           "title_en": "Anthropic removes Claude feature that silently scanned your devices",
           "title_original": "Anthropic removes Claude feature that silently scanned your devices",
           "summary": null,
@@ -622,15 +856,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.6501,
-      "importance": 0.6501,
-      "importance_score": 0.6501,
+      "score": 0.6409,
+      "importance": 0.6409,
+      "importance_score": 0.6409,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.5328,
         "source_tier": 0.58,
         "ai_relevance": 0.74,
-        "recency": 0.9148,
+        "recency": 0.8634,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -716,15 +950,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7457,
-      "importance": 0.7457,
-      "importance_score": 0.7457,
+      "score": 0.7368,
+      "importance": 0.7368,
+      "importance_score": 0.7368,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8784,
+        "recency": 0.8291,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -744,6 +978,229 @@
         "url": "https://www.aibase.com/news/43164",
         "source": "AIbase",
         "source_name": "AIbase",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": null
+        }
+      }
+    },
+    {
+      "story_id": "story_2a1f8cb287e9",
+      "title": "Anthropic：糟糕透顶、一无是处的坏公司",
+      "url": "https://osano.ai/words/anthropic-is-evil",
+      "primary_url": "https://osano.ai/words/anthropic-is-evil",
+      "source": "osano.ai",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "1fe5d9b22ff2013a74e1482c248ae878b9b86703",
+          "title": "Anthropic：糟糕透顶、一无是处的坏公司",
+          "title_zh": "Anthropic：糟糕透顶、一无是处的坏公司",
+          "title_en": null,
+          "title_original": "Anthropic：糟糕透顶、一无是处的坏公司",
+          "summary": "Anthropic: The Terrible, Horrible, No Good, Very Bad Company - It's time to #declaude\nAnthropic: The Terrible, Horrible, No Good, Very Bad Company - It's time to #declaude\nAnthropic: The Terrible, Horrible, No Good, Very Bad Company - It's time to #declaude\nArlo Gilbert · December 28, 2026\nOn Christmas Day a tiny Australian startup called Little Mochi Scrubs paid Anthropic $264 for a Claude Team account. The company was getting ready to launch a line of scrubs for nurses, carers and vets.\nThey u",
+          "recommend_reason_zh": null,
+          "url": "https://osano.ai/words/anthropic-is-evil",
+          "source": "osano.ai",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-29T19:27:42.999000Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "9d518865f6c9e6d54dbc7744fbeb8a358fce25ac",
+          "title": "Anthropic：糟糕透顶、一无是处的坏公司 / Anthropic: The Terrible, Horrible, No Good, Bad Company",
+          "title_zh": "Anthropic：糟糕透顶、一无是处的坏公司",
+          "title_en": "Anthropic: The Terrible, Horrible, No Good, Bad Company",
+          "title_original": "Anthropic: The Terrible, Horrible, No Good, Bad Company",
+          "summary": "Anthropic: The Terrible, Horrible, No Good, Very Bad Company - It's time to #declaude\nAnthropic: The Terrible, Horrible, No Good, Very Bad Company - It's time to #declaude\nAnthropic: The Terrible, Horrible, No Good, Very Bad Company - It's time to #declaude\nArlo Gilbert · December 28, 2026\nOn Christmas Day a tiny Australian startup called Little Mochi Scrubs paid Anthropic $264 for a Claude Team account. The company was getting ready to launch a line of scrubs for nurses, carers and vets.\nThey u",
+          "recommend_reason_zh": null,
+          "url": "https://osano.ai/words/anthropic-is-evil",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-29T18:35:08Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "5c73d792aced80f76eecc983fc6b67eaf67b6b05",
+          "title": "Anthropic：可怕、可怕、不好、坏的公司 / Anthropic: The Terrible, Horrible, No Good, Bad Company",
+          "title_zh": "Anthropic：可怕、可怕、不好、坏的公司",
+          "title_en": "Anthropic: The Terrible, Horrible, No Good, Bad Company",
+          "title_original": "Anthropic: The Terrible, Horrible, No Good, Bad Company",
+          "summary": "reply\nreply\nreply\nreply\nreply\nreply\nreply\nreply\nreply\nreply\nreply\nYour comment made me think of a possible path towards solving the alignment problem: Training models specifically to align other models through weight space programming. I'll call these models \"coders\". Of course, these \"coder\" models may themselves have an alignment problem. But it might be easier to detect misalignment by inspecting the \"aligning\" code they produce, potentially with the help of other models with different goals ",
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51107845",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-29T18:35:08Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "9ffb473b2283d9a89aee158fee2fc29f176fc270",
+          "title": "Anthropic：糟糕透顶、一无是处的坏公司 / Why Anthropic is a bad company",
+          "title_zh": "Anthropic：糟糕透顶、一无是处的坏公司",
+          "title_en": "Why Anthropic is a bad company",
+          "title_original": "Why Anthropic is a bad company",
+          "summary": "Anthropic: The Terrible, Horrible, No Good, Very Bad Company - It's time to #declaude\nAnthropic: The Terrible, Horrible, No Good, Very Bad Company - It's time to #declaude\nAnthropic: The Terrible, Horrible, No Good, Very Bad Company - It's time to #declaude\nArlo Gilbert · December 28, 2026\nOn Christmas Day a tiny Australian startup called Little Mochi Scrubs paid Anthropic $264 for a Claude Team account. The company was getting ready to launch a line of scrubs for nurses, carers and vets.\nThey u",
+          "recommend_reason_zh": null,
+          "url": "https://osano.ai/words/anthropic-is-evil",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-29T18:35:08Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "source_count": 4,
+      "source_names": [
+        "Hacker News",
+        "Hacker News · 24h最热",
+        "hackernews",
+        "osano.ai"
+      ],
+      "items": [
+        {
+          "id": "1fe5d9b22ff2013a74e1482c248ae878b9b86703",
+          "title": "Anthropic：糟糕透顶、一无是处的坏公司",
+          "title_zh": "Anthropic：糟糕透顶、一无是处的坏公司",
+          "title_en": null,
+          "title_original": "Anthropic：糟糕透顶、一无是处的坏公司",
+          "summary": "Anthropic: The Terrible, Horrible, No Good, Very Bad Company - It's time to #declaude\nAnthropic: The Terrible, Horrible, No Good, Very Bad Company - It's time to #declaude\nAnthropic: The Terrible, Horrible, No Good, Very Bad Company - It's time to #declaude\nArlo Gilbert · December 28, 2026\nOn Christmas Day a tiny Australian startup called Little Mochi Scrubs paid Anthropic $264 for a Claude Team account. The company was getting ready to launch a line of scrubs for nurses, carers and vets.\nThey u",
+          "recommend_reason_zh": null,
+          "url": "https://osano.ai/words/anthropic-is-evil",
+          "source": "osano.ai",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-29T19:27:42.999000Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "9d518865f6c9e6d54dbc7744fbeb8a358fce25ac",
+          "title": "Anthropic：糟糕透顶、一无是处的坏公司 / Anthropic: The Terrible, Horrible, No Good, Bad Company",
+          "title_zh": "Anthropic：糟糕透顶、一无是处的坏公司",
+          "title_en": "Anthropic: The Terrible, Horrible, No Good, Bad Company",
+          "title_original": "Anthropic: The Terrible, Horrible, No Good, Bad Company",
+          "summary": "Anthropic: The Terrible, Horrible, No Good, Very Bad Company - It's time to #declaude\nAnthropic: The Terrible, Horrible, No Good, Very Bad Company - It's time to #declaude\nAnthropic: The Terrible, Horrible, No Good, Very Bad Company - It's time to #declaude\nArlo Gilbert · December 28, 2026\nOn Christmas Day a tiny Australian startup called Little Mochi Scrubs paid Anthropic $264 for a Claude Team account. The company was getting ready to launch a line of scrubs for nurses, carers and vets.\nThey u",
+          "recommend_reason_zh": null,
+          "url": "https://osano.ai/words/anthropic-is-evil",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-29T18:35:08Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "5c73d792aced80f76eecc983fc6b67eaf67b6b05",
+          "title": "Anthropic：可怕、可怕、不好、坏的公司 / Anthropic: The Terrible, Horrible, No Good, Bad Company",
+          "title_zh": "Anthropic：可怕、可怕、不好、坏的公司",
+          "title_en": "Anthropic: The Terrible, Horrible, No Good, Bad Company",
+          "title_original": "Anthropic: The Terrible, Horrible, No Good, Bad Company",
+          "summary": "reply\nreply\nreply\nreply\nreply\nreply\nreply\nreply\nreply\nreply\nreply\nYour comment made me think of a possible path towards solving the alignment problem: Training models specifically to align other models through weight space programming. I'll call these models \"coders\". Of course, these \"coder\" models may themselves have an alignment problem. But it might be easier to detect misalignment by inspecting the \"aligning\" code they produce, potentially with the help of other models with different goals ",
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51107845",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-29T18:35:08Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "9ffb473b2283d9a89aee158fee2fc29f176fc270",
+          "title": "Anthropic：糟糕透顶、一无是处的坏公司 / Why Anthropic is a bad company",
+          "title_zh": "Anthropic：糟糕透顶、一无是处的坏公司",
+          "title_en": "Why Anthropic is a bad company",
+          "title_original": "Why Anthropic is a bad company",
+          "summary": "Anthropic: The Terrible, Horrible, No Good, Very Bad Company - It's time to #declaude\nAnthropic: The Terrible, Horrible, No Good, Very Bad Company - It's time to #declaude\nAnthropic: The Terrible, Horrible, No Good, Very Bad Company - It's time to #declaude\nArlo Gilbert · December 28, 2026\nOn Christmas Day a tiny Australian startup called Little Mochi Scrubs paid Anthropic $264 for a Claude Team account. The company was getting ready to launch a line of scrubs for nurses, carers and vets.\nThey u",
+          "recommend_reason_zh": null,
+          "url": "https://osano.ai/words/anthropic-is-evil",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-29T18:35:08Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "item_count": 4,
+      "duplicate_count": 4,
+      "score": 0.5909,
+      "importance": 0.5909,
+      "importance_score": 0.5909,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.973,
+        "story_heat": 0.75
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-29T18:35:08Z",
+      "latest_at": "2026-12-29T19:27:42.999000Z",
+      "primary_item": {
+        "id": "1fe5d9b22ff2013a74e1482c248ae878b9b86703",
+        "title": "Anthropic：糟糕透顶、一无是处的坏公司",
+        "title_zh": "Anthropic：糟糕透顶、一无是处的坏公司",
+        "title_en": null,
+        "title_original": "Anthropic：糟糕透顶、一无是处的坏公司",
+        "summary": "Anthropic: The Terrible, Horrible, No Good, Very Bad Company - It's time to #declaude\nAnthropic: The Terrible, Horrible, No Good, Very Bad Company - It's time to #declaude\nAnthropic: The Terrible, Horrible, No Good, Very Bad Company - It's time to #declaude\nArlo Gilbert · December 28, 2026\nOn Christmas Day a tiny Australian startup called Little Mochi Scrubs paid Anthropic $264 for a Claude Team account. The company was getting ready to launch a line of scrubs for nurses, carers and vets.\nThey u",
+        "recommend_reason_zh": null,
+        "url": "https://osano.ai/words/anthropic-is-evil",
+        "source": "osano.ai",
+        "source_name": "Buzzing",
         "en": {
           "title": null,
           "summary": null,
@@ -810,15 +1267,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7457,
-      "importance": 0.7457,
-      "importance_score": 0.7457,
+      "score": 0.7368,
+      "importance": 0.7368,
+      "importance_score": 0.7368,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8784,
+        "recency": 0.8291,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1075,15 +1532,15 @@
       ],
       "item_count": 5,
       "duplicate_count": 5,
-      "score": 0.5927,
-      "importance": 0.5927,
-      "importance_score": 0.5927,
+      "score": 0.5842,
+      "importance": 0.5842,
+      "importance_score": 0.5842,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8438,
+        "recency": 0.7964,
         "story_heat": 1.0
       },
       "category": "multi_source",
@@ -1111,26 +1568,26 @@
       }
     },
     {
-      "story_id": "story_3b5cef7c14a6",
-      "title": "检查 Claude 的木马是否在你的设备上运行",
-      "url": "https://github.com/LayoutXML/Umber-Finch-check",
-      "primary_url": "https://github.com/LayoutXML/Umber-Finch-check",
-      "source": "github.com",
+      "story_id": "story_91552e05c06e",
+      "title": "什么是“Glistening Summit”？Claude 内部存在更多指纹识别的证据",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening",
+      "primary_url": "https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening",
+      "source": "www.reddit.com",
       "source_name": "Buzzing",
       "sources": [
         {
-          "id": "bce6e3f3e555f8074e216a6544244a70334b51a6",
-          "title": "检查 Claude 的木马是否在你的设备上运行",
-          "title_zh": "检查 Claude 的木马是否在你的设备上运行",
+          "id": "e5c3e2b643364475445d04b74d485f431a333618",
+          "title": "什么是“Glistening Summit”？Claude 内部存在更多指纹识别的证据",
+          "title_zh": "什么是“Glistening Summit”？Claude 内部存在更多指纹识别的证据",
           "title_en": null,
-          "title_original": "检查 Claude 的木马是否在你的设备上运行",
+          "title_original": "什么是“Glistening Summit”？Claude 内部存在更多指纹识别的证据",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://github.com/LayoutXML/Umber-Finch-check",
-          "source": "github.com",
+          "url": "https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening",
+          "source": "www.reddit.com",
           "source_name": "Buzzing",
           "site_id": "buzzing",
-          "published_at": "2026-12-28T21:19:31.774000Z",
+          "published_at": "2026-12-29T18:07:49.936000Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
@@ -1140,60 +1597,18 @@
           }
         },
         {
-          "id": "8d4e48ab104e5c00551b9d53c91aad43be4ddb6b",
-          "title": "检查 Claude 的木马是否在你的设备上运行 / Check if Claude Desktop's hidden device check ran on your computer",
-          "title_zh": "检查 Claude 的木马是否在你的设备上运行",
-          "title_en": "Check if Claude Desktop's hidden device check ran on your computer",
-          "title_original": "Check if Claude Desktop's hidden device check ran on your computer",
+          "id": "abb81e86a3ca77981aacce7c1b76eb16bde051ab",
+          "title": "什么是“Glistening Summit”？Claude 内部存在更多指纹识别的证据 / What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude",
+          "title_zh": "什么是“Glistening Summit”？Claude 内部存在更多指纹识别的证据",
+          "title_en": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude",
+          "title_original": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://github.com/LayoutXML/Umber-Finch-check",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-28T20:36:56Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "3921ff39b0b7bc44c99d3560db6a352de51f5ccf",
-          "title": "Check if Claude Desktop's hidden device check ran on your computer",
-          "title_zh": null,
-          "title_en": "Check if Claude Desktop's hidden device check ran on your computer",
-          "title_original": "Check if Claude Desktop's hidden device check ran on your computer",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51093851",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-28T20:36:56Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "1d9a3fb77b93e068773819d7dac993379d0df42e",
-          "title": "检查 Claude 的木马是否在你的设备上运行 / Check if Claude's trojan ran on your device",
-          "title_zh": "检查 Claude 的木马是否在你的设备上运行",
-          "title_en": "Check if Claude's trojan ran on your device",
-          "title_original": "Check if Claude's trojan ran on your device",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://github.com/LayoutXML/Umber-Finch-check",
+          "url": "https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening",
           "source": "Hacker News",
           "source_name": "TechURLs",
           "site_id": "techurls",
-          "published_at": "2026-12-28T20:36:56Z",
+          "published_at": "2026-12-29T15:18:47Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
@@ -1203,18 +1618,18 @@
           }
         },
         {
-          "id": "f99985ebb59604590eb6b10b0e7add420c0bf017",
-          "title": "Check if Claude's trojan ran on your device",
-          "title_zh": null,
-          "title_en": "Check if Claude's trojan ran on your device",
-          "title_original": "Check if Claude's trojan ran on your device",
+          "id": "76785e23a2b843c116ca4e9ff1c1267324be9a38",
+          "title": "什么是“闪耀巅峰”？Claude体内有更多指纹的证据 / What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude",
+          "title_zh": "什么是“闪耀巅峰”？Claude体内有更多指纹的证据",
+          "title_en": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude",
+          "title_original": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51093851",
+          "url": "https://news.ycombinator.com/item?id=51104907",
           "source": "hackernews",
           "source_name": "NewsNow",
           "site_id": "newsnow",
-          "published_at": "2026-12-28T20:36:56Z",
+          "published_at": "2026-12-29T15:18:47Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
@@ -1224,27 +1639,26 @@
           }
         }
       ],
-      "source_count": 5,
+      "source_count": 3,
       "source_names": [
         "Hacker News",
-        "Hacker News · 24h最热",
-        "github.com",
-        "hackernews"
+        "hackernews",
+        "www.reddit.com"
       ],
       "items": [
         {
-          "id": "bce6e3f3e555f8074e216a6544244a70334b51a6",
-          "title": "检查 Claude 的木马是否在你的设备上运行",
-          "title_zh": "检查 Claude 的木马是否在你的设备上运行",
+          "id": "e5c3e2b643364475445d04b74d485f431a333618",
+          "title": "什么是“Glistening Summit”？Claude 内部存在更多指纹识别的证据",
+          "title_zh": "什么是“Glistening Summit”？Claude 内部存在更多指纹识别的证据",
           "title_en": null,
-          "title_original": "检查 Claude 的木马是否在你的设备上运行",
+          "title_original": "什么是“Glistening Summit”？Claude 内部存在更多指纹识别的证据",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://github.com/LayoutXML/Umber-Finch-check",
-          "source": "github.com",
+          "url": "https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening",
+          "source": "www.reddit.com",
           "source_name": "Buzzing",
           "site_id": "buzzing",
-          "published_at": "2026-12-28T21:19:31.774000Z",
+          "published_at": "2026-12-29T18:07:49.936000Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
@@ -1254,60 +1668,18 @@
           }
         },
         {
-          "id": "8d4e48ab104e5c00551b9d53c91aad43be4ddb6b",
-          "title": "检查 Claude 的木马是否在你的设备上运行 / Check if Claude Desktop's hidden device check ran on your computer",
-          "title_zh": "检查 Claude 的木马是否在你的设备上运行",
-          "title_en": "Check if Claude Desktop's hidden device check ran on your computer",
-          "title_original": "Check if Claude Desktop's hidden device check ran on your computer",
+          "id": "abb81e86a3ca77981aacce7c1b76eb16bde051ab",
+          "title": "什么是“Glistening Summit”？Claude 内部存在更多指纹识别的证据 / What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude",
+          "title_zh": "什么是“Glistening Summit”？Claude 内部存在更多指纹识别的证据",
+          "title_en": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude",
+          "title_original": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://github.com/LayoutXML/Umber-Finch-check",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-28T20:36:56Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "3921ff39b0b7bc44c99d3560db6a352de51f5ccf",
-          "title": "Check if Claude Desktop's hidden device check ran on your computer",
-          "title_zh": null,
-          "title_en": "Check if Claude Desktop's hidden device check ran on your computer",
-          "title_original": "Check if Claude Desktop's hidden device check ran on your computer",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51093851",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-28T20:36:56Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "1d9a3fb77b93e068773819d7dac993379d0df42e",
-          "title": "检查 Claude 的木马是否在你的设备上运行 / Check if Claude's trojan ran on your device",
-          "title_zh": "检查 Claude 的木马是否在你的设备上运行",
-          "title_en": "Check if Claude's trojan ran on your device",
-          "title_original": "Check if Claude's trojan ran on your device",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://github.com/LayoutXML/Umber-Finch-check",
+          "url": "https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening",
           "source": "Hacker News",
           "source_name": "TechURLs",
           "site_id": "techurls",
-          "published_at": "2026-12-28T20:36:56Z",
+          "published_at": "2026-12-29T15:18:47Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
@@ -1317,18 +1689,18 @@
           }
         },
         {
-          "id": "f99985ebb59604590eb6b10b0e7add420c0bf017",
-          "title": "Check if Claude's trojan ran on your device",
-          "title_zh": null,
-          "title_en": "Check if Claude's trojan ran on your device",
-          "title_original": "Check if Claude's trojan ran on your device",
+          "id": "76785e23a2b843c116ca4e9ff1c1267324be9a38",
+          "title": "什么是“闪耀巅峰”？Claude体内有更多指纹的证据 / What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude",
+          "title_zh": "什么是“闪耀巅峰”？Claude体内有更多指纹的证据",
+          "title_en": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude",
+          "title_original": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51093851",
+          "url": "https://news.ycombinator.com/item?id=51104907",
           "source": "hackernews",
           "source_name": "NewsNow",
           "site_id": "newsnow",
-          "published_at": "2026-12-28T20:36:56Z",
+          "published_at": "2026-12-29T15:18:47Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
@@ -1338,35 +1710,35 @@
           }
         }
       ],
-      "item_count": 5,
-      "duplicate_count": 5,
-      "score": 0.5756,
-      "importance": 0.5756,
-      "importance_score": 0.5756,
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.5626,
+      "importance": 0.5626,
+      "importance_score": 0.5626,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.7488,
-        "story_heat": 1.0
+        "recency": 0.9544,
+        "story_heat": 0.5
       },
       "category": "multi_source",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-28T20:36:56Z",
-      "latest_at": "2026-12-28T21:19:31.774000Z",
+      "earliest_at": "2026-12-29T15:18:47Z",
+      "latest_at": "2026-12-29T18:07:49.936000Z",
       "primary_item": {
-        "id": "bce6e3f3e555f8074e216a6544244a70334b51a6",
-        "title": "检查 Claude 的木马是否在你的设备上运行",
-        "title_zh": "检查 Claude 的木马是否在你的设备上运行",
+        "id": "e5c3e2b643364475445d04b74d485f431a333618",
+        "title": "什么是“Glistening Summit”？Claude 内部存在更多指纹识别的证据",
+        "title_zh": "什么是“Glistening Summit”？Claude 内部存在更多指纹识别的证据",
         "title_en": null,
-        "title_original": "检查 Claude 的木马是否在你的设备上运行",
+        "title_original": "什么是“Glistening Summit”？Claude 内部存在更多指纹识别的证据",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://github.com/LayoutXML/Umber-Finch-check",
-        "source": "github.com",
+        "url": "https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening",
+        "source": "www.reddit.com",
         "source_name": "Buzzing",
         "en": {
           "title": null,
@@ -1377,7 +1749,7 @@
     },
     {
       "story_id": "story_ac00a634a762",
-      "title": "Claude 跨项目消息传递 — 让您的 Claude 项目相互通信 / Claude Cross-Project Messaging — Let your Claude projects talk to each other",
+      "title": "Claude Cross-Project Messaging — Let your Claude projects talk to each other",
       "url": "https://www.producthunt.com/products/claude",
       "primary_url": "https://www.producthunt.com/products/claude",
       "source": "Product Hunt",
@@ -1385,8 +1757,8 @@
       "sources": [
         {
           "id": "92ae5ccb8dc8ffeefe76253b55eb4b42386b3331",
-          "title": "Claude 跨项目消息传递 — 让您的 Claude 项目相互通信 / Claude Cross-Project Messaging — Let your Claude projects talk to each other",
-          "title_zh": "Claude 跨项目消息传递 — 让您的 Claude 项目相互通信",
+          "title": "Claude Cross-Project Messaging — Let your Claude projects talk to each other",
+          "title_zh": null,
           "title_en": "Claude Cross-Project Messaging — Let your Claude projects talk to each other",
           "title_original": "Claude Cross-Project Messaging — Let your Claude projects talk to each other",
           "summary": "Let your Claude projects talk to each other",
@@ -1406,8 +1778,8 @@
         },
         {
           "id": "e82e55106956e1e8109b1c813ddaf30fe943f487",
-          "title": "Claude保存的登录信息 / Claude Saved Logins",
-          "title_zh": "Claude保存的登录信息",
+          "title": "Claude Saved Logins",
+          "title_zh": null,
           "title_en": "Claude Saved Logins",
           "title_original": "Claude Saved Logins",
           "summary": null,
@@ -1434,8 +1806,8 @@
       "items": [
         {
           "id": "92ae5ccb8dc8ffeefe76253b55eb4b42386b3331",
-          "title": "Claude 跨项目消息传递 — 让您的 Claude 项目相互通信 / Claude Cross-Project Messaging — Let your Claude projects talk to each other",
-          "title_zh": "Claude 跨项目消息传递 — 让您的 Claude 项目相互通信",
+          "title": "Claude Cross-Project Messaging — Let your Claude projects talk to each other",
+          "title_zh": null,
           "title_en": "Claude Cross-Project Messaging — Let your Claude projects talk to each other",
           "title_original": "Claude Cross-Project Messaging — Let your Claude projects talk to each other",
           "summary": "Let your Claude projects talk to each other",
@@ -1455,8 +1827,8 @@
         },
         {
           "id": "e82e55106956e1e8109b1c813ddaf30fe943f487",
-          "title": "Claude保存的登录信息 / Claude Saved Logins",
-          "title_zh": "Claude保存的登录信息",
+          "title": "Claude Saved Logins",
+          "title_zh": null,
           "title_en": "Claude Saved Logins",
           "title_original": "Claude Saved Logins",
           "summary": null,
@@ -1477,15 +1849,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5701,
-      "importance": 0.5701,
-      "importance_score": 0.5701,
+      "score": 0.5613,
+      "importance": 0.5613,
+      "importance_score": 0.5613,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.54,
         "ai_relevance": 0.65,
-        "recency": 0.8659,
+        "recency": 0.8173,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1496,8 +1868,8 @@
       "latest_at": "2026-12-29T13:56:21.019000Z",
       "primary_item": {
         "id": "92ae5ccb8dc8ffeefe76253b55eb4b42386b3331",
-        "title": "Claude 跨项目消息传递 — 让您的 Claude 项目相互通信 / Claude Cross-Project Messaging — Let your Claude projects talk to each other",
-        "title_zh": "Claude 跨项目消息传递 — 让您的 Claude 项目相互通信",
+        "title": "Claude Cross-Project Messaging — Let your Claude projects talk to each other",
+        "title_zh": null,
         "title_en": "Claude Cross-Project Messaging — Let your Claude projects talk to each other",
         "title_original": "Claude Cross-Project Messaging — Let your Claude projects talk to each other",
         "summary": "Let your Claude projects talk to each other",
@@ -1526,7 +1898,7 @@
           "title_zh": "我开始觉得，和 Claude 交谈时需要有律师在场",
           "title_en": null,
           "title_original": "我开始觉得，和 Claude 交谈时需要有律师在场",
-          "summary": "We’ve detected that JavaScript is disabled in this browser. Please\n          enable JavaScript or switch to a supported browser to continue using\n          x.com. You can see a list of supported browsers in our Help Center.\nHelp Center\nTerms of Service Privacy Policy Cookie Policy Imprint Ads Info © 2026 X Corp.",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
           "source": "twitter.com",
@@ -1597,7 +1969,7 @@
           "title_zh": "我开始觉得，和 Claude 交谈时需要有律师在场",
           "title_en": null,
           "title_original": "我开始觉得，和 Claude 交谈时需要有律师在场",
-          "summary": "We’ve detected that JavaScript is disabled in this browser. Please\n          enable JavaScript or switch to a supported browser to continue using\n          x.com. You can see a list of supported browsers in our Help Center.\nHelp Center\nTerms of Service Privacy Policy Cookie Policy Imprint Ads Info © 2026 X Corp.",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
           "source": "twitter.com",
@@ -1657,15 +2029,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5673,
-      "importance": 0.5673,
-      "importance_score": 0.5673,
+      "score": 0.5574,
+      "importance": 0.5574,
+      "importance_score": 0.5574,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9805,
+        "recency": 0.9255,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1680,7 +2052,7 @@
         "title_zh": "我开始觉得，和 Claude 交谈时需要有律师在场",
         "title_en": null,
         "title_original": "我开始觉得，和 Claude 交谈时需要有律师在场",
-        "summary": "We’ve detected that JavaScript is disabled in this browser. Please\n          enable JavaScript or switch to a supported browser to continue using\n          x.com. You can see a list of supported browsers in our Help Center.\nHelp Center\nTerms of Service Privacy Policy Cookie Policy Imprint Ads Info © 2026 X Corp.",
+        "summary": null,
         "recommend_reason_zh": null,
         "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
         "source": "twitter.com",
@@ -1751,15 +2123,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7457,
-      "importance": 0.7457,
-      "importance_score": 0.7457,
+      "score": 0.7368,
+      "importance": 0.7368,
+      "importance_score": 0.7368,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8784,
+        "recency": 0.8291,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1931,15 +2303,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5646,
-      "importance": 0.5646,
-      "importance_score": 0.5646,
+      "score": 0.5548,
+      "importance": 0.5548,
+      "importance_score": 0.5548,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9656,
+        "recency": 0.9114,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -2018,8 +2390,8 @@
         },
         {
           "id": "f987e146482c56f012b705ed3f5634b29b43cbc8",
-          "title": "索尼更新 PlayStation 隐私政策，人工智能规则用户无法选择退出 / Sony updates PlayStation privacy policy with AI rules users can't opt out of",
-          "title_zh": "索尼更新 PlayStation 隐私政策，人工智能规则用户无法选择退出",
+          "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+          "title_zh": null,
           "title_en": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
           "title_original": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
           "summary": null,
@@ -2089,8 +2461,8 @@
         },
         {
           "id": "f987e146482c56f012b705ed3f5634b29b43cbc8",
-          "title": "索尼更新 PlayStation 隐私政策，人工智能规则用户无法选择退出 / Sony updates PlayStation privacy policy with AI rules users can't opt out of",
-          "title_zh": "索尼更新 PlayStation 隐私政策，人工智能规则用户无法选择退出",
+          "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+          "title_zh": null,
           "title_en": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
           "title_original": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
           "summary": null,
@@ -2111,15 +2483,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5593,
-      "importance": 0.5593,
-      "importance_score": 0.5593,
+      "score": 0.5499,
+      "importance": 0.5499,
+      "importance_score": 0.5499,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9362,
+        "recency": 0.8836,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -2139,6 +2511,143 @@
         "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
         "source": "www.notebookcheck.net",
         "source_name": "Buzzing",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": null
+        }
+      }
+    },
+    {
+      "story_id": "story_9d40691d11a9",
+      "title": "在私人静修处，Meta A.I.人工智能头称人类“智障”将取代 / At Private Retreat, Meta A.I. Head Calls Humans 'Retards' Who A.I. Will Supplant",
+      "url": "https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html",
+      "primary_url": "https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html",
+      "source": "Hacker News · 24h最热",
+      "source_name": "Zeli",
+      "sources": [
+        {
+          "id": "739012422c916ee78b79fbed0e4f5c65567db267",
+          "title": "在私人静修处，Meta A.I.人工智能头称人类“智障”将取代 / At Private Retreat, Meta A.I. Head Calls Humans 'Retards' Who A.I. Will Supplant",
+          "title_zh": "在私人静修处，Meta A.I.人工智能头称人类“智障”将取代",
+          "title_en": "At Private Retreat, Meta A.I. Head Calls Humans 'Retards' Who A.I. Will Supplant",
+          "title_original": "At Private Retreat, Meta A.I. Head Calls Humans 'Retards' Who A.I. Will Supplant",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-29T20:48:02Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "dbaa5046d22163029c51e82ea6f90a81b2cf9b10",
+          "title": "在私人静修处，Meta A.I.酋长称人类为“弱智”将取代 / At Private Retreat, Meta A.I. Chief Called Humans ‘Retards’ Whom A.I. Will Supplant",
+          "title_zh": "在私人静修处，Meta A.I.酋长称人类为“弱智”将取代",
+          "title_en": "At Private Retreat, Meta A.I. Chief Called Humans ‘Retards’ Whom A.I. Will Supplant",
+          "title_original": "At Private Retreat, Meta A.I. Chief Called Humans ‘Retards’ Whom A.I. Will Supplant",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html",
+          "source": "New York Times",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-29T20:43:48Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News · 24h最热",
+        "New York Times"
+      ],
+      "items": [
+        {
+          "id": "739012422c916ee78b79fbed0e4f5c65567db267",
+          "title": "在私人静修处，Meta A.I.人工智能头称人类“智障”将取代 / At Private Retreat, Meta A.I. Head Calls Humans 'Retards' Who A.I. Will Supplant",
+          "title_zh": "在私人静修处，Meta A.I.人工智能头称人类“智障”将取代",
+          "title_en": "At Private Retreat, Meta A.I. Head Calls Humans 'Retards' Who A.I. Will Supplant",
+          "title_original": "At Private Retreat, Meta A.I. Head Calls Humans 'Retards' Who A.I. Will Supplant",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-29T20:48:02Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "dbaa5046d22163029c51e82ea6f90a81b2cf9b10",
+          "title": "在私人静修处，Meta A.I.酋长称人类为“弱智”将取代 / At Private Retreat, Meta A.I. Chief Called Humans ‘Retards’ Whom A.I. Will Supplant",
+          "title_zh": "在私人静修处，Meta A.I.酋长称人类为“弱智”将取代",
+          "title_en": "At Private Retreat, Meta A.I. Chief Called Humans ‘Retards’ Whom A.I. Will Supplant",
+          "title_original": "At Private Retreat, Meta A.I. Chief Called Humans ‘Retards’ Whom A.I. Will Supplant",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html",
+          "source": "New York Times",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-29T20:43:48Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5444,
+      "importance": 0.5444,
+      "importance_score": 0.5444,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.992,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-29T20:43:48Z",
+      "latest_at": "2026-12-29T20:48:02Z",
+      "primary_item": {
+        "id": "739012422c916ee78b79fbed0e4f5c65567db267",
+        "title": "在私人静修处，Meta A.I.人工智能头称人类“智障”将取代 / At Private Retreat, Meta A.I. Head Calls Humans 'Retards' Who A.I. Will Supplant",
+        "title_zh": "在私人静修处，Meta A.I.人工智能头称人类“智障”将取代",
+        "title_en": "At Private Retreat, Meta A.I. Head Calls Humans 'Retards' Who A.I. Will Supplant",
+        "title_original": "At Private Retreat, Meta A.I. Head Calls Humans 'Retards' Who A.I. Will Supplant",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html",
+        "source": "Hacker News · 24h最热",
+        "source_name": "Zeli",
         "en": {
           "title": null,
           "summary": null,
@@ -2198,8 +2707,8 @@
         },
         {
           "id": "e1944361a685a513e31c5e7ffabcff42a7adc8d7",
-          "title": "人工智能让一切听起来都一样 / AI Is Making Everything Sound the Same",
-          "title_zh": "人工智能让一切听起来都一样",
+          "title": "AI Is Making Everything Sound the Same",
+          "title_zh": null,
           "title_en": "AI Is Making Everything Sound the Same",
           "title_original": "AI Is Making Everything Sound the Same",
           "summary": null,
@@ -2269,8 +2778,8 @@
         },
         {
           "id": "e1944361a685a513e31c5e7ffabcff42a7adc8d7",
-          "title": "人工智能让一切听起来都一样 / AI Is Making Everything Sound the Same",
-          "title_zh": "人工智能让一切听起来都一样",
+          "title": "AI Is Making Everything Sound the Same",
+          "title_zh": null,
           "title_en": "AI Is Making Everything Sound the Same",
           "title_original": "AI Is Making Everything Sound the Same",
           "summary": null,
@@ -2291,15 +2800,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5481,
-      "importance": 0.5481,
-      "importance_score": 0.5481,
+      "score": 0.5393,
+      "importance": 0.5393,
+      "importance_score": 0.5393,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8738,
+        "recency": 0.8248,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -2319,554 +2828,6 @@
         "url": "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same",
         "source": "thereader.mitpress.mit.edu",
         "source_name": "Buzzing",
-        "en": {
-          "title": null,
-          "summary": null,
-          "reason": null
-        }
-      }
-    },
-    {
-      "story_id": "story_88499bb09ff6",
-      "title": "Anthropic 已经迷失方向",
-      "url": "https://garymarcus.substack.com/p/anthropic-has-lost-the-plot",
-      "primary_url": "https://garymarcus.substack.com/p/anthropic-has-lost-the-plot",
-      "source": "garymarcus.substack.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "752a50b2ef5396f2cac817f0dc9fa2415a578490",
-          "title": "Anthropic 已经迷失方向",
-          "title_zh": "Anthropic 已经迷失方向",
-          "title_en": null,
-          "title_original": "Anthropic 已经迷失方向",
-          "summary": "Title: Anthropic has lost the plot\nPublished Time: 2026-12-28T12:30:15+00:00\nFour outrageous, breaking reports about Anthropic, which collectively paint a picture of arrogance, hypocrisy and greed that is hard to shake:\n1.   The company put _spyware_ in the Windows version of Claude Desktop called umber-finch that was [able to collect mouse clicks, keystrokes, internet activity and more](https://x.com/lukOlejnik/status/2137454399236489430?I9=whZO6KjhBUvsqmbnc0Y&s=20). There is good reason to sus",
-          "recommend_reason_zh": null,
-          "url": "https://garymarcus.substack.com/p/anthropic-has-lost-the-plot",
-          "source": "garymarcus.substack.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-29T16:32:07.352000Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "a8ae5b3d7e80c00864f40c9f7a9b01469dee39f6",
-          "title": "Anthropic 已经迷失方向 / Anthropic has lost the plot",
-          "title_zh": "Anthropic 已经迷失方向",
-          "title_en": "Anthropic has lost the plot",
-          "title_original": "Anthropic has lost the plot",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://garymarcus.substack.com/p/anthropic-has-lost-the-plot",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-29T10:49:54Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "garymarcus.substack.com"
-      ],
-      "items": [
-        {
-          "id": "752a50b2ef5396f2cac817f0dc9fa2415a578490",
-          "title": "Anthropic 已经迷失方向",
-          "title_zh": "Anthropic 已经迷失方向",
-          "title_en": null,
-          "title_original": "Anthropic 已经迷失方向",
-          "summary": "Title: Anthropic has lost the plot\nPublished Time: 2026-12-28T12:30:15+00:00\nFour outrageous, breaking reports about Anthropic, which collectively paint a picture of arrogance, hypocrisy and greed that is hard to shake:\n1.   The company put _spyware_ in the Windows version of Claude Desktop called umber-finch that was [able to collect mouse clicks, keystrokes, internet activity and more](https://x.com/lukOlejnik/status/2137454399236489430?I9=whZO6KjhBUvsqmbnc0Y&s=20). There is good reason to sus",
-          "recommend_reason_zh": null,
-          "url": "https://garymarcus.substack.com/p/anthropic-has-lost-the-plot",
-          "source": "garymarcus.substack.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-29T16:32:07.352000Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "a8ae5b3d7e80c00864f40c9f7a9b01469dee39f6",
-          "title": "Anthropic 已经迷失方向 / Anthropic has lost the plot",
-          "title_zh": "Anthropic 已经迷失方向",
-          "title_en": "Anthropic has lost the plot",
-          "title_original": "Anthropic has lost the plot",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://garymarcus.substack.com/p/anthropic-has-lost-the-plot",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-29T10:49:54Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5437,
-      "importance": 0.5437,
-      "importance_score": 0.5437,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.9882,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-29T10:49:54Z",
-      "latest_at": "2026-12-29T16:32:07.352000Z",
-      "primary_item": {
-        "id": "752a50b2ef5396f2cac817f0dc9fa2415a578490",
-        "title": "Anthropic 已经迷失方向",
-        "title_zh": "Anthropic 已经迷失方向",
-        "title_en": null,
-        "title_original": "Anthropic 已经迷失方向",
-        "summary": "Title: Anthropic has lost the plot\nPublished Time: 2026-12-28T12:30:15+00:00\nFour outrageous, breaking reports about Anthropic, which collectively paint a picture of arrogance, hypocrisy and greed that is hard to shake:\n1.   The company put _spyware_ in the Windows version of Claude Desktop called umber-finch that was [able to collect mouse clicks, keystrokes, internet activity and more](https://x.com/lukOlejnik/status/2137454399236489430?I9=whZO6KjhBUvsqmbnc0Y&s=20). There is good reason to sus",
-        "recommend_reason_zh": null,
-        "url": "https://garymarcus.substack.com/p/anthropic-has-lost-the-plot",
-        "source": "garymarcus.substack.com",
-        "source_name": "Buzzing",
-        "en": {
-          "title": null,
-          "summary": null,
-          "reason": null
-        }
-      }
-    },
-    {
-      "story_id": "story_91552e05c06e",
-      "title": "什么是“闪耀巅峰”？Claude体内有更多指纹的证据 / What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude",
-      "url": "https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening",
-      "primary_url": "https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening",
-      "source": "Hacker News",
-      "source_name": "TechURLs",
-      "sources": [
-        {
-          "id": "abb81e86a3ca77981aacce7c1b76eb16bde051ab",
-          "title": "什么是“闪耀巅峰”？Claude体内有更多指纹的证据 / What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude",
-          "title_zh": "什么是“闪耀巅峰”？Claude体内有更多指纹的证据",
-          "title_en": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude",
-          "title_original": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude",
-          "summary": "Title:\nFinal URL: https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/\nWarning: Target URL returned error 403: Forbidden\nYou've been blocked by network security.\nTo continue, log in to your Reddit account or use your developer token\nIf you think you've been blocked by mistake, file a ticket below and we'll look into it.",
-          "recommend_reason_zh": null,
-          "url": "https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-29T15:18:47Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "76785e23a2b843c116ca4e9ff1c1267324be9a38",
-          "title": "什么是“闪耀巅峰”？Claude体内有更多指纹的证据 / What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude",
-          "title_zh": "什么是“闪耀巅峰”？Claude体内有更多指纹的证据",
-          "title_en": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude",
-          "title_original": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude",
-          "summary": "Seems reasonable it's DoD related. - https://www.anthropic.com/news/anthropic-and-the-department-... \"Collaborating with defense experts to anticipate and mitigate potential adversarial uses of AI, drawing on our advanced risk forecasting capabilities\"\n- https://www.anthropic.com/news/anthropic-and-the-department-... \"Collaborating with defense experts to anticipate and mitigate potential adversarial uses of AI, drawing on our advanced risk forecasting capabilities\"\nreply\nThat would mean that fo",
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51104907",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-29T15:18:47Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News",
-        "hackernews"
-      ],
-      "items": [
-        {
-          "id": "abb81e86a3ca77981aacce7c1b76eb16bde051ab",
-          "title": "什么是“闪耀巅峰”？Claude体内有更多指纹的证据 / What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude",
-          "title_zh": "什么是“闪耀巅峰”？Claude体内有更多指纹的证据",
-          "title_en": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude",
-          "title_original": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude",
-          "summary": "Title:\nFinal URL: https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/\nWarning: Target URL returned error 403: Forbidden\nYou've been blocked by network security.\nTo continue, log in to your Reddit account or use your developer token\nIf you think you've been blocked by mistake, file a ticket below and we'll look into it.",
-          "recommend_reason_zh": null,
-          "url": "https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-29T15:18:47Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "76785e23a2b843c116ca4e9ff1c1267324be9a38",
-          "title": "什么是“闪耀巅峰”？Claude体内有更多指纹的证据 / What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude",
-          "title_zh": "什么是“闪耀巅峰”？Claude体内有更多指纹的证据",
-          "title_en": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude",
-          "title_original": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude",
-          "summary": "Seems reasonable it's DoD related. - https://www.anthropic.com/news/anthropic-and-the-department-... \"Collaborating with defense experts to anticipate and mitigate potential adversarial uses of AI, drawing on our advanced risk forecasting capabilities\"\n- https://www.anthropic.com/news/anthropic-and-the-department-... \"Collaborating with defense experts to anticipate and mitigate potential adversarial uses of AI, drawing on our advanced risk forecasting capabilities\"\nreply\nThat would mean that fo",
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51104907",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-29T15:18:47Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5406,
-      "importance": 0.5406,
-      "importance_score": 0.5406,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.9709,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-29T15:18:47Z",
-      "latest_at": "2026-12-29T15:18:47Z",
-      "primary_item": {
-        "id": "abb81e86a3ca77981aacce7c1b76eb16bde051ab",
-        "title": "什么是“闪耀巅峰”？Claude体内有更多指纹的证据 / What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude",
-        "title_zh": "什么是“闪耀巅峰”？Claude体内有更多指纹的证据",
-        "title_en": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude",
-        "title_original": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude",
-        "summary": "Title:\nFinal URL: https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/\nWarning: Target URL returned error 403: Forbidden\nYou've been blocked by network security.\nTo continue, log in to your Reddit account or use your developer token\nIf you think you've been blocked by mistake, file a ticket below and we'll look into it.",
-        "recommend_reason_zh": null,
-        "url": "https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening",
-        "source": "Hacker News",
-        "source_name": "TechURLs",
-        "en": {
-          "title": null,
-          "summary": null,
-          "reason": null
-        }
-      }
-    },
-    {
-      "story_id": "story_daf6fef285da",
-      "title": "移除 Claude 的欺诈防范测试",
-      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
-      "primary_url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
-      "source": "support.claude.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "0fea311be6f676f611be27b88180e77b8f90d7d4",
-          "title": "移除 Claude 的欺诈防范测试",
-          "title_zh": "移除 Claude 的欺诈防范测试",
-          "title_en": null,
-          "title_original": "移除 Claude 的欺诈防范测试",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
-          "source": "support.claude.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-29T03:11:43.072000Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "47cd00ecc696cedda7d637ac3d72cd9327f95be1",
-          "title": "移除 Claude 的欺诈防范测试 / Removing a fraud prevention test from Claude",
-          "title_zh": "移除 Claude 的欺诈防范测试",
-          "title_en": "Removing a fraud prevention test from Claude",
-          "title_original": "Removing a fraud prevention test from Claude",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-29T01:18:53Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "b8568b3050ac376dbced7b499e8aa9747964f28a",
-          "title": "Removing a fraud prevention test from Claude",
-          "title_zh": null,
-          "title_en": "Removing a fraud prevention test from Claude",
-          "title_original": "Removing a fraud prevention test from Claude",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51097445",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-29T01:18:53Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "hackernews",
-        "support.claude.com"
-      ],
-      "items": [
-        {
-          "id": "0fea311be6f676f611be27b88180e77b8f90d7d4",
-          "title": "移除 Claude 的欺诈防范测试",
-          "title_zh": "移除 Claude 的欺诈防范测试",
-          "title_en": null,
-          "title_original": "移除 Claude 的欺诈防范测试",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
-          "source": "support.claude.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-29T03:11:43.072000Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "47cd00ecc696cedda7d637ac3d72cd9327f95be1",
-          "title": "移除 Claude 的欺诈防范测试 / Removing a fraud prevention test from Claude",
-          "title_zh": "移除 Claude 的欺诈防范测试",
-          "title_en": "Removing a fraud prevention test from Claude",
-          "title_original": "Removing a fraud prevention test from Claude",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-29T01:18:53Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "b8568b3050ac376dbced7b499e8aa9747964f28a",
-          "title": "Removing a fraud prevention test from Claude",
-          "title_zh": null,
-          "title_en": "Removing a fraud prevention test from Claude",
-          "title_original": "Removing a fraud prevention test from Claude",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51097445",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-29T01:18:53Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.5375,
-      "importance": 0.5375,
-      "importance_score": 0.5375,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.815,
-        "story_heat": 0.5
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-29T01:18:53Z",
-      "latest_at": "2026-12-29T03:11:43.072000Z",
-      "primary_item": {
-        "id": "0fea311be6f676f611be27b88180e77b8f90d7d4",
-        "title": "移除 Claude 的欺诈防范测试",
-        "title_zh": "移除 Claude 的欺诈防范测试",
-        "title_en": null,
-        "title_original": "移除 Claude 的欺诈防范测试",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
-        "source": "support.claude.com",
-        "source_name": "Buzzing",
-        "en": {
-          "title": null,
-          "summary": null,
-          "reason": null
-        }
-      }
-    },
-    {
-      "story_id": "story_c972f28d3429",
-      "title": "防 AI 破密！谷歌给 Gemini 上密码学护栏，科研误伤引担忧",
-      "url": "https://www.aibase.com/news/43167",
-      "primary_url": "https://www.aibase.com/news/43167",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "d09536479b6ef998316badf17b3be1259e618206",
-          "title": "防 AI 破密！谷歌给 Gemini 上密码学护栏，科研误伤引担忧",
-          "title_zh": "防 AI 破密！谷歌给 Gemini 上密码学护栏，科研误伤引担忧",
-          "title_en": null,
-          "title_original": "防 AI 破密！谷歌给 Gemini 上密码学护栏，科研误伤引担忧",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/43167",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-29T08:23:02.764432Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "d09536479b6ef998316badf17b3be1259e618206",
-          "title": "防 AI 破密！谷歌给 Gemini 上密码学护栏，科研误伤引担忧",
-          "title_zh": "防 AI 破密！谷歌给 Gemini 上密码学护栏，科研误伤引担忧",
-          "title_en": null,
-          "title_original": "防 AI 破密！谷歌给 Gemini 上密码学护栏，科研误伤引担忧",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/43167",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-29T08:23:02.764432Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7457,
-      "importance": 0.7457,
-      "importance_score": 0.7457,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.8784,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-29T08:23:02.764432Z",
-      "latest_at": "2026-12-29T08:23:02.764432Z",
-      "primary_item": {
-        "id": "d09536479b6ef998316badf17b3be1259e618206",
-        "title": "防 AI 破密！谷歌给 Gemini 上密码学护栏，科研误伤引担忧",
-        "title_zh": "防 AI 破密！谷歌给 Gemini 上密码学护栏，科研误伤引担忧",
-        "title_en": null,
-        "title_original": "防 AI 破密！谷歌给 Gemini 上密码学护栏，科研误伤引担忧",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/43167",
-        "source": "AIbase",
-        "source_name": "AIbase",
         "en": {
           "title": null,
           "summary": null,
