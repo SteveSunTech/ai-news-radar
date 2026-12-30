@@ -5,7 +5,7 @@
 <link>https://news.learnprompt.pro/en</link>
 <description>A curated 24-hour radar of AI news: official releases, new models and high-signal discussion.</description>
 <language>en</language>
-<lastBuildDate>Wed, 30 Dec 2026 08:22:46 +0000</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 09:19:43 +0000</lastBuildDate>
 <atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" type="application/rss+xml" href="https://news.learnprompt.pro/en/feed.xml"/>
 <item>
 <title>Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong</title>
@@ -32,13 +32,21 @@
 <pubDate>Tue, 29 Dec 2026 15:00:00 +0000</pubDate>
 </item>
 <item>
-<title>Anthropic 遭开发者许可抵制：1.8 万个 GitHub 仓库改用 MITNC，条款从"点名"升级为"按行为"</title>
-<link>https://www.aibase.com/news/43191</link>
-<guid isPermaLink="true">https://www.aibase.com/news/43191</guid>
+<title>AI日报：阿里Qwen-Audio-4语音三模型齐发；豆包工作"创作"入口上线；字节Seed推出世界模型SeedWorld 1.0 Preview</title>
+<link>https://www.aibase.com/news/43194</link>
+<guid isPermaLink="true">https://www.aibase.com/news/43194</guid>
 <description>Title: AIbase - Your Gateway to AGI
 Warning: Target URL returned error 404: Not Found
 Warning: This is a cached snapshot of the original page, consider retry with caching opt-out.
 AIbase - Your Gateway to AGI (AIbase)</description>
+<category>Industry news</category>
+<pubDate>Wed, 30 Dec 2026 09:19:43 +0000</pubDate>
+</item>
+<item>
+<title>Anthropic 遭开发者许可抵制：1.8 万个 GitHub 仓库改用 MITNC，条款从"点名"升级为"按行为"</title>
+<link>https://www.aibase.com/news/43191</link>
+<guid isPermaLink="true">https://www.aibase.com/news/43191</guid>
+<description>Anthropic 遭开发者许可抵制：1.8 万个 GitHub 仓库改用 MITNC，条款从"点名"升级为"按行为" (AIbase)</description>
 <category>Industry news</category>
 <pubDate>Wed, 30 Dec 2026 08:22:46 +0000</pubDate>
 </item>
@@ -46,10 +54,7 @@ AIbase - Your Gateway to AGI (AIbase)</description>
 <title>千问发布Qwen-Image-3.5:百轮编辑像素级一致，10张参考图融合</title>
 <link>https://www.aibase.com/news/43193</link>
 <guid isPermaLink="true">https://www.aibase.com/news/43193</guid>
-<description>Title: AIbase - Your Gateway to AGI
-Warning: Target URL returned error 404: Not Found
-Warning: This is a cached snapshot of the original page, consider retry with caching opt-out.
-AIbase - Your Gateway to AGI (AIbase)</description>
+<description>千问发布Qwen-Image-3.5:百轮编辑像素级一致，10张参考图融合 (AIbase)</description>
 <category>Industry news</category>
 <pubDate>Wed, 30 Dec 2026 08:22:46 +0000</pubDate>
 </item>
@@ -57,10 +62,7 @@ AIbase - Your Gateway to AGI (AIbase)</description>
 <title>桥水创始人达利欧警告 AI 如"新物种"：人类或不再是进化顶端，关键仍看人性</title>
 <link>https://www.aibase.com/news/43192</link>
 <guid isPermaLink="true">https://www.aibase.com/news/43192</guid>
-<description>Title: AIbase - Your Gateway to AGI
-Warning: Target URL returned error 404: Not Found
-Warning: This is a cached snapshot of the original page, consider retry with caching opt-out.
-AIbase - Your Gateway to AGI (AIbase)</description>
+<description>桥水创始人达利欧警告 AI 如"新物种"：人类或不再是进化顶端，关键仍看人性 (AIbase)</description>
 <category>Industry news</category>
 <pubDate>Wed, 30 Dec 2026 08:22:46 +0000</pubDate>
 </item>
@@ -73,14 +75,6 @@ AIbase - Your Gateway to AGI (AIbase)</description>
 <pubDate>Wed, 30 Dec 2026 07:19:35 +0000</pubDate>
 </item>
 <item>
-<title>腾讯个人AI助手“小元”上线：从“说一句话”到点外卖、代拨电话</title>
-<link>https://www.aibase.com/news/43190</link>
-<guid isPermaLink="true">https://www.aibase.com/news/43190</guid>
-<description>腾讯个人AI助手“小元”上线：从“说一句话”到点外卖、代拨电话 (AIbase)</description>
-<category>Industry news</category>
-<pubDate>Wed, 30 Dec 2026 07:19:35 +0000</pubDate>
-</item>
-<item>
 <title>Anthropic removes Claude feature that silently scanned your devices</title>
 <link>https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner</link>
 <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner</guid>
@@ -89,12 +83,12 @@ AIbase - Your Gateway to AGI (AIbase)</description>
 <pubDate>Tue, 29 Dec 2026 13:03:52 +0000</pubDate>
 </item>
 <item>
-<title>超1.7万个开源仓库采用MITNC协议，开发者社区公开抵制Anthropic旗下Claude</title>
-<link>https://www.aibase.com/news/43188</link>
-<guid isPermaLink="true">https://www.aibase.com/news/43188</guid>
-<description>超1.7万个开源仓库采用MITNC协议，开发者社区公开抵制Anthropic旗下Claude (AIbase)</description>
+<title>腾讯个人AI助手“小元”上线：从“说一句话”到点外卖、代拨电话</title>
+<link>https://www.aibase.com/news/43190</link>
+<guid isPermaLink="true">https://www.aibase.com/news/43190</guid>
+<description>腾讯个人AI助手“小元”上线：从“说一句话”到点外卖、代拨电话 (AIbase)</description>
 <category>Industry news</category>
-<pubDate>Wed, 30 Dec 2026 06:26:35 +0000</pubDate>
+<pubDate>Wed, 30 Dec 2026 07:19:35 +0000</pubDate>
 </item>
 <item>
 <title>Claude Saved Logins — Let Claude sign in to websites and keep working for you</title>
@@ -102,7 +96,7 @@ AIbase - Your Gateway to AGI (AIbase)</description>
 <guid isPermaLink="true">https://www.producthunt.com/products/claude</guid>
 <description>Let Claude sign in to websites and keep working for you (Product Hunt)</description>
 <category>Worth watching</category>
-<pubDate>Wed, 30 Dec 2026 08:18:23 +0000</pubDate>
+<pubDate>Wed, 30 Dec 2026 09:09:10 +0000</pubDate>
 </item>
 <item>
 <title>shinyobjectz/raea — Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.</title>
@@ -113,10 +107,10 @@ AIbase - Your Gateway to AGI (AIbase)</description>
 <pubDate>Wed, 30 Dec 2026 05:18:46 +0000</pubDate>
 </item>
 <item>
-<title>阿里 Qwen-Audio-4 语音三模型齐发：TTS 夺双榜第一，部分后训练用自研真武 810</title>
-<link>https://www.aibase.com/news/43187</link>
-<guid isPermaLink="true">https://www.aibase.com/news/43187</guid>
-<description>阿里 Qwen-Audio-4 语音三模型齐发：TTS 夺双榜第一，部分后训练用自研真武 810 (AIbase)</description>
+<title>超1.7万个开源仓库采用MITNC协议，开发者社区公开抵制Anthropic旗下Claude</title>
+<link>https://www.aibase.com/news/43188</link>
+<guid isPermaLink="true">https://www.aibase.com/news/43188</guid>
+<description>超1.7万个开源仓库采用MITNC协议，开发者社区公开抵制Anthropic旗下Claude (AIbase)</description>
 <category>Industry news</category>
 <pubDate>Wed, 30 Dec 2026 06:26:35 +0000</pubDate>
 </item>
@@ -124,12 +118,7 @@ AIbase - Your Gateway to AGI (AIbase)</description>
 <title>Show HN: Trapman——专为 ARTEX 等 AI 攻击代理打造的无尽蜜罐迷宫</title>
 <link>https://github.com/colombo-77/trapman</link>
 <guid isPermaLink="true">https://github.com/colombo-77/trapman</guid>
-<description>Endless honeypot maze for AI attack agents. Contribute to colombo-77/Trapman development by creating an account on GitHub.
-Endless honeypot maze for AI attack agents. Contribute to colombo-77/Trapman development by creating an account on GitHub.
-Endless honeypot maze for AI attack agents. Contribute to colombo-77/Trapman development by creating an account on GitHub.
-Endless honeypot maze for AI attack agents
-An endless honeypot maze for AI attack agents such as ARTEX. Technically it is a
-determi (github.com)</description>
+<description>Show HN: Trapman——专为 ARTEX 等 AI 攻击代理打造的无尽蜜罐迷宫 (github.com)</description>
 <category>Multi-source buzz</category>
 <pubDate>Wed, 30 Dec 2026 07:43:41 +0000</pubDate>
 </item>
@@ -174,12 +163,12 @@ determi (github.com)</description>
 <pubDate>Wed, 30 Dec 2026 03:27:38 +0000</pubDate>
 </item>
 <item>
-<title>月之暗面上线"Kimi生命科学"套件：20 个科研 Skills、接入 10+ 生物医学数据库</title>
-<link>https://www.aibase.com/news/43186</link>
-<guid isPermaLink="true">https://www.aibase.com/news/43186</guid>
-<description>月之暗面上线"Kimi生命科学"套件：20 个科研 Skills、接入 10+ 生物医学数据库 (AIbase)</description>
+<title>阿里 Qwen-Audio-4 语音三模型齐发：TTS 夺双榜第一，部分后训练用自研真武 810</title>
+<link>https://www.aibase.com/news/43187</link>
+<guid isPermaLink="true">https://www.aibase.com/news/43187</guid>
+<description>阿里 Qwen-Audio-4 语音三模型齐发：TTS 夺双榜第一，部分后训练用自研真武 810 (AIbase)</description>
 <category>Industry news</category>
-<pubDate>Wed, 30 Dec 2026 05:18:46 +0000</pubDate>
+<pubDate>Wed, 30 Dec 2026 06:26:35 +0000</pubDate>
 </item>
 </channel>
 </rss>
