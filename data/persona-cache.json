@@ -1,36 +1,6 @@
 {
   "version": 1,
   "entries": {
-    "story_40b5934d93de|pragmatic|0a5c5b24": {
-      "score": 58,
-      "review": "选型时把中国开源模型加进对比清单，成本能砍一大截，但这份统计本身不用急着改代码。",
-      "title_hash": "d2f1de3b",
-      "scored_at": "2026-12-09T13:08:15.954486Z"
-    },
-    "story_7df67c22ea74|pragmatic|0a5c5b24": {
-      "score": 75,
-      "review": "原生四边面省掉重拓扑这步苦活，做游戏/3D资产的可以先拿它出草模。",
-      "title_hash": "cae82281",
-      "scored_at": "2026-12-09T13:08:18.506886Z"
-    },
-    "story_c587d38c4c7e|pragmatic|0a5c5b24": {
-      "score": 60,
-      "review": "透明底素材能省掉抠图流程，先确认是否对外开放调用，别只在平台内可用。",
-      "title_hash": "e1528bd9",
-      "scored_at": "2026-12-09T13:08:21.836019Z"
-    },
-    "story_5762962c2d5e|pragmatic|0a5c5b24": {
-      "score": 30,
-      "review": "副业教程合集，不是能落地的工具，翻两页就知道没料。",
-      "title_hash": "78f1e1f5",
-      "scored_at": "2026-12-09T13:08:23.047534Z"
-    },
-    "story_ec2419a6b648|pragmatic|0a5c5b24": {
-      "score": 56,
-      "review": "Slack/Teams 里挂个 Agent 不算新鲜，没看到接口和定价，先别急着迁工作流。",
-      "title_hash": "0c95d006",
-      "scored_at": "2026-12-09T13:08:24.629189Z"
-    },
     "story_385024218f7b|pragmatic|0a5c5b24": {
       "score": 72,
       "review": "Ultra 订阅额度可直接喂给 coding agent，已订的省一笔 API 钱，没订的不必动。",

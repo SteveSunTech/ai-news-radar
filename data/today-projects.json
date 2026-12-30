@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T11:22:31.714349Z",
+  "generated_at": "2026-12-30T14:24:24.366917Z",
   "date": "2026-12-30",
   "total_items": 4,
   "items": [
@@ -15,21 +15,21 @@
       "published_at": null,
       "updated_at": null,
       "recency_basis": null,
-      "observed_at": "2026-12-30T11:18:56.966687Z"
+      "observed_at": "2026-12-30T14:20:42.717893Z"
     },
     {
-      "id": "project_495070aac20f",
-      "project_name": "AI USB Hub",
-      "url": "https://www.producthunt.com/products/ai-usb-hub",
-      "summary": "Let your AI agent reboot one USB device at a time",
+      "id": "project_01d212683d74",
+      "project_name": "GitHub Copilot Automations for JetBrains",
+      "url": "https://www.producthunt.com/products/github-copilot",
+      "summary": "Schedule recurring AI coding tasks in JetBrains IDEs",
       "site_id": "producthunt",
       "site_name": "Product Hunt",
-      "recommend_reason_zh": "体验它主打的「Let your AI agent reboot one USB device at a time」，看看是否解决你当前的问题。",
-      "recommend_reason_en": "Try what it promises (\"Let your AI agent reboot one USB device at a time\") and see whether it solves a problem you have right now.",
-      "published_at": "2026-12-30T05:44:16Z",
-      "updated_at": "2026-12-30T11:19:42Z",
+      "recommend_reason_zh": "体验它主打的「Schedule recurring AI coding tasks in JetBrains IDEs」，看看是否解决你当前的问题。",
+      "recommend_reason_en": "Try what it promises (\"Schedule recurring AI coding tasks in JetBrains IDEs\") and see whether it solves a problem you have right now.",
+      "published_at": "2026-12-29T07:13:40Z",
+      "updated_at": "2026-12-30T14:13:54Z",
       "recency_basis": "updated_at",
-      "observed_at": "2026-12-30T11:22:21.587399Z"
+      "observed_at": "2026-12-30T14:24:14.693939Z"
     },
     {
       "id": "project_89c956ab1bb3",
@@ -43,21 +43,21 @@
       "published_at": null,
       "updated_at": null,
       "recency_basis": null,
-      "observed_at": "2026-12-30T11:18:56.966687Z"
+      "observed_at": "2026-12-30T14:20:42.717893Z"
     },
     {
-      "id": "project_67ffa94bb65b",
-      "project_name": "Tesser",
-      "url": "https://www.producthunt.com/products/tesser-2",
-      "summary": "A cloud machine for every coding agent and worktree",
+      "id": "project_60ee400feef4",
+      "project_name": "YapShelf",
+      "url": "https://www.producthunt.com/products/yapshelf",
+      "summary": "Turn the AI chats you already have into a second brain",
       "site_id": "producthunt",
       "site_name": "Product Hunt",
-      "recommend_reason_zh": "体验它主打的「A cloud machine for every coding agent and worktree」，看看是否解决你当前的问题。",
-      "recommend_reason_en": "Try what it promises (\"A cloud machine for every coding agent and worktree\") and see whether it solves a problem you have right now.",
-      "published_at": "2026-12-29T21:38:16Z",
-      "updated_at": "2026-12-30T11:17:46Z",
+      "recommend_reason_zh": "体验它主打的「Turn the AI chats you already have into a second brain」，看看是否解决你当前的问题。",
+      "recommend_reason_en": "Try what it promises (\"Turn the AI chats you already have into a second brain\") and see whether it solves a problem you have right now.",
+      "published_at": "2026-12-29T06:23:27Z",
+      "updated_at": "2026-12-30T13:35:55Z",
       "recency_basis": "updated_at",
-      "observed_at": "2026-12-30T11:22:21.587399Z"
+      "observed_at": "2026-12-30T14:24:14.693939Z"
     }
   ],
   "sources": [
@@ -73,8 +73,8 @@
       "site_id": "producthunt",
       "site_name": "Product Hunt",
       "ok": true,
-      "item_count": 49,
-      "duration_ms": 132,
+      "item_count": 50,
+      "duration_ms": 262,
       "error": null
     }
   ]
