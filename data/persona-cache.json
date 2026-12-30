@@ -1,48 +1,6 @@
 {
   "version": 1,
   "entries": {
-    "story_9fbbdceab13b|pragmatic|0a5c5b24": {
-      "score": 26,
-      "review": "高管喊话立法，既没草案也没时间表，写代码的人今天不用动。",
-      "title_hash": "26bebd55",
-      "scored_at": "2026-12-09T07:55:25.789250Z"
-    },
-    "story_0d4e10579499|pragmatic|0a5c5b24": {
-      "score": 72,
-      "review": "跑 Exchange 的今天就去打补丁、查公网暴露面，漏洞细节本身比 AI 发现更有用。",
-      "title_hash": "a430d9da",
-      "scored_at": "2026-12-09T07:55:27.709095Z"
-    },
-    "story_4f14707248be|pragmatic|0a5c5b24": {
-      "score": 18,
-      "review": "标题用“AI破加密”蹭币价下跌，无漏洞细节无产品，对写代码的人零可用信息。",
-      "title_hash": "82b887c5",
-      "scored_at": "2026-12-09T07:55:29.497346Z"
-    },
-    "story_85507c19f7c2|pragmatic|0a5c5b24": {
-      "score": 18,
-      "review": "招聘岗位而已，没产品没接口，跟你这周的代码没关系。",
-      "title_hash": "4b15da13",
-      "scored_at": "2026-12-09T07:55:30.693477Z"
-    },
-    "story_81ac573804cc|pragmatic|0a5c5b24": {
-      "score": 38,
-      "review": "又一个AI新闻聚合App，不开源没API，对开发者没有可抄的东西。",
-      "title_hash": "568f7bd5",
-      "scored_at": "2026-12-09T07:55:32.403422Z"
-    },
-    "story_b72b5decca6e|pragmatic|0a5c5b24": {
-      "score": 76,
-      "review": "指哪改哪的局部编辑能力可直接接进修图或电商工作流；先确认 API 是否已开放，别只看演示图。",
-      "title_hash": "d8c474b7",
-      "scored_at": "2026-12-09T07:55:33.744954Z"
-    },
-    "story_aaeebae03c5b|pragmatic|0a5c5b24": {
-      "score": 64,
-      "review": "Agent 评估维护确实烦人，可以白嫖试用看看；但小厂新品，别急着接进生产流水线。",
-      "title_hash": "3da4303b",
-      "scored_at": "2026-12-09T07:55:35.166297Z"
-    },
     "story_40b5934d93de|pragmatic|0a5c5b24": {
       "score": 58,
       "review": "选型时把中国开源模型加进对比清单，成本能砍一大截，但这份统计本身不用急着改代码。",
