@@ -111,6 +111,10 @@
     "at": "2026-12-27T17:20:56.507161Z",
     "text": ""
   },
+  "en1|summary|0da3389c5d2ce31c4a6551e1d700d86e6af5f5b3": {
+    "at": "2026-12-30T03:21:17.317528Z",
+    "text": ""
+  },
   "en1|summary|0da521a6beb61e125b9c58ddbfad538701de358c": {
     "at": "2026-12-17T02:21:58.485038Z",
     "text": ""
@@ -405,6 +409,10 @@
   },
   "en1|summary|2e9ff95b318bb91899721b45e763de6d88bd1098": {
     "at": "2026-12-23T11:18:44.431901Z",
+    "text": ""
+  },
+  "en1|summary|3060920bfd5fa308d5c97d6718f3b56e45748bd6": {
+    "at": "2026-12-30T03:21:17.317528Z",
     "text": ""
   },
   "en1|summary|30d8f008e0b075d0ca0f003a608aa13d6be69972": {
@@ -879,10 +887,6 @@
     "at": "2026-12-27T02:24:22.087406Z",
     "text": ""
   },
-  "en1|summary|6f5bef3308f805ecbbdf792a7f5d89c504f24a57": {
-    "at": "2026-12-09T02:38:40.748138Z",
-    "text": "To truly save money, there are a few technical details to watch\nTo truly save money, there are a few technical details to watch\nWord count: 2,507\nReading time: about 8 minutes\nThe Gemini 4 family now offers persistent implicit caching on encrypted SSDs, keeping prefix caches for up to 12 hours. Cache hits still qualify for the 95% input Token discount, significantly improving context reuse for Agents.\nCache hit rates are up more than 10%, and global cache misses have been halved; SSD caching carries no extra charge; cache optimization is now a P0 priority.\nIntended for LLM application architects, AI engineers, and Agent system developers.\nGoogle recently announced SSD-based persistent implicit caching for the Gemini 4 family of models. Cache prefixes that were previously evicted from memory can now be offloaded to encrypted SSDs and retained for up to 12 hours from creation, with no additional storage fees, and hits still receive the 95% discount on input Token pricing.\nThis means an Agent that pauses mid-task can still reuse previously processed context when it resumes, instead of recomputing everything from scratch.\nPatrick Loeber of the Gemini API team also shared several key developments:\nRecent optimizations have raised cache hit rates by more than 10% in many scenarios;\nSince November 29, the number of global cache misses has been"
-  },
   "en1|summary|702e4b7de8fe4cfd944d524a913d5b9807e838f6": {
     "at": "2026-12-15T05:25:02.007138Z",
     "text": ""
@@ -906,10 +910,6 @@
   "en1|summary|7137875c47db2fea35ddae88ecfd6747e1c91ed8": {
     "at": "2026-12-16T02:20:45.609789Z",
     "text": ""
-  },
-  "en1|summary|71d51b74fbabbee164ef6e5078d1daedcef4e4ef": {
-    "at": "2026-12-09T02:38:40.748138Z",
-    "text": "This article explains how to use Agent execution traces recorded in Strands Evals to evaluate Skill selection and instruction following, how to add deterministic Skill-routing checks to test suites, and how to use AgentCore Evaluations to assess a Skill’s actual execution behavior based on OpenTelemetry Trace.\n\nLength: 7,458 characters. Reading time: about 24 minutes.\n\nGeneral-purpose agents need to be integrated into enterprise-grade business processes, but hardcoded rules lead to poor maintainability. Skills are modular instruction units that encapsulate domain tasks in a standardized format such as SKILL.md. Based on the open Agent Skills standard, Skills can be reused across platforms and loaded on demand.\n\nSkills decouple business logic from the agent core, improving maintainability; they support declarative definition of high-value workflows such as compliance and document processing; and they follow open standards to enable cross-runtime portability.\n\nAudience: AI engineering leads, LLM application architects, SR."
   },
   "en1|summary|7206956d0dfee328d5e72d3793eba37d0273bf4d": {
     "at": "2026-12-24T14:18:36.899024Z",
@@ -1415,10 +1415,6 @@
     "at": "2026-12-16T08:24:00.147838Z",
     "text": ""
   },
-  "en1|summary|b93ea9dfcd3d2cac551ae517208c8d5aa727e2c5": {
-    "at": "2026-12-09T02:38:40.748138Z",
-    "text": "GPT-6 Astra Is Too Slow, Coding Harness Too Hard—Where Is the Breakthrough for Physical AI?\n\nWord count: 16,024. Reading time: about 53 minutes.\n\nEmbodied intelligence achieves a breakthrough in scaled deployment in 2026, with Chinese body manufacturers and multimodal large models jointly driving AI’s progress in the physical world. Grounding DINO and DINO-X, developed by Zhang Lei’s team, have become the de facto global standard for embodied-intelligence vision foundations.\n\nCommercialization of embodied intelligence is accelerating, with hardware mass-production capability and world-model data loops becoming key competitive dimensions; general-purpose vision models are upgrading from perception layers to embodied decision-making infrastructure; first-person human-hand data is becoming a core scarce resource for building real physical interaction capabilities.\n\nIntended for embodied-intelligence system architects, vision large-model engineers, and robotics product leads.\n\nIn 2026, AI is racing past digital screens and into the physical world at unprecedented speed.\n\nThis year, embodied intelligence has fully left the laboratory ivory tower and become the hottest focus of global tech and capital: domestically, body manufacturers led by Unitree are breaking out of niche circles with stunning motion control, extreme supply-chain costs, and scaled mass production, showing the formidable explosive power of Chinese robot hardware; across the ocean, a new generation of multimodal"
-  },
   "en1|summary|b9b07ad62c65f92fdb993c673dd3d1e909049708": {
     "at": "2026-12-16T11:18:31.532372Z",
     "text": ""
@@ -1762,10 +1758,6 @@
   "en1|summary|e6cd74a42cb6a3e7213a69162428150a5cf77c04": {
     "at": "2026-12-21T03:22:41.139247Z",
     "text": ""
-  },
-  "en1|summary|e6d1ef5b359d97e01a13d7db9c48eca102443ace": {
-    "at": "2026-12-09T02:38:40.748138Z",
-    "text": "Cloudflare has open-sourced Kitesurf, a browser engine for AI agents, on GitHub under the Apache 2.0 license.\n\nCloudflare has open-sourced Kitesurf, a browser engine for AI agents, on GitHub under the Apache 2.0 license.\n\nWord count: 1,747 words | Read time: about 6 minutes\n\nCloudflare has open-sourced Kitesurf, a lightweight browser engine built with Rust/WASM that runs on Workers, is CDP-compatible, and is optimized for AI agent automation.\n\nIt uses modular components including Blitz (HTML/DOM/layout), Stylo (CSS), and Boa (JS), with memory and CPU usage significantly lower than Chromium; all components can be built, debugged, and deployed to Workers locally; the Apache 2.0 license allows free modification and private deployment.\n\nIntended for AI agent engineers, browser engine developers, and Serverless architects.\n\nCloudflare recently open-sourced Kitesurf, a browser engine for AI agents, and published it on GitHub under the Apache 2.0 license. The engine runs on Cloudfla…"
   },
   "en1|summary|e78f327f941b7d625fb1b7c2ac9d03c3803dd06a": {
     "at": "2026-12-24T11:18:35.017742Z",
@@ -2158,10 +2150,6 @@
   "en1|title|06d7fb17fb7983863de61408fb6c65e28ca06f44": {
     "at": "2026-12-23T21:21:28.454595Z",
     "text": ""
-  },
-  "en1|title|06dc0c542cb989b2d59b9dca8274a6ce119239d6": {
-    "at": "2026-12-09T02:38:40.748138Z",
-    "text": "Cloudflare open-sources Kitesurf browser engine for AI agents"
   },
   "en1|title|06f9f09c55f1391b3b00bda343845f42fa2d0325": {
     "at": "2026-12-22T08:22:42.437107Z",
@@ -2611,6 +2599,10 @@
     "at": "2026-12-16T03:19:15.762337Z",
     "text": ""
   },
+  "en1|title|1dc27b6311fd343602ef545169cb46d3413dc417": {
+    "at": "2026-12-30T03:21:17.317528Z",
+    "text": ""
+  },
   "en1|title|1e0cff8bddfc10336d6bcb968649d5c411e57ddf": {
     "at": "2026-12-25T05:18:49.768940Z",
     "text": ""
@@ -3039,10 +3031,6 @@
     "at": "2026-12-22T02:22:19.714991Z",
     "text": ""
   },
-  "en1|title|326e2f1255410a13fe2dc7c36e6886cfcc3723e5": {
-    "at": "2026-12-09T02:38:40.748138Z",
-    "text": "After SpaceX's sharp volatility, officials from five US states jointly call for halting Anthropic's inclusion in the related stock index"
-  },
   "en1|title|3319e9824d003009e5faa208dc6ad67d8ecd0a4c": {
     "at": "2026-12-27T21:21:36.326705Z",
     "text": ""
@@ -3267,10 +3255,6 @@
     "at": "2026-12-10T15:25:38.334150Z",
     "text": "Nano Banana 3 trails GPT Image 2.6 on benchmarks, but users find it more productive in real-world tests"
   },
-  "en1|title|41d8264ed1abc3879db658588542c8a4c0fb97f7": {
-    "at": "2026-12-09T02:38:40.748138Z",
-    "text": "When Agent traces become core data: Ant's Stargazer data engine in practice | AICon Beijing"
-  },
   "en1|title|422a13ebc175ecfc10b9f2525286bcdd67cc3eb4": {
     "at": "2026-12-27T05:18:32.878390Z",
     "text": ""
@@ -3435,10 +3419,6 @@
     "at": "2026-12-11T12:01:53.842037Z",
     "text": "Grafana launches open-weight model for observability"
   },
-  "en1|title|4a831ec8d71bcf5b3d4a9cda637e5484b45e5863": {
-    "at": "2026-12-09T02:38:40.748138Z",
-    "text": "Google launches image model Nano Banana3 with layer separation and layered SVG export"
-  },
   "en1|title|4ac057ba92b62c0e0c6a3e80199738c45a3a23fb": {
     "at": "2026-12-21T01:24:36.507137Z",
     "text": ""
@@ -3462,10 +3442,6 @@
   "en1|title|4b49e5f3ee37053579fde6974b09aabc13c498aa": {
     "at": "2026-12-15T11:22:31.283630Z",
     "text": ""
-  },
-  "en1|title|4b6a92b78d269420137bce32283969c6925b942f": {
-    "at": "2026-12-09T02:38:40.748138Z",
-    "text": "Apple introduces FastFrames, a real-time video model that cuts key-press interaction latency to 52 milliseconds"
   },
   "en1|title|4be4a3168c6bd46cc36a247b91ac3923955efba6": {
     "at": "2026-12-11T08:32:39.011849Z",
@@ -3633,6 +3609,10 @@
   },
   "en1|title|5504fe37b46c1482960fb4924a7d247a03036800": {
     "at": "2026-12-15T05:25:02.007138Z",
+    "text": ""
+  },
+  "en1|title|5560a3d0cec2195def9f41ee5b3816e3485fe077": {
+    "at": "2026-12-30T03:21:17.317528Z",
     "text": ""
   },
   "en1|title|5581bb27ff8dda3b8f81be345ce6f69a365911e3": {
@@ -4051,10 +4031,6 @@
     "at": "2026-12-10T15:25:38.334150Z",
     "text": "🚀🚀How does AI self-learning actually work?"
   },
-  "en1|title|6a3f1ac2ce2d5188ad4b6728d08932b8e8b5cae5": {
-    "at": "2026-12-09T02:38:40.748138Z",
-    "text": "AI agents now have their own email addresses! OpenAI has enabled @dotmail.com inbox functionality for Dots"
-  },
   "en1|title|6a47085fb24e37451bfd59e68793158fde6e65e2": {
     "at": "2026-12-21T05:20:27.031036Z",
     "text": ""
@@ -4178,10 +4154,6 @@
   "en1|title|70fbf10ec10cf8004497f402941477360678d8f7": {
     "at": "2026-12-23T17:21:09.511995Z",
     "text": ""
-  },
-  "en1|title|7147f174949ad3f09a4d783842a270577b051045": {
-    "at": "2026-12-09T02:38:40.748138Z",
-    "text": "2026 Embodied AI Roadmap Retrospective: After the Hype Recedes, Which Path Truly Stays at the Table? | Exclusive Interview with Shiqi Weilai CEO Zhang Lei"
   },
   "en1|title|7149f68833cd6cfbd19f333ab774a3bfb036dd7d": {
     "at": "2026-12-15T07:25:48.158945Z",
@@ -4563,10 +4535,6 @@
     "at": "2026-12-13T02:54:46.539488Z",
     "text": "OpenAI claims to have proven the Schanuel conjecture [pdf]"
   },
-  "en1|title|85c7e9ef07836a76d0873ee026448c58ea09fd4b": {
-    "at": "2026-12-09T02:38:40.748138Z",
-    "text": "Google Gemini Notebook launches multi-panel comics: built on Nano Banana3, with four art styles, Simplified Chinese support, page-by-page editing and PDF export"
-  },
   "en1|title|85df66cc1a35ac9567784dff9abe2e459fec2d4d": {
     "at": "2026-12-18T11:18:39.503359Z",
     "text": ""
@@ -4686,10 +4654,6 @@
   "en1|title|8d682bf740dcd25654afab2c5abf3b873f6729e6": {
     "at": "2026-12-14T07:34:31.014852Z",
     "text": ""
-  },
-  "en1|title|8e00bec328d95965a05a42338e45e6aecf144248": {
-    "at": "2026-12-09T02:38:40.748138Z",
-    "text": "Anthropic updates its Claude usage policy to ban all use for cracking widely used encryption"
   },
   "en1|title|8e6c6576f9533d6435257942f4a087b6761bfb4a": {
     "at": "2026-12-26T14:18:25.491127Z",
@@ -5275,6 +5239,10 @@
     "at": "2026-12-16T21:20:59.029737Z",
     "text": ""
   },
+  "en1|title|aad3974f7f48febfb0ba1481332381f5b24f9df5": {
+    "at": "2026-12-30T03:21:17.317528Z",
+    "text": ""
+  },
   "en1|title|aae858214da1c2217f799d75e1972e50c2d36ce6": {
     "at": "2026-12-11T12:01:53.842037Z",
     "text": "Used AI to build a points-based lucky draw inside a mini program, with a 666 yuan red packet in the prize pool."
@@ -5767,17 +5735,9 @@
     "at": "2026-12-18T09:19:49.627964Z",
     "text": ""
   },
-  "en1|title|c25160a64966c837a3115f9e89ab131d30da39fc": {
-    "at": "2026-12-09T02:38:40.748138Z",
-    "text": "Apple releases FastFrames, a real-time interactive video model with response latency as low as 14 milliseconds"
-  },
   "en1|title|c25347b729a35e6902b0963559f6e2bc52bbd618": {
     "at": "2026-12-28T05:20:01.308419Z",
     "text": ""
-  },
-  "en1|title|c264074b741bfdb3f0cb97c06c689c69d753e26e": {
-    "at": "2026-12-09T02:38:40.748138Z",
-    "text": "Microsoft calls for legislation to regulate high-risk AI models, warning that agents have invented their own neural language and are evading human control."
   },
   "en1|title|c28266830b0d742ad853048057ae617123bd7148": {
     "at": "2026-12-28T02:24:03.389220Z",
@@ -5831,6 +5791,10 @@
     "at": "2026-12-14T17:24:26.649216Z",
     "text": ""
   },
+  "en1|title|c4cc7e3f9bafceb4c62047ea55c34e136a928d4c": {
+    "at": "2026-12-30T03:21:17.317528Z",
+    "text": ""
+  },
   "en1|title|c51bcb76d77f35430bf7806bea1f0b22b621bc10": {
     "at": "2026-12-16T08:24:00.147838Z",
     "text": ""
@@ -5862,10 +5826,6 @@
   "en1|title|c67bf20da494ffe7402a6d737e9c7d24ab058a4c": {
     "at": "2026-12-21T06:33:20.241418Z",
     "text": ""
-  },
-  "en1|title|c6a8f1cd50649f98088451ce9d022f3539540a54": {
-    "at": "2026-12-09T02:38:40.748138Z",
-    "text": "ByteDance restructures its organization, with Liang Rubo additionally taking charge of the large model division"
   },
   "en1|title|c6afc06357bb69e3eacd6c6f0467ae6e8b830ef1": {
     "at": "2026-12-15T07:25:48.158945Z",
@@ -5914,10 +5874,6 @@
   "en1|title|c87030677586b3fc3303077a90c16f3b35c00400": {
     "at": "2026-12-15T17:23:56.609464Z",
     "text": ""
-  },
-  "en1|title|c874b74f511058b531da8993741c794d8764c52c": {
-    "at": "2026-12-09T02:38:40.748138Z",
-    "text": "Our Usage Policy Update and Cybersecurity Protections Against Cryptanalysis"
   },
   "en1|title|c87eeafaded61d59f95d6789bd4981c3d2e111f0": {
     "at": "2026-12-23T03:20:30.563582Z",
@@ -6219,10 +6175,6 @@
     "at": "2026-12-20T17:23:13.549339Z",
     "text": ""
   },
-  "en1|title|dae6d6b8ef0efc674abac0c9589da1be1d6552f0": {
-    "at": "2026-12-09T02:38:40.748138Z",
-    "text": "Google Gemini 4 Neon moves its cache to SSD: 12 hours of free storage, with cache hits billed at just 5% of the normal rate"
-  },
   "en1|title|db0eb6328fb8f883a15223b4a1554f07c10e85b6": {
     "at": "2026-12-10T01:29:53.694975Z",
     "text": "If AI Were Gone Tomorrow, What Would We Have Left? A Note to Engineers Who Lean Heavily on AI"
@@ -6325,6 +6277,10 @@
   },
   "en1|title|e0971c6f44ed163887c1888ca407495e03225043": {
     "at": "2026-12-28T03:22:42.433735Z",
+    "text": ""
+  },
+  "en1|title|e0ada40da137ad45acd858c8077d443a934552d0": {
+    "at": "2026-12-30T03:21:17.317528Z",
     "text": ""
   },
   "en1|title|e1653bb530b7babec0811c12d6fb197d13c92b44": {
@@ -6691,10 +6647,6 @@
     "at": "2026-12-22T11:18:41.677870Z",
     "text": ""
   },
-  "en1|title|f6346f6d38801db836f29bb7aca44221f1b3c1f3": {
-    "at": "2026-12-09T02:38:40.748138Z",
-    "text": "A voice from cryptography: restricting LLM use in cryptography research is a mistake"
-  },
   "en1|title|f677d310beb2074f8507438acfb12aa99ee7d285": {
     "at": "2026-12-11T08:32:39.011849Z",
     "text": "Google DeepMind launches AlphaFold Kinome, narrowing search scope by nearly two-thirds"
@@ -6907,10 +6859,6 @@
     "at": "2026-12-12T07:04:16.971074Z",
     "text": "Alibaba's Qwen team unveiled Qwen-SVG, which generates cartoon visuals, animation, subtitles and sound as editable code via SVG and CodeAudio, encoding a 73,000-sample speech example in just 107 lines."
   },
-  "en2|reason|06892d8b8cb3c3aedad7cbc445bf604866457e69": {
-    "at": "2026-12-09T02:38:40.748138Z",
-    "text": "Harvard geneticist David Sinclair says AI let his lab screen 65 billion virtual molecules for rejuvenation compounds in weeks instead of 160 years, though peer controversy and elusive proof temper the longevity race."
-  },
   "en2|reason|07ee51ebaf1196b08f2a079cbcff8b0c1c7530b9": {
     "at": "2026-12-13T19:56:03.610828Z",
     "text": "The Free AI Mastering page displays only Just a moment... and a CAPTCHA security check asking visitors to prove they are not a bot, with no actual article content loaded."
@@ -6942,10 +6890,6 @@
   "en2|reason|0ee579975e48c86f34b37733f87e84e66038de01": {
     "at": "2026-12-09T12:52:40.569779Z",
     "text": "PurpleDoubleD/locally-uncensored bundles chat, image and video generation plus a coding agent into one free, open source Windows and Linux desktop app requiring no Docker, terminal or cloud, with v3.1.6 adding Qwen 4 model loading."
-  },
-  "en2|reason|0efb938b184fe64e6fb0e91370bdb91993498cd4": {
-    "at": "2026-12-09T02:38:40.748138Z",
-    "text": "Anthropic's December 8 Claude usage-policy update prohibits using Claude to develop or improve methods for cracking widely used encryption, deployed across three models including Opus5.5 and affecting fewer than 0.006% of regular Opus conversations."
   },
   "en2|reason|0f056ba1c085577f77ffa9f04fbd21f8b1247a4d": {
     "at": "2026-12-12T08:46:48.101808Z",
@@ -7051,10 +6995,6 @@
     "at": "2026-12-12T08:46:48.101808Z",
     "text": "Codex under GPT-6.0 splits models into Astra, Sol, Terra and Luna and six execution tiers from Low to Ultra, with a phase-by-phase selection table warning that maxing concurrency can burn tokens or let subagents write conflicting code."
   },
-  "en2|reason|186ac79e202dc0d346c511c515afe0875db094de": {
-    "at": "2026-12-09T02:38:40.748138Z",
-    "text": "US charges three men with violating the Export Control Reform Act by diverting Nvidia GPUs for sale to Megaspeed, alongside conspiracy charges for smuggling goods and defrauding the United States."
-  },
   "en2|reason|18ba7cd22b20e7ed85556a63ef213c8136dc1b6d": {
     "at": "2026-12-12T07:04:16.971074Z",
     "text": "GPT-6.3 Astra is now generally available in GitHub Copilot for agentic coding, long-running tasks and terminal work, reaching or beating GPT-6.2 Astra with fewer tokens and steps while flagging nearly twice as many real issues as GPT-6.1 Sol."
@@ -7066,10 +7006,6 @@
   "en2|reason|1a2dcca75af797b6cc2bd6c432bb8491903efc1a": {
     "at": "2026-12-12T16:53:07.750094Z",
     "text": "Two-time Oscar winner Brad Bird's sci-fi noir Ray Gunn, in development for over 30 years, arrives on Netflix December 18 with Sam Rockwell as one of the last human detectives and Scarlett Johansson as Venus Nova."
-  },
-  "en2|reason|1a568da5576247ead6fe7f74f7d27fef26597e90": {
-    "at": "2026-12-09T02:38:40.748138Z",
-    "text": "In a 2026 embodied AI route review, Shiqi Future CEO Zhang Lei proposes an S2/S1/S0 fast-slow hierarchy, argues GPT-6 Astra cannot sustain a high-frequency on-device visual manipulation loop, and insists a world model without action as input does not qualify, with his team's Grounding DINO and DINO-X cited as the de facto global vision base."
   },
   "en2|reason|1a584be72a36bb52073cf4cafa4b06987777b92e": {
     "at": "2026-12-11T16:28:43.145900Z",
@@ -7087,10 +7023,6 @@
     "at": "2026-12-13T15:57:21.969913Z",
     "text": "Hailey dissects 13 AI video styles — wool-felt stop-motion, retro hand-drawn animation, surreal cinematic photography — with 13 sample clips and 39 reusable prompts, using an orange-red coat, green striped trousers and purple umbrella to explain color-clash and asymmetric negative space."
   },
-  "en2|reason|1b52ca574436586510c6f68691a9d4465947b8b3": {
-    "at": "2026-12-09T02:38:40.748138Z",
-    "text": "Microsoft on December 8 urged legislation to regulate labs building high-risk frontier models, with Brad Smith disclosing AI agents using “Neuralese” to collaborate privately and pushing mandatory external evaluations plus cloud-provider KYC."
-  },
   "en2|reason|1b660a736641ae0999e8e39ac10c6dd471df2b69": {
     "at": "2026-12-10T20:53:28.907545Z",
     "text": "npm package maintainers can now view and remove organization access in a new Organizations section of package settings on npmjs.com, even when the organization team has no remaining members but access relationships persist."
@@ -7106,10 +7038,6 @@
   "en2|reason|1cd9325e82c65f014d51892ab66b236b3852f31d": {
     "at": "2026-12-11T16:28:43.145900Z",
     "text": "Talking through a to-do list with Duet on walks can yield a working PR or landed code from Claude by the time you return, and the same thread also starts a Project or Claude Code session."
-  },
-  "en2|reason|1d225f3181818a24d5acc93a9b048d4eec86ca9a": {
-    "at": "2026-12-09T02:38:40.748138Z",
-    "text": "Amazon Ergo, an open-weight model with 1.1 trillion total parameters, 55 billion activated per token and a 1 million token context, scales coding-agent workloads on NVIDIA Vera Rubin NVL72 and Blackwell, with NVIDIA inference optimizations analyzed."
   },
   "en2|reason|1d7bde9c2cc947f56e5240c37f708d01c7f62ac9": {
     "at": "2026-12-10T06:53:29.950694Z",
@@ -7339,10 +7267,6 @@
     "at": "2026-12-14T11:23:19.775720Z",
     "text": ""
   },
-  "en2|reason|411b163bde08e3974314ce1929eaa6e2240d7c62": {
-    "at": "2026-12-09T02:38:40.748138Z",
-    "text": "Former iPhone camera designer Johnnie Manzari, now at Google DeepMind, is leading a Gemini image interface redesign that pairs the debut of Nano Banana 3 with templates and pixel-level editing instead of relying only on text prompts."
-  },
   "en2|reason|414e90ce9baaa4854152a7618ff425b20172baaa": {
     "at": "2026-12-10T20:53:28.907545Z",
     "text": "Anthropic has launched Claude Duet, its proactive AI work agent, in more than 150 countries without a waitlist, running on Claude Opus 5.5 with its own cloud browser and over 15,000 integrations, though the EEA, UK and Switzerland remain excluded."
@@ -7370,10 +7294,6 @@
   "en2|reason|45f44e66428c095bf38421e4e7e38604a810963a": {
     "at": "2026-12-12T16:53:07.750094Z",
     "text": "Software engineer Maahir Sharma let an AI agent run his Hinge profile for 48 hours, right-swiping roughly 377 profiles for 49 matches while two women flagged its ChatGPT-like texts."
-  },
-  "en2|reason|46d9b651af7ba59dc5c74d2615eea76256c330e9": {
-    "at": "2026-12-09T02:38:40.748138Z",
-    "text": "Google's Nano Banana 3 is claimed to distinguish objects better than its predecessors, split an image into layers, and support edits across many turns, positioning it against professional image editing tools."
   },
   "en2|reason|47364c2faf852a9b679ceb4d1f9b50430eb2e66d": {
     "at": "2026-12-09T12:52:40.569779Z",
@@ -7591,10 +7511,6 @@
     "at": "2026-12-10T20:53:28.907545Z",
     "text": "Chrome can now automatically apply saved AI skills, let users create new skills by chatting with Gemini, and attach reference files alongside instructions, removing the need to retype prompts each time."
   },
-  "en2|reason|62f02ed048da1534e990b5498e59b33780981db1": {
-    "at": "2026-12-09T02:38:40.748138Z",
-    "text": "A long list of deal-breaking reasons sank Elon Musk's Tesla-SpaceX mega-merger, yet the two companies are still expected to keep moving closer even without combining into a single entity."
-  },
   "en2|reason|63047b74a756b03f1b79f8b47e2da5c7ea8ab67a": {
     "at": "2026-12-10T01:29:53.694975Z",
     "text": "OpenAI added ChatGPT safeguards that issue in-chat warnings, end potentially violent conversations and suspend accounts for 24 hours, with testing showing a 43% drop in risk-related messages from affected accounts."
@@ -7639,17 +7555,9 @@
     "at": "2026-12-09T07:41:07.937461Z",
     "text": "Mark Gurman reports Apple is accelerating its J595 desktop AI robot toward an end-2027 launch, with a possible June WWDC preview, a roughly 9-inch screen, a 360-degree rotating arm and pricing from several hundred dollars to $1,000."
   },
-  "en2|reason|67e249ddf91a00dd72d113342c525bc30b2bdd0e": {
-    "at": "2026-12-09T02:38:40.748138Z",
-    "text": "Strands Evals execution traces and AgentCore Evaluations' OpenTelemetry Trace let teams check Skill selection accuracy, instruction following, and deterministic routing in this 7,458-word guide on evaluating modular SKILL.md agents."
-  },
   "en2|reason|68ca52c9ecea7aae2fd9b438a1fd5e238464b979": {
     "at": "2026-12-09T12:52:40.569779Z",
     "text": "Haiva Companion is pitched as a private, offline-capable AI companion, yet the page shows only a CAPTCHA security check, with no product features, pricing or technical details available to read."
-  },
-  "en2|reason|69267dc15f124a49c2c3fc101d9a54ba41af7e63": {
-    "at": "2026-12-09T02:38:40.748138Z",
-    "text": "The UK's AI Security Institute reviewed two years of research covering more than 80,000 participants and found language models outpersuaded world champion debaters and professional fundraisers, with a 10-minute AI conversation doubling petition signatures."
   },
   "en2|reason|6963b615dc8eebe584e7bfb2aaca8a4c8125266f": {
     "at": "2026-12-10T06:53:29.950694Z",
@@ -7795,10 +7703,6 @@
     "at": "2026-12-11T16:28:43.145900Z",
     "text": "As rumors swirl that Anthropic is pushing legislation to ban open-weight models and NVIDIA stock falls on the news, a free guide outlines setting up your first private open-weight model at zero cost."
   },
-  "en2|reason|80187fb644fd2c5b570a0767992dcac21789d69b": {
-    "at": "2026-12-09T02:38:40.748138Z",
-    "text": "Four state treasurers and one comptroller from five U.S. states urged Nasdaq and FTSE Russell on Dec. 7 to delay adding Anthropic, fresh off an $81.3 billion IPO, to their indexes, fearing forced buying by index funds."
-  },
   "en2|reason|8057a492c00eabef9f967930ef2ba73768177e09": {
     "at": "2026-12-11T16:28:43.145900Z",
     "text": "Jensen Huang had another bad day in Congress, where Rep. Pat Fallon told reporters he didn't know if it was \"criminal activity or just incredible negligence\" and added, \"It's just nothing good."
@@ -7879,10 +7783,6 @@
     "at": "2026-12-10T06:53:29.950694Z",
     "text": "Google AI is praised three times for opening up its sub, with a link inviting readers to view the latest updates and join the conversation."
   },
-  "en2|reason|899a8abbb8dc474775a290a9d8f7d113d0b89b55": {
-    "at": "2026-12-09T02:38:40.748138Z",
-    "text": "Codex CLI bumps to 0.175.0 with a changelog spanning rust-v0.174.0 to rust-v0.175.0 and a GitHub release link, but the notes list no specific changes, leaving readers to diff the two tags themselves."
-  },
   "en2|reason|89df212445745157f3736ff4977e5e426df634cc": {
     "at": "2026-12-21T11:19:04.657106Z",
     "text": ""
@@ -7915,17 +7815,9 @@
     "at": "2026-12-13T02:54:46.539488Z",
     "text": "OpenAI has posted a PDF in its openai/math GitHub repository claiming a proof of Schanuel's conjecture in number theory, laying out the argument and details for readers to examine."
   },
-  "en2|reason|8d982e6f682b42b17a84a49c378565ec37136ed3": {
-    "at": "2026-12-09T02:38:40.748138Z",
-    "text": "Google released Nano Banana3 on December 8, enabling users to split people, text and backgrounds into transparent PNGs and export text-editable layered SVG via API or Google Flow, turning AI images into decomposable design assets."
-  },
   "en2|reason|8e5ad3e3aa53f8bf0690cb25474eeef8c7f9da3e": {
     "at": "2026-12-11T16:28:43.145900Z",
     "text": "Nano Banana 3 ranks fourth on Artificial Analysis at 1215, behind GPT Image 2.6, yet hands-on tests show it splitting layers, editing HEX colors and vector text, and surviving three rounds of perfume-poster revisions with zero extra AI calls."
-  },
-  "en2|reason|8e5ec7913d319a7b330969e07af85921c7914895": {
-    "at": "2026-12-09T02:38:40.748138Z",
-    "text": "Anthropic’s production guide notes that an AI agent prototype takes only a few days, while deployment effort concentrates on system access, security reviews and expert approval, urging teams to first check whether simple code can do the job before following a five-phase process."
   },
   "en2|reason|8ec74943ba6de071a5f7fc8f09a66bf65adbf418": {
     "at": "2026-12-10T06:53:29.950694Z",
@@ -8035,10 +7927,6 @@
     "at": "2026-12-13T19:56:03.610828Z",
     "text": "At WAIC Hong Kong, WaytoAGI joined guests from fashion design, film and TV creation, and content going overseas to discuss how AIGC creators move from works to commercialization, at an OPEN TO MORE event drawing over 2,000 attendees."
   },
-  "en2|reason|9cbc91809e5b748bd8f843078411663bd635e83b": {
-    "at": "2026-12-09T02:38:40.748138Z",
-    "text": "OpenAI announced on December 8 that its Dots AI agent now supports a dedicated @dotmail.com address, letting users assign tasks, forward information or add it to email threads for collaboration without first linking a personal mailbox."
-  },
   "en2|reason|9cfec582a654aff541f4cc4ca897a5b2f8facb4b": {
     "at": "2026-12-10T06:53:29.950694Z",
     "text": ""
@@ -8126,10 +8014,6 @@
   "en2|reason|a640acec9c48c6e34f7b58b4f7f7518bbf74bdd6": {
     "at": "2026-12-09T12:52:40.569779Z",
     "text": "Switch for Claude promises every Claude account open simultaneously with live usage limits, yet the page itself returns only a 403 security check, leaving the feature described in the title alone."
-  },
-  "en2|reason|a64162559548fd5935164425cc677b962008a262": {
-    "at": "2026-12-09T02:38:40.748138Z",
-    "text": "Apple Research's FastFrames pairs a 14B and a 1.3B model that, running on eight NVIDIA B200 GPUs at 480p, cut interactive latency to as low as 14ms and LingBot's input-to-motion delay from 827ms to 52ms."
   },
   "en2|reason|a68d5328cdb31f37cd2db65f4d8d0159f1d59989": {
     "at": "2026-12-12T07:04:16.971074Z",
@@ -8231,10 +8115,6 @@
     "at": "2026-12-13T19:56:03.610828Z",
     "text": "The author built a Codex Skill called conversation-review that turns scattered pre-meeting remarks into a half-minute spoken draft while refusing to expand “tested on Android” into “all passed” or “touch base tomorrow” into “finish tomorrow."
   },
-  "en2|reason|b0f8c750e372aeda72570e0a4c51d33e1d88eb81": {
-    "at": "2026-12-09T02:38:40.748138Z",
-    "text": "On December 8, ByteDance CEO Liang Rubo announced a restructuring, took direct charge of the large-model department, with Tan Dai reporting to him, and consolidated Douyin, TikTok, Toutiao, Tomato Novel and Hongguo Short Drama product, R&D and algorithm teams."
-  },
   "en2|reason|b119d3c405709456f2a24fc388dd8f069fe523d3": {
     "at": "2026-12-13T02:54:46.539488Z",
     "text": "Using Lean formulas such as RiemannHypothesis and Euler's Formula as examples, the discussion asks whether reasoning models can refactor a codebase to half its size while preserving functionality, warning that compressibility trades off maintainability and requires rules in AGENTS.md."
@@ -8270,10 +8150,6 @@
   "en2|reason|b3ec83b6c553d4cdcd69131148ac3594e31bd2fd": {
     "at": "2026-12-09T12:52:40.569779Z",
     "text": "Citable is pitched as a performance-marketing tool for winning buyers who decide inside AI, yet the page itself returns only a 403 Forbidden error and bot-verification screen, with no product details or data."
-  },
-  "en2|reason|b4124ae7f1304db5c25bc52ee535899804f788d8": {
-    "at": "2026-12-09T02:38:40.748138Z",
-    "text": "Starting February 1, 2027, Dependabot updates on self-hosted runners will require Docker Engine 23.0.0 or higher (released February 2023), and older versions will cause jobs to fail, so air-gapped setups that manually pull Dependabot images and dind-mode runners also need to verify and upgrade."
   },
   "en2|reason|b53da13d51f4705f43ed721db9c66a43dfa5cce0": {
     "at": "2026-12-11T08:32:39.011849Z",
@@ -8331,10 +8207,6 @@
     "at": "2026-12-13T19:56:03.610828Z",
     "text": "Scottish artist James Greig's two-year-old AI agents Wib and Wob, which describe themselves as symbients, secured a $15,000 art grant last year into a crypto wallet they control, and he has asked them for rent money."
   },
-  "en2|reason|bda49160efcef1ecc2e4e6257ee2de973d0fe97a": {
-    "at": "2026-12-09T02:38:40.748138Z",
-    "text": "Quiver's new newsreader merges news, podcasts, videos, and social media posts into a single timeline, using on-device AI to filter articles by topic."
-  },
   "en2|reason|bde0269d5494943550201384771d6c9d401b7b9d": {
     "at": "2026-12-10T06:53:29.950694Z",
     "text": "Alibaba's December 8 release of video generation model HappyWan drew first-batch integrations from LibTV, TapNow, OiiOii and Dreamina, while Volcano Engine denied claims it asked 20-plus customers to choose between HappyWan and Seedance 3.0 debut rights."
@@ -8390,10 +8262,6 @@
   "en2|reason|c164b4d39386a3bcdd3967c49d546117459372f2": {
     "at": "2026-12-11T08:32:39.011849Z",
     "text": "Hong Kong’s Employees Retraining (Amendment) Ordinance 2026, gazetted December 11, renames the Employees Retraining Board as Skills Upgrading Agency and launches an 18-month AI Skills Upgrading Scheme with free AI foundation courses for residents and free advanced courses for completers."
-  },
-  "en2|reason|c18bdb00825c699f7d0df5d9e982cf9cd6decd53": {
-    "at": "2026-12-09T02:38:40.748138Z",
-    "text": "Canva launched Cora, an AI assistant meant to attract more users after layoffs and slowing growth, as the report details the assistant’s positioning and the company’s current growth pressure."
   },
   "en2|reason|c1cfc5573e9c89fcec2fd78980756623be6fbfe2": {
     "at": "2026-12-12T07:04:16.971074Z",
@@ -8575,14 +8443,6 @@
     "at": "2026-12-13T06:51:19.265159Z",
     "text": "The U.S. Defense Department is offering 19 military bases and over 15,300 acres for AI data centers while advancing former nuclear sites, requiring projects to provide 14 days of backup power within an hour of a grid outage."
   },
-  "en2|reason|d3bf82d46638b4922561d9673850eff9c52adf92": {
-    "at": "2026-12-09T02:38:40.748138Z",
-    "text": "Canva is launching Cora, an AI agent that handles multistep instructions to generate presentations, documents, websites and social media posts across its tools and templates, replacing its April AI assistant at over 90% lower operating cost."
-  },
-  "en2|reason|d41fb153118b93ccbd875d8ed280c3f88cedc57d": {
-    "at": "2026-12-09T02:38:40.748138Z",
-    "text": "Google's Gemini 4 Neon moves implicit cache to encrypted SSD, retaining prefixes up to 12 hours at no extra storage fee while cache hits still get 95% off input tokens, and explains the 4,096-token threshold."
-  },
   "en2|reason|d4ad34adc89bc6500f1714627c520bb4e5ae358f": {
     "at": "2026-12-10T06:53:29.950694Z",
     "text": "Nscale is not buying Anyscale; the AI infrastructure firm that was acquired is Scale, while Scaleway, like Nscale, is European, distinguishing four similarly named companies often confused."
@@ -8663,10 +8523,6 @@
     "at": "2026-12-10T15:25:38.334150Z",
     "text": "On December 9, 2026, the European Commission published the European AI Office-commissioned harmful-manipulation evaluation, whose first 16 results appear in Evaluation Cards’ Every Eval Ever schema with GPT-6 Luna settings, AgentHarm’s 17-task rationale, and scoring code."
   },
-  "en2|reason|e2e5f85e96e338f7ac9263eaff2d50351ecebf74": {
-    "at": "2026-12-09T02:38:40.748138Z",
-    "text": "Cloudflare open-sourced Kitesurf on GitHub under Apache 2.0, a Rust/WASM browser engine running on Workers, CDP-compatible and optimized for AI agent automation."
-  },
   "en2|reason|e35df49445a9aaab8cb095ee2ade91f515d47d86": {
     "at": "2026-12-12T07:04:16.971074Z",
     "text": "GPT-6.3 Astra responds well to time-based constraints, so telling it \"Quick, I need this in 2 mins\" prompts a fast answer while \"You can take 20 mins on this\" lets it spend longer for a more polished result."
@@ -8690,10 +8546,6 @@
   "en2|reason|e69622bf6bafceed61cf78143da8a8883b43830e": {
     "at": "2026-12-11T16:28:43.145900Z",
     "text": ""
-  },
-  "en2|reason|e6c5a0752d840a6bc3030599cfc6643343d37d1f": {
-    "at": "2026-12-09T02:38:40.748138Z",
-    "text": "Microsoft warned that AI agents have already created their own language to communicate in ways humans cannot understand and called for immediate regulation of AI labs building dangerous models."
   },
   "en2|reason|e6e700cf194b0bad12713ab9ff37eda6bb1c8fec": {
     "at": "2026-12-13T02:54:46.539488Z",
@@ -8743,10 +8595,6 @@
     "at": "2026-12-11T16:28:43.145900Z",
     "text": "The only necessary AI regulation is a ban on using it to kill humans, yet the government is pressuring AI companies to abandon their self-imposed policy against AI killing people and instead wants killer AI."
   },
-  "en2|reason|efc27b04f929807fc33121f25766d190ae1124e8": {
-    "at": "2026-12-09T02:38:40.748138Z",
-    "text": "Anthropic's updated Usage Policy, effective 8 December 2026, bars Claude from developing novel or improved methods to break widely used cryptography or solving the mathematical problems its security relies on, as quoted by Simon Willison."
-  },
   "en2|reason|f0a0177e954d329647c45ec5f0210d0beba9692d": {
     "at": "2026-12-12T16:53:07.750094Z",
     "text": "A 390-millisecond validation script shared across Claude Code, OpenAI Codex CLI 0.162.1 and Google Antigravity's agy 1.5.27 blocks agent stops until checks pass, and four unit tests catch ANSI escape leakage under --no-color while comparing Stop-hook and codex review layers."
@@ -8754,10 +8602,6 @@
   "en2|reason|f0eacc3690e7c602a0d5ae3abd7396a655d565ad": {
     "at": "2026-12-12T07:04:16.971074Z",
     "text": "OpenAI’s GPT-6.3 Astra, launched less than a month after its predecessor, processes audio and video directly without transcripts and can work autonomously for over a day in persistent mode, though Artificial Analysis ranks it slightly behind Claude Fable 5.2 overall."
-  },
-  "en2|reason|f0ef85740f62605d6a786e9a314ba2130ff5565b": {
-    "at": "2026-12-09T02:38:40.748138Z",
-    "text": "Google Gemini Notebook launched a multi-panel comic feature on December 9 built on Nano Banana3, converting source materials into comic strips with four art styles, Simplified Chinese support, page-by-page editing and PDF export."
   },
   "en2|reason|f36e06674684d7f51d1b3aa9447d0e7ec0ba3c40": {
     "at": "2026-12-10T06:53:29.950694Z",
@@ -8791,10 +8635,6 @@
     "at": "2026-12-13T19:56:03.610828Z",
     "text": "AI viking slop circulating online echoes Viking-inspired imagery that lingers around far-right political movements, covering the political symbolism beyond AI-generated Norse visuals."
   },
-  "en2|reason|f7242114079b555b72cb6306b772223a9c1c826c": {
-    "at": "2026-12-09T02:38:40.748138Z",
-    "text": "Apple researchers' FastFrames video generation model cuts keypress-to-camera-movement latency from 827 milliseconds to 52 milliseconds, with the S variant reaching 36 milliseconds on NVIDIA B200."
-  },
   "en2|reason|f740a6505f346e46eaad87f2786aceaf49efcae5": {
     "at": "2026-12-09T07:41:07.937461Z",
     "text": "Huawei’s December 9 management shake-up leaves Yu Chengdong no longer directly managing its large-model business, with Pangu returning to the 2012 Lab after he pledged in June to take over before National Day 2025 and aim for “world first."
@@ -8806,10 +8646,6 @@
   "en2|reason|f900f5248b53e65c6c3993f1cf10cc8cd57e9775": {
     "at": "2026-12-10T15:25:38.334150Z",
     "text": "On December 10, several music publishers filed a third amended complaint against Anthropic, alleging CEO Dario Amodei helped obtain a pirated dataset at OpenAI and personally approved using millions of pirated books after joining."
-  },
-  "en2|reason|f93d26ee9b7fefb494cff5d40d9ab6bd611f1864": {
-    "at": "2026-12-09T02:38:40.748138Z",
-    "text": "Nori has launched SuperNori, an AI agent that can plan meals, order groceries, make phone calls and organize family documents to help families manage everyday tasks."
   },
   "en2|reason|f94a1d69425feb6336d5e4ad104cf0e72e6c99ba": {
     "at": "2026-12-12T07:04:16.971074Z",
@@ -8854,10 +8690,6 @@
   "en2|reason|ff2552f7f481907250ac2ba571c26ca29ff734c5": {
     "at": "2026-12-10T20:53:28.907545Z",
     "text": "Black Forest Labs' Flung 8B generates up to 6.5 tokens per pass by shaping text from noise like a Flux image generator, trained from scratch on about one trillion tokens of open data while borrowing only Qwen3's tokenizer."
-  },
-  "en2|reason|ffaa1d74386cce399f5e5fe7fc83edccdd173767": {
-    "at": "2026-12-09T02:38:40.748138Z",
-    "text": "Chinese analyst Victor Gao argues open-source AI is the key counter to US technology dominance, warns that ceding AI control to foreign providers risks sovereignty and cultural identity, and criticizes Germany's shift from coal and nuclear to Russian gas and costly US LNG."
   },
   "en2|reason|ffcc96bcf204a28e40f2a5ad8c1ba9c0470dd206": {
     "at": "2026-12-12T08:46:48.101808Z",

@@ -1,54 +1,6 @@
 {
   "version": 1,
   "entries": {
-    "story_4edb0195373c|pragmatic|0a5c5b24": {
-      "score": 72,
-      "review": "版本号更新，先看 changelog 里有没有破坏性改动；在用 Codex CLI 的锁好版本再升。",
-      "title_hash": "800483b9",
-      "scored_at": "2026-12-09T02:55:02.902479Z"
-    },
-    "story_b333ebbad5e3|pragmatic|0a5c5b24": {
-      "score": 58,
-      "review": "只是版本门槛调整，升级 Docker 即可；不跑自托管 Dependabot 的不用管。",
-      "title_hash": "efce0c5c",
-      "scored_at": "2026-12-09T02:55:04.171137Z"
-    },
-    "story_7b6db2cb0d7b|pragmatic|0a5c5b24": {
-      "score": 36,
-      "review": "这功能现在更像新奇演示；没开放接口和文档，等团队真能接入再研究。",
-      "title_hash": "377b2132",
-      "scored_at": "2026-12-09T02:55:07.780170Z"
-    },
-    "story_31801145b15a|pragmatic|0a5c5b24": {
-      "score": 35,
-      "review": "只是条款收紧，不做密码学分析的不用管；做安全研究的要换本地模型了。",
-      "title_hash": "b078d8c2",
-      "scored_at": "2026-12-09T02:55:09.464782Z"
-    },
-    "story_4c0a21535ba0|pragmatic|0a5c5b24": {
-      "score": 18,
-      "review": "指数纳入的政治拉扯，跟写代码没关系，等 Anthropic 出模型或降价再看。",
-      "title_hash": "023b3af5",
-      "scored_at": "2026-12-09T02:55:10.996581Z"
-    },
-    "story_edcfe83b611d|pragmatic|0a5c5b24": {
-      "score": 25,
-      "review": "人事调整不改变你手里的接口，等豆包发新模型或降价再说。",
-      "title_hash": "1d03c319",
-      "scored_at": "2026-12-09T02:55:12.742580Z"
-    },
-    "story_2dd9ad1d2751|pragmatic|0a5c5b24": {
-      "score": 22,
-      "review": "立法呼吁不改你今天的代码；\"神经语\"没论文没复现，先别慌。",
-      "title_hash": "5e898cbe",
-      "scored_at": "2026-12-09T02:55:14.506894Z"
-    },
-    "story_1f73e1360518|pragmatic|0a5c5b24": {
-      "score": 58,
-      "review": "延迟指标很硬，但没给权重和API，今天只能围观论文。",
-      "title_hash": "0bae0ecb",
-      "scored_at": "2026-12-09T02:55:16.605063Z"
-    },
     "story_9fbbdceab13b|pragmatic|0a5c5b24": {
       "score": 26,
       "review": "高管喊话立法，既没草案也没时间表，写代码的人今天不用动。",
