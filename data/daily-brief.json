@@ -1,50 +1,29 @@
 {
-  "generated_at": "2026-12-30T14:20:42.717893Z",
+  "generated_at": "2026-12-30T17:21:42.751874Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
     {
-      "story_id": "story_50f5383f1562",
-      "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
-      "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong",
-      "primary_url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong",
+      "story_id": "story_f534e18353bb",
+      "title": "编码代理、自动化和 Git 底层：2026 年热门博客文章 / Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+      "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026",
+      "primary_url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026",
       "source": "GitHub AI & ML",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "eaa7f87309b19e36ccceccba8ade49c04657d06d",
-          "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
-          "title_zh": null,
-          "title_en": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
-          "title_original": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
-          "summary": null,
+          "id": "64a318b9cd611d14ac0eb558b7d94bd5748617aa",
+          "title": "编码代理、自动化和 Git 底层：2026 年热门博客文章 / Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+          "title_zh": "编码代理、自动化和 Git 底层：2026 年热门博客文章",
+          "title_en": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+          "title_original": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+          "summary": "Revisit the stories GitHub Blog readers turned to for building with agents and automating the busywork.\nRevisit the stories GitHub Blog readers turned to for building with agents and automating the busywork.\nCategories\nLearn about artificial intelligence and machine learning across the GitHub ecosystem and the wider industry.\nLearn how to build with generative AI.\nChange how you work with GitHub Copilot.\nEverything developers need to know about LLMs.\nMachine learning tips, tricks, and best pract",
           "recommend_reason_zh": null,
-          "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong",
+          "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026",
           "source": "GitHub AI & ML",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-29T16:00:00Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "4e1845328c6aa34e0059cde23acbc0cd6dbcf9bb",
-          "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
-          "title_zh": null,
-          "title_en": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
-          "title_original": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51106096",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-29T16:35:56Z",
+          "published_at": "2026-12-30T16:00:00Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
@@ -54,46 +33,24 @@
           }
         }
       ],
-      "source_count": 2,
+      "source_count": 1,
       "source_names": [
-        "GitHub AI & ML",
-        "hackernews"
+        "GitHub AI & ML"
       ],
       "items": [
         {
-          "id": "eaa7f87309b19e36ccceccba8ade49c04657d06d",
-          "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
-          "title_zh": null,
-          "title_en": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
-          "title_original": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
-          "summary": null,
+          "id": "64a318b9cd611d14ac0eb558b7d94bd5748617aa",
+          "title": "编码代理、自动化和 Git 底层：2026 年热门博客文章 / Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+          "title_zh": "编码代理、自动化和 Git 底层：2026 年热门博客文章",
+          "title_en": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+          "title_original": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+          "summary": "Revisit the stories GitHub Blog readers turned to for building with agents and automating the busywork.\nRevisit the stories GitHub Blog readers turned to for building with agents and automating the busywork.\nCategories\nLearn about artificial intelligence and machine learning across the GitHub ecosystem and the wider industry.\nLearn how to build with generative AI.\nChange how you work with GitHub Copilot.\nEverything developers need to know about LLMs.\nMachine learning tips, tricks, and best pract",
           "recommend_reason_zh": null,
-          "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong",
+          "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026",
           "source": "GitHub AI & ML",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-29T16:00:00Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "4e1845328c6aa34e0059cde23acbc0cd6dbcf9bb",
-          "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
-          "title_zh": null,
-          "title_en": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
-          "title_original": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51106096",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-29T16:35:56Z",
+          "published_at": "2026-12-30T16:00:00Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
@@ -103,230 +60,37 @@
           }
         }
       ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.8194,
-      "importance": 0.8194,
-      "importance_score": 0.8194,
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8405,
+      "importance": 0.8405,
+      "importance_score": 0.8405,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.7242,
-        "story_heat": 0.25
+        "recency": 0.9805,
+        "story_heat": 0.0
       },
       "category": "official",
       "reasons": [
         "official_source",
-        "multi_source",
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-29T16:00:00Z",
-      "latest_at": "2026-12-29T16:35:56Z",
+      "earliest_at": "2026-12-30T16:00:00Z",
+      "latest_at": "2026-12-30T16:00:00Z",
       "primary_item": {
-        "id": "eaa7f87309b19e36ccceccba8ade49c04657d06d",
-        "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
-        "title_zh": null,
-        "title_en": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
-        "title_original": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
-        "summary": null,
+        "id": "64a318b9cd611d14ac0eb558b7d94bd5748617aa",
+        "title": "编码代理、自动化和 Git 底层：2026 年热门博客文章 / Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+        "title_zh": "编码代理、自动化和 Git 底层：2026 年热门博客文章",
+        "title_en": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+        "title_original": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+        "summary": "Revisit the stories GitHub Blog readers turned to for building with agents and automating the busywork.\nRevisit the stories GitHub Blog readers turned to for building with agents and automating the busywork.\nCategories\nLearn about artificial intelligence and machine learning across the GitHub ecosystem and the wider industry.\nLearn how to build with generative AI.\nChange how you work with GitHub Copilot.\nEverything developers need to know about LLMs.\nMachine learning tips, tricks, and best pract",
         "recommend_reason_zh": null,
-        "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong",
+        "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026",
         "source": "GitHub AI & ML",
-        "source_name": "Official AI Updates",
-        "en": {
-          "title": null,
-          "summary": null,
-          "reason": null
-        }
-      }
-    },
-    {
-      "story_id": "story_bb28ca6ef473",
-      "title": "60 of our biggest announcements in 2026",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026",
-      "primary_url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026",
-      "source": "Google AI Blog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "b496e3a3fb77c14292b3a92fdc67f5a5f40c3029",
-          "title": "60 of our biggest announcements in 2026",
-          "title_zh": null,
-          "title_en": "60 of our biggest announcements in 2026",
-          "title_original": "60 of our biggest announcements in 2026",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026",
-          "source": "Google AI Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-29T15:00:00Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Google AI Blog"
-      ],
-      "items": [
-        {
-          "id": "b496e3a3fb77c14292b3a92fdc67f5a5f40c3029",
-          "title": "60 of our biggest announcements in 2026",
-          "title_zh": null,
-          "title_en": "60 of our biggest announcements in 2026",
-          "title_original": "60 of our biggest announcements in 2026",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026",
-          "source": "Google AI Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-29T15:00:00Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7925,
-      "importance": 0.7925,
-      "importance_score": 0.7925,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.87,
-        "recency": 0.7138,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-29T15:00:00Z",
-      "latest_at": "2026-12-29T15:00:00Z",
-      "primary_item": {
-        "id": "b496e3a3fb77c14292b3a92fdc67f5a5f40c3029",
-        "title": "60 of our biggest announcements in 2026",
-        "title_zh": null,
-        "title_en": "60 of our biggest announcements in 2026",
-        "title_original": "60 of our biggest announcements in 2026",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026",
-        "source": "Google AI Blog",
-        "source_name": "Official AI Updates",
-        "en": {
-          "title": null,
-          "summary": null,
-          "reason": null
-        }
-      }
-    },
-    {
-      "story_id": "story_6160ee37d4d1",
-      "title": "The latest AI news we announced in December 2026",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026",
-      "primary_url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026",
-      "source": "Google AI Blog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "6946c12acfff7005534553c474d813b147b6ec3b",
-          "title": "The latest AI news we announced in December 2026",
-          "title_zh": null,
-          "title_en": "The latest AI news we announced in December 2026",
-          "title_original": "The latest AI news we announced in December 2026",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026",
-          "source": "Google AI Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-29T15:00:00Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Google AI Blog"
-      ],
-      "items": [
-        {
-          "id": "6946c12acfff7005534553c474d813b147b6ec3b",
-          "title": "The latest AI news we announced in December 2026",
-          "title_zh": null,
-          "title_en": "The latest AI news we announced in December 2026",
-          "title_original": "The latest AI news we announced in December 2026",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026",
-          "source": "Google AI Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-29T15:00:00Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7925,
-      "importance": 0.7925,
-      "importance_score": 0.7925,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.87,
-        "recency": 0.7138,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-29T15:00:00Z",
-      "latest_at": "2026-12-29T15:00:00Z",
-      "primary_item": {
-        "id": "6946c12acfff7005534553c474d813b147b6ec3b",
-        "title": "The latest AI news we announced in December 2026",
-        "title_zh": null,
-        "title_en": "The latest AI news we announced in December 2026",
-        "title_original": "The latest AI news we announced in December 2026",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026",
-        "source": "Google AI Blog",
         "source_name": "Official AI Updates",
         "en": {
           "title": null,
@@ -394,15 +158,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7599,
-      "importance": 0.7599,
-      "importance_score": 0.7599,
+      "score": 0.7526,
+      "importance": 0.7526,
+      "importance_score": 0.7526,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9572,
+        "recency": 0.9164,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -489,21 +253,20 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.755,
-      "importance": 0.755,
-      "importance_score": 0.755,
+      "score": 0.7479,
+      "importance": 0.7479,
+      "importance_score": 0.7479,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9301,
+        "recency": 0.8905,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-30T09:19:43.465718Z",
       "latest_at": "2026-12-30T09:19:43.465718Z",
@@ -584,21 +347,20 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7527,
-      "importance": 0.7527,
-      "importance_score": 0.7527,
+      "score": 0.7457,
+      "importance": 0.7457,
+      "importance_score": 0.7457,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9175,
+        "recency": 0.8784,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-30T08:22:46.414558Z",
       "latest_at": "2026-12-30T08:22:46.414558Z",
@@ -679,21 +441,20 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7527,
-      "importance": 0.7527,
-      "importance_score": 0.7527,
+      "score": 0.7457,
+      "importance": 0.7457,
+      "importance_score": 0.7457,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9175,
+        "recency": 0.8784,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-30T08:22:46.414558Z",
       "latest_at": "2026-12-30T08:22:46.414558Z",
@@ -774,21 +535,20 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7527,
-      "importance": 0.7527,
-      "importance_score": 0.7527,
+      "score": 0.7457,
+      "importance": 0.7457,
+      "importance_score": 0.7457,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9175,
+        "recency": 0.8784,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-30T08:22:46.414558Z",
       "latest_at": "2026-12-30T08:22:46.414558Z",
@@ -803,6 +563,143 @@
         "url": "https://www.aibase.com/news/43192",
         "source": "AIbase",
         "source_name": "AIbase",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": null
+        }
+      }
+    },
+    {
+      "story_id": "story_9bb295303187",
+      "title": "GitHub Copilot Automations for JetBrains — 在 JetBrains IDE 中安排重复的 AI 编码任务 / GitHub Copilot Automations for JetBrains — Schedule recurring AI coding tasks in JetBrains IDEs",
+      "url": "https://www.producthunt.com/products/github-copilot",
+      "primary_url": "https://www.producthunt.com/products/github-copilot",
+      "source": "Product Hunt",
+      "source_name": "Product Hunt",
+      "sources": [
+        {
+          "id": "a357422e3646df3af590525249b03eb76f140a63",
+          "title": "GitHub Copilot Automations for JetBrains — 在 JetBrains IDE 中安排重复的 AI 编码任务 / GitHub Copilot Automations for JetBrains — Schedule recurring AI coding tasks in JetBrains IDEs",
+          "title_zh": "GitHub Copilot Automations for JetBrains — 在 JetBrains IDE 中安排重复的 AI 编码任务",
+          "title_en": "GitHub Copilot Automations for JetBrains — Schedule recurring AI coding tasks in JetBrains IDEs",
+          "title_original": "GitHub Copilot Automations for JetBrains — Schedule recurring AI coding tasks in JetBrains IDEs",
+          "summary": "Schedule recurring AI coding tasks in JetBrains IDEs",
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/github-copilot",
+          "source": "Product Hunt",
+          "source_name": "Product Hunt",
+          "site_id": "producthunt",
+          "published_at": "2026-12-29T07:13:40Z",
+          "updated_at": "2026-12-30T17:19:43Z",
+          "recency_basis": "updated_at",
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "8cf13a23139f9cda692fa195580ecfb3ff840534",
+          "title": "JetBrains 的 GitHub Copilot 自动化 / GitHub Copilot Automations for JetBrains",
+          "title_zh": "JetBrains 的 GitHub Copilot 自动化",
+          "title_en": "GitHub Copilot Automations for JetBrains",
+          "title_original": "GitHub Copilot Automations for JetBrains",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/github-copilot",
+          "source": "producthunt",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-30T14:24:13.046000Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Product Hunt",
+        "producthunt"
+      ],
+      "items": [
+        {
+          "id": "a357422e3646df3af590525249b03eb76f140a63",
+          "title": "GitHub Copilot Automations for JetBrains — 在 JetBrains IDE 中安排重复的 AI 编码任务 / GitHub Copilot Automations for JetBrains — Schedule recurring AI coding tasks in JetBrains IDEs",
+          "title_zh": "GitHub Copilot Automations for JetBrains — 在 JetBrains IDE 中安排重复的 AI 编码任务",
+          "title_en": "GitHub Copilot Automations for JetBrains — Schedule recurring AI coding tasks in JetBrains IDEs",
+          "title_original": "GitHub Copilot Automations for JetBrains — Schedule recurring AI coding tasks in JetBrains IDEs",
+          "summary": "Schedule recurring AI coding tasks in JetBrains IDEs",
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/github-copilot",
+          "source": "Product Hunt",
+          "source_name": "Product Hunt",
+          "site_id": "producthunt",
+          "published_at": "2026-12-29T07:13:40Z",
+          "updated_at": "2026-12-30T17:19:43Z",
+          "recency_basis": "updated_at",
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "8cf13a23139f9cda692fa195580ecfb3ff840534",
+          "title": "JetBrains 的 GitHub Copilot 自动化 / GitHub Copilot Automations for JetBrains",
+          "title_zh": "JetBrains 的 GitHub Copilot 自动化",
+          "title_en": "GitHub Copilot Automations for JetBrains",
+          "title_original": "GitHub Copilot Automations for JetBrains",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/github-copilot",
+          "source": "producthunt",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-30T14:24:13.046000Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5941,
+      "importance": 0.5941,
+      "importance_score": 0.5941,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.54,
+        "ai_relevance": 0.65,
+        "recency": 0.9995,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-30T14:24:13.046000Z",
+      "latest_at": "2026-12-30T17:19:43Z",
+      "primary_item": {
+        "id": "a357422e3646df3af590525249b03eb76f140a63",
+        "title": "GitHub Copilot Automations for JetBrains — 在 JetBrains IDE 中安排重复的 AI 编码任务 / GitHub Copilot Automations for JetBrains — Schedule recurring AI coding tasks in JetBrains IDEs",
+        "title_zh": "GitHub Copilot Automations for JetBrains — 在 JetBrains IDE 中安排重复的 AI 编码任务",
+        "title_en": "GitHub Copilot Automations for JetBrains — Schedule recurring AI coding tasks in JetBrains IDEs",
+        "title_original": "GitHub Copilot Automations for JetBrains — Schedule recurring AI coding tasks in JetBrains IDEs",
+        "summary": "Schedule recurring AI coding tasks in JetBrains IDEs",
+        "recommend_reason_zh": null,
+        "url": "https://www.producthunt.com/products/github-copilot",
+        "source": "Product Hunt",
+        "source_name": "Product Hunt",
         "en": {
           "title": null,
           "summary": null,
@@ -869,21 +766,20 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7503,
-      "importance": 0.7503,
-      "importance_score": 0.7503,
+      "score": 0.7433,
+      "importance": 0.7433,
+      "importance_score": 0.7433,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9036,
+        "recency": 0.8651,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-30T07:19:35.810192Z",
       "latest_at": "2026-12-30T07:19:35.810192Z",
@@ -898,143 +794,6 @@
         "url": "https://www.aibase.com/news/43189",
         "source": "AIbase",
         "source_name": "AIbase",
-        "en": {
-          "title": null,
-          "summary": null,
-          "reason": null
-        }
-      }
-    },
-    {
-      "story_id": "story_d2f475adc114",
-      "title": "GitHub Copilot Automations for JetBrains — 在 JetBrains IDE 中安排重复的 AI 编码任务 / GitHub Copilot Automations for JetBrains — Schedule recurring AI coding tasks in JetBrains IDEs",
-      "url": "https://www.producthunt.com/products/github-copilot",
-      "primary_url": "https://www.producthunt.com/products/github-copilot",
-      "source": "Product Hunt",
-      "source_name": "Product Hunt",
-      "sources": [
-        {
-          "id": "a357422e3646df3af590525249b03eb76f140a63",
-          "title": "GitHub Copilot Automations for JetBrains — 在 JetBrains IDE 中安排重复的 AI 编码任务 / GitHub Copilot Automations for JetBrains — Schedule recurring AI coding tasks in JetBrains IDEs",
-          "title_zh": "GitHub Copilot Automations for JetBrains — 在 JetBrains IDE 中安排重复的 AI 编码任务",
-          "title_en": "GitHub Copilot Automations for JetBrains — Schedule recurring AI coding tasks in JetBrains IDEs",
-          "title_original": "GitHub Copilot Automations for JetBrains — Schedule recurring AI coding tasks in JetBrains IDEs",
-          "summary": "Schedule recurring AI coding tasks in JetBrains IDEs",
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/github-copilot",
-          "source": "Product Hunt",
-          "source_name": "Product Hunt",
-          "site_id": "producthunt",
-          "published_at": "2026-12-29T07:13:40Z",
-          "updated_at": "2026-12-30T14:13:54Z",
-          "recency_basis": "updated_at",
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "8cf13a23139f9cda692fa195580ecfb3ff840534",
-          "title": "JetBrains 的 GitHub Copilot 自动化 / GitHub Copilot Automations for JetBrains",
-          "title_zh": "JetBrains 的 GitHub Copilot 自动化",
-          "title_en": "GitHub Copilot Automations for JetBrains",
-          "title_original": "GitHub Copilot Automations for JetBrains",
-          "summary": "Title: Just a moment...\nWarning: Target URL returned error 403: Forbidden\n## Performing security verification\nThis website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot.\n## Incompatible browser extension or network configuration\nYour browser extensions or network settings have blocked the security verification process required by www.producthunt.com. To resolve this, try the following steps:\nTemporarily disable brow",
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/github-copilot",
-          "source": "producthunt",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-30T14:24:13.046000Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Product Hunt",
-        "producthunt"
-      ],
-      "items": [
-        {
-          "id": "a357422e3646df3af590525249b03eb76f140a63",
-          "title": "GitHub Copilot Automations for JetBrains — 在 JetBrains IDE 中安排重复的 AI 编码任务 / GitHub Copilot Automations for JetBrains — Schedule recurring AI coding tasks in JetBrains IDEs",
-          "title_zh": "GitHub Copilot Automations for JetBrains — 在 JetBrains IDE 中安排重复的 AI 编码任务",
-          "title_en": "GitHub Copilot Automations for JetBrains — Schedule recurring AI coding tasks in JetBrains IDEs",
-          "title_original": "GitHub Copilot Automations for JetBrains — Schedule recurring AI coding tasks in JetBrains IDEs",
-          "summary": "Schedule recurring AI coding tasks in JetBrains IDEs",
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/github-copilot",
-          "source": "Product Hunt",
-          "source_name": "Product Hunt",
-          "site_id": "producthunt",
-          "published_at": "2026-12-29T07:13:40Z",
-          "updated_at": "2026-12-30T14:13:54Z",
-          "recency_basis": "updated_at",
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "8cf13a23139f9cda692fa195580ecfb3ff840534",
-          "title": "JetBrains 的 GitHub Copilot 自动化 / GitHub Copilot Automations for JetBrains",
-          "title_zh": "JetBrains 的 GitHub Copilot 自动化",
-          "title_en": "GitHub Copilot Automations for JetBrains",
-          "title_original": "GitHub Copilot Automations for JetBrains",
-          "summary": "Title: Just a moment...\nWarning: Target URL returned error 403: Forbidden\n## Performing security verification\nThis website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot.\n## Incompatible browser extension or network configuration\nYour browser extensions or network settings have blocked the security verification process required by www.producthunt.com. To resolve this, try the following steps:\nTemporarily disable brow",
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/github-copilot",
-          "source": "producthunt",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-30T14:24:13.046000Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5939,
-      "importance": 0.5939,
-      "importance_score": 0.5939,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.54,
-        "ai_relevance": 0.65,
-        "recency": 0.9984,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-30T14:13:54Z",
-      "latest_at": "2026-12-30T14:24:13.046000Z",
-      "primary_item": {
-        "id": "a357422e3646df3af590525249b03eb76f140a63",
-        "title": "GitHub Copilot Automations for JetBrains — 在 JetBrains IDE 中安排重复的 AI 编码任务 / GitHub Copilot Automations for JetBrains — Schedule recurring AI coding tasks in JetBrains IDEs",
-        "title_zh": "GitHub Copilot Automations for JetBrains — 在 JetBrains IDE 中安排重复的 AI 编码任务",
-        "title_en": "GitHub Copilot Automations for JetBrains — Schedule recurring AI coding tasks in JetBrains IDEs",
-        "title_original": "GitHub Copilot Automations for JetBrains — Schedule recurring AI coding tasks in JetBrains IDEs",
-        "summary": "Schedule recurring AI coding tasks in JetBrains IDEs",
-        "recommend_reason_zh": null,
-        "url": "https://www.producthunt.com/products/github-copilot",
-        "source": "Product Hunt",
-        "source_name": "Product Hunt",
         "en": {
           "title": null,
           "summary": null,
@@ -1144,15 +903,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5865,
-      "importance": 0.5865,
-      "importance_score": 0.5865,
+      "score": 0.5792,
+      "importance": 0.5792,
+      "importance_score": 0.5792,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.54,
         "ai_relevance": 0.65,
-        "recency": 0.9572,
+        "recency": 0.9164,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1210,8 +969,8 @@
         },
         {
           "id": "5935af86025d2c43dcfd97197ed3e82a9b0e29e0",
-          "title": "Meta 的人工智能负责人称人类“愚蠢” / Meta's AI chief called humans 'stupid'",
-          "title_zh": "Meta 的人工智能负责人称人类“愚蠢”",
+          "title": "Meta's AI chief called humans 'stupid'",
+          "title_zh": null,
           "title_en": "Meta's AI chief called humans 'stupid'",
           "title_original": "Meta's AI chief called humans 'stupid'",
           "summary": null,
@@ -1259,8 +1018,8 @@
         },
         {
           "id": "5935af86025d2c43dcfd97197ed3e82a9b0e29e0",
-          "title": "Meta 的人工智能负责人称人类“愚蠢” / Meta's AI chief called humans 'stupid'",
-          "title_zh": "Meta 的人工智能负责人称人类“愚蠢”",
+          "title": "Meta's AI chief called humans 'stupid'",
+          "title_zh": null,
           "title_en": "Meta's AI chief called humans 'stupid'",
           "title_original": "Meta's AI chief called humans 'stupid'",
           "summary": null,
@@ -1281,15 +1040,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5792,
-      "importance": 0.5792,
-      "importance_score": 0.5792,
+      "score": 0.573,
+      "importance": 0.573,
+      "importance_score": 0.573,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.4896,
         "source_tier": 0.58,
         "ai_relevance": 0.68,
-        "recency": 0.7983,
+        "recency": 0.7643,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1375,21 +1134,20 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7503,
-      "importance": 0.7503,
-      "importance_score": 0.7503,
+      "score": 0.7433,
+      "importance": 0.7433,
+      "importance_score": 0.7433,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9036,
+        "recency": 0.8651,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-30T07:19:35.810192Z",
       "latest_at": "2026-12-30T07:19:35.810192Z",
@@ -1412,187 +1170,7 @@
       }
     },
     {
-      "story_id": "story_921764d2effc",
-      "title": "AI艺人崩盘：Spotify上最受欢迎的AI艺人6个月内听众流失68%",
-      "url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
-      "primary_url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
-      "source": "soullessmusic.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "0583b6c8ad4e106b1dfe27f0c4def7563d088b35",
-          "title": "AI艺人崩盘：Spotify上最受欢迎的AI艺人6个月内听众流失68%",
-          "title_zh": "AI艺人崩盘：Spotify上最受欢迎的AI艺人6个月内听众流失68%",
-          "title_en": null,
-          "title_original": "AI艺人崩盘：Spotify上最受欢迎的AI艺人6个月内听众流失68%",
-          "summary": "The biggest AI artists on Spotify lost two thirds of their listeners between June and December 2026: 14.3 million down to 4.9 million. Who fell furthest, who held on, and the one that grew.\nThe biggest AI artists on Spotify lost two thirds of their listeners between June and December 2026: 14.3 million down to 4.9 million. Who fell furthest, who held on, and the one that grew.\nThe biggest AI artists on Spotify lost two thirds of their listeners between June and December 2026: 14.3 million down t",
-          "recommend_reason_zh": null,
-          "url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
-          "source": "soullessmusic.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-30T12:47:32.455000Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "262ccb0b3ae8b31d6214964ba3b2df2b386c3c6b",
-          "title": "AI艺人崩盘：Spotify上最受欢迎的AI艺人6个月内听众流失68% / AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
-          "title_zh": "AI艺人崩盘：Spotify上最受欢迎的AI艺人6个月内听众流失68%",
-          "title_en": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
-          "title_original": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-30T02:47:06Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "40f95c8cb2fa39f9f6785f4d79675e06c8e33b5c",
-          "title": "AI 艺人崩溃：Spotify 最大的 AI 艺人在 6 个月内失去了 68% 的听众 / AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
-          "title_zh": "AI 艺人崩溃：Spotify 最大的 AI 艺人在 6 个月内失去了 68% 的听众",
-          "title_en": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
-          "title_original": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51113632",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-30T02:47:06Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "Hacker News",
-        "hackernews",
-        "soullessmusic.com"
-      ],
-      "items": [
-        {
-          "id": "0583b6c8ad4e106b1dfe27f0c4def7563d088b35",
-          "title": "AI艺人崩盘：Spotify上最受欢迎的AI艺人6个月内听众流失68%",
-          "title_zh": "AI艺人崩盘：Spotify上最受欢迎的AI艺人6个月内听众流失68%",
-          "title_en": null,
-          "title_original": "AI艺人崩盘：Spotify上最受欢迎的AI艺人6个月内听众流失68%",
-          "summary": "The biggest AI artists on Spotify lost two thirds of their listeners between June and December 2026: 14.3 million down to 4.9 million. Who fell furthest, who held on, and the one that grew.\nThe biggest AI artists on Spotify lost two thirds of their listeners between June and December 2026: 14.3 million down to 4.9 million. Who fell furthest, who held on, and the one that grew.\nThe biggest AI artists on Spotify lost two thirds of their listeners between June and December 2026: 14.3 million down t",
-          "recommend_reason_zh": null,
-          "url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
-          "source": "soullessmusic.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-30T12:47:32.455000Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "262ccb0b3ae8b31d6214964ba3b2df2b386c3c6b",
-          "title": "AI艺人崩盘：Spotify上最受欢迎的AI艺人6个月内听众流失68% / AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
-          "title_zh": "AI艺人崩盘：Spotify上最受欢迎的AI艺人6个月内听众流失68%",
-          "title_en": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
-          "title_original": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-30T02:47:06Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "40f95c8cb2fa39f9f6785f4d79675e06c8e33b5c",
-          "title": "AI 艺人崩溃：Spotify 最大的 AI 艺人在 6 个月内失去了 68% 的听众 / AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
-          "title_zh": "AI 艺人崩溃：Spotify 最大的 AI 艺人在 6 个月内失去了 68% 的听众",
-          "title_en": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
-          "title_original": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51113632",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-30T02:47:06Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.5668,
-      "importance": 0.5668,
-      "importance_score": 0.5668,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.9778,
-        "story_heat": 0.5
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-30T02:47:06Z",
-      "latest_at": "2026-12-30T12:47:32.455000Z",
-      "primary_item": {
-        "id": "0583b6c8ad4e106b1dfe27f0c4def7563d088b35",
-        "title": "AI艺人崩盘：Spotify上最受欢迎的AI艺人6个月内听众流失68%",
-        "title_zh": "AI艺人崩盘：Spotify上最受欢迎的AI艺人6个月内听众流失68%",
-        "title_en": null,
-        "title_original": "AI艺人崩盘：Spotify上最受欢迎的AI艺人6个月内听众流失68%",
-        "summary": "The biggest AI artists on Spotify lost two thirds of their listeners between June and December 2026: 14.3 million down to 4.9 million. Who fell furthest, who held on, and the one that grew.\nThe biggest AI artists on Spotify lost two thirds of their listeners between June and December 2026: 14.3 million down to 4.9 million. Who fell furthest, who held on, and the one that grew.\nThe biggest AI artists on Spotify lost two thirds of their listeners between June and December 2026: 14.3 million down t",
-        "recommend_reason_zh": null,
-        "url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
-        "source": "soullessmusic.com",
-        "source_name": "Buzzing",
-        "en": {
-          "title": null,
-          "summary": null,
-          "reason": null
-        }
-      }
-    },
-    {
-      "story_id": "story_66a17eb15cb4",
+      "story_id": "story_9db26c731de6",
       "title": "AI USB Hub — 让您的 AI 代理一次重启一个 USB 设备 / AI USB Hub — Let your AI agent reboot one USB device at a time",
       "url": "https://www.producthunt.com/products/ai-usb-hub",
       "primary_url": "https://www.producthunt.com/products/ai-usb-hub",
@@ -1612,7 +1190,7 @@
           "source_name": "Product Hunt",
           "site_id": "producthunt",
           "published_at": "2026-12-30T05:44:16Z",
-          "updated_at": "2026-12-30T13:44:26Z",
+          "updated_at": "2026-12-30T16:51:33Z",
           "recency_basis": "updated_at",
           "en": {
             "title": null,
@@ -1626,7 +1204,7 @@
           "title_zh": "人工智能USB集线器",
           "title_en": "AI USB Hub",
           "title_original": "AI USB Hub",
-          "summary": "Title: Just a moment...\nWarning: Target URL returned error 403: Forbidden\n## Performing security verification\nThis website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot.\n## Incompatible browser extension or network configuration\nYour browser extensions or network settings have blocked the security verification process required by www.producthunt.com. To resolve this, try the following steps:\nTemporarily disable brow",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://www.producthunt.com/products/ai-usb-hub",
           "source": "producthunt",
@@ -1661,7 +1239,7 @@
           "source_name": "Product Hunt",
           "site_id": "producthunt",
           "published_at": "2026-12-30T05:44:16Z",
-          "updated_at": "2026-12-30T13:44:26Z",
+          "updated_at": "2026-12-30T16:51:33Z",
           "recency_basis": "updated_at",
           "en": {
             "title": null,
@@ -1675,7 +1253,7 @@
           "title_zh": "人工智能USB集线器",
           "title_en": "AI USB Hub",
           "title_original": "AI USB Hub",
-          "summary": "Title: Just a moment...\nWarning: Target URL returned error 403: Forbidden\n## Performing security verification\nThis website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot.\n## Incompatible browser extension or network configuration\nYour browser extensions or network settings have blocked the security verification process required by www.producthunt.com. To resolve this, try the following steps:\nTemporarily disable brow",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://www.producthunt.com/products/ai-usb-hub",
           "source": "producthunt",
@@ -1693,23 +1271,23 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5926,
-      "importance": 0.5926,
-      "importance_score": 0.5926,
+      "score": 0.5929,
+      "importance": 0.5929,
+      "importance_score": 0.5929,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.54,
         "ai_relevance": 0.65,
-        "recency": 0.9913,
+        "recency": 0.9928,
         "story_heat": 0.25
       },
       "category": "watch",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-30T13:44:26Z",
-      "latest_at": "2026-12-30T14:24:13.046000Z",
+      "earliest_at": "2026-12-30T14:24:13.046000Z",
+      "latest_at": "2026-12-30T16:51:33Z",
       "primary_item": {
         "id": "8c1340b3e1e8128ac53ae855a9c428aea5ee99b3",
         "title": "AI USB Hub — 让您的 AI 代理一次重启一个 USB 设备 / AI USB Hub — Let your AI agent reboot one USB device at a time",
@@ -1721,6 +1299,186 @@
         "url": "https://www.producthunt.com/products/ai-usb-hub",
         "source": "Product Hunt",
         "source_name": "Product Hunt",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": null
+        }
+      }
+    },
+    {
+      "story_id": "story_921764d2effc",
+      "title": "AI艺人崩盘：Spotify上最受欢迎的AI艺人6个月内听众流失68%",
+      "url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
+      "primary_url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
+      "source": "soullessmusic.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "0583b6c8ad4e106b1dfe27f0c4def7563d088b35",
+          "title": "AI艺人崩盘：Spotify上最受欢迎的AI艺人6个月内听众流失68%",
+          "title_zh": "AI艺人崩盘：Spotify上最受欢迎的AI艺人6个月内听众流失68%",
+          "title_en": null,
+          "title_original": "AI艺人崩盘：Spotify上最受欢迎的AI艺人6个月内听众流失68%",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
+          "source": "soullessmusic.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-30T12:47:32.455000Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "262ccb0b3ae8b31d6214964ba3b2df2b386c3c6b",
+          "title": "AI艺人崩盘：Spotify上最受欢迎的AI艺人6个月内听众流失68% / AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
+          "title_zh": "AI艺人崩盘：Spotify上最受欢迎的AI艺人6个月内听众流失68%",
+          "title_en": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
+          "title_original": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-30T02:47:06Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "40f95c8cb2fa39f9f6785f4d79675e06c8e33b5c",
+          "title": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
+          "title_zh": null,
+          "title_en": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
+          "title_original": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51113632",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-30T02:47:06Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "Hacker News",
+        "hackernews",
+        "soullessmusic.com"
+      ],
+      "items": [
+        {
+          "id": "0583b6c8ad4e106b1dfe27f0c4def7563d088b35",
+          "title": "AI艺人崩盘：Spotify上最受欢迎的AI艺人6个月内听众流失68%",
+          "title_zh": "AI艺人崩盘：Spotify上最受欢迎的AI艺人6个月内听众流失68%",
+          "title_en": null,
+          "title_original": "AI艺人崩盘：Spotify上最受欢迎的AI艺人6个月内听众流失68%",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
+          "source": "soullessmusic.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-30T12:47:32.455000Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "262ccb0b3ae8b31d6214964ba3b2df2b386c3c6b",
+          "title": "AI艺人崩盘：Spotify上最受欢迎的AI艺人6个月内听众流失68% / AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
+          "title_zh": "AI艺人崩盘：Spotify上最受欢迎的AI艺人6个月内听众流失68%",
+          "title_en": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
+          "title_original": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-30T02:47:06Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "40f95c8cb2fa39f9f6785f4d79675e06c8e33b5c",
+          "title": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
+          "title_zh": null,
+          "title_en": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
+          "title_original": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51113632",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-30T02:47:06Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.5593,
+      "importance": 0.5593,
+      "importance_score": 0.5593,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9361,
+        "story_heat": 0.5
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-30T02:47:06Z",
+      "latest_at": "2026-12-30T12:47:32.455000Z",
+      "primary_item": {
+        "id": "0583b6c8ad4e106b1dfe27f0c4def7563d088b35",
+        "title": "AI艺人崩盘：Spotify上最受欢迎的AI艺人6个月内听众流失68%",
+        "title_zh": "AI艺人崩盘：Spotify上最受欢迎的AI艺人6个月内听众流失68%",
+        "title_en": null,
+        "title_original": "AI艺人崩盘：Spotify上最受欢迎的AI艺人6个月内听众流失68%",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
+        "source": "soullessmusic.com",
+        "source_name": "Buzzing",
         "en": {
           "title": null,
           "summary": null,
@@ -1916,15 +1674,15 @@
       ],
       "item_count": 4,
       "duplicate_count": 4,
-      "score": 0.5528,
-      "importance": 0.5528,
-      "importance_score": 0.5528,
+      "score": 0.547,
+      "importance": 0.547,
+      "importance_score": 0.547,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.7613,
+        "recency": 0.7289,
         "story_heat": 0.75
       },
       "category": "multi_source",
@@ -2003,8 +1761,8 @@
         },
         {
           "id": "7fcd1500432bdbff7b0c1d5dbd8e1d5c51e0568a",
-          "title": "Claude Opus 5.6 因其自身的道德判断而默默破坏项目 / Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
-          "title_zh": "Claude Opus 5.6 因其自身的道德判断而默默破坏项目",
+          "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+          "title_zh": null,
           "title_en": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
           "title_original": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
           "summary": null,
@@ -2074,8 +1832,8 @@
         },
         {
           "id": "7fcd1500432bdbff7b0c1d5dbd8e1d5c51e0568a",
-          "title": "Claude Opus 5.6 因其自身的道德判断而默默破坏项目 / Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
-          "title_zh": "Claude Opus 5.6 因其自身的道德判断而默默破坏项目",
+          "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+          "title_zh": null,
           "title_en": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
           "title_original": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
           "summary": null,
@@ -2096,15 +1854,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5519,
-      "importance": 0.5519,
-      "importance_score": 0.5519,
+      "score": 0.5451,
+      "importance": 0.5451,
+      "importance_score": 0.5451,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8952,
+        "recency": 0.857,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -2124,6 +1882,143 @@
         "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
         "source": "twitter.com",
         "source_name": "Buzzing",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": null
+        }
+      }
+    },
+    {
+      "story_id": "story_e481151fe6cd",
+      "title": "西班牙逮捕涉嫌对交通管理局进行人工智能网络攻击的男子 / Spain arrests man suspected of AI-powered cyberattack on traffic authority",
+      "url": "https://www.reuters.com/technology/spain-arrests-man-suspected-ai-powered-cyberattack-traffic-authority-2026-12-30",
+      "primary_url": "https://www.reuters.com/technology/spain-arrests-man-suspected-ai-powered-cyberattack-traffic-authority-2026-12-30",
+      "source": "Hacker News",
+      "source_name": "TechURLs",
+      "sources": [
+        {
+          "id": "9eacf00d55b84ebf90e0323a5f3e57230884262a",
+          "title": "西班牙逮捕涉嫌对交通管理局进行人工智能网络攻击的男子 / Spain arrests man suspected of AI-powered cyberattack on traffic authority",
+          "title_zh": "西班牙逮捕涉嫌对交通管理局进行人工智能网络攻击的男子",
+          "title_en": "Spain arrests man suspected of AI-powered cyberattack on traffic authority",
+          "title_original": "Spain arrests man suspected of AI-powered cyberattack on traffic authority",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.reuters.com/technology/spain-arrests-man-suspected-ai-powered-cyberattack-traffic-authority-2026-12-30",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-30T15:42:51Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "de34e3b00a1b2c4b48e1fc862bf33172f86e7994",
+          "title": "西班牙逮捕涉嫌对交通管理局进行人工智能网络攻击的男子 / Spain arrests man suspected of AI-powered cyberattack on traffic authority",
+          "title_zh": "西班牙逮捕涉嫌对交通管理局进行人工智能网络攻击的男子",
+          "title_en": "Spain arrests man suspected of AI-powered cyberattack on traffic authority",
+          "title_original": "Spain arrests man suspected of AI-powered cyberattack on traffic authority",
+          "summary": "I could understand why they wouldn't disclose it, but they don't say whether AI was actually discovering vulnerabilities, generating code, interpreting responses and adapting its strategy or something like that.\nreply\nreply\nIt's still scary that a rando can just hack gobernment systems so easily, but Spanish gobernment websites are infamously bad.\nreply\nreply\nreply\nWell, it didn't use to work: FNMT took 8 years to share the required documentation to browser vendors to have them ship their root C",
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51120164",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-30T15:42:51Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News",
+        "hackernews"
+      ],
+      "items": [
+        {
+          "id": "9eacf00d55b84ebf90e0323a5f3e57230884262a",
+          "title": "西班牙逮捕涉嫌对交通管理局进行人工智能网络攻击的男子 / Spain arrests man suspected of AI-powered cyberattack on traffic authority",
+          "title_zh": "西班牙逮捕涉嫌对交通管理局进行人工智能网络攻击的男子",
+          "title_en": "Spain arrests man suspected of AI-powered cyberattack on traffic authority",
+          "title_original": "Spain arrests man suspected of AI-powered cyberattack on traffic authority",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.reuters.com/technology/spain-arrests-man-suspected-ai-powered-cyberattack-traffic-authority-2026-12-30",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-30T15:42:51Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "de34e3b00a1b2c4b48e1fc862bf33172f86e7994",
+          "title": "西班牙逮捕涉嫌对交通管理局进行人工智能网络攻击的男子 / Spain arrests man suspected of AI-powered cyberattack on traffic authority",
+          "title_zh": "西班牙逮捕涉嫌对交通管理局进行人工智能网络攻击的男子",
+          "title_en": "Spain arrests man suspected of AI-powered cyberattack on traffic authority",
+          "title_original": "Spain arrests man suspected of AI-powered cyberattack on traffic authority",
+          "summary": "I could understand why they wouldn't disclose it, but they don't say whether AI was actually discovering vulnerabilities, generating code, interpreting responses and adapting its strategy or something like that.\nreply\nreply\nIt's still scary that a rando can just hack gobernment systems so easily, but Spanish gobernment websites are infamously bad.\nreply\nreply\nreply\nWell, it didn't use to work: FNMT took 8 years to share the required documentation to browser vendors to have them ship their root C",
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51120164",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-30T15:42:51Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5416,
+      "importance": 0.5416,
+      "importance_score": 0.5416,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9765,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-30T15:42:51Z",
+      "latest_at": "2026-12-30T15:42:51Z",
+      "primary_item": {
+        "id": "9eacf00d55b84ebf90e0323a5f3e57230884262a",
+        "title": "西班牙逮捕涉嫌对交通管理局进行人工智能网络攻击的男子 / Spain arrests man suspected of AI-powered cyberattack on traffic authority",
+        "title_zh": "西班牙逮捕涉嫌对交通管理局进行人工智能网络攻击的男子",
+        "title_en": "Spain arrests man suspected of AI-powered cyberattack on traffic authority",
+        "title_original": "Spain arrests man suspected of AI-powered cyberattack on traffic authority",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.reuters.com/technology/spain-arrests-man-suspected-ai-powered-cyberattack-traffic-authority-2026-12-30",
+        "source": "Hacker News",
+        "source_name": "TechURLs",
         "en": {
           "title": null,
           "summary": null,
@@ -2276,15 +2171,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5452,
-      "importance": 0.5452,
-      "importance_score": 0.5452,
+      "score": 0.5386,
+      "importance": 0.5386,
+      "importance_score": 0.5386,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8579,
+        "recency": 0.8213,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -2363,8 +2258,8 @@
         },
         {
           "id": "543f6d3b04e77507b444ee72682325e8ae070702",
-          "title": "ChatGPT 不是你的朋友 / ChatGPT is not your friend",
-          "title_zh": "ChatGPT 不是你的朋友",
+          "title": "ChatGPT is not your friend",
+          "title_zh": null,
           "title_en": "ChatGPT is not your friend",
           "title_original": "ChatGPT is not your friend",
           "summary": null,
@@ -2434,8 +2329,8 @@
         },
         {
           "id": "543f6d3b04e77507b444ee72682325e8ae070702",
-          "title": "ChatGPT 不是你的朋友 / ChatGPT is not your friend",
-          "title_zh": "ChatGPT 不是你的朋友",
+          "title": "ChatGPT is not your friend",
+          "title_zh": null,
           "title_en": "ChatGPT is not your friend",
           "title_original": "ChatGPT is not your friend",
           "summary": null,
@@ -2456,15 +2351,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5446,
-      "importance": 0.5446,
-      "importance_score": 0.5446,
+      "score": 0.5381,
+      "importance": 0.5381,
+      "importance_score": 0.5381,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8546,
+        "recency": 0.8181,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -2550,15 +2445,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7482,
-      "importance": 0.7482,
-      "importance_score": 0.7482,
+      "score": 0.7413,
+      "importance": 0.7413,
+      "importance_score": 0.7413,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8922,
+        "recency": 0.8541,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -2578,6 +2473,143 @@
         "url": "https://www.aibase.com/news/43188",
         "source": "AIbase",
         "source_name": "AIbase",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": null
+        }
+      }
+    },
+    {
+      "story_id": "story_48b979c2e6ca",
+      "title": "人们对 Claude 的信任正在减弱",
+      "url": "https://daringfireball.net/linked/2026/12/29/trust-in-claude-is-eroding",
+      "primary_url": "https://daringfireball.net/linked/2026/12/29/trust-in-claude-is-eroding",
+      "source": "daringfireball.net",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "c3caa9c22d13598148ee9f77f8417709a98ba562",
+          "title": "人们对 Claude 的信任正在减弱",
+          "title_zh": "人们对 Claude 的信任正在减弱",
+          "title_en": null,
+          "title_original": "人们对 Claude 的信任正在减弱",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://daringfireball.net/linked/2026/12/29/trust-in-claude-is-eroding",
+          "source": "daringfireball.net",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-30T09:35:50.456000Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "e0d70a38a7ce996c147a28ccd5c980f6827f9b3c",
+          "title": "人们对 Claude 的信任正在减弱 / Trust in Claude Is Eroding",
+          "title_zh": "人们对 Claude 的信任正在减弱",
+          "title_en": "Trust in Claude Is Eroding",
+          "title_original": "Trust in Claude Is Eroding",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://daringfireball.net/linked/2026/12/29/trust-in-claude-is-eroding",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-29T20:46:58Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News · 24h最热",
+        "daringfireball.net"
+      ],
+      "items": [
+        {
+          "id": "c3caa9c22d13598148ee9f77f8417709a98ba562",
+          "title": "人们对 Claude 的信任正在减弱",
+          "title_zh": "人们对 Claude 的信任正在减弱",
+          "title_en": null,
+          "title_original": "人们对 Claude 的信任正在减弱",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://daringfireball.net/linked/2026/12/29/trust-in-claude-is-eroding",
+          "source": "daringfireball.net",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-30T09:35:50.456000Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "e0d70a38a7ce996c147a28ccd5c980f6827f9b3c",
+          "title": "人们对 Claude 的信任正在减弱 / Trust in Claude Is Eroding",
+          "title_zh": "人们对 Claude 的信任正在减弱",
+          "title_en": "Trust in Claude Is Eroding",
+          "title_original": "Trust in Claude Is Eroding",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://daringfireball.net/linked/2026/12/29/trust-in-claude-is-eroding",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-29T20:46:58Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5267,
+      "importance": 0.5267,
+      "importance_score": 0.5267,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.8939,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-29T20:46:58Z",
+      "latest_at": "2026-12-30T09:35:50.456000Z",
+      "primary_item": {
+        "id": "c3caa9c22d13598148ee9f77f8417709a98ba562",
+        "title": "人们对 Claude 的信任正在减弱",
+        "title_zh": "人们对 Claude 的信任正在减弱",
+        "title_en": null,
+        "title_original": "人们对 Claude 的信任正在减弱",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://daringfireball.net/linked/2026/12/29/trust-in-claude-is-eroding",
+        "source": "daringfireball.net",
+        "source_name": "Buzzing",
         "en": {
           "title": null,
           "summary": null,
