@@ -5,7 +5,7 @@
 <link>https://news.learnprompt.pro</link>
 <description>24 小时 AI 更新雷达的策展精选：官方发布、模型上新、高信号讨论。</description>
 <language>zh-cn</language>
-<lastBuildDate>Wed, 30 Dec 2026 21:21:35 +0000</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 23:18:43 +0000</lastBuildDate>
 <atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" type="application/rss+xml" href="https://news.learnprompt.pro/data/feed.xml"/>
 <item>
 <title>编码代理、自动化和 Git 底层：2026 年热门博客文章 / Coding agents, automation, and Git under the hood: Top blog posts of 2026</title>
@@ -56,23 +56,20 @@
 <pubDate>Wed, 30 Dec 2026 08:22:46 +0000</pubDate>
 </item>
 <item>
-<title>SpaceX 曾秘密使用 Anthropic 的 AI 训练 Grok</title>
-<link>https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html</link>
-<guid isPermaLink="true">https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html</guid>
-<description>Title: How Elon Musk Copied Anthropic’s A.I. and Got Caught
-Published Time: 2026-12-30T15:27:25.000Z
-[Skip to content](https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html#gateway-content)[Skip to site index](https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html#site-index)Search &amp; Section Navigation Section Navigation
-Wednesday, December 30, 2026（www.nytimes.com）</description>
-<category>多源热议</category>
-<pubDate>Wed, 30 Dec 2026 19:42:45 +0000</pubDate>
-</item>
-<item>
 <title>GitHub Copilot Automations for JetBrains — 在 JetBrains IDE 中安排重复的 AI 编码任务 / GitHub Copilot Automations for JetBrains — Schedule recurring AI coding tasks in JetBrains IDEs</title>
 <link>https://www.producthunt.com/products/github-copilot</link>
 <guid isPermaLink="true">https://www.producthunt.com/products/github-copilot</guid>
 <description>Schedule recurring AI coding tasks in JetBrains IDEs（Product Hunt）</description>
 <category>值得关注</category>
-<pubDate>Wed, 30 Dec 2026 20:17:56 +0000</pubDate>
+<pubDate>Wed, 30 Dec 2026 21:31:29 +0000</pubDate>
+</item>
+<item>
+<title>SpaceX 曾秘密使用 Anthropic 的 AI 训练 Grok</title>
+<link>https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html</link>
+<guid isPermaLink="true">https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html</guid>
+<description>www.nytimes.com</description>
+<category>多源热议</category>
+<pubDate>Wed, 30 Dec 2026 19:42:45 +0000</pubDate>
 </item>
 <item>
 <title>小米发布新一代通用机器人基座模型Xiaomi-Robotics-2</title>
@@ -91,18 +88,24 @@ Wednesday, December 30, 2026（www.nytimes.com）</description>
 <pubDate>Wed, 30 Dec 2026 11:18:56 +0000</pubDate>
 </item>
 <item>
-<title>Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work</title>
-<link>https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording</link>
-<guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording</guid>
-<description>The Verge</description>
-<category>值得关注</category>
-<pubDate>Wed, 30 Dec 2026 00:15:49 +0000</pubDate>
+<title>SpaceX 曾秘密使用 Anthropic 的 AI 训练 Grok / SpaceX covertly used Anthropic AI to train Grok</title>
+<link>https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html</link>
+<guid isPermaLink="true">https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html</guid>
+<description>Hacker News</description>
+<category>多源热议</category>
+<pubDate>Wed, 30 Dec 2026 18:09:34 +0000</pubDate>
 </item>
 <item>
 <title>LLM 的工作原理：直观的可视化指南</title>
 <link>https://www.jonathanlhuang.com/llms</link>
 <guid isPermaLink="true">https://www.jonathanlhuang.com/llms</guid>
-<description>www.jonathanlhuang.com</description>
+<description>How would you write a program that completes “The capital of France is”? Try sampling one token at a time.
+Suppose you type The capital of France is into a text box and press Enter. How
+would you write a program that responds with Paris ? LLMs do this by
+training a series of weights. When run through the model, these weights allow it
+to predict the next word.
+Before we dig into how LLMs work, though, it’s worth understanding a different
+kind of model for how you might predict the next word in a （www.jonathanlhuang.com）</description>
 <category>多源热议</category>
 <pubDate>Wed, 30 Dec 2026 17:50:37 +0000</pubDate>
 </item>
@@ -131,33 +134,37 @@ Wednesday, December 30, 2026（www.nytimes.com）</description>
 <pubDate>Wed, 30 Dec 2026 12:47:32 +0000</pubDate>
 </item>
 <item>
+<title>没人想要这样的 AI 未来</title>
+<link>https://www.natesilver.net/p/nobody-asked-for-this-ai-future</link>
+<guid isPermaLink="true">https://www.natesilver.net/p/nobody-asked-for-this-ai-future</guid>
+<description>Few people outside the bubble want the world the AI labs are promising, even if everything goes right. Expect 2027 to bring a massive backlash.
+Few people outside the bubble want the world the AI labs are promising, even if everything goes right. Expect 2027 to bring a massive backlash.
+Few people outside the bubble want the world the AI labs are promising, even if everything goes right. Expect 2027 to bring a massive backlash.
+Few people outside the bubble want the world the AI labs are promisi（www.natesilver.net）</description>
+<category>值得关注</category>
+<pubDate>Wed, 30 Dec 2026 22:06:40 +0000</pubDate>
+</item>
+<item>
 <title>Claude 5.6 现在禁止家谱研究了？</title>
 <link>https://imgur.com/a/3YQon9a</link>
 <guid isPermaLink="true">https://imgur.com/a/3YQon9a</guid>
-<description>Discover the magic of the internet at Imgur, a community powered entertainment destination. Lift your spirits with funny jokes, trending memes, entertaining gifs, inspiring stories, viral videos, and so much more from users.
-Discover the magic of the internet at Imgur, a community powered entertainment destination. Lift your spirits with funny jokes, trending memes, entertaining gifs, inspiring stories, viral videos, and so much more from users.
-Discover the magic of the internet at Imgur, a com（imgur.com）</description>
+<description>imgur.com</description>
 <category>值得关注</category>
 <pubDate>Wed, 30 Dec 2026 20:46:49 +0000</pubDate>
 </item>
 <item>
-<title>据报道 SpaceX 在未经许可的情况下使用 Anthropic 的模型训练 Grok / SpaceX reportedly used Anthropic's models to train Grok without permission</title>
-<link>https://www.reuters.com/business/media-telecom/spacex-covertly-used-anthropic-ai-train-grok-new-york-times-reports-2026-12-30</link>
-<guid isPermaLink="true">https://www.reuters.com/business/media-telecom/spacex-covertly-used-anthropic-ai-train-grok-new-york-times-reports-2026-12-30</guid>
-<description>Hacker News · 24h最热</description>
+<title>人工智能记住了互联网。那不是情报。 – Yann LeCun [视频] / AI Memorized the Internet. That's Not Intelligence. – Yann LeCun [video]</title>
+<link>https://www.youtube.com/watch?v=HjKRaty1dU4</link>
+<guid isPermaLink="true">https://www.youtube.com/watch?v=HjKRaty1dU4</guid>
+<description>Title: AI Memorized the Internet. That's Not Intelligence. | Yann LeCun
+Back [![Image 1](https://www.youtube.com/watch?v=HjKRaty1dU4)](https://www.youtube.com/ "YouTube Home")
+Search with your voice
+[![Image 2](https://www.youtube.com/watch?v=HjKRaty1dU4)](https://www.youtube.com/ "YouTube Home")
+[![Image 3](https://www.youtube.com/watch?v=HjKRaty1dU4)](https://www.youtube.com/watch?v=HjKRaty1dU4)
+## AI Memorized the Internet. That's Not Intelligence. | Yann LeCun
+Futurology 276,560 views 1mo ag（Hacker News · 24h最热）</description>
 <category>值得关注</category>
-<pubDate>Wed, 30 Dec 2026 19:30:25 +0000</pubDate>
-</item>
-<item>
-<title>SpaceX 曾秘密使用 Anthropic 的 AI 训练 Grok / SpaceX covertly used Anthropic AI to train Grok</title>
-<link>https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html</link>
-<guid isPermaLink="true">https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html</guid>
-<description>Title: How Elon Musk Copied Anthropic’s A.I. and Got Caught
-Published Time: 2026-12-30T15:27:25.000Z
-[Skip to content](https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html#gateway-content)[Skip to site index](https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html#site-index)Search &amp; Section Navigation Section Navigation
-Wednesday, December 30, 2026（Hacker News）</description>
-<category>值得关注</category>
-<pubDate>Wed, 30 Dec 2026 18:09:34 +0000</pubDate>
+<pubDate>Wed, 30 Dec 2026 20:20:51 +0000</pubDate>
 </item>
 <item>
 <title>Claude Opus 5.6 因自身的道德判断暗中破坏项目</title>
