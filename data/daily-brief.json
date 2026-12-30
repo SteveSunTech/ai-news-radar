@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T03:21:17.317528Z",
+  "generated_at": "2026-12-30T05:18:46.707346Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
@@ -34,8 +34,8 @@
         },
         {
           "id": "4e1845328c6aa34e0059cde23acbc0cd6dbcf9bb",
-          "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
-          "title_zh": null,
+          "title": "Niels Provos 谈 bcrypt、蜜罐、AI 代理，以及想象事情如何出错 / Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+          "title_zh": "Niels Provos 谈 bcrypt、蜜罐、AI 代理，以及想象事情如何出错",
           "title_en": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
           "title_original": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
           "summary": null,
@@ -83,8 +83,8 @@
         },
         {
           "id": "4e1845328c6aa34e0059cde23acbc0cd6dbcf9bb",
-          "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
-          "title_zh": null,
+          "title": "Niels Provos 谈 bcrypt、蜜罐、AI 代理，以及想象事情如何出错 / Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+          "title_zh": "Niels Provos 谈 bcrypt、蜜罐、AI 代理，以及想象事情如何出错",
           "title_en": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
           "title_original": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
           "summary": null,
@@ -105,15 +105,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.8418,
-      "importance": 0.8418,
-      "importance_score": 0.8418,
+      "score": 0.8375,
+      "importance": 0.8375,
+      "importance_score": 0.8375,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.8488,
+        "recency": 0.8251,
         "story_heat": 0.25
       },
       "category": "official",
@@ -202,15 +202,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8146,
-      "importance": 0.8146,
-      "importance_score": 0.8146,
+      "score": 0.8104,
+      "importance": 0.8104,
+      "importance_score": 0.8104,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.8366,
+        "recency": 0.8133,
         "story_heat": 0.0
       },
       "category": "official",
@@ -298,15 +298,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8146,
-      "importance": 0.8146,
-      "importance_score": 0.8146,
+      "score": 0.8104,
+      "importance": 0.8104,
+      "importance_score": 0.8104,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.8366,
+        "recency": 0.8133,
         "story_heat": 0.0
       },
       "category": "official",
@@ -336,26 +336,26 @@
       }
     },
     {
-      "story_id": "story_efd9fed26d8b",
-      "title": "AI 学会自己“招兵买马”，微软新框架 3 小时跑赢世界冠军",
-      "url": "https://www.aibase.com/news/43182",
-      "primary_url": "https://www.aibase.com/news/43182",
+      "story_id": "story_933cb6b0ea96",
+      "title": "月之暗面上线\"Kimi生命科学\"套件：20 个科研 Skills、接入 10+ 生物医学数据库",
+      "url": "https://www.aibase.com/news/43186",
+      "primary_url": "https://www.aibase.com/news/43186",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "0d3ed25bb7c2ef5912d0b95c65620a1081990322",
-          "title": "AI 学会自己“招兵买马”，微软新框架 3 小时跑赢世界冠军",
-          "title_zh": "AI 学会自己“招兵买马”，微软新框架 3 小时跑赢世界冠军",
+          "id": "d90fa01a95942694a258ad4f6958a2631e7db707",
+          "title": "月之暗面上线\"Kimi生命科学\"套件：20 个科研 Skills、接入 10+ 生物医学数据库",
+          "title_zh": "月之暗面上线\"Kimi生命科学\"套件：20 个科研 Skills、接入 10+ 生物医学数据库",
           "title_en": null,
-          "title_original": "AI 学会自己“招兵买马”，微软新框架 3 小时跑赢世界冠军",
-          "summary": "Microsoft Research Asia, together with Huazhong University of Science and Technology and Fudan University, has introduced a self-managing agent team framework c\nMicrosoft Research Asia, together with Huazhong University of Science and Technology and Fudan University, has introduced a self-managing agent team framework c\nMicrosoft Research Asia, together with Huazhong University of Science and Technology and Fudan University, has introduced a self-managing agent team framework c\nExplore AI Fronti",
+          "title_original": "月之暗面上线\"Kimi生命科学\"套件：20 个科研 Skills、接入 10+ 生物医学数据库",
+          "summary": "Competition among large models is shifting from general Q&amp;A to embedding into professional workflows, and life sciences has become a new frontier. On Decemb\nCompetition among large models is shifting from general Q&amp;A to embedding into professional workflows, and life sciences has become a new frontier. On Decemb\nCompetition among large models is shifting from general Q&amp;A to embedding into professional workflows, and life sciences has become a new frontier. On Decemb\nExplore AI Fronti",
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/43182",
+          "url": "https://www.aibase.com/news/43186",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-30T03:21:17.317528Z",
+          "published_at": "2026-12-30T05:18:46.707346Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
@@ -371,18 +371,18 @@
       ],
       "items": [
         {
-          "id": "0d3ed25bb7c2ef5912d0b95c65620a1081990322",
-          "title": "AI 学会自己“招兵买马”，微软新框架 3 小时跑赢世界冠军",
-          "title_zh": "AI 学会自己“招兵买马”，微软新框架 3 小时跑赢世界冠军",
+          "id": "d90fa01a95942694a258ad4f6958a2631e7db707",
+          "title": "月之暗面上线\"Kimi生命科学\"套件：20 个科研 Skills、接入 10+ 生物医学数据库",
+          "title_zh": "月之暗面上线\"Kimi生命科学\"套件：20 个科研 Skills、接入 10+ 生物医学数据库",
           "title_en": null,
-          "title_original": "AI 学会自己“招兵买马”，微软新框架 3 小时跑赢世界冠军",
-          "summary": "Microsoft Research Asia, together with Huazhong University of Science and Technology and Fudan University, has introduced a self-managing agent team framework c\nMicrosoft Research Asia, together with Huazhong University of Science and Technology and Fudan University, has introduced a self-managing agent team framework c\nMicrosoft Research Asia, together with Huazhong University of Science and Technology and Fudan University, has introduced a self-managing agent team framework c\nExplore AI Fronti",
+          "title_original": "月之暗面上线\"Kimi生命科学\"套件：20 个科研 Skills、接入 10+ 生物医学数据库",
+          "summary": "Competition among large models is shifting from general Q&amp;A to embedding into professional workflows, and life sciences has become a new frontier. On Decemb\nCompetition among large models is shifting from general Q&amp;A to embedding into professional workflows, and life sciences has become a new frontier. On Decemb\nCompetition among large models is shifting from general Q&amp;A to embedding into professional workflows, and life sciences has become a new frontier. On Decemb\nExplore AI Fronti",
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/43182",
+          "url": "https://www.aibase.com/news/43186",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-30T03:21:17.317528Z",
+          "published_at": "2026-12-30T05:18:46.707346Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
@@ -410,6 +410,291 @@
         "high_ai_relevance",
         "high_importance"
       ],
+      "earliest_at": "2026-12-30T05:18:46.707346Z",
+      "latest_at": "2026-12-30T05:18:46.707346Z",
+      "primary_item": {
+        "id": "d90fa01a95942694a258ad4f6958a2631e7db707",
+        "title": "月之暗面上线\"Kimi生命科学\"套件：20 个科研 Skills、接入 10+ 生物医学数据库",
+        "title_zh": "月之暗面上线\"Kimi生命科学\"套件：20 个科研 Skills、接入 10+ 生物医学数据库",
+        "title_en": null,
+        "title_original": "月之暗面上线\"Kimi生命科学\"套件：20 个科研 Skills、接入 10+ 生物医学数据库",
+        "summary": "Competition among large models is shifting from general Q&amp;A to embedding into professional workflows, and life sciences has become a new frontier. On Decemb\nCompetition among large models is shifting from general Q&amp;A to embedding into professional workflows, and life sciences has become a new frontier. On Decemb\nCompetition among large models is shifting from general Q&amp;A to embedding into professional workflows, and life sciences has become a new frontier. On Decemb\nExplore AI Fronti",
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/43186",
+        "source": "AIbase",
+        "source_name": "AIbase",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": null
+        }
+      }
+    },
+    {
+      "story_id": "story_1d5fc49b76b6",
+      "title": "盗走 4 亿美元的朝鲜黑客 BlueNoroff：也是 Gemini 付费用户",
+      "url": "https://www.aibase.com/news/43184",
+      "primary_url": "https://www.aibase.com/news/43184",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "c1e55add6caf2dadd2839218d486f107fce8c643",
+          "title": "盗走 4 亿美元的朝鲜黑客 BlueNoroff：也是 Gemini 付费用户",
+          "title_zh": "盗走 4 亿美元的朝鲜黑客 BlueNoroff：也是 Gemini 付费用户",
+          "title_en": null,
+          "title_original": "盗走 4 亿美元的朝鲜黑客 BlueNoroff：也是 Gemini 付费用户",
+          "summary": "This gang stole more than $400 million in cryptocurrency over 18 months—yet in their daily lives, they were paying customers of Silicon Valley AI. After trackin\nThis gang stole more than $400 million in cryptocurrency over 18 months—yet in their daily lives, they were paying customers of Silicon Valley AI. After trackin\nThis gang stole more than $400 million in cryptocurrency over 18 months—yet in their daily lives, they were paying customers of Silicon Valley AI. After trackin\nExplore AI Fronti",
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/43184",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-30T05:18:46.707346Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "c1e55add6caf2dadd2839218d486f107fce8c643",
+          "title": "盗走 4 亿美元的朝鲜黑客 BlueNoroff：也是 Gemini 付费用户",
+          "title_zh": "盗走 4 亿美元的朝鲜黑客 BlueNoroff：也是 Gemini 付费用户",
+          "title_en": null,
+          "title_original": "盗走 4 亿美元的朝鲜黑客 BlueNoroff：也是 Gemini 付费用户",
+          "summary": "This gang stole more than $400 million in cryptocurrency over 18 months—yet in their daily lives, they were paying customers of Silicon Valley AI. After trackin\nThis gang stole more than $400 million in cryptocurrency over 18 months—yet in their daily lives, they were paying customers of Silicon Valley AI. After trackin\nThis gang stole more than $400 million in cryptocurrency over 18 months—yet in their daily lives, they were paying customers of Silicon Valley AI. After trackin\nExplore AI Fronti",
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/43184",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-30T05:18:46.707346Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-30T05:18:46.707346Z",
+      "latest_at": "2026-12-30T05:18:46.707346Z",
+      "primary_item": {
+        "id": "c1e55add6caf2dadd2839218d486f107fce8c643",
+        "title": "盗走 4 亿美元的朝鲜黑客 BlueNoroff：也是 Gemini 付费用户",
+        "title_zh": "盗走 4 亿美元的朝鲜黑客 BlueNoroff：也是 Gemini 付费用户",
+        "title_en": null,
+        "title_original": "盗走 4 亿美元的朝鲜黑客 BlueNoroff：也是 Gemini 付费用户",
+        "summary": "This gang stole more than $400 million in cryptocurrency over 18 months—yet in their daily lives, they were paying customers of Silicon Valley AI. After trackin\nThis gang stole more than $400 million in cryptocurrency over 18 months—yet in their daily lives, they were paying customers of Silicon Valley AI. After trackin\nThis gang stole more than $400 million in cryptocurrency over 18 months—yet in their daily lives, they were paying customers of Silicon Valley AI. After trackin\nExplore AI Fronti",
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/43184",
+        "source": "AIbase",
+        "source_name": "AIbase",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": null
+        }
+      }
+    },
+    {
+      "story_id": "story_13a0b25453c4",
+      "title": "选几下就能批量出商品套图:豆包工作“创作”入口上线，15秒带货视频也可配置生成",
+      "url": "https://www.aibase.com/news/43185",
+      "primary_url": "https://www.aibase.com/news/43185",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "a22563e7888cb999f839ac8c1af5b10de36a4c48",
+          "title": "选几下就能批量出商品套图:豆包工作“创作”入口上线，15秒带货视频也可配置生成",
+          "title_zh": "选几下就能批量出商品套图:豆包工作“创作”入口上线，15秒带货视频也可配置生成",
+          "title_en": null,
+          "title_original": "选几下就能批量出商品套图:豆包工作“创作”入口上线，15秒带货视频也可配置生成",
+          "summary": "Doubao Work officially launched its \"Creation\" entry on December 30, targeting professional creative generation scenarios such as e-commerce sales, social media\nDoubao Work officially launched its \"Creation\" entry on December 30, targeting professional creative generation scenarios such as e-commerce sales, social media\nDoubao Work officially launched its \"Creation\" entry on December 30, targeting professional creative generation scenarios such as e-commerce sales, social media\nExplore AI Fronti",
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/43185",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-30T05:18:46.707346Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "a22563e7888cb999f839ac8c1af5b10de36a4c48",
+          "title": "选几下就能批量出商品套图:豆包工作“创作”入口上线，15秒带货视频也可配置生成",
+          "title_zh": "选几下就能批量出商品套图:豆包工作“创作”入口上线，15秒带货视频也可配置生成",
+          "title_en": null,
+          "title_original": "选几下就能批量出商品套图:豆包工作“创作”入口上线，15秒带货视频也可配置生成",
+          "summary": "Doubao Work officially launched its \"Creation\" entry on December 30, targeting professional creative generation scenarios such as e-commerce sales, social media\nDoubao Work officially launched its \"Creation\" entry on December 30, targeting professional creative generation scenarios such as e-commerce sales, social media\nDoubao Work officially launched its \"Creation\" entry on December 30, targeting professional creative generation scenarios such as e-commerce sales, social media\nExplore AI Fronti",
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/43185",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-30T05:18:46.707346Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-30T05:18:46.707346Z",
+      "latest_at": "2026-12-30T05:18:46.707346Z",
+      "primary_item": {
+        "id": "a22563e7888cb999f839ac8c1af5b10de36a4c48",
+        "title": "选几下就能批量出商品套图:豆包工作“创作”入口上线，15秒带货视频也可配置生成",
+        "title_zh": "选几下就能批量出商品套图:豆包工作“创作”入口上线，15秒带货视频也可配置生成",
+        "title_en": null,
+        "title_original": "选几下就能批量出商品套图:豆包工作“创作”入口上线，15秒带货视频也可配置生成",
+        "summary": "Doubao Work officially launched its \"Creation\" entry on December 30, targeting professional creative generation scenarios such as e-commerce sales, social media\nDoubao Work officially launched its \"Creation\" entry on December 30, targeting professional creative generation scenarios such as e-commerce sales, social media\nDoubao Work officially launched its \"Creation\" entry on December 30, targeting professional creative generation scenarios such as e-commerce sales, social media\nExplore AI Fronti",
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/43185",
+        "source": "AIbase",
+        "source_name": "AIbase",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": null
+        }
+      }
+    },
+    {
+      "story_id": "story_efd9fed26d8b",
+      "title": "AI 学会自己“招兵买马”，微软新框架 3 小时跑赢世界冠军",
+      "url": "https://www.aibase.com/news/43182",
+      "primary_url": "https://www.aibase.com/news/43182",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "0d3ed25bb7c2ef5912d0b95c65620a1081990322",
+          "title": "AI 学会自己“招兵买马”，微软新框架 3 小时跑赢世界冠军",
+          "title_zh": "AI 学会自己“招兵买马”，微软新框架 3 小时跑赢世界冠军",
+          "title_en": null,
+          "title_original": "AI 学会自己“招兵买马”，微软新框架 3 小时跑赢世界冠军",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/43182",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-30T03:21:17.317528Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "0d3ed25bb7c2ef5912d0b95c65620a1081990322",
+          "title": "AI 学会自己“招兵买马”，微软新框架 3 小时跑赢世界冠军",
+          "title_zh": "AI 学会自己“招兵买马”，微软新框架 3 小时跑赢世界冠军",
+          "title_en": null,
+          "title_original": "AI 学会自己“招兵买马”，微软新框架 3 小时跑赢世界冠军",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/43182",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-30T03:21:17.317528Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7626,
+      "importance": 0.7626,
+      "importance_score": 0.7626,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.9721,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
       "earliest_at": "2026-12-30T03:21:17.317528Z",
       "latest_at": "2026-12-30T03:21:17.317528Z",
       "primary_item": {
@@ -418,7 +703,7 @@
         "title_zh": "AI 学会自己“招兵买马”，微软新框架 3 小时跑赢世界冠军",
         "title_en": null,
         "title_original": "AI 学会自己“招兵买马”，微软新框架 3 小时跑赢世界冠军",
-        "summary": "Microsoft Research Asia, together with Huazhong University of Science and Technology and Fudan University, has introduced a self-managing agent team framework c\nMicrosoft Research Asia, together with Huazhong University of Science and Technology and Fudan University, has introduced a self-managing agent team framework c\nMicrosoft Research Asia, together with Huazhong University of Science and Technology and Fudan University, has introduced a self-managing agent team framework c\nExplore AI Fronti",
+        "summary": null,
         "recommend_reason_zh": null,
         "url": "https://www.aibase.com/news/43182",
         "source": "AIbase",
@@ -444,7 +729,7 @@
           "title_zh": "甲骨文拟向博通借款至多157亿美元采购OpenAI定制推理芯片",
           "title_en": null,
           "title_original": "甲骨文拟向博通借款至多157亿美元采购OpenAI定制推理芯片",
-          "summary": "According to foreign media reports, Oracle has arranged to borrow up to $15.7 billion from Broadcom to purchase Jalapeño, the OpenAI custom-designed data center\nAccording to foreign media reports, Oracle has arranged to borrow up to $15.7 billion from Broadcom to purchase Jalapeño, the OpenAI custom-designed data center\nAccording to foreign media reports, Oracle has arranged to borrow up to $15.7 billion from Broadcom to purchase Jalapeño, the OpenAI custom-designed data center\nExplore AI Fronti",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://www.aibase.com/news/43183",
           "source": "AIbase",
@@ -471,7 +756,7 @@
           "title_zh": "甲骨文拟向博通借款至多157亿美元采购OpenAI定制推理芯片",
           "title_en": null,
           "title_original": "甲骨文拟向博通借款至多157亿美元采购OpenAI定制推理芯片",
-          "summary": "According to foreign media reports, Oracle has arranged to borrow up to $15.7 billion from Broadcom to purchase Jalapeño, the OpenAI custom-designed data center\nAccording to foreign media reports, Oracle has arranged to borrow up to $15.7 billion from Broadcom to purchase Jalapeño, the OpenAI custom-designed data center\nAccording to foreign media reports, Oracle has arranged to borrow up to $15.7 billion from Broadcom to purchase Jalapeño, the OpenAI custom-designed data center\nExplore AI Fronti",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://www.aibase.com/news/43183",
           "source": "AIbase",
@@ -489,15 +774,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
+      "score": 0.7626,
+      "importance": 0.7626,
+      "importance_score": 0.7626,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 1.0,
+        "recency": 0.9721,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -513,294 +798,9 @@
         "title_zh": "甲骨文拟向博通借款至多157亿美元采购OpenAI定制推理芯片",
         "title_en": null,
         "title_original": "甲骨文拟向博通借款至多157亿美元采购OpenAI定制推理芯片",
-        "summary": "According to foreign media reports, Oracle has arranged to borrow up to $15.7 billion from Broadcom to purchase Jalapeño, the OpenAI custom-designed data center\nAccording to foreign media reports, Oracle has arranged to borrow up to $15.7 billion from Broadcom to purchase Jalapeño, the OpenAI custom-designed data center\nAccording to foreign media reports, Oracle has arranged to borrow up to $15.7 billion from Broadcom to purchase Jalapeño, the OpenAI custom-designed data center\nExplore AI Fronti",
+        "summary": null,
         "recommend_reason_zh": null,
         "url": "https://www.aibase.com/news/43183",
-        "source": "AIbase",
-        "source_name": "AIbase",
-        "en": {
-          "title": null,
-          "summary": null,
-          "reason": null
-        }
-      }
-    },
-    {
-      "story_id": "story_0d19ab13c400",
-      "title": "阿福每天解答 37 万条儿科提问，最新上线“育儿专区”提供“AI育儿师”服务",
-      "url": "https://www.aibase.com/news/43181",
-      "primary_url": "https://www.aibase.com/news/43181",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "f3bcc16b0e5862f35e62d8c59c10b46157744036",
-          "title": "阿福每天解答 37 万条儿科提问，最新上线“育儿专区”提供“AI育儿师”服务",
-          "title_zh": "阿福每天解答 37 万条儿科提问，最新上线“育儿专区”提供“AI育儿师”服务",
-          "title_en": null,
-          "title_original": "阿福每天解答 37 万条儿科提问，最新上线“育儿专区”提供“AI育儿师”服务",
-          "summary": "With influenza and other infectious diseases surging in winter, data from the health AI Ant Afu shows that in December, the share of pediatric questions about i\nWith influenza and other infectious diseases surging in winter, data from the health AI Ant Afu shows that in December, the share of pediatric questions about i\nWith influenza and other infectious diseases surging in winter, data from the health AI Ant Afu shows that in December, the share of pediatric questions about i\nExplore AI Fronti",
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/43181",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-30T03:21:17.317528Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "f3bcc16b0e5862f35e62d8c59c10b46157744036",
-          "title": "阿福每天解答 37 万条儿科提问，最新上线“育儿专区”提供“AI育儿师”服务",
-          "title_zh": "阿福每天解答 37 万条儿科提问，最新上线“育儿专区”提供“AI育儿师”服务",
-          "title_en": null,
-          "title_original": "阿福每天解答 37 万条儿科提问，最新上线“育儿专区”提供“AI育儿师”服务",
-          "summary": "With influenza and other infectious diseases surging in winter, data from the health AI Ant Afu shows that in December, the share of pediatric questions about i\nWith influenza and other infectious diseases surging in winter, data from the health AI Ant Afu shows that in December, the share of pediatric questions about i\nWith influenza and other infectious diseases surging in winter, data from the health AI Ant Afu shows that in December, the share of pediatric questions about i\nExplore AI Fronti",
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/43181",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-30T03:21:17.317528Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-30T03:21:17.317528Z",
-      "latest_at": "2026-12-30T03:21:17.317528Z",
-      "primary_item": {
-        "id": "f3bcc16b0e5862f35e62d8c59c10b46157744036",
-        "title": "阿福每天解答 37 万条儿科提问，最新上线“育儿专区”提供“AI育儿师”服务",
-        "title_zh": "阿福每天解答 37 万条儿科提问，最新上线“育儿专区”提供“AI育儿师”服务",
-        "title_en": null,
-        "title_original": "阿福每天解答 37 万条儿科提问，最新上线“育儿专区”提供“AI育儿师”服务",
-        "summary": "With influenza and other infectious diseases surging in winter, data from the health AI Ant Afu shows that in December, the share of pediatric questions about i\nWith influenza and other infectious diseases surging in winter, data from the health AI Ant Afu shows that in December, the share of pediatric questions about i\nWith influenza and other infectious diseases surging in winter, data from the health AI Ant Afu shows that in December, the share of pediatric questions about i\nExplore AI Fronti",
-        "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/43181",
-        "source": "AIbase",
-        "source_name": "AIbase",
-        "en": {
-          "title": null,
-          "summary": null,
-          "reason": null
-        }
-      }
-    },
-    {
-      "story_id": "story_23363698a8f5",
-      "title": "29 岁 Meta 首席 AI 官录音风波发酵，公开道歉称用词愚蠢错误",
-      "url": "https://www.aibase.com/news/43178",
-      "primary_url": "https://www.aibase.com/news/43178",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "c24a7cadf5c8627412765db50664852646de2faa",
-          "title": "29 岁 Meta 首席 AI 官录音风波发酵，公开道歉称用词愚蠢错误",
-          "title_zh": "29 岁 Meta 首席 AI 官录音风波发酵，公开道歉称用词愚蠢错误",
-          "title_en": null,
-          "title_original": "29 岁 Meta 首席 AI 官录音风波发酵，公开道歉称用词愚蠢错误",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/43178",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-30T02:22:44.889027Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "c24a7cadf5c8627412765db50664852646de2faa",
-          "title": "29 岁 Meta 首席 AI 官录音风波发酵，公开道歉称用词愚蠢错误",
-          "title_zh": "29 岁 Meta 首席 AI 官录音风波发酵，公开道歉称用词愚蠢错误",
-          "title_en": null,
-          "title_original": "29 岁 Meta 首席 AI 官录音风波发酵，公开道歉称用词愚蠢错误",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/43178",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-30T02:22:44.889027Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7651,
-      "importance": 0.7651,
-      "importance_score": 0.7651,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.986,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-30T02:22:44.889027Z",
-      "latest_at": "2026-12-30T02:22:44.889027Z",
-      "primary_item": {
-        "id": "c24a7cadf5c8627412765db50664852646de2faa",
-        "title": "29 岁 Meta 首席 AI 官录音风波发酵，公开道歉称用词愚蠢错误",
-        "title_zh": "29 岁 Meta 首席 AI 官录音风波发酵，公开道歉称用词愚蠢错误",
-        "title_en": null,
-        "title_original": "29 岁 Meta 首席 AI 官录音风波发酵，公开道歉称用词愚蠢错误",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/43178",
-        "source": "AIbase",
-        "source_name": "AIbase",
-        "en": {
-          "title": null,
-          "summary": null,
-          "reason": null
-        }
-      }
-    },
-    {
-      "story_id": "story_3a0d3065d2ab",
-      "title": "Claude 陷“间谍软件”风波，OpenAI 趁势玩梗连送两天额度重置",
-      "url": "https://www.aibase.com/news/43180",
-      "primary_url": "https://www.aibase.com/news/43180",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "3c7b3f5451658a394672f247f36043ba62a3e8af",
-          "title": "Claude 陷“间谍软件”风波，OpenAI 趁势玩梗连送两天额度重置",
-          "title_zh": "Claude 陷“间谍软件”风波，OpenAI 趁势玩梗连送两天额度重置",
-          "title_en": null,
-          "title_original": "Claude 陷“间谍软件”风波，OpenAI 趁势玩梗连送两天额度重置",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/43180",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-30T02:22:44.889027Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "3c7b3f5451658a394672f247f36043ba62a3e8af",
-          "title": "Claude 陷“间谍软件”风波，OpenAI 趁势玩梗连送两天额度重置",
-          "title_zh": "Claude 陷“间谍软件”风波，OpenAI 趁势玩梗连送两天额度重置",
-          "title_en": null,
-          "title_original": "Claude 陷“间谍软件”风波，OpenAI 趁势玩梗连送两天额度重置",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/43180",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-30T02:22:44.889027Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7651,
-      "importance": 0.7651,
-      "importance_score": 0.7651,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.986,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-30T02:22:44.889027Z",
-      "latest_at": "2026-12-30T02:22:44.889027Z",
-      "primary_item": {
-        "id": "3c7b3f5451658a394672f247f36043ba62a3e8af",
-        "title": "Claude 陷“间谍软件”风波，OpenAI 趁势玩梗连送两天额度重置",
-        "title_zh": "Claude 陷“间谍软件”风波，OpenAI 趁势玩梗连送两天额度重置",
-        "title_en": null,
-        "title_original": "Claude 陷“间谍软件”风波，OpenAI 趁势玩梗连送两天额度重置",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/43180",
         "source": "AIbase",
         "source_name": "AIbase",
         "en": {
@@ -955,15 +955,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.628,
-      "importance": 0.628,
-      "importance_score": 0.628,
+      "score": 0.624,
+      "importance": 0.624,
+      "importance_score": 0.624,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.5328,
         "source_tier": 0.58,
         "ai_relevance": 0.74,
-        "recency": 0.7918,
+        "recency": 0.7698,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -991,26 +991,26 @@
       }
     },
     {
-      "story_id": "story_63b242406899",
-      "title": "DeepSeek-V4.1-Flash-1214登顶 CyberWarBench 攻击榜，单次渗透成本低至23美分",
-      "url": "https://www.aibase.com/news/43174",
-      "primary_url": "https://www.aibase.com/news/43174",
+      "story_id": "story_0d19ab13c400",
+      "title": "阿福每天解答 37 万条儿科提问，最新上线“育儿专区”提供“AI育儿师”服务",
+      "url": "https://www.aibase.com/news/43181",
+      "primary_url": "https://www.aibase.com/news/43181",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "4974e5b635090c11cda67d5f4828004eeb322660",
-          "title": "DeepSeek-V4.1-Flash-1214登顶 CyberWarBench 攻击榜，单次渗透成本低至23美分",
-          "title_zh": "DeepSeek-V4.1-Flash-1214登顶 CyberWarBench 攻击榜，单次渗透成本低至23美分",
+          "id": "f3bcc16b0e5862f35e62d8c59c10b46157744036",
+          "title": "阿福每天解答 37 万条儿科提问，最新上线“育儿专区”提供“AI育儿师”服务",
+          "title_zh": "阿福每天解答 37 万条儿科提问，最新上线“育儿专区”提供“AI育儿师”服务",
           "title_en": null,
-          "title_original": "DeepSeek-V4.1-Flash-1214登顶 CyberWarBench 攻击榜，单次渗透成本低至23美分",
+          "title_original": "阿福每天解答 37 万条儿科提问，最新上线“育儿专区”提供“AI育儿师”服务",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/43174",
+          "url": "https://www.aibase.com/news/43181",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-30T02:22:44.889027Z",
+          "published_at": "2026-12-30T03:21:17.317528Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
@@ -1026,18 +1026,18 @@
       ],
       "items": [
         {
-          "id": "4974e5b635090c11cda67d5f4828004eeb322660",
-          "title": "DeepSeek-V4.1-Flash-1214登顶 CyberWarBench 攻击榜，单次渗透成本低至23美分",
-          "title_zh": "DeepSeek-V4.1-Flash-1214登顶 CyberWarBench 攻击榜，单次渗透成本低至23美分",
+          "id": "f3bcc16b0e5862f35e62d8c59c10b46157744036",
+          "title": "阿福每天解答 37 万条儿科提问，最新上线“育儿专区”提供“AI育儿师”服务",
+          "title_zh": "阿福每天解答 37 万条儿科提问，最新上线“育儿专区”提供“AI育儿师”服务",
           "title_en": null,
-          "title_original": "DeepSeek-V4.1-Flash-1214登顶 CyberWarBench 攻击榜，单次渗透成本低至23美分",
+          "title_original": "阿福每天解答 37 万条儿科提问，最新上线“育儿专区”提供“AI育儿师”服务",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/43174",
+          "url": "https://www.aibase.com/news/43181",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-30T02:22:44.889027Z",
+          "published_at": "2026-12-30T03:21:17.317528Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
@@ -1049,15 +1049,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7651,
-      "importance": 0.7651,
-      "importance_score": 0.7651,
+      "score": 0.7626,
+      "importance": 0.7626,
+      "importance_score": 0.7626,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.986,
+        "recency": 0.9721,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1065,17 +1065,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-30T02:22:44.889027Z",
-      "latest_at": "2026-12-30T02:22:44.889027Z",
+      "earliest_at": "2026-12-30T03:21:17.317528Z",
+      "latest_at": "2026-12-30T03:21:17.317528Z",
       "primary_item": {
-        "id": "4974e5b635090c11cda67d5f4828004eeb322660",
-        "title": "DeepSeek-V4.1-Flash-1214登顶 CyberWarBench 攻击榜，单次渗透成本低至23美分",
-        "title_zh": "DeepSeek-V4.1-Flash-1214登顶 CyberWarBench 攻击榜，单次渗透成本低至23美分",
+        "id": "f3bcc16b0e5862f35e62d8c59c10b46157744036",
+        "title": "阿福每天解答 37 万条儿科提问，最新上线“育儿专区”提供“AI育儿师”服务",
+        "title_zh": "阿福每天解答 37 万条儿科提问，最新上线“育儿专区”提供“AI育儿师”服务",
         "title_en": null,
-        "title_original": "DeepSeek-V4.1-Flash-1214登顶 CyberWarBench 攻击榜，单次渗透成本低至23美分",
+        "title_original": "阿福每天解答 37 万条儿科提问，最新上线“育儿专区”提供“AI育儿师”服务",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/43174",
+        "url": "https://www.aibase.com/news/43181",
         "source": "AIbase",
         "source_name": "AIbase",
         "en": {
@@ -1086,22 +1086,158 @@
       }
     },
     {
-      "story_id": "story_c595f6d4c035",
-      "title": "Gemini4双模型代码遭复制，云测试环境成 AI 攻防新前线",
-      "url": "https://www.aibase.com/news/43175",
-      "primary_url": "https://www.aibase.com/news/43175",
+      "story_id": "story_d5510a2039d6",
+      "title": "shinyobjectz/raea — Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+      "url": "https://github.com/shinyobjectz/raea",
+      "primary_url": "https://github.com/shinyobjectz/raea",
+      "source": "GitHub Trending",
+      "source_name": "GitHub Trending",
+      "sources": [
+        {
+          "id": "794f81ca88b2cb72a4693dfa38fbaf9beb3e8bad",
+          "title": "shinyobjectz/raea — Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+          "title_zh": null,
+          "title_en": "shinyobjectz/raea — Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+          "title_original": "shinyobjectz/raea — Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+          "summary": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+          "recommend_reason_zh": null,
+          "url": "https://github.com/shinyobjectz/raea",
+          "source": "GitHub Trending",
+          "source_name": "GitHub Trending",
+          "site_id": "github_trending",
+          "published_at": null,
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "b9c1a7fe16f861f8abf113909957b02f3231889e",
+          "title": "shinyobjectz/raea — Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.",
+          "title_zh": null,
+          "title_en": "shinyobjectz/raea — Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.",
+          "title_original": "shinyobjectz/raea — Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.",
+          "summary": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.",
+          "recommend_reason_zh": null,
+          "url": "https://github.com/shinyobjectz/raea",
+          "source": "GitHub Trending",
+          "source_name": "GitHub Trending",
+          "site_id": "github_trending",
+          "published_at": null,
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "GitHub Trending"
+      ],
+      "items": [
+        {
+          "id": "794f81ca88b2cb72a4693dfa38fbaf9beb3e8bad",
+          "title": "shinyobjectz/raea — Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+          "title_zh": null,
+          "title_en": "shinyobjectz/raea — Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+          "title_original": "shinyobjectz/raea — Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+          "summary": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+          "recommend_reason_zh": null,
+          "url": "https://github.com/shinyobjectz/raea",
+          "source": "GitHub Trending",
+          "source_name": "GitHub Trending",
+          "site_id": "github_trending",
+          "published_at": null,
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "b9c1a7fe16f861f8abf113909957b02f3231889e",
+          "title": "shinyobjectz/raea — Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.",
+          "title_zh": null,
+          "title_en": "shinyobjectz/raea — Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.",
+          "title_original": "shinyobjectz/raea — Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.",
+          "summary": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.",
+          "recommend_reason_zh": null,
+          "url": "https://github.com/shinyobjectz/raea",
+          "source": "GitHub Trending",
+          "source_name": "GitHub Trending",
+          "site_id": "github_trending",
+          "published_at": null,
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5942,
+      "importance": 0.5942,
+      "importance_score": 0.5942,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.54,
+        "ai_relevance": 0.65,
+        "recency": 1.0,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-29T11:18:32.358915Z",
+      "latest_at": "2026-12-30T05:18:46.707346Z",
+      "primary_item": {
+        "id": "794f81ca88b2cb72a4693dfa38fbaf9beb3e8bad",
+        "title": "shinyobjectz/raea — Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+        "title_zh": null,
+        "title_en": "shinyobjectz/raea — Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+        "title_original": "shinyobjectz/raea — Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+        "summary": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+        "recommend_reason_zh": null,
+        "url": "https://github.com/shinyobjectz/raea",
+        "source": "GitHub Trending",
+        "source_name": "GitHub Trending",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": null
+        }
+      }
+    },
+    {
+      "story_id": "story_23363698a8f5",
+      "title": "29 岁 Meta 首席 AI 官录音风波发酵，公开道歉称用词愚蠢错误",
+      "url": "https://www.aibase.com/news/43178",
+      "primary_url": "https://www.aibase.com/news/43178",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "70e4a33e1719af6ddc9862a2f78b1bca9a8fbbbe",
-          "title": "Gemini4双模型代码遭复制，云测试环境成 AI 攻防新前线",
-          "title_zh": "Gemini4双模型代码遭复制，云测试环境成 AI 攻防新前线",
+          "id": "c24a7cadf5c8627412765db50664852646de2faa",
+          "title": "29 岁 Meta 首席 AI 官录音风波发酵，公开道歉称用词愚蠢错误",
+          "title_zh": "29 岁 Meta 首席 AI 官录音风波发酵，公开道歉称用词愚蠢错误",
           "title_en": null,
-          "title_original": "Gemini4双模型代码遭复制，云测试环境成 AI 攻防新前线",
+          "title_original": "29 岁 Meta 首席 AI 官录音风波发酵，公开道歉称用词愚蠢错误",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/43175",
+          "url": "https://www.aibase.com/news/43178",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
@@ -1121,14 +1257,14 @@
       ],
       "items": [
         {
-          "id": "70e4a33e1719af6ddc9862a2f78b1bca9a8fbbbe",
-          "title": "Gemini4双模型代码遭复制，云测试环境成 AI 攻防新前线",
-          "title_zh": "Gemini4双模型代码遭复制，云测试环境成 AI 攻防新前线",
+          "id": "c24a7cadf5c8627412765db50664852646de2faa",
+          "title": "29 岁 Meta 首席 AI 官录音风波发酵，公开道歉称用词愚蠢错误",
+          "title_zh": "29 岁 Meta 首席 AI 官录音风波发酵，公开道歉称用词愚蠢错误",
           "title_en": null,
-          "title_original": "Gemini4双模型代码遭复制，云测试环境成 AI 攻防新前线",
+          "title_original": "29 岁 Meta 首席 AI 官录音风波发酵，公开道歉称用词愚蠢错误",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/43175",
+          "url": "https://www.aibase.com/news/43178",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
@@ -1144,15 +1280,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7651,
-      "importance": 0.7651,
-      "importance_score": 0.7651,
+      "score": 0.7601,
+      "importance": 0.7601,
+      "importance_score": 0.7601,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.986,
+        "recency": 0.9585,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1163,14 +1299,14 @@
       "earliest_at": "2026-12-30T02:22:44.889027Z",
       "latest_at": "2026-12-30T02:22:44.889027Z",
       "primary_item": {
-        "id": "70e4a33e1719af6ddc9862a2f78b1bca9a8fbbbe",
-        "title": "Gemini4双模型代码遭复制，云测试环境成 AI 攻防新前线",
-        "title_zh": "Gemini4双模型代码遭复制，云测试环境成 AI 攻防新前线",
+        "id": "c24a7cadf5c8627412765db50664852646de2faa",
+        "title": "29 岁 Meta 首席 AI 官录音风波发酵，公开道歉称用词愚蠢错误",
+        "title_zh": "29 岁 Meta 首席 AI 官录音风波发酵，公开道歉称用词愚蠢错误",
         "title_en": null,
-        "title_original": "Gemini4双模型代码遭复制，云测试环境成 AI 攻防新前线",
+        "title_original": "29 岁 Meta 首席 AI 官录音风波发酵，公开道歉称用词愚蠢错误",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/43175",
+        "url": "https://www.aibase.com/news/43178",
         "source": "AIbase",
         "source_name": "AIbase",
         "en": {
@@ -1232,8 +1368,8 @@
         },
         {
           "id": "5c73d792aced80f76eecc983fc6b67eaf67b6b05",
-          "title": "Anthropic: The Terrible, Horrible, No Good, Bad Company",
-          "title_zh": null,
+          "title": "Anthropic：可怕、可怕、不好、坏的公司 / Anthropic: The Terrible, Horrible, No Good, Bad Company",
+          "title_zh": "Anthropic：可怕、可怕、不好、坏的公司",
           "title_en": "Anthropic: The Terrible, Horrible, No Good, Bad Company",
           "title_original": "Anthropic: The Terrible, Horrible, No Good, Bad Company",
           "summary": null,
@@ -1325,8 +1461,8 @@
         },
         {
           "id": "5c73d792aced80f76eecc983fc6b67eaf67b6b05",
-          "title": "Anthropic: The Terrible, Horrible, No Good, Bad Company",
-          "title_zh": null,
+          "title": "Anthropic：可怕、可怕、不好、坏的公司 / Anthropic: The Terrible, Horrible, No Good, Bad Company",
+          "title_zh": "Anthropic：可怕、可怕、不好、坏的公司",
           "title_en": "Anthropic: The Terrible, Horrible, No Good, Bad Company",
           "title_original": "Anthropic: The Terrible, Horrible, No Good, Bad Company",
           "summary": null,
@@ -1368,15 +1504,15 @@
       ],
       "item_count": 4,
       "duplicate_count": 4,
-      "score": 0.5764,
-      "importance": 0.5764,
-      "importance_score": 0.5764,
+      "score": 0.5719,
+      "importance": 0.5719,
+      "importance_score": 0.5719,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8923,
+        "recency": 0.8674,
         "story_heat": 0.75
       },
       "category": "multi_source",
@@ -1404,26 +1540,26 @@
       }
     },
     {
-      "story_id": "story_b56855bb1b26",
-      "title": "并非个例：每一起“失控 AI”事件都是如何被诱导走向失控的",
-      "url": "https://emeraldbook.org/news/dec-2526-2",
-      "primary_url": "https://emeraldbook.org/news/dec-2526-2",
-      "source": "emeraldbook.org",
-      "source_name": "Buzzing",
+      "story_id": "story_5be67cd373c7",
+      "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+      "primary_url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+      "source": "The Verge",
+      "source_name": "Curated Media",
       "sources": [
         {
-          "id": "4d2c872b2e96bfc998165cc74e4df1e5ee3e3055",
-          "title": "并非个例：每一起“失控 AI”事件都是如何被诱导走向失控的",
-          "title_zh": "并非个例：每一起“失控 AI”事件都是如何被诱导走向失控的",
-          "title_en": null,
-          "title_original": "并非个例：每一起“失控 AI”事件都是如何被诱导走向失控的",
+          "id": "d3c855f23122676fe2b714095d615eb457b38f45",
+          "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+          "title_zh": null,
+          "title_en": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+          "title_original": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://emeraldbook.org/news/dec-2526-2",
-          "source": "emeraldbook.org",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-29T05:35:41.277000Z",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+          "source": "The Verge",
+          "source_name": "Curated Media",
+          "site_id": "curated_media",
+          "published_at": "2026-12-29T22:44:41Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
@@ -1433,81 +1569,18 @@
           }
         },
         {
-          "id": "0a8a0fcd1012fd7ff9254c80bda8ef2621e5ca69",
-          "title": "并非个例：每一起“失控 AI”事件都是如何被诱导走向失控的 / Every \"rogue AI\" incident was prompted to go rogue",
-          "title_zh": "并非个例：每一起“失控 AI”事件都是如何被诱导走向失控的",
-          "title_en": "Every \"rogue AI\" incident was prompted to go rogue",
-          "title_original": "Every \"rogue AI\" incident was prompted to go rogue",
-          "summary": null,
+          "id": "5935af86025d2c43dcfd97197ed3e82a9b0e29e0",
+          "title": "Meta 的人工智能负责人称人类“愚蠢” / Meta's AI chief called humans 'stupid'",
+          "title_zh": "Meta 的人工智能负责人称人类“愚蠢”",
+          "title_en": "Meta's AI chief called humans 'stupid'",
+          "title_original": "Meta's AI chief called humans 'stupid'",
+          "summary": "Alexandr Wang says his comments made to explore potential scenarios were ‘clearly taken out of context.’\nThe New York Times reports on a leaked recording of Meta AI chief Alexandr Wang saying AI would take over human jobs and reshape society.\nAlexandr Wang says his comments made to explore potential scenarios were ‘clearly taken out of context.’\nPosts from this topic will be added to your daily email digest and your homepage feed.\nSee All AI\nPosts from this topic will be added to your daily emai",
           "recommend_reason_zh": null,
-          "url": "https://emeraldbook.org/news/dec-2526-2",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
           "source": "Hacker News · 24h最热",
           "source_name": "Zeli",
           "site_id": "zeli",
-          "published_at": "2026-12-29T04:13:21Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "3b14540e69b4282a5bd666f5610d82b55866d76d",
-          "title": "Every \"rogue AI\" incident was prompted to go rogue",
-          "title_zh": null,
-          "title_en": "Every \"rogue AI\" incident was prompted to go rogue",
-          "title_original": "Every \"rogue AI\" incident was prompted to go rogue",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51098769",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-29T04:13:21Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "23181a51799ea3b335d918d59f9d9cdaf3f768a9",
-          "title": "并非个例：每一起“失控 AI”事件都是如何被诱导走向失控的 / Not One Case: How Every Single \"Rogue AI\" Incident Was Prompted to Go Rogue",
-          "title_zh": "并非个例：每一起“失控 AI”事件都是如何被诱导走向失控的",
-          "title_en": "Not One Case: How Every Single \"Rogue AI\" Incident Was Prompted to Go Rogue",
-          "title_original": "Not One Case: How Every Single \"Rogue AI\" Incident Was Prompted to Go Rogue",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://emeraldbook.org/news/dec-2526-2",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-29T04:13:21Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "56e427c392eefa340a29f4124aec8a8d5df77c81",
-          "title": "Not One Case: How Every Single \"Rogue AI\" Incident Was Prompted to Go Rogue",
-          "title_zh": null,
-          "title_en": "Not One Case: How Every Single \"Rogue AI\" Incident Was Prompted to Go Rogue",
-          "title_original": "Not One Case: How Every Single \"Rogue AI\" Incident Was Prompted to Go Rogue",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51098769",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-29T04:13:21Z",
+          "published_at": "2026-12-30T00:15:49Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
@@ -1517,27 +1590,25 @@
           }
         }
       ],
-      "source_count": 5,
+      "source_count": 2,
       "source_names": [
-        "Hacker News",
         "Hacker News · 24h最热",
-        "emeraldbook.org",
-        "hackernews"
+        "The Verge"
       ],
       "items": [
         {
-          "id": "4d2c872b2e96bfc998165cc74e4df1e5ee3e3055",
-          "title": "并非个例：每一起“失控 AI”事件都是如何被诱导走向失控的",
-          "title_zh": "并非个例：每一起“失控 AI”事件都是如何被诱导走向失控的",
-          "title_en": null,
-          "title_original": "并非个例：每一起“失控 AI”事件都是如何被诱导走向失控的",
+          "id": "d3c855f23122676fe2b714095d615eb457b38f45",
+          "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+          "title_zh": null,
+          "title_en": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+          "title_original": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://emeraldbook.org/news/dec-2526-2",
-          "source": "emeraldbook.org",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-29T05:35:41.277000Z",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+          "source": "The Verge",
+          "source_name": "Curated Media",
+          "site_id": "curated_media",
+          "published_at": "2026-12-29T22:44:41Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
@@ -1547,81 +1618,18 @@
           }
         },
         {
-          "id": "0a8a0fcd1012fd7ff9254c80bda8ef2621e5ca69",
-          "title": "并非个例：每一起“失控 AI”事件都是如何被诱导走向失控的 / Every \"rogue AI\" incident was prompted to go rogue",
-          "title_zh": "并非个例：每一起“失控 AI”事件都是如何被诱导走向失控的",
-          "title_en": "Every \"rogue AI\" incident was prompted to go rogue",
-          "title_original": "Every \"rogue AI\" incident was prompted to go rogue",
-          "summary": null,
+          "id": "5935af86025d2c43dcfd97197ed3e82a9b0e29e0",
+          "title": "Meta 的人工智能负责人称人类“愚蠢” / Meta's AI chief called humans 'stupid'",
+          "title_zh": "Meta 的人工智能负责人称人类“愚蠢”",
+          "title_en": "Meta's AI chief called humans 'stupid'",
+          "title_original": "Meta's AI chief called humans 'stupid'",
+          "summary": "Alexandr Wang says his comments made to explore potential scenarios were ‘clearly taken out of context.’\nThe New York Times reports on a leaked recording of Meta AI chief Alexandr Wang saying AI would take over human jobs and reshape society.\nAlexandr Wang says his comments made to explore potential scenarios were ‘clearly taken out of context.’\nPosts from this topic will be added to your daily email digest and your homepage feed.\nSee All AI\nPosts from this topic will be added to your daily emai",
           "recommend_reason_zh": null,
-          "url": "https://emeraldbook.org/news/dec-2526-2",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
           "source": "Hacker News · 24h最热",
           "source_name": "Zeli",
           "site_id": "zeli",
-          "published_at": "2026-12-29T04:13:21Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "3b14540e69b4282a5bd666f5610d82b55866d76d",
-          "title": "Every \"rogue AI\" incident was prompted to go rogue",
-          "title_zh": null,
-          "title_en": "Every \"rogue AI\" incident was prompted to go rogue",
-          "title_original": "Every \"rogue AI\" incident was prompted to go rogue",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51098769",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-29T04:13:21Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "23181a51799ea3b335d918d59f9d9cdaf3f768a9",
-          "title": "并非个例：每一起“失控 AI”事件都是如何被诱导走向失控的 / Not One Case: How Every Single \"Rogue AI\" Incident Was Prompted to Go Rogue",
-          "title_zh": "并非个例：每一起“失控 AI”事件都是如何被诱导走向失控的",
-          "title_en": "Not One Case: How Every Single \"Rogue AI\" Incident Was Prompted to Go Rogue",
-          "title_original": "Not One Case: How Every Single \"Rogue AI\" Incident Was Prompted to Go Rogue",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://emeraldbook.org/news/dec-2526-2",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-29T04:13:21Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "56e427c392eefa340a29f4124aec8a8d5df77c81",
-          "title": "Not One Case: How Every Single \"Rogue AI\" Incident Was Prompted to Go Rogue",
-          "title_zh": null,
-          "title_en": "Not One Case: How Every Single \"Rogue AI\" Incident Was Prompted to Go Rogue",
-          "title_original": "Not One Case: How Every Single \"Rogue AI\" Incident Was Prompted to Go Rogue",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51098769",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-29T04:13:21Z",
+          "published_at": "2026-12-30T00:15:49Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
@@ -1631,35 +1639,215 @@
           }
         }
       ],
-      "item_count": 5,
-      "duplicate_count": 5,
-      "score": 0.5723,
-      "importance": 0.5723,
-      "importance_score": 0.5723,
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5992,
+      "importance": 0.5992,
+      "importance_score": 0.5992,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.4896,
+        "source_tier": 0.58,
+        "ai_relevance": 0.68,
+        "recency": 0.9095,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-29T22:44:41Z",
+      "latest_at": "2026-12-30T00:15:49Z",
+      "primary_item": {
+        "id": "d3c855f23122676fe2b714095d615eb457b38f45",
+        "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+        "title_zh": null,
+        "title_en": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+        "title_original": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+        "source": "The Verge",
+        "source_name": "Curated Media",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": null
+        }
+      }
+    },
+    {
+      "story_id": "story_9d40691d11a9",
+      "title": "在私人闭门聚会上，Meta AI负责人称人类是AI将取代的“智障”",
+      "url": "https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html",
+      "primary_url": "https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html",
+      "source": "www.nytimes.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "d72e2c08ea5a881d83533a61020823f98d5eb1d7",
+          "title": "在私人闭门聚会上，Meta AI负责人称人类是AI将取代的“智障”",
+          "title_zh": "在私人闭门聚会上，Meta AI负责人称人类是AI将取代的“智障”",
+          "title_en": null,
+          "title_original": "在私人闭门聚会上，Meta AI负责人称人类是AI将取代的“智障”",
+          "summary": "Title: At Private Retreat, Meta A.I. Chief Called Humans ‘Retards’ Whom A.I. Will Supplant\nPublished Time: 2026-12-29T20:42:51.000Z\nYou have a preview view of this article while we are checking your access. When we have confirmed access, the full article content will load.\nIn unsparing and at times offensive terms, the 29-year-old executive told a gathering of start-up founders that artificial intelligence would replace them all.\nAlexandr Wang, chief A.I. officer at Meta, talking at an event at ",
+          "recommend_reason_zh": null,
+          "url": "https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html",
+          "source": "www.nytimes.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-30T03:43:40.828000Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "739012422c916ee78b79fbed0e4f5c65567db267",
+          "title": "在私人闭门聚会上，Meta AI负责人称人类是AI将取代的“智障” / At Private Retreat, Meta A.I. Head Calls Humans 'Retards' Who A.I. Will Supplant",
+          "title_zh": "在私人闭门聚会上，Meta AI负责人称人类是AI将取代的“智障”",
+          "title_en": "At Private Retreat, Meta A.I. Head Calls Humans 'Retards' Who A.I. Will Supplant",
+          "title_original": "At Private Retreat, Meta A.I. Head Calls Humans 'Retards' Who A.I. Will Supplant",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-29T20:48:02Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "dbaa5046d22163029c51e82ea6f90a81b2cf9b10",
+          "title": "在私人闭门聚会上，Meta AI负责人称人类是AI将取代的“智障” / At Private Retreat, Meta A.I. Chief Called Humans ‘Retards’ Whom A.I. Will Supplant",
+          "title_zh": "在私人闭门聚会上，Meta AI负责人称人类是AI将取代的“智障”",
+          "title_en": "At Private Retreat, Meta A.I. Chief Called Humans ‘Retards’ Whom A.I. Will Supplant",
+          "title_original": "At Private Retreat, Meta A.I. Chief Called Humans ‘Retards’ Whom A.I. Will Supplant",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html",
+          "source": "New York Times",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-29T20:43:48Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "Hacker News · 24h最热",
+        "New York Times",
+        "www.nytimes.com"
+      ],
+      "items": [
+        {
+          "id": "d72e2c08ea5a881d83533a61020823f98d5eb1d7",
+          "title": "在私人闭门聚会上，Meta AI负责人称人类是AI将取代的“智障”",
+          "title_zh": "在私人闭门聚会上，Meta AI负责人称人类是AI将取代的“智障”",
+          "title_en": null,
+          "title_original": "在私人闭门聚会上，Meta AI负责人称人类是AI将取代的“智障”",
+          "summary": "Title: At Private Retreat, Meta A.I. Chief Called Humans ‘Retards’ Whom A.I. Will Supplant\nPublished Time: 2026-12-29T20:42:51.000Z\nYou have a preview view of this article while we are checking your access. When we have confirmed access, the full article content will load.\nIn unsparing and at times offensive terms, the 29-year-old executive told a gathering of start-up founders that artificial intelligence would replace them all.\nAlexandr Wang, chief A.I. officer at Meta, talking at an event at ",
+          "recommend_reason_zh": null,
+          "url": "https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html",
+          "source": "www.nytimes.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-30T03:43:40.828000Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "739012422c916ee78b79fbed0e4f5c65567db267",
+          "title": "在私人闭门聚会上，Meta AI负责人称人类是AI将取代的“智障” / At Private Retreat, Meta A.I. Head Calls Humans 'Retards' Who A.I. Will Supplant",
+          "title_zh": "在私人闭门聚会上，Meta AI负责人称人类是AI将取代的“智障”",
+          "title_en": "At Private Retreat, Meta A.I. Head Calls Humans 'Retards' Who A.I. Will Supplant",
+          "title_original": "At Private Retreat, Meta A.I. Head Calls Humans 'Retards' Who A.I. Will Supplant",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-29T20:48:02Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "dbaa5046d22163029c51e82ea6f90a81b2cf9b10",
+          "title": "在私人闭门聚会上，Meta AI负责人称人类是AI将取代的“智障” / At Private Retreat, Meta A.I. Chief Called Humans ‘Retards’ Whom A.I. Will Supplant",
+          "title_zh": "在私人闭门聚会上，Meta AI负责人称人类是AI将取代的“智障”",
+          "title_en": "At Private Retreat, Meta A.I. Chief Called Humans ‘Retards’ Whom A.I. Will Supplant",
+          "title_original": "At Private Retreat, Meta A.I. Chief Called Humans ‘Retards’ Whom A.I. Will Supplant",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html",
+          "source": "New York Times",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-29T20:43:48Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.5667,
+      "importance": 0.5667,
+      "importance_score": 0.5667,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.7304,
-        "story_heat": 1.0
+        "recency": 0.9774,
+        "story_heat": 0.5
       },
       "category": "multi_source",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-29T04:13:21Z",
-      "latest_at": "2026-12-29T05:35:41.277000Z",
+      "earliest_at": "2026-12-29T20:43:48Z",
+      "latest_at": "2026-12-30T03:43:40.828000Z",
       "primary_item": {
-        "id": "4d2c872b2e96bfc998165cc74e4df1e5ee3e3055",
-        "title": "并非个例：每一起“失控 AI”事件都是如何被诱导走向失控的",
-        "title_zh": "并非个例：每一起“失控 AI”事件都是如何被诱导走向失控的",
+        "id": "d72e2c08ea5a881d83533a61020823f98d5eb1d7",
+        "title": "在私人闭门聚会上，Meta AI负责人称人类是AI将取代的“智障”",
+        "title_zh": "在私人闭门聚会上，Meta AI负责人称人类是AI将取代的“智障”",
         "title_en": null,
-        "title_original": "并非个例：每一起“失控 AI”事件都是如何被诱导走向失控的",
-        "summary": null,
+        "title_original": "在私人闭门聚会上，Meta AI负责人称人类是AI将取代的“智障”",
+        "summary": "Title: At Private Retreat, Meta A.I. Chief Called Humans ‘Retards’ Whom A.I. Will Supplant\nPublished Time: 2026-12-29T20:42:51.000Z\nYou have a preview view of this article while we are checking your access. When we have confirmed access, the full article content will load.\nIn unsparing and at times offensive terms, the 29-year-old executive told a gathering of start-up founders that artificial intelligence would replace them all.\nAlexandr Wang, chief A.I. officer at Meta, talking at an event at ",
         "recommend_reason_zh": null,
-        "url": "https://emeraldbook.org/news/dec-2526-2",
-        "source": "emeraldbook.org",
+        "url": "https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html",
+        "source": "www.nytimes.com",
         "source_name": "Buzzing",
         "en": {
           "title": null,
@@ -1669,22 +1857,202 @@
       }
     },
     {
-      "story_id": "story_d1f9b7f9c90f",
-      "title": "OpenAI冲刺2027年上半年 IPO，转向以总营收与算力效率为核心",
-      "url": "https://www.aibase.com/news/43179",
-      "primary_url": "https://www.aibase.com/news/43179",
+      "story_id": "story_370eb022bbd2",
+      "title": "ChatGPT不是你的朋友",
+      "url": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
+      "primary_url": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
+      "source": "schwitzsplinters.blogspot.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "9d30541706171184edfeaaf425994424ce680d67",
+          "title": "ChatGPT不是你的朋友",
+          "title_zh": "ChatGPT不是你的朋友",
+          "title_en": null,
+          "title_original": "ChatGPT不是你的朋友",
+          "summary": "reflections in philosophy of psychology, broadly construed\nPart One of a two-part series by Grace Helton (guest blogger) [Paul Klee, Angel Applicant, 1939; source ] Some\npeople have come to interact with ChatGPT as though it were a kind of friend or romantic partner .\nFor instance, a 2025 New York Times article describes the case of Ayrin, a human who fell in love with her\nChatGPT “boyfriend.” Ayrin is far\nfrom alone. Twenty percent of high school students have used AI romantically or knew someo",
+          "recommend_reason_zh": null,
+          "url": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
+          "source": "schwitzsplinters.blogspot.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-30T03:27:38.254000Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "f7c22f3217093bdfdf0f4ba2852be419ca321bd0",
+          "title": "ChatGPT不是你的朋友 / ChatGPT is not your friend",
+          "title_zh": "ChatGPT不是你的朋友",
+          "title_en": "ChatGPT is not your friend",
+          "title_original": "ChatGPT is not your friend",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-30T01:09:28Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "543f6d3b04e77507b444ee72682325e8ae070702",
+          "title": "ChatGPT 不是你的朋友 / ChatGPT is not your friend",
+          "title_zh": "ChatGPT 不是你的朋友",
+          "title_en": "ChatGPT is not your friend",
+          "title_original": "ChatGPT is not your friend",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51112813",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-30T01:09:28Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "Hacker News",
+        "hackernews",
+        "schwitzsplinters.blogspot.com"
+      ],
+      "items": [
+        {
+          "id": "9d30541706171184edfeaaf425994424ce680d67",
+          "title": "ChatGPT不是你的朋友",
+          "title_zh": "ChatGPT不是你的朋友",
+          "title_en": null,
+          "title_original": "ChatGPT不是你的朋友",
+          "summary": "reflections in philosophy of psychology, broadly construed\nPart One of a two-part series by Grace Helton (guest blogger) [Paul Klee, Angel Applicant, 1939; source ] Some\npeople have come to interact with ChatGPT as though it were a kind of friend or romantic partner .\nFor instance, a 2025 New York Times article describes the case of Ayrin, a human who fell in love with her\nChatGPT “boyfriend.” Ayrin is far\nfrom alone. Twenty percent of high school students have used AI romantically or knew someo",
+          "recommend_reason_zh": null,
+          "url": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
+          "source": "schwitzsplinters.blogspot.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-30T03:27:38.254000Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "f7c22f3217093bdfdf0f4ba2852be419ca321bd0",
+          "title": "ChatGPT不是你的朋友 / ChatGPT is not your friend",
+          "title_zh": "ChatGPT不是你的朋友",
+          "title_en": "ChatGPT is not your friend",
+          "title_original": "ChatGPT is not your friend",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-30T01:09:28Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "543f6d3b04e77507b444ee72682325e8ae070702",
+          "title": "ChatGPT 不是你的朋友 / ChatGPT is not your friend",
+          "title_zh": "ChatGPT 不是你的朋友",
+          "title_en": "ChatGPT is not your friend",
+          "title_original": "ChatGPT is not your friend",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51112813",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-30T01:09:28Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.566,
+      "importance": 0.566,
+      "importance_score": 0.566,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9736,
+        "story_heat": 0.5
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-30T01:09:28Z",
+      "latest_at": "2026-12-30T03:27:38.254000Z",
+      "primary_item": {
+        "id": "9d30541706171184edfeaaf425994424ce680d67",
+        "title": "ChatGPT不是你的朋友",
+        "title_zh": "ChatGPT不是你的朋友",
+        "title_en": null,
+        "title_original": "ChatGPT不是你的朋友",
+        "summary": "reflections in philosophy of psychology, broadly construed\nPart One of a two-part series by Grace Helton (guest blogger) [Paul Klee, Angel Applicant, 1939; source ] Some\npeople have come to interact with ChatGPT as though it were a kind of friend or romantic partner .\nFor instance, a 2025 New York Times article describes the case of Ayrin, a human who fell in love with her\nChatGPT “boyfriend.” Ayrin is far\nfrom alone. Twenty percent of high school students have used AI romantically or knew someo",
+        "recommend_reason_zh": null,
+        "url": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
+        "source": "schwitzsplinters.blogspot.com",
+        "source_name": "Buzzing",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": null
+        }
+      }
+    },
+    {
+      "story_id": "story_3a0d3065d2ab",
+      "title": "Claude 陷“间谍软件”风波，OpenAI 趁势玩梗连送两天额度重置",
+      "url": "https://www.aibase.com/news/43180",
+      "primary_url": "https://www.aibase.com/news/43180",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "3a7c77b060c9cd80d98e6a9ec2a17126cc917173",
-          "title": "OpenAI冲刺2027年上半年 IPO，转向以总营收与算力效率为核心",
-          "title_zh": "OpenAI冲刺2027年上半年 IPO，转向以总营收与算力效率为核心",
+          "id": "3c7b3f5451658a394672f247f36043ba62a3e8af",
+          "title": "Claude 陷“间谍软件”风波，OpenAI 趁势玩梗连送两天额度重置",
+          "title_zh": "Claude 陷“间谍软件”风波，OpenAI 趁势玩梗连送两天额度重置",
           "title_en": null,
-          "title_original": "OpenAI冲刺2027年上半年 IPO，转向以总营收与算力效率为核心",
+          "title_original": "Claude 陷“间谍软件”风波，OpenAI 趁势玩梗连送两天额度重置",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/43179",
+          "url": "https://www.aibase.com/news/43180",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
@@ -1704,14 +2072,14 @@
       ],
       "items": [
         {
-          "id": "3a7c77b060c9cd80d98e6a9ec2a17126cc917173",
-          "title": "OpenAI冲刺2027年上半年 IPO，转向以总营收与算力效率为核心",
-          "title_zh": "OpenAI冲刺2027年上半年 IPO，转向以总营收与算力效率为核心",
+          "id": "3c7b3f5451658a394672f247f36043ba62a3e8af",
+          "title": "Claude 陷“间谍软件”风波，OpenAI 趁势玩梗连送两天额度重置",
+          "title_zh": "Claude 陷“间谍软件”风波，OpenAI 趁势玩梗连送两天额度重置",
           "title_en": null,
-          "title_original": "OpenAI冲刺2027年上半年 IPO，转向以总营收与算力效率为核心",
+          "title_original": "Claude 陷“间谍软件”风波，OpenAI 趁势玩梗连送两天额度重置",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/43179",
+          "url": "https://www.aibase.com/news/43180",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
@@ -1727,15 +2095,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7651,
-      "importance": 0.7651,
-      "importance_score": 0.7651,
+      "score": 0.7601,
+      "importance": 0.7601,
+      "importance_score": 0.7601,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.986,
+        "recency": 0.9585,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1746,14 +2114,14 @@
       "earliest_at": "2026-12-30T02:22:44.889027Z",
       "latest_at": "2026-12-30T02:22:44.889027Z",
       "primary_item": {
-        "id": "3a7c77b060c9cd80d98e6a9ec2a17126cc917173",
-        "title": "OpenAI冲刺2027年上半年 IPO，转向以总营收与算力效率为核心",
-        "title_zh": "OpenAI冲刺2027年上半年 IPO，转向以总营收与算力效率为核心",
+        "id": "3c7b3f5451658a394672f247f36043ba62a3e8af",
+        "title": "Claude 陷“间谍软件”风波，OpenAI 趁势玩梗连送两天额度重置",
+        "title_zh": "Claude 陷“间谍软件”风波，OpenAI 趁势玩梗连送两天额度重置",
         "title_en": null,
-        "title_original": "OpenAI冲刺2027年上半年 IPO，转向以总营收与算力效率为核心",
+        "title_original": "Claude 陷“间谍软件”风波，OpenAI 趁势玩梗连送两天额度重置",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/43179",
+        "url": "https://www.aibase.com/news/43180",
         "source": "AIbase",
         "source_name": "AIbase",
         "en": {
@@ -1865,15 +2233,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5491,
-      "importance": 0.5491,
-      "importance_score": 0.5491,
+      "score": 0.5453,
+      "importance": 0.5453,
+      "importance_score": 0.5453,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.54,
         "ai_relevance": 0.65,
-        "recency": 0.7495,
+        "recency": 0.7286,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -2045,15 +2413,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5484,
-      "importance": 0.5484,
-      "importance_score": 0.5484,
+      "score": 0.544,
+      "importance": 0.544,
+      "importance_score": 0.544,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8753,
+        "recency": 0.8509,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -2082,7 +2450,7 @@
     },
     {
       "story_id": "story_921764d2effc",
-      "title": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
+      "title": "AI 艺人崩溃：Spotify 最大的 AI 艺人在 6 个月内失去了 68% 的听众 / AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
       "url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
       "primary_url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
       "source": "Hacker News",
@@ -2090,11 +2458,11 @@
       "sources": [
         {
           "id": "262ccb0b3ae8b31d6214964ba3b2df2b386c3c6b",
-          "title": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
-          "title_zh": null,
+          "title": "AI 艺人崩溃：Spotify 最大的 AI 艺人在 6 个月内失去了 68% 的听众 / AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
+          "title_zh": "AI 艺人崩溃：Spotify 最大的 AI 艺人在 6 个月内失去了 68% 的听众",
           "title_en": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
           "title_original": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
-          "summary": "The biggest AI artists on Spotify lost two thirds of their listeners between June and December 2026: 17.3 million down to 5.5 million. Who fell furthest, who held on, and the one that grew.\nThe biggest AI artists on Spotify lost two thirds of their listeners between June and December 2026: 17.3 million down to 5.5 million. Who fell furthest, who held on, and the one that grew.\nThe biggest AI artists on Spotify lost two thirds of their listeners between June and December 2026: 17.3 million down t",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
           "source": "Hacker News",
@@ -2111,11 +2479,11 @@
         },
         {
           "id": "40f95c8cb2fa39f9f6785f4d79675e06c8e33b5c",
-          "title": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
-          "title_zh": null,
+          "title": "AI 艺人崩溃：Spotify 最大的 AI 艺人在 6 个月内失去了 68% 的听众 / AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
+          "title_zh": "AI 艺人崩溃：Spotify 最大的 AI 艺人在 6 个月内失去了 68% 的听众",
           "title_en": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
           "title_original": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
-          "summary": "reply\nreply\nreply\nreply\nreply\nreply\nAs a simple counter argument: \nIn russia or north korea there is no such luxury anymore. Russia drifted from freedom to their current state in 10-15 years . In case of direct invasion that luxury can evaporate even faster.\nreply\nreply\nreply\nreply\nRegardless, wouldn’t this be expected? Music listening follows a power law right?\nreply\nreply\nreply\nWhy human made pop music that is created for mass consumption is \"the right way\" and niche music made by ai is bad? I",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://news.ycombinator.com/item?id=51113632",
           "source": "hackernews",
@@ -2139,11 +2507,11 @@
       "items": [
         {
           "id": "262ccb0b3ae8b31d6214964ba3b2df2b386c3c6b",
-          "title": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
-          "title_zh": null,
+          "title": "AI 艺人崩溃：Spotify 最大的 AI 艺人在 6 个月内失去了 68% 的听众 / AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
+          "title_zh": "AI 艺人崩溃：Spotify 最大的 AI 艺人在 6 个月内失去了 68% 的听众",
           "title_en": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
           "title_original": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
-          "summary": "The biggest AI artists on Spotify lost two thirds of their listeners between June and December 2026: 17.3 million down to 5.5 million. Who fell furthest, who held on, and the one that grew.\nThe biggest AI artists on Spotify lost two thirds of their listeners between June and December 2026: 17.3 million down to 5.5 million. Who fell furthest, who held on, and the one that grew.\nThe biggest AI artists on Spotify lost two thirds of their listeners between June and December 2026: 17.3 million down t",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
           "source": "Hacker News",
@@ -2160,11 +2528,11 @@
         },
         {
           "id": "40f95c8cb2fa39f9f6785f4d79675e06c8e33b5c",
-          "title": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
-          "title_zh": null,
+          "title": "AI 艺人崩溃：Spotify 最大的 AI 艺人在 6 个月内失去了 68% 的听众 / AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
+          "title_zh": "AI 艺人崩溃：Spotify 最大的 AI 艺人在 6 个月内失去了 68% 的听众",
           "title_en": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
           "title_original": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
-          "summary": "reply\nreply\nreply\nreply\nreply\nreply\nAs a simple counter argument: \nIn russia or north korea there is no such luxury anymore. Russia drifted from freedom to their current state in 10-15 years . In case of direct invasion that luxury can evaporate even faster.\nreply\nreply\nreply\nreply\nRegardless, wouldn’t this be expected? Music listening follows a power law right?\nreply\nreply\nreply\nWhy human made pop music that is created for mass consumption is \"the right way\" and niche music made by ai is bad? I",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://news.ycombinator.com/item?id=51113632",
           "source": "hackernews",
@@ -2182,15 +2550,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5443,
-      "importance": 0.5443,
-      "importance_score": 0.5443,
+      "score": 0.5393,
+      "importance": 0.5393,
+      "importance_score": 0.5393,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9918,
+        "recency": 0.9642,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -2201,511 +2569,15 @@
       "latest_at": "2026-12-30T02:47:06Z",
       "primary_item": {
         "id": "262ccb0b3ae8b31d6214964ba3b2df2b386c3c6b",
-        "title": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
-        "title_zh": null,
+        "title": "AI 艺人崩溃：Spotify 最大的 AI 艺人在 6 个月内失去了 68% 的听众 / AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
+        "title_zh": "AI 艺人崩溃：Spotify 最大的 AI 艺人在 6 个月内失去了 68% 的听众",
         "title_en": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
         "title_original": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
-        "summary": "The biggest AI artists on Spotify lost two thirds of their listeners between June and December 2026: 17.3 million down to 5.5 million. Who fell furthest, who held on, and the one that grew.\nThe biggest AI artists on Spotify lost two thirds of their listeners between June and December 2026: 17.3 million down to 5.5 million. Who fell furthest, who held on, and the one that grew.\nThe biggest AI artists on Spotify lost two thirds of their listeners between June and December 2026: 17.3 million down t",
+        "summary": null,
         "recommend_reason_zh": null,
         "url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
         "source": "Hacker News",
         "source_name": "TechURLs",
-        "en": {
-          "title": null,
-          "summary": null,
-          "reason": null
-        }
-      }
-    },
-    {
-      "story_id": "story_b4513e31d7f4",
-      "title": "Anthropic Asked Rabbi Who Justifies Killing Babies to Help Shape Claude's Morals",
-      "url": "https://twitter.com/wallyrashid/status/2137979876678525100",
-      "primary_url": "https://twitter.com/wallyrashid/status/2137979876678525100",
-      "source": "HN Algolia · AI 24h",
-      "source_name": "Hacker News",
-      "sources": [
-        {
-          "id": "e18f5bc50b9924298ffcd922d99bfe7c98571bea",
-          "title": "Anthropic Asked Rabbi Who Justifies Killing Babies to Help Shape Claude's Morals",
-          "title_zh": null,
-          "title_en": "Anthropic Asked Rabbi Who Justifies Killing Babies to Help Shape Claude's Morals",
-          "title_original": "Anthropic Asked Rabbi Who Justifies Killing Babies to Help Shape Claude's Morals",
-          "summary": "We’ve detected that JavaScript is disabled in this browser. Please\n          enable JavaScript or switch to a supported browser to continue using\n          x.com. You can see a list of supported browsers in our Help Center.\nHelp Center\nTerms of Service Privacy Policy Cookie Policy Imprint Ads Info © 2026 X Corp.",
-          "recommend_reason_zh": null,
-          "url": "https://twitter.com/wallyrashid/status/2137979876678525100",
-          "source": "HN Algolia · AI 24h",
-          "source_name": "Hacker News",
-          "site_id": "hackernews",
-          "published_at": "2026-12-30T02:35:52Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "d8b443dab36d2cd6f71cb898d330d8f5b54656e4",
-          "title": "Anthropic Asked Rabbi Who Justifies Killing Palestinians to Shape Claude Morals",
-          "title_zh": null,
-          "title_en": "Anthropic Asked Rabbi Who Justifies Killing Palestinians to Shape Claude Morals",
-          "title_original": "Anthropic Asked Rabbi Who Justifies Killing Palestinians to Shape Claude Morals",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://twitter.com/wallyrashid/status/2137979876678525100",
-          "source": "HN Algolia · AI 24h",
-          "source_name": "Hacker News",
-          "site_id": "hackernews",
-          "published_at": "2026-12-29T21:05:10Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "HN Algolia · AI 24h"
-      ],
-      "items": [
-        {
-          "id": "e18f5bc50b9924298ffcd922d99bfe7c98571bea",
-          "title": "Anthropic Asked Rabbi Who Justifies Killing Babies to Help Shape Claude's Morals",
-          "title_zh": null,
-          "title_en": "Anthropic Asked Rabbi Who Justifies Killing Babies to Help Shape Claude's Morals",
-          "title_original": "Anthropic Asked Rabbi Who Justifies Killing Babies to Help Shape Claude's Morals",
-          "summary": "We’ve detected that JavaScript is disabled in this browser. Please\n          enable JavaScript or switch to a supported browser to continue using\n          x.com. You can see a list of supported browsers in our Help Center.\nHelp Center\nTerms of Service Privacy Policy Cookie Policy Imprint Ads Info © 2026 X Corp.",
-          "recommend_reason_zh": null,
-          "url": "https://twitter.com/wallyrashid/status/2137979876678525100",
-          "source": "HN Algolia · AI 24h",
-          "source_name": "Hacker News",
-          "site_id": "hackernews",
-          "published_at": "2026-12-30T02:35:52Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "d8b443dab36d2cd6f71cb898d330d8f5b54656e4",
-          "title": "Anthropic Asked Rabbi Who Justifies Killing Palestinians to Shape Claude Morals",
-          "title_zh": null,
-          "title_en": "Anthropic Asked Rabbi Who Justifies Killing Palestinians to Shape Claude Morals",
-          "title_original": "Anthropic Asked Rabbi Who Justifies Killing Palestinians to Shape Claude Morals",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://twitter.com/wallyrashid/status/2137979876678525100",
-          "source": "HN Algolia · AI 24h",
-          "source_name": "Hacker News",
-          "site_id": "hackernews",
-          "published_at": "2026-12-29T21:05:10Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5438,
-      "importance": 0.5438,
-      "importance_score": 0.5438,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.9891,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-29T21:05:10Z",
-      "latest_at": "2026-12-30T02:35:52Z",
-      "primary_item": {
-        "id": "e18f5bc50b9924298ffcd922d99bfe7c98571bea",
-        "title": "Anthropic Asked Rabbi Who Justifies Killing Babies to Help Shape Claude's Morals",
-        "title_zh": null,
-        "title_en": "Anthropic Asked Rabbi Who Justifies Killing Babies to Help Shape Claude's Morals",
-        "title_original": "Anthropic Asked Rabbi Who Justifies Killing Babies to Help Shape Claude's Morals",
-        "summary": "We’ve detected that JavaScript is disabled in this browser. Please\n          enable JavaScript or switch to a supported browser to continue using\n          x.com. You can see a list of supported browsers in our Help Center.\nHelp Center\nTerms of Service Privacy Policy Cookie Policy Imprint Ads Info © 2026 X Corp.",
-        "recommend_reason_zh": null,
-        "url": "https://twitter.com/wallyrashid/status/2137979876678525100",
-        "source": "HN Algolia · AI 24h",
-        "source_name": "Hacker News",
-        "en": {
-          "title": null,
-          "summary": null,
-          "reason": null
-        }
-      }
-    },
-    {
-      "story_id": "story_54c61851b06c",
-      "title": "我开始觉得，和 Claude 交谈时需要有律师在场",
-      "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
-      "primary_url": "https://twitter.com/dennisivy11/status/2137618379943084101",
-      "source": "twitter.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "627c09f264eb3e5fbbc03fe534d87fb17165fd4e",
-          "title": "我开始觉得，和 Claude 交谈时需要有律师在场",
-          "title_zh": "我开始觉得，和 Claude 交谈时需要有律师在场",
-          "title_en": null,
-          "title_original": "我开始觉得，和 Claude 交谈时需要有律师在场",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
-          "source": "twitter.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-29T15:59:51.365000Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "afe23305ce73c4234bba5dfbd8bd7bc3452865b3",
-          "title": "我开始觉得，和 Claude 交谈时需要有律师在场 / I'm starting to feel like I need a lawyer present when talking to Claude",
-          "title_zh": "我开始觉得，和 Claude 交谈时需要有律师在场",
-          "title_en": "I'm starting to feel like I need a lawyer present when talking to Claude",
-          "title_original": "I'm starting to feel like I need a lawyer present when talking to Claude",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-29T14:26:54Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "3649120992f0352a93f65192f9bdd16a252fd767",
-          "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
-          "title_zh": null,
-          "title_en": "I'm starting to feel like I need a lawyer present when talking to Claude",
-          "title_original": "I'm starting to feel like I need a lawyer present when talking to Claude",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51104148",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-29T14:26:54Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "hackernews",
-        "twitter.com"
-      ],
-      "items": [
-        {
-          "id": "627c09f264eb3e5fbbc03fe534d87fb17165fd4e",
-          "title": "我开始觉得，和 Claude 交谈时需要有律师在场",
-          "title_zh": "我开始觉得，和 Claude 交谈时需要有律师在场",
-          "title_en": null,
-          "title_original": "我开始觉得，和 Claude 交谈时需要有律师在场",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
-          "source": "twitter.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-29T15:59:51.365000Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "afe23305ce73c4234bba5dfbd8bd7bc3452865b3",
-          "title": "我开始觉得，和 Claude 交谈时需要有律师在场 / I'm starting to feel like I need a lawyer present when talking to Claude",
-          "title_zh": "我开始觉得，和 Claude 交谈时需要有律师在场",
-          "title_en": "I'm starting to feel like I need a lawyer present when talking to Claude",
-          "title_original": "I'm starting to feel like I need a lawyer present when talking to Claude",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-29T14:26:54Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "3649120992f0352a93f65192f9bdd16a252fd767",
-          "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
-          "title_zh": null,
-          "title_en": "I'm starting to feel like I need a lawyer present when talking to Claude",
-          "title_original": "I'm starting to feel like I need a lawyer present when talking to Claude",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51104148",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-29T14:26:54Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.5436,
-      "importance": 0.5436,
-      "importance_score": 0.5436,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.8487,
-        "story_heat": 0.5
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-29T14:26:54Z",
-      "latest_at": "2026-12-29T15:59:51.365000Z",
-      "primary_item": {
-        "id": "627c09f264eb3e5fbbc03fe534d87fb17165fd4e",
-        "title": "我开始觉得，和 Claude 交谈时需要有律师在场",
-        "title_zh": "我开始觉得，和 Claude 交谈时需要有律师在场",
-        "title_en": null,
-        "title_original": "我开始觉得，和 Claude 交谈时需要有律师在场",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
-        "source": "twitter.com",
-        "source_name": "Buzzing",
-        "en": {
-          "title": null,
-          "summary": null,
-          "reason": null
-        }
-      }
-    },
-    {
-      "story_id": "story_9031ea6de3ff",
-      "title": "Google称攻击者复制了Gemini 4 Hydrogen和Carbon代码",
-      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment",
-      "primary_url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment",
-      "source": "blog.google",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "e41c63e8d9d451e883d2d3cc2fa6efcfb25b8a4a",
-          "title": "Google称攻击者复制了Gemini 4 Hydrogen和Carbon代码",
-          "title_zh": "Google称攻击者复制了Gemini 4 Hydrogen和Carbon代码",
-          "title_en": null,
-          "title_original": "Google称攻击者复制了Gemini 4 Hydrogen和Carbon代码",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment",
-          "source": "blog.google",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-29T14:55:56.744000Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "bddc86d7372f50a95722efbf449b09d7e36d8a49",
-          "title": "Google称攻击者复制了Gemini 4 Hydrogen和Carbon代码 / Google says attacker copied Gemini 4 Hydrogen and Carbon code",
-          "title_zh": "Google称攻击者复制了Gemini 4 Hydrogen和Carbon代码",
-          "title_en": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
-          "title_original": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-29T14:16:35Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "21c9ada749c0c1bda0dd116baa88bfe94f3a8f70",
-          "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
-          "title_zh": null,
-          "title_en": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
-          "title_original": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51104011",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-29T14:16:35Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "Hacker News",
-        "blog.google",
-        "hackernews"
-      ],
-      "items": [
-        {
-          "id": "e41c63e8d9d451e883d2d3cc2fa6efcfb25b8a4a",
-          "title": "Google称攻击者复制了Gemini 4 Hydrogen和Carbon代码",
-          "title_zh": "Google称攻击者复制了Gemini 4 Hydrogen和Carbon代码",
-          "title_en": null,
-          "title_original": "Google称攻击者复制了Gemini 4 Hydrogen和Carbon代码",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment",
-          "source": "blog.google",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-29T14:55:56.744000Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "bddc86d7372f50a95722efbf449b09d7e36d8a49",
-          "title": "Google称攻击者复制了Gemini 4 Hydrogen和Carbon代码 / Google says attacker copied Gemini 4 Hydrogen and Carbon code",
-          "title_zh": "Google称攻击者复制了Gemini 4 Hydrogen和Carbon代码",
-          "title_en": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
-          "title_original": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-29T14:16:35Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "21c9ada749c0c1bda0dd116baa88bfe94f3a8f70",
-          "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
-          "title_zh": null,
-          "title_en": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
-          "title_original": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51104011",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-29T14:16:35Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.5412,
-      "importance": 0.5412,
-      "importance_score": 0.5412,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.8358,
-        "story_heat": 0.5
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-29T14:16:35Z",
-      "latest_at": "2026-12-29T14:55:56.744000Z",
-      "primary_item": {
-        "id": "e41c63e8d9d451e883d2d3cc2fa6efcfb25b8a4a",
-        "title": "Google称攻击者复制了Gemini 4 Hydrogen和Carbon代码",
-        "title_zh": "Google称攻击者复制了Gemini 4 Hydrogen和Carbon代码",
-        "title_en": null,
-        "title_original": "Google称攻击者复制了Gemini 4 Hydrogen和Carbon代码",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment",
-        "source": "blog.google",
-        "source_name": "Buzzing",
         "en": {
           "title": null,
           "summary": null,
