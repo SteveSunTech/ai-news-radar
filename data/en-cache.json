@@ -267,6 +267,10 @@
     "at": "2026-12-13T15:57:21.969913Z",
     "text": "Claude Code has a million-token context window, so why does it forget the original requirements as it works—or even \"lose its memory\" after coming back from lunch? Through hands-on testing on a local machine, the author identified three easily overlooked issues: premature conversation compaction, automatic summarization after long idle periods, and resident plugins taking up too much memory space."
   },
+  "en1|summary|1c78513ef9ece507d18f615369002217d9d8373a": {
+    "at": "2026-12-31T11:18:23.973977Z",
+    "text": ""
+  },
   "en1|summary|1d0e1ee748c31ce0dc8c17cdd2badeb8dce98982": {
     "at": "2026-12-11T16:28:43.145900Z",
     "text": "The core value of AI-driven R&D efficiency isn't in cutting headcount, but in freeing up capacity to take on personalized needs that have long been shelved.\nThe core value of AI-driven R&D efficiency isn't in cutting headcount, but in freeing up capacity to take on personalized needs that have long been shelved.\nWord count: 3,167\nReading time: about 10 minutes\nThere's a limit to competing on price by cutting costs. Use the time AI saves to expand capacity, and your team's path only gets wider.\nIntended for tech leaders, R&D efficiency engineers, and AI implementation practitioners.\nWhen it comes to AI's impact on R&D teams, companies tend to start with an efficiency calculation: how many people a requirement used to take and how long it took, and how much time can be cut now. Once the original work can be done by fewer people, the discussion easily shifts from efficiency to headcount—AI can already do so much, so why keep as many R&D staff as we have now?\nPan Chengbin has faced this question inside his own company too. He has had his doubts: the team's R&D efficiency really has improved, and if you look only at the existing workload, reducing headcount seems like a reasonable choice. But in serving customers over the long term, he has always known that many personalized pain points have been shelved because the investment was too great and customers lacked development resources. For things that didn't pencil out and were unaffordable in the past, is it now worth running the numbers again?\nAs a speaker for the \"Organizational Restructuring in the AI Era\" track at AICon Beijing, Pan Chengbin shared another approach his team is trying in a pre-conference interview: rather than pursuing large-scale layoffs to cut costs,"
@@ -285,6 +289,10 @@
   },
   "en1|summary|1e43e6ac249f77235555dbf778f7d115498ccc3c": {
     "at": "2026-12-21T17:21:45.877287Z",
+    "text": ""
+  },
+  "en1|summary|1f1f85ed5739196f4ad706a5e89b20beda492ee5": {
+    "at": "2026-12-31T11:18:23.973977Z",
     "text": ""
   },
   "en1|summary|1f2ee6ee26d827f9dfc00102ef23df987bac1d9f": {
@@ -377,6 +385,14 @@
   },
   "en1|summary|2a82b75b3edc6e8a2acc875607a0c86f1f51d1de": {
     "at": "2026-12-24T17:21:23.319307Z",
+    "text": ""
+  },
+  "en1|summary|2aa98d5922c225b269e9d9d42e6cda2b0fe15315": {
+    "at": "2026-12-31T11:18:23.973977Z",
+    "text": ""
+  },
+  "en1|summary|2ab7d4e36ca9c9d032aa6fbc5f8e8df0ff62ba36": {
+    "at": "2026-12-31T11:18:23.973977Z",
     "text": ""
   },
   "en1|summary|2ae27b9c5e9184f9d551f1536f5661612b25d609": {
@@ -849,6 +865,10 @@
   },
   "en1|summary|672ed43986bec78e9582721ecc4a682ae8740322": {
     "at": "2026-12-24T21:21:14.978485Z",
+    "text": ""
+  },
+  "en1|summary|67ee3e6677b5d68522530062799ede0a9e4da5ee": {
+    "at": "2026-12-31T11:18:23.973977Z",
     "text": ""
   },
   "en1|summary|689ab7d670e7d9c24f2d39d4dac2d6ddd7664a89": {
@@ -1447,6 +1467,10 @@
     "at": "2026-12-13T06:51:19.265159Z",
     "text": "Exploring the difference between “using AI” and “AI Native” from a technical perspective.\n\nWord count: 1,874. Reading time: about 6 minutes.\n\nPutting Agents into production requires rebuilding R&D organizational capability, not simply layering on technology; business activities drive a redefinition of the division of labor, and there is a fundamental trade-off between on-site delivery and platform building; organizational capability must be distilled from context and experience and then institutionalized.\n\nIntended for AI engineering leads, R&D efficiency leads, and practitioners of technical organization transformation.\n\nAI is moving from an assistant that answers questions to a worker that can understand goals, call systems and complete tasks. Once Agents truly enter enterprise workflows, the challenge is no longer just “how do we build the AI,” but which work can be handed to AI, how results are accepted, and how its permissions, costs and risks are managed.\n\nOn December 18–19, the 2026 AICon AI Development and Application Conference · Beijing will be held at the Crowne Plaza Beijing Sun Palace. Under the theme “Exploring the boundaries of AI applications,” this year’s conference features 13 major technical tracks and nearly 60 talks across the full program, covering core areas including large model post-training, inference optimization, Agent engineering, knowledge engineering, agent evaluation and security, self-evolving systems, AI software delivery, native architecture and organizational transformation. Speakers from Alibaba, Tencent, Ant Group, Kuaishou"
   },
+  "en1|summary|b6aefbfb183c3564c85cf9d08de73dd617ab0c55": {
+    "at": "2026-12-31T11:18:23.973977Z",
+    "text": ""
+  },
   "en1|summary|b7a229925d31f959ac053e50790846354fa534a0": {
     "at": "2026-12-26T14:18:25.491127Z",
     "text": ""
@@ -1509,6 +1533,10 @@
   },
   "en1|summary|c069746fa34418698b6f84fdc42a436cea6b0956": {
     "at": "2026-12-17T07:19:23.607025Z",
+    "text": ""
+  },
+  "en1|summary|c122837968554b25c749f99590375473b5266918": {
+    "at": "2026-12-31T11:18:23.973977Z",
     "text": ""
   },
   "en1|summary|c12df243825e22bcce158fc4be065345e29de242": {
@@ -3051,6 +3079,10 @@
     "at": "2026-12-18T17:21:01.661549Z",
     "text": ""
   },
+  "en1|title|31a578bd91a6382d12d795c518d96b2bc5a31228": {
+    "at": "2026-12-31T11:18:23.973977Z",
+    "text": ""
+  },
   "en1|title|31b8e4fe55054caf423ac2f0d9bbe3df43a500ab": {
     "at": "2026-12-15T02:28:48.044227Z",
     "text": ""
@@ -3803,6 +3835,10 @@
     "at": "2026-12-23T11:18:44.431901Z",
     "text": ""
   },
+  "en1|title|5b7a6e4d929faff5f04c365a4cb63ee50a6a4268": {
+    "at": "2026-12-31T11:18:23.973977Z",
+    "text": ""
+  },
   "en1|title|5ba9ef44878d67a7cc1d03f958dbc754b2992139": {
     "at": "2026-12-28T03:22:42.433735Z",
     "text": ""
@@ -4237,6 +4273,10 @@
   },
   "en1|title|731988a6640f625933bc2bc4b780582984738a7d": {
     "at": "2026-12-14T07:34:31.014852Z",
+    "text": ""
+  },
+  "en1|title|732d6fbdf336abbfedfd02726c436b52c8a7dadc": {
+    "at": "2026-12-31T11:18:23.973977Z",
     "text": ""
   },
   "en1|title|73385a83db0c64705c6d4d402464a0e9b93a375c": {
@@ -5707,6 +5747,14 @@
     "at": "2026-12-10T20:53:28.907545Z",
     "text": "langbot-app/LangBot — AI agents that work in your chats - Let AI get things done in conversations / Workflow, Agent, and knowledge base orchestration, plugin system / Bots for Discord / Slack / LINE / Telegram / WeChat (WeCom, WeCom smart bot, Official Accounts) / Feishu / DingTalk / QQ / Matrix e.g."
   },
+  "en1|title|bf9256cccaf00213bb695bc1159aa57d8d87b748": {
+    "at": "2026-12-31T11:18:23.973977Z",
+    "text": ""
+  },
+  "en1|title|bfc6a7ec4c3150cca106103e6583a818b534ba64": {
+    "at": "2026-12-31T11:18:23.973977Z",
+    "text": ""
+  },
   "en1|title|c010d145cda1e9e44ae59b3c47fecc7053a22d32": {
     "at": "2026-12-12T16:53:07.750094Z",
     "text": "How to make authentic pixel art games with AI"
@@ -5817,6 +5865,10 @@
   },
   "en1|title|c4cc7e3f9bafceb4c62047ea55c34e136a928d4c": {
     "at": "2026-12-30T03:21:17.317528Z",
+    "text": ""
+  },
+  "en1|title|c4f9b3777a573d50546a618ba2fc87ea7598a8bb": {
+    "at": "2026-12-31T11:18:23.973977Z",
     "text": ""
   },
   "en1|title|c51bcb76d77f35430bf7806bea1f0b22b621bc10": {
@@ -6385,6 +6437,10 @@
   },
   "en1|title|e40aa3a8cd3d8b9ef8791a88b26397dd67792d10": {
     "at": "2026-12-21T06:33:20.241418Z",
+    "text": ""
+  },
+  "en1|title|e41a2794c3a8901bd6a30aa56e56675d727d3d6c": {
+    "at": "2026-12-31T11:18:23.973977Z",
     "text": ""
   },
   "en1|title|e41c012e9e753e8d016b7c1dc15e40145c7ca108": {
