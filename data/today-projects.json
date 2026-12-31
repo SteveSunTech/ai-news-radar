@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T17:25:12.374026Z",
+  "generated_at": "2026-12-31T21:25:06.224912Z",
   "date": "2027-01-01",
   "total_items": 4,
   "items": [
@@ -15,7 +15,7 @@
       "published_at": null,
       "updated_at": null,
       "recency_basis": null,
-      "observed_at": "2026-12-31T17:21:37.335994Z"
+      "observed_at": "2026-12-31T21:21:23.051959Z"
     },
     {
       "id": "project_244de21722e8",
@@ -27,9 +27,9 @@
       "recommend_reason_zh": "体验它主打的「Search 250M+ people directly in ChatGPT and Claude」，看看是否解决你当前的问题。",
       "recommend_reason_en": "Try what it promises (\"Search 250M+ people directly in ChatGPT and Claude\") and see whether it solves a problem you have right now.",
       "published_at": "2026-12-29T18:03:33Z",
-      "updated_at": "2026-12-31T17:23:19Z",
+      "updated_at": "2026-12-31T21:24:26Z",
       "recency_basis": "updated_at",
-      "observed_at": "2026-12-31T17:25:03.451966Z"
+      "observed_at": "2026-12-31T21:24:54.139293Z"
     },
     {
       "id": "project_1a01afe6b15e",
@@ -43,7 +43,7 @@
       "published_at": null,
       "updated_at": null,
       "recency_basis": null,
-      "observed_at": "2026-12-31T17:21:37.335994Z"
+      "observed_at": "2026-12-31T21:21:23.051959Z"
     },
     {
       "id": "project_37ab8436cda0",
@@ -55,9 +55,9 @@
       "recommend_reason_zh": "体验它主打的「Open source AI agents that find and fix security holes」，看看是否解决你当前的问题。",
       "recommend_reason_en": "Try what it promises (\"Open source AI agents that find and fix security holes\") and see whether it solves a problem you have right now.",
       "published_at": "2026-12-30T17:01:50Z",
-      "updated_at": "2026-12-31T17:21:36Z",
+      "updated_at": "2026-12-31T21:24:01Z",
       "recency_basis": "updated_at",
-      "observed_at": "2026-12-31T17:25:03.451966Z"
+      "observed_at": "2026-12-31T21:24:54.139293Z"
     }
   ],
   "sources": [
@@ -66,15 +66,15 @@
       "site_name": "GitHub Trending",
       "ok": true,
       "item_count": 11,
-      "duration_ms": 998,
+      "duration_ms": 165,
       "error": null
     },
     {
       "site_id": "producthunt",
       "site_name": "Product Hunt",
       "ok": true,
-      "item_count": 49,
-      "duration_ms": 158,
+      "item_count": 47,
+      "duration_ms": 221,
       "error": null
     }
   ]
