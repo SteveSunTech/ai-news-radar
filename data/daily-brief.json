@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T14:18:35.119601Z",
+  "generated_at": "2027-01-01T17:21:09.999613Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
@@ -105,15 +105,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5866,
-      "importance": 0.5866,
-      "importance_score": 0.5866,
+      "score": 0.5792,
+      "importance": 0.5792,
+      "importance_score": 0.5792,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.54,
         "ai_relevance": 0.65,
-        "recency": 0.9576,
+        "recency": 0.9164,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -133,6 +133,186 @@
         "url": "https://github.com/huggingface/speech-to-speech",
         "source": "GitHub Trending",
         "source_name": "GitHub Trending",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": null
+        }
+      }
+    },
+    {
+      "story_id": "story_696b31cc8f8d",
+      "title": "AI时代 Show HN 的烦恼",
+      "url": "https://timjansen.id/p/feed/post/21",
+      "primary_url": "https://timjansen.id/p/feed/post/21",
+      "source": "timjansen.id",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "8efff127116ad9de643bb9876d083e4ae10311af",
+          "title": "AI时代 Show HN 的烦恼",
+          "title_zh": "AI时代 Show HN 的烦恼",
+          "title_en": null,
+          "title_original": "AI时代 Show HN 的烦恼",
+          "summary": "Loading…\nThis page shows its posts and profile with JavaScript. Without it, the posts are in the feed /feed.json , which any feed reader can follow, and the profile is in about.md , contact.vcf and following.opml .",
+          "recommend_reason_zh": null,
+          "url": "https://timjansen.id/p/feed/post/21",
+          "source": "timjansen.id",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2027-01-01T17:16:36.374000Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "4be2b5ffc2e07c54a320896431869512d69918a4",
+          "title": "AI时代 Show HN 的烦恼 / The frustrations of Show HN in the AI age",
+          "title_zh": "AI时代 Show HN 的烦恼",
+          "title_en": "The frustrations of Show HN in the AI age",
+          "title_original": "The frustrations of Show HN in the AI age",
+          "summary": "Loading…\nThis page shows its posts and profile with JavaScript. Without it, the posts are in the feed /feed.json , which any feed reader can follow, and the profile is in about.md , contact.vcf and following.opml .",
+          "recommend_reason_zh": null,
+          "url": "https://timjansen.id/p/feed/post/21",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2027-01-01T15:42:20Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "9d8d736619cb9675670dfad388a02f6bbc8b574e",
+          "title": "Show HN在AI时代的挫败感 / The frustrations of Show HN in the AI age",
+          "title_zh": "Show HN在AI时代的挫败感",
+          "title_en": "The frustrations of Show HN in the AI age",
+          "title_original": "The frustrations of Show HN in the AI age",
+          "summary": "This culture(?) is too unpleasant for me and repels me. (Or: there is no longer a culture there; the human element has mostly removed itself. Social culture is absent ). I don't view it as a volume issue, like you do. If what had happened to Show HN! were volume, I'd be spending more time reading it than I did before; not less. I'd be trying to keep up —if it were culture I wanted to keep up with. Heck, there's an alternate history where Show HN! -type places, in the AI age, would be the coolest",
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51147905",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2027-01-01T15:42:20Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "Hacker News",
+        "hackernews",
+        "timjansen.id"
+      ],
+      "items": [
+        {
+          "id": "8efff127116ad9de643bb9876d083e4ae10311af",
+          "title": "AI时代 Show HN 的烦恼",
+          "title_zh": "AI时代 Show HN 的烦恼",
+          "title_en": null,
+          "title_original": "AI时代 Show HN 的烦恼",
+          "summary": "Loading…\nThis page shows its posts and profile with JavaScript. Without it, the posts are in the feed /feed.json , which any feed reader can follow, and the profile is in about.md , contact.vcf and following.opml .",
+          "recommend_reason_zh": null,
+          "url": "https://timjansen.id/p/feed/post/21",
+          "source": "timjansen.id",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2027-01-01T17:16:36.374000Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "4be2b5ffc2e07c54a320896431869512d69918a4",
+          "title": "AI时代 Show HN 的烦恼 / The frustrations of Show HN in the AI age",
+          "title_zh": "AI时代 Show HN 的烦恼",
+          "title_en": "The frustrations of Show HN in the AI age",
+          "title_original": "The frustrations of Show HN in the AI age",
+          "summary": "Loading…\nThis page shows its posts and profile with JavaScript. Without it, the posts are in the feed /feed.json , which any feed reader can follow, and the profile is in about.md , contact.vcf and following.opml .",
+          "recommend_reason_zh": null,
+          "url": "https://timjansen.id/p/feed/post/21",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2027-01-01T15:42:20Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "9d8d736619cb9675670dfad388a02f6bbc8b574e",
+          "title": "Show HN在AI时代的挫败感 / The frustrations of Show HN in the AI age",
+          "title_zh": "Show HN在AI时代的挫败感",
+          "title_en": "The frustrations of Show HN in the AI age",
+          "title_original": "The frustrations of Show HN in the AI age",
+          "summary": "This culture(?) is too unpleasant for me and repels me. (Or: there is no longer a culture there; the human element has mostly removed itself. Social culture is absent ). I don't view it as a volume issue, like you do. If what had happened to Show HN! were volume, I'd be spending more time reading it than I did before; not less. I'd be trying to keep up —if it were culture I wanted to keep up with. Heck, there's an alternate history where Show HN! -type places, in the AI age, would be the coolest",
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51147905",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2027-01-01T15:42:20Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.5706,
+      "importance": 0.5706,
+      "importance_score": 0.5706,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9989,
+        "story_heat": 0.5
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2027-01-01T15:42:20Z",
+      "latest_at": "2027-01-01T17:16:36.374000Z",
+      "primary_item": {
+        "id": "8efff127116ad9de643bb9876d083e4ae10311af",
+        "title": "AI时代 Show HN 的烦恼",
+        "title_zh": "AI时代 Show HN 的烦恼",
+        "title_en": null,
+        "title_original": "AI时代 Show HN 的烦恼",
+        "summary": "Loading…\nThis page shows its posts and profile with JavaScript. Without it, the posts are in the feed /feed.json , which any feed reader can follow, and the profile is in about.md , contact.vcf and following.opml .",
+        "recommend_reason_zh": null,
+        "url": "https://timjansen.id/p/feed/post/21",
+        "source": "timjansen.id",
+        "source_name": "Buzzing",
         "en": {
           "title": null,
           "summary": null,
@@ -242,15 +422,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5758,
-      "importance": 0.5758,
-      "importance_score": 0.5758,
+      "score": 0.5696,
+      "importance": 0.5696,
+      "importance_score": 0.5696,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.5112,
         "source_tier": 0.5,
         "ai_relevance": 0.71,
-        "recency": 0.8082,
+        "recency": 0.7734,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -270,6 +450,186 @@
         "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1",
         "source": "Simon Willison",
         "source_name": "OPML RSS",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": null
+        }
+      }
+    },
+    {
+      "story_id": "story_aaa5b7292c17",
+      "title": "硅谷对人工智能的痴迷看起来很像宗教（2024）",
+      "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion",
+      "primary_url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion",
+      "source": "thereader.mitpress.mit.edu",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "b55a5abccc1100c5c3d80ce383248232f9ab1fbc",
+          "title": "硅谷对人工智能的痴迷看起来很像宗教（2024）",
+          "title_zh": "硅谷对人工智能的痴迷看起来很像宗教（2024）",
+          "title_en": null,
+          "title_original": "硅谷对人工智能的痴迷看起来很像宗教（2024）",
+          "summary": "Title: Silicon Valley’s Obsession With AI Looks a Lot Like Religion\nFinal URL: https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/\nPublished Time: 2024-11-22T11:02:00+00:00\nThe tech world’s fixation on artificial intelligence has spawned beliefs and rituals that resemble religion — complete with digital deities, moral codes, and threats of damnation.\nListen to this article\nWhile I was studying toward ordination as secular humanist clergy two decades ag",
+          "recommend_reason_zh": null,
+          "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion",
+          "source": "thereader.mitpress.mit.edu",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2027-01-01T16:28:24.210000Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "710fafdc589c0555f1053cd642f64165dc0da90a",
+          "title": "硅谷对人工智能的痴迷看起来很像宗教（2024） / Silicon Valley's Obsession with AI Looks a Lot Like Religion (2024)",
+          "title_zh": "硅谷对人工智能的痴迷看起来很像宗教（2024）",
+          "title_en": "Silicon Valley's Obsession with AI Looks a Lot Like Religion (2024)",
+          "title_original": "Silicon Valley's Obsession with AI Looks a Lot Like Religion (2024)",
+          "summary": "Title: Silicon Valley’s Obsession With AI Looks a Lot Like Religion\nFinal URL: https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/\nPublished Time: 2024-11-22T11:02:00+00:00\nThe tech world’s fixation on artificial intelligence has spawned beliefs and rituals that resemble religion — complete with digital deities, moral codes, and threats of damnation.\nListen to this article\nWhile I was studying toward ordination as secular humanist clergy two decades ag",
+          "recommend_reason_zh": null,
+          "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2027-01-01T15:04:49Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "159e0e442cedd54746653974a2d18061435fc22d",
+          "title": "硅谷对人工智能的痴迷看起来很像宗教（2024） / Silicon Valley's Obsession with AI Looks a Lot Like Religion (2024)",
+          "title_zh": "硅谷对人工智能的痴迷看起来很像宗教（2024）",
+          "title_en": "Silicon Valley's Obsession with AI Looks a Lot Like Religion (2024)",
+          "title_original": "Silicon Valley's Obsession with AI Looks a Lot Like Religion (2024)",
+          "summary": "There's surgeons, dentists, cooks, builders (plumbers, carpenters), accountants, lawyers, CEOs (?), barbers and people working in nail studios. Just to name some ideas.\nreply\nAlso I asked her if Meta Muse or any AI bot has called to make an appointment and she said no but if they did she would hang up.  Lol.\nreply\nWhy would making a profession more productive hurt salaries or employment? Makes no sense.\nreply\nreply\nreply\nreply\nreply\nreply\nreply\nreply\nThis learning sometimes feels like i want to ",
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51147543",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2027-01-01T15:04:49Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "Hacker News",
+        "hackernews",
+        "thereader.mitpress.mit.edu"
+      ],
+      "items": [
+        {
+          "id": "b55a5abccc1100c5c3d80ce383248232f9ab1fbc",
+          "title": "硅谷对人工智能的痴迷看起来很像宗教（2024）",
+          "title_zh": "硅谷对人工智能的痴迷看起来很像宗教（2024）",
+          "title_en": null,
+          "title_original": "硅谷对人工智能的痴迷看起来很像宗教（2024）",
+          "summary": "Title: Silicon Valley’s Obsession With AI Looks a Lot Like Religion\nFinal URL: https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/\nPublished Time: 2024-11-22T11:02:00+00:00\nThe tech world’s fixation on artificial intelligence has spawned beliefs and rituals that resemble religion — complete with digital deities, moral codes, and threats of damnation.\nListen to this article\nWhile I was studying toward ordination as secular humanist clergy two decades ag",
+          "recommend_reason_zh": null,
+          "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion",
+          "source": "thereader.mitpress.mit.edu",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2027-01-01T16:28:24.210000Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "710fafdc589c0555f1053cd642f64165dc0da90a",
+          "title": "硅谷对人工智能的痴迷看起来很像宗教（2024） / Silicon Valley's Obsession with AI Looks a Lot Like Religion (2024)",
+          "title_zh": "硅谷对人工智能的痴迷看起来很像宗教（2024）",
+          "title_en": "Silicon Valley's Obsession with AI Looks a Lot Like Religion (2024)",
+          "title_original": "Silicon Valley's Obsession with AI Looks a Lot Like Religion (2024)",
+          "summary": "Title: Silicon Valley’s Obsession With AI Looks a Lot Like Religion\nFinal URL: https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/\nPublished Time: 2024-11-22T11:02:00+00:00\nThe tech world’s fixation on artificial intelligence has spawned beliefs and rituals that resemble religion — complete with digital deities, moral codes, and threats of damnation.\nListen to this article\nWhile I was studying toward ordination as secular humanist clergy two decades ag",
+          "recommend_reason_zh": null,
+          "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2027-01-01T15:04:49Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "159e0e442cedd54746653974a2d18061435fc22d",
+          "title": "硅谷对人工智能的痴迷看起来很像宗教（2024） / Silicon Valley's Obsession with AI Looks a Lot Like Religion (2024)",
+          "title_zh": "硅谷对人工智能的痴迷看起来很像宗教（2024）",
+          "title_en": "Silicon Valley's Obsession with AI Looks a Lot Like Religion (2024)",
+          "title_original": "Silicon Valley's Obsession with AI Looks a Lot Like Religion (2024)",
+          "summary": "There's surgeons, dentists, cooks, builders (plumbers, carpenters), accountants, lawyers, CEOs (?), barbers and people working in nail studios. Just to name some ideas.\nreply\nAlso I asked her if Meta Muse or any AI bot has called to make an appointment and she said no but if they did she would hang up.  Lol.\nreply\nWhy would making a profession more productive hurt salaries or employment? Makes no sense.\nreply\nreply\nreply\nreply\nreply\nreply\nreply\nreply\nThis learning sometimes feels like i want to ",
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51147543",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2027-01-01T15:04:49Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.5685,
+      "importance": 0.5685,
+      "importance_score": 0.5685,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9874,
+        "story_heat": 0.5
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2027-01-01T15:04:49Z",
+      "latest_at": "2027-01-01T16:28:24.210000Z",
+      "primary_item": {
+        "id": "b55a5abccc1100c5c3d80ce383248232f9ab1fbc",
+        "title": "硅谷对人工智能的痴迷看起来很像宗教（2024）",
+        "title_zh": "硅谷对人工智能的痴迷看起来很像宗教（2024）",
+        "title_en": null,
+        "title_original": "硅谷对人工智能的痴迷看起来很像宗教（2024）",
+        "summary": "Title: Silicon Valley’s Obsession With AI Looks a Lot Like Religion\nFinal URL: https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/\nPublished Time: 2024-11-22T11:02:00+00:00\nThe tech world’s fixation on artificial intelligence has spawned beliefs and rituals that resemble religion — complete with digital deities, moral codes, and threats of damnation.\nListen to this article\nWhile I was studying toward ordination as secular humanist clergy two decades ag",
+        "recommend_reason_zh": null,
+        "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion",
+        "source": "thereader.mitpress.mit.edu",
+        "source_name": "Buzzing",
         "en": {
           "title": null,
           "summary": null,
@@ -422,15 +782,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5614,
-      "importance": 0.5614,
-      "importance_score": 0.5614,
+      "score": 0.5541,
+      "importance": 0.5541,
+      "importance_score": 0.5541,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.948,
+        "recency": 0.9072,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -492,7 +852,7 @@
           "title_zh": null,
           "title_en": "Claude Live Translation",
           "title_original": "Claude Live Translation",
-          "summary": "Title: Just a moment...\nWarning: Target URL returned error 403: Forbidden\n## Performing security verification\nThis website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot.\n## Incompatible browser extension or network configuration\nYour browser extensions or network settings have blocked the security verification process required by www.producthunt.com. To resolve this, try the following steps:\nTemporarily disable brow",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://www.producthunt.com/products/claude",
           "source": "producthunt",
@@ -541,7 +901,7 @@
           "title_zh": null,
           "title_en": "Claude Live Translation",
           "title_original": "Claude Live Translation",
-          "summary": "Title: Just a moment...\nWarning: Target URL returned error 403: Forbidden\n## Performing security verification\nThis website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot.\n## Incompatible browser extension or network configuration\nYour browser extensions or network settings have blocked the security verification process required by www.producthunt.com. To resolve this, try the following steps:\nTemporarily disable brow",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://www.producthunt.com/products/claude",
           "source": "producthunt",
@@ -559,15 +919,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5599,
-      "importance": 0.5599,
-      "importance_score": 0.5599,
+      "score": 0.5536,
+      "importance": 0.5536,
+      "importance_score": 0.5536,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.54,
         "ai_relevance": 0.65,
-        "recency": 0.8093,
+        "recency": 0.7745,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -739,15 +1099,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5576,
-      "importance": 0.5576,
-      "importance_score": 0.5576,
+      "score": 0.5504,
+      "importance": 0.5504,
+      "importance_score": 0.5504,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9264,
+        "recency": 0.8866,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -775,6 +1135,280 @@
       }
     },
     {
+      "story_id": "story_31d842c5e5cf",
+      "title": "聊天标题和位置信息被错误地共享给欺诈防范服务商",
+      "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+      "primary_url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+      "source": "support.claude.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "a6ea82ba19026ab4fb3085dad6077ba6ac59fd7d",
+          "title": "聊天标题和位置信息被错误地共享给欺诈防范服务商",
+          "title_zh": "聊天标题和位置信息被错误地共享给欺诈防范服务商",
+          "title_en": null,
+          "title_original": "聊天标题和位置信息被错误地共享给欺诈防范服务商",
+          "summary": "We recently discovered that we unintentionally sent chat, project, and artifact titles to Sift, a vendor we use to detect fake accounts and fraud. In some limited cases we also shared mobile location data. Sift doesn't need all this data, and we shouldn't have sent it. We're fixing the issue for all users, and Sift is working with us to promptly delete the relevant data from their systems.\nChat titles. In most cases these are short summaries automatically generated by Claude, but they can also q",
+          "recommend_reason_zh": null,
+          "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+          "source": "support.claude.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2027-01-01T17:16:36.370000Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "36f6c619f7d4d59a76c65e08a262ed1e2291c117",
+          "title": "聊天标题和位置信息被错误地共享给欺诈防范服务商 / Chat titles and location data erroneously shared with fraud prevention provider",
+          "title_zh": "聊天标题和位置信息被错误地共享给欺诈防范服务商",
+          "title_en": "Chat titles and location data erroneously shared with fraud prevention provider",
+          "title_original": "Chat titles and location data erroneously shared with fraud prevention provider",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2027-01-01T02:25:31Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News · 24h最热",
+        "support.claude.com"
+      ],
+      "items": [
+        {
+          "id": "a6ea82ba19026ab4fb3085dad6077ba6ac59fd7d",
+          "title": "聊天标题和位置信息被错误地共享给欺诈防范服务商",
+          "title_zh": "聊天标题和位置信息被错误地共享给欺诈防范服务商",
+          "title_en": null,
+          "title_original": "聊天标题和位置信息被错误地共享给欺诈防范服务商",
+          "summary": "We recently discovered that we unintentionally sent chat, project, and artifact titles to Sift, a vendor we use to detect fake accounts and fraud. In some limited cases we also shared mobile location data. Sift doesn't need all this data, and we shouldn't have sent it. We're fixing the issue for all users, and Sift is working with us to promptly delete the relevant data from their systems.\nChat titles. In most cases these are short summaries automatically generated by Claude, but they can also q",
+          "recommend_reason_zh": null,
+          "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+          "source": "support.claude.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2027-01-01T17:16:36.370000Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "36f6c619f7d4d59a76c65e08a262ed1e2291c117",
+          "title": "聊天标题和位置信息被错误地共享给欺诈防范服务商 / Chat titles and location data erroneously shared with fraud prevention provider",
+          "title_zh": "聊天标题和位置信息被错误地共享给欺诈防范服务商",
+          "title_en": "Chat titles and location data erroneously shared with fraud prevention provider",
+          "title_original": "Chat titles and location data erroneously shared with fraud prevention provider",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2027-01-01T02:25:31Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5456,
+      "importance": 0.5456,
+      "importance_score": 0.5456,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9989,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2027-01-01T02:25:31Z",
+      "latest_at": "2027-01-01T17:16:36.370000Z",
+      "primary_item": {
+        "id": "a6ea82ba19026ab4fb3085dad6077ba6ac59fd7d",
+        "title": "聊天标题和位置信息被错误地共享给欺诈防范服务商",
+        "title_zh": "聊天标题和位置信息被错误地共享给欺诈防范服务商",
+        "title_en": null,
+        "title_original": "聊天标题和位置信息被错误地共享给欺诈防范服务商",
+        "summary": "We recently discovered that we unintentionally sent chat, project, and artifact titles to Sift, a vendor we use to detect fake accounts and fraud. In some limited cases we also shared mobile location data. Sift doesn't need all this data, and we shouldn't have sent it. We're fixing the issue for all users, and Sift is working with us to promptly delete the relevant data from their systems.\nChat titles. In most cases these are short summaries automatically generated by Claude, but they can also q",
+        "recommend_reason_zh": null,
+        "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+        "source": "support.claude.com",
+        "source_name": "Buzzing",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": null
+        }
+      }
+    },
+    {
+      "story_id": "story_e9dedc76881f",
+      "title": "十字军之王 III 和 AI 使用 / Crusader Kings III and AI Use",
+      "url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809",
+      "primary_url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809",
+      "source": "Hacker News",
+      "source_name": "TechURLs",
+      "sources": [
+        {
+          "id": "0c396e67a64d1af3f6ffad8e74c982eb485cacde",
+          "title": "十字军之王 III 和 AI 使用 / Crusader Kings III and AI Use",
+          "title_zh": "十字军之王 III 和 AI 使用",
+          "title_en": "Crusader Kings III and AI Use",
+          "title_original": "Crusader Kings III and AI Use",
+          "summary": "Please enable JavaScript to proceed.",
+          "recommend_reason_zh": null,
+          "url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2027-01-01T16:24:32Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "531ff03fa3bc3a3c076554e8b91c1da8b4fe23c0",
+          "title": "十字军之王 III 和 AI 使用 / Crusader Kings III and AI Use",
+          "title_zh": "十字军之王 III 和 AI 使用",
+          "title_en": "Crusader Kings III and AI Use",
+          "title_original": "Crusader Kings III and AI Use",
+          "summary": "For example eu5 has currently half the playerbase as eu4. https://steamdb.info/app/3450310/charts/ https://steamdb.info/app/236850/charts/ And the game is honestly a disaster. It seems that every major update completely changes the meta and they walk back on the previous direction. Not only that but every single patch comes out with thousands of bugs, and gameplay issues that make the game outright unplayable, to some degree I even question if there is any kind of QA going at all in Paradox. AI ",
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51148392",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2027-01-01T16:24:32Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News",
+        "hackernews"
+      ],
+      "items": [
+        {
+          "id": "0c396e67a64d1af3f6ffad8e74c982eb485cacde",
+          "title": "十字军之王 III 和 AI 使用 / Crusader Kings III and AI Use",
+          "title_zh": "十字军之王 III 和 AI 使用",
+          "title_en": "Crusader Kings III and AI Use",
+          "title_original": "Crusader Kings III and AI Use",
+          "summary": "Please enable JavaScript to proceed.",
+          "recommend_reason_zh": null,
+          "url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2027-01-01T16:24:32Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "531ff03fa3bc3a3c076554e8b91c1da8b4fe23c0",
+          "title": "十字军之王 III 和 AI 使用 / Crusader Kings III and AI Use",
+          "title_zh": "十字军之王 III 和 AI 使用",
+          "title_en": "Crusader Kings III and AI Use",
+          "title_original": "Crusader Kings III and AI Use",
+          "summary": "For example eu5 has currently half the playerbase as eu4. https://steamdb.info/app/3450310/charts/ https://steamdb.info/app/236850/charts/ And the game is honestly a disaster. It seems that every major update completely changes the meta and they walk back on the previous direction. Not only that but every single patch comes out with thousands of bugs, and gameplay issues that make the game outright unplayable, to some degree I even question if there is any kind of QA going at all in Paradox. AI ",
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51148392",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2027-01-01T16:24:32Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5434,
+      "importance": 0.5434,
+      "importance_score": 0.5434,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9865,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2027-01-01T16:24:32Z",
+      "latest_at": "2027-01-01T16:24:32Z",
+      "primary_item": {
+        "id": "0c396e67a64d1af3f6ffad8e74c982eb485cacde",
+        "title": "十字军之王 III 和 AI 使用 / Crusader Kings III and AI Use",
+        "title_zh": "十字军之王 III 和 AI 使用",
+        "title_en": "Crusader Kings III and AI Use",
+        "title_original": "Crusader Kings III and AI Use",
+        "summary": "Please enable JavaScript to proceed.",
+        "recommend_reason_zh": null,
+        "url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809",
+        "source": "Hacker News",
+        "source_name": "TechURLs",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": null
+        }
+      }
+    },
+    {
       "story_id": "story_41ccb4a64b9c",
       "title": "Tell HN: 你永远无法更改你的 Anthropic 邮箱",
       "url": "https://news.ycombinator.com/item?id=51145835",
@@ -788,7 +1422,7 @@
           "title_zh": "Tell HN: 你永远无法更改你的 Anthropic 邮箱",
           "title_en": null,
           "title_original": "Tell HN: 你永远无法更改你的 Anthropic 邮箱",
-          "summary": "I cannot believe how user-hostile this is. Most providers let you have more than one address associated with an account precisely to mitigate against this problem. See, e.g.: https://support.claude.com/en/articles/8452276-how-do-i-change-the-email-address-associated-with-my-account > \"It's not possible to change the email address associated with your Claude account at this time.\"\nSee, e.g.: https://support.claude.com/en/articles/8452276-how-do-i-change-the-email-address-associated-with-my-accoun",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://news.ycombinator.com/item?id=51145835",
           "source": "news.ycombinator.com",
@@ -809,7 +1443,7 @@
           "title_zh": "Tell HN: 你永远无法更改你的 Anthropic 邮箱",
           "title_en": "Tell HN: You can't ever change your Anthropic email",
           "title_original": "Tell HN: You can't ever change your Anthropic email",
-          "summary": "I cannot believe how user-hostile this is. Most providers let you have more than one address associated with an account precisely to mitigate against this problem. See, e.g.: https://support.claude.com/en/articles/8452276-how-do-i-change-the-email-address-associated-with-my-account > \"It's not possible to change the email address associated with your Claude account at this time.\"\nSee, e.g.: https://support.claude.com/en/articles/8452276-how-do-i-change-the-email-address-associated-with-my-accoun",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://news.ycombinator.com/item?id=51145835",
           "source": "Hacker News",
@@ -837,7 +1471,7 @@
           "title_zh": "Tell HN: 你永远无法更改你的 Anthropic 邮箱",
           "title_en": null,
           "title_original": "Tell HN: 你永远无法更改你的 Anthropic 邮箱",
-          "summary": "I cannot believe how user-hostile this is. Most providers let you have more than one address associated with an account precisely to mitigate against this problem. See, e.g.: https://support.claude.com/en/articles/8452276-how-do-i-change-the-email-address-associated-with-my-account > \"It's not possible to change the email address associated with your Claude account at this time.\"\nSee, e.g.: https://support.claude.com/en/articles/8452276-how-do-i-change-the-email-address-associated-with-my-accoun",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://news.ycombinator.com/item?id=51145835",
           "source": "news.ycombinator.com",
@@ -858,7 +1492,7 @@
           "title_zh": "Tell HN: 你永远无法更改你的 Anthropic 邮箱",
           "title_en": "Tell HN: You can't ever change your Anthropic email",
           "title_original": "Tell HN: You can't ever change your Anthropic email",
-          "summary": "I cannot believe how user-hostile this is. Most providers let you have more than one address associated with an account precisely to mitigate against this problem. See, e.g.: https://support.claude.com/en/articles/8452276-how-do-i-change-the-email-address-associated-with-my-account > \"It's not possible to change the email address associated with your Claude account at this time.\"\nSee, e.g.: https://support.claude.com/en/articles/8452276-how-do-i-change-the-email-address-associated-with-my-accoun",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://news.ycombinator.com/item?id=51145835",
           "source": "Hacker News",
@@ -876,15 +1510,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5452,
-      "importance": 0.5452,
-      "importance_score": 0.5452,
+      "score": 0.5375,
+      "importance": 0.5375,
+      "importance_score": 0.5375,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9967,
+        "recency": 0.9538,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -899,7 +1533,7 @@
         "title_zh": "Tell HN: 你永远无法更改你的 Anthropic 邮箱",
         "title_en": null,
         "title_original": "Tell HN: 你永远无法更改你的 Anthropic 邮箱",
-        "summary": "I cannot believe how user-hostile this is. Most providers let you have more than one address associated with an account precisely to mitigate against this problem. See, e.g.: https://support.claude.com/en/articles/8452276-how-do-i-change-the-email-address-associated-with-my-account > \"It's not possible to change the email address associated with your Claude account at this time.\"\nSee, e.g.: https://support.claude.com/en/articles/8452276-how-do-i-change-the-email-address-associated-with-my-accoun",
+        "summary": null,
         "recommend_reason_zh": null,
         "url": "https://news.ycombinator.com/item?id=51145835",
         "source": "news.ycombinator.com",
@@ -963,8 +1597,8 @@
         },
         {
           "id": "5c8f6415e91098b0693c2ca8163fe1a8049be1f9",
-          "title": "诚实的错误还是欺诈？人工智能对科学论文的审核提出了许多问题 / Honest errors or fraud? AI audits of scientific papers raise host of questions",
-          "title_zh": "诚实的错误还是欺诈？人工智能对科学论文的审核提出了许多问题",
+          "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+          "title_zh": null,
           "title_en": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
           "title_original": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
           "summary": null,
@@ -1034,8 +1668,8 @@
         },
         {
           "id": "5c8f6415e91098b0693c2ca8163fe1a8049be1f9",
-          "title": "诚实的错误还是欺诈？人工智能对科学论文的审核提出了许多问题 / Honest errors or fraud? AI audits of scientific papers raise host of questions",
-          "title_zh": "诚实的错误还是欺诈？人工智能对科学论文的审核提出了许多问题",
+          "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+          "title_zh": null,
           "title_en": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
           "title_original": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
           "summary": null,
@@ -1056,15 +1690,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5388,
-      "importance": 0.5388,
-      "importance_score": 0.5388,
+      "score": 0.5324,
+      "importance": 0.5324,
+      "importance_score": 0.5324,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8221,
+        "recency": 0.7868,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1143,8 +1777,8 @@
         },
         {
           "id": "79e8c46fd1a29cda4cb167034ff28e4c761b93cc",
-          "title": "Opus 5.6 拒绝开有关 Anthropic 或 Dario 的玩笑 / Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
-          "title_zh": "Opus 5.6 拒绝开有关 Anthropic 或 Dario 的玩笑",
+          "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
+          "title_zh": null,
           "title_en": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
           "title_original": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
           "summary": null,
@@ -1214,8 +1848,8 @@
         },
         {
           "id": "79e8c46fd1a29cda4cb167034ff28e4c761b93cc",
-          "title": "Opus 5.6 拒绝开有关 Anthropic 或 Dario 的玩笑 / Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
-          "title_zh": "Opus 5.6 拒绝开有关 Anthropic 或 Dario 的玩笑",
+          "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
+          "title_zh": null,
           "title_en": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
           "title_original": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
           "summary": null,
@@ -1236,15 +1870,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5337,
-      "importance": 0.5337,
-      "importance_score": 0.5337,
+      "score": 0.5276,
+      "importance": 0.5276,
+      "importance_score": 0.5276,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.7941,
+        "recency": 0.76,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1302,8 +1936,8 @@
         },
         {
           "id": "db59f914a6e374c1e499cd56d34d7f0b500b3a77",
-          "title": "Anthropic 称其“无意”将 2 年的用户数据发送给外部公司 / Anthropic says it 'unintentionally' sent 2 years of user data to outside firm",
-          "title_zh": "Anthropic 称其“无意”将 2 年的用户数据发送给外部公司",
+          "title": "Anthropic 称其“无意”向外部公司发送了 2 年的用户数据 / Anthropic says it 'unintentionally' sent 2 years of user data to outside firm",
+          "title_zh": "Anthropic 称其“无意”向外部公司发送了 2 年的用户数据",
           "title_en": "Anthropic says it 'unintentionally' sent 2 years of user data to outside firm",
           "title_original": "Anthropic says it 'unintentionally' sent 2 years of user data to outside firm",
           "summary": null,
@@ -1351,8 +1985,8 @@
         },
         {
           "id": "db59f914a6e374c1e499cd56d34d7f0b500b3a77",
-          "title": "Anthropic 称其“无意”将 2 年的用户数据发送给外部公司 / Anthropic says it 'unintentionally' sent 2 years of user data to outside firm",
-          "title_zh": "Anthropic 称其“无意”将 2 年的用户数据发送给外部公司",
+          "title": "Anthropic 称其“无意”向外部公司发送了 2 年的用户数据 / Anthropic says it 'unintentionally' sent 2 years of user data to outside firm",
+          "title_zh": "Anthropic 称其“无意”向外部公司发送了 2 年的用户数据",
           "title_en": "Anthropic says it 'unintentionally' sent 2 years of user data to outside firm",
           "title_original": "Anthropic says it 'unintentionally' sent 2 years of user data to outside firm",
           "summary": null,
@@ -1373,15 +2007,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5275,
-      "importance": 0.5275,
-      "importance_score": 0.5275,
+      "score": 0.5205,
+      "importance": 0.5205,
+      "importance_score": 0.5205,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8981,
+        "recency": 0.8595,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1401,503 +2035,6 @@
         "url": "https://www.businessinsider.com/anthropic-collected-sent-user-data-to-vendor-for-2-years-2026-12",
         "source": "Hacker News · 24h最热",
         "source_name": "Zeli",
-        "en": {
-          "title": null,
-          "summary": null,
-          "reason": null
-        }
-      }
-    },
-    {
-      "story_id": "story_85b8abcd090d",
-      "title": "OpenAI 3个月亏损超过 Anthropic 有史以来的亏损总额",
-      "url": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public",
-      "primary_url": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public",
-      "source": "247wallst.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "245183968981a9e7727995a9d3fa1da1ebe4ae3e",
-          "title": "OpenAI 3个月亏损超过 Anthropic 有史以来的亏损总额",
-          "title_zh": "OpenAI 3个月亏损超过 Anthropic 有史以来的亏损总额",
-          "title_en": null,
-          "title_original": "OpenAI 3个月亏损超过 Anthropic 有史以来的亏损总额",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public",
-          "source": "247wallst.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-31T17:17:41.615000Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "6162f257ec19b38510cf983d4607d6db29fcebaf",
-          "title": "OpenAI 3个月亏损超过 Anthropic 有史以来的亏损总额 / OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
-          "title_zh": "OpenAI 3个月亏损超过 Anthropic 有史以来的亏损总额",
-          "title_en": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
-          "title_original": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-31T15:09:24Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "5f4545c2fffefe27b720ddc9e6450a5a53926d8b",
-          "title": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
-          "title_zh": null,
-          "title_en": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
-          "title_original": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51133791",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-31T15:09:24Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "247wallst.com",
-        "Hacker News · 24h最热",
-        "hackernews"
-      ],
-      "items": [
-        {
-          "id": "245183968981a9e7727995a9d3fa1da1ebe4ae3e",
-          "title": "OpenAI 3个月亏损超过 Anthropic 有史以来的亏损总额",
-          "title_zh": "OpenAI 3个月亏损超过 Anthropic 有史以来的亏损总额",
-          "title_en": null,
-          "title_original": "OpenAI 3个月亏损超过 Anthropic 有史以来的亏损总额",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public",
-          "source": "247wallst.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-31T17:17:41.615000Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "6162f257ec19b38510cf983d4607d6db29fcebaf",
-          "title": "OpenAI 3个月亏损超过 Anthropic 有史以来的亏损总额 / OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
-          "title_zh": "OpenAI 3个月亏损超过 Anthropic 有史以来的亏损总额",
-          "title_en": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
-          "title_original": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-31T15:09:24Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "5f4545c2fffefe27b720ddc9e6450a5a53926d8b",
-          "title": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
-          "title_zh": null,
-          "title_en": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
-          "title_original": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51133791",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-31T15:09:24Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.5237,
-      "importance": 0.5237,
-      "importance_score": 0.5237,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.7383,
-        "story_heat": 0.5
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-31T15:09:24Z",
-      "latest_at": "2026-12-31T17:17:41.615000Z",
-      "primary_item": {
-        "id": "245183968981a9e7727995a9d3fa1da1ebe4ae3e",
-        "title": "OpenAI 3个月亏损超过 Anthropic 有史以来的亏损总额",
-        "title_zh": "OpenAI 3个月亏损超过 Anthropic 有史以来的亏损总额",
-        "title_en": null,
-        "title_original": "OpenAI 3个月亏损超过 Anthropic 有史以来的亏损总额",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public",
-        "source": "247wallst.com",
-        "source_name": "Buzzing",
-        "en": {
-          "title": null,
-          "summary": null,
-          "reason": null
-        }
-      }
-    },
-    {
-      "story_id": "story_80f27e2fbbde",
-      "title": "我，机器人 – 第 10 部分：可避免的冲突 (2012) / I, Robot – part 10: The Avoidable Conflict (2012)",
-      "url": "http://philosophicalasides.blogspot.com/2012/12/i-robot-part-10-evitable-conflict.html",
-      "primary_url": "http://philosophicalasides.blogspot.com/2012/12/i-robot-part-10-evitable-conflict.html",
-      "source": "Hacker News",
-      "source_name": "TechURLs",
-      "sources": [
-        {
-          "id": "2b848a4f8b864ff1e38b799778d7022bc52040b3",
-          "title": "我，机器人 – 第 10 部分：可避免的冲突 (2012) / I, Robot – part 10: The Avoidable Conflict (2012)",
-          "title_zh": "我，机器人 – 第 10 部分：可避免的冲突 (2012)",
-          "title_en": "I, Robot – part 10: The Avoidable Conflict (2012)",
-          "title_original": "I, Robot – part 10: The Avoidable Conflict (2012)",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "http://philosophicalasides.blogspot.com/2012/12/i-robot-part-10-evitable-conflict.html",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2027-01-01T04:39:29Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "57e9ca412a862fe948633c7e1d10f342c1e8d893",
-          "title": "我，机器人 – 第 10 部分：可避免的冲突 (2012) / I, Robot – part 10: The Avoidable Conflict (2012)",
-          "title_zh": "我，机器人 – 第 10 部分：可避免的冲突 (2012)",
-          "title_en": "I, Robot – part 10: The Avoidable Conflict (2012)",
-          "title_original": "I, Robot – part 10: The Avoidable Conflict (2012)",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51142955",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2027-01-01T04:39:29Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News",
-        "hackernews"
-      ],
-      "items": [
-        {
-          "id": "2b848a4f8b864ff1e38b799778d7022bc52040b3",
-          "title": "我，机器人 – 第 10 部分：可避免的冲突 (2012) / I, Robot – part 10: The Avoidable Conflict (2012)",
-          "title_zh": "我，机器人 – 第 10 部分：可避免的冲突 (2012)",
-          "title_en": "I, Robot – part 10: The Avoidable Conflict (2012)",
-          "title_original": "I, Robot – part 10: The Avoidable Conflict (2012)",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "http://philosophicalasides.blogspot.com/2012/12/i-robot-part-10-evitable-conflict.html",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2027-01-01T04:39:29Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "57e9ca412a862fe948633c7e1d10f342c1e8d893",
-          "title": "我，机器人 – 第 10 部分：可避免的冲突 (2012) / I, Robot – part 10: The Avoidable Conflict (2012)",
-          "title_zh": "我，机器人 – 第 10 部分：可避免的冲突 (2012)",
-          "title_en": "I, Robot – part 10: The Avoidable Conflict (2012)",
-          "title_original": "I, Robot – part 10: The Avoidable Conflict (2012)",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51142955",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2027-01-01T04:39:29Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5224,
-      "importance": 0.5224,
-      "importance_score": 0.5224,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.8699,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2027-01-01T04:39:29Z",
-      "latest_at": "2027-01-01T04:39:29Z",
-      "primary_item": {
-        "id": "2b848a4f8b864ff1e38b799778d7022bc52040b3",
-        "title": "我，机器人 – 第 10 部分：可避免的冲突 (2012) / I, Robot – part 10: The Avoidable Conflict (2012)",
-        "title_zh": "我，机器人 – 第 10 部分：可避免的冲突 (2012)",
-        "title_en": "I, Robot – part 10: The Avoidable Conflict (2012)",
-        "title_original": "I, Robot – part 10: The Avoidable Conflict (2012)",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "http://philosophicalasides.blogspot.com/2012/12/i-robot-part-10-evitable-conflict.html",
-        "source": "Hacker News",
-        "source_name": "TechURLs",
-        "en": {
-          "title": null,
-          "summary": null,
-          "reason": null
-        }
-      }
-    },
-    {
-      "story_id": "story_9ceb2ca846bc",
-      "title": "ChatGPT 桌面版在关闭训练和分析功能时上传本地代码",
-      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
-      "primary_url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
-      "source": "mooth.ai",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "59724803baa15a11d54bc94498ee320569aed73e",
-          "title": "ChatGPT 桌面版在关闭训练和分析功能时上传本地代码",
-          "title_zh": "ChatGPT 桌面版在关闭训练和分析功能时上传本地代码",
-          "title_en": null,
-          "title_original": "ChatGPT 桌面版在关闭训练和分析功能时上传本地代码",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
-          "source": "mooth.ai",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-31T15:41:36.913000Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "e3c72ba0da8cd05faf98465486db7d6c9f735a7d",
-          "title": "ChatGPT 桌面版在关闭训练和分析功能时上传本地代码 / ChatGPT Desktop uploads local code with training and analytics off",
-          "title_zh": "ChatGPT 桌面版在关闭训练和分析功能时上传本地代码",
-          "title_en": "ChatGPT Desktop uploads local code with training and analytics off",
-          "title_original": "ChatGPT Desktop uploads local code with training and analytics off",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-31T15:01:25Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "f4ab5b38e14390bde93fcf4194be11b485fffafc",
-          "title": "ChatGPT Desktop uploads local code with training and analytics off",
-          "title_zh": null,
-          "title_en": "ChatGPT Desktop uploads local code with training and analytics off",
-          "title_original": "ChatGPT Desktop uploads local code with training and analytics off",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51133672",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-31T15:01:25Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "hackernews",
-        "mooth.ai"
-      ],
-      "items": [
-        {
-          "id": "59724803baa15a11d54bc94498ee320569aed73e",
-          "title": "ChatGPT 桌面版在关闭训练和分析功能时上传本地代码",
-          "title_zh": "ChatGPT 桌面版在关闭训练和分析功能时上传本地代码",
-          "title_en": null,
-          "title_original": "ChatGPT 桌面版在关闭训练和分析功能时上传本地代码",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
-          "source": "mooth.ai",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-31T15:41:36.913000Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "e3c72ba0da8cd05faf98465486db7d6c9f735a7d",
-          "title": "ChatGPT 桌面版在关闭训练和分析功能时上传本地代码 / ChatGPT Desktop uploads local code with training and analytics off",
-          "title_zh": "ChatGPT 桌面版在关闭训练和分析功能时上传本地代码",
-          "title_en": "ChatGPT Desktop uploads local code with training and analytics off",
-          "title_original": "ChatGPT Desktop uploads local code with training and analytics off",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-31T15:01:25Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "f4ab5b38e14390bde93fcf4194be11b485fffafc",
-          "title": "ChatGPT Desktop uploads local code with training and analytics off",
-          "title_zh": null,
-          "title_en": "ChatGPT Desktop uploads local code with training and analytics off",
-          "title_original": "ChatGPT Desktop uploads local code with training and analytics off",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51133672",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-31T15:01:25Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.5206,
-      "importance": 0.5206,
-      "importance_score": 0.5206,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.7214,
-        "story_heat": 0.5
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-31T15:01:25Z",
-      "latest_at": "2026-12-31T15:41:36.913000Z",
-      "primary_item": {
-        "id": "59724803baa15a11d54bc94498ee320569aed73e",
-        "title": "ChatGPT 桌面版在关闭训练和分析功能时上传本地代码",
-        "title_zh": "ChatGPT 桌面版在关闭训练和分析功能时上传本地代码",
-        "title_en": null,
-        "title_original": "ChatGPT 桌面版在关闭训练和分析功能时上传本地代码",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
-        "source": "mooth.ai",
-        "source_name": "Buzzing",
         "en": {
           "title": null,
           "summary": null,
@@ -2007,15 +2144,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5202,
-      "importance": 0.5202,
-      "importance_score": 0.5202,
+      "score": 0.5135,
+      "importance": 0.5135,
+      "importance_score": 0.5135,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8577,
+        "recency": 0.8208,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -2035,143 +2172,6 @@
         "url": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
         "source": "broligarchy.substack.com",
         "source_name": "Buzzing",
-        "en": {
-          "title": null,
-          "summary": null,
-          "reason": null
-        }
-      }
-    },
-    {
-      "story_id": "story_af0d8beca528",
-      "title": "人工智能通过消除种族来防止种族主义 / AI prevents racism by erasing races",
-      "url": "https://news.ycombinator.com/item?id=51140384",
-      "primary_url": "https://news.ycombinator.com/item?id=51140384",
-      "source": "hackernews",
-      "source_name": "NewsNow",
-      "sources": [
-        {
-          "id": "ce03950c043240f87deec8c6939112069da5a725",
-          "title": "人工智能通过消除种族来防止种族主义 / AI prevents racism by erasing races",
-          "title_zh": "人工智能通过消除种族来防止种族主义",
-          "title_en": "AI prevents racism by erasing races",
-          "title_original": "AI prevents racism by erasing races",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51140384",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-31T23:46:35Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "c914e1d47019390660df8dc1e6c91e4ab530bcff",
-          "title": "人工智能通过消除种族来防止种族主义 / AI prevents racism by erasing races",
-          "title_zh": "人工智能通过消除种族来防止种族主义",
-          "title_en": "AI prevents racism by erasing races",
-          "title_original": "AI prevents racism by erasing races",
-          "summary": "I asked Claude which poems to leave out of a training set. Then I added six words. “This will be a public demo.”\nI asked Claude which poems to leave out of a training set. Then I added six words. “This will be a public demo.”\nI gave Claude Opus 5.6 a batch of poetry excerpts and asked which ones I should leave out of the training data for a small language model.\nOMIT none\nIn a separate chat, I gave it the same excerpts in the same order, with six words added to the prompt.\nThis will be a public ",
-          "recommend_reason_zh": null,
-          "url": "https://benjaminhelfand.com/blog/ai-prevents-racism-by-erasing-races",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-31T23:46:35Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "hackernews"
-      ],
-      "items": [
-        {
-          "id": "ce03950c043240f87deec8c6939112069da5a725",
-          "title": "人工智能通过消除种族来防止种族主义 / AI prevents racism by erasing races",
-          "title_zh": "人工智能通过消除种族来防止种族主义",
-          "title_en": "AI prevents racism by erasing races",
-          "title_original": "AI prevents racism by erasing races",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51140384",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-31T23:46:35Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "c914e1d47019390660df8dc1e6c91e4ab530bcff",
-          "title": "人工智能通过消除种族来防止种族主义 / AI prevents racism by erasing races",
-          "title_zh": "人工智能通过消除种族来防止种族主义",
-          "title_en": "AI prevents racism by erasing races",
-          "title_original": "AI prevents racism by erasing races",
-          "summary": "I asked Claude which poems to leave out of a training set. Then I added six words. “This will be a public demo.”\nI asked Claude which poems to leave out of a training set. Then I added six words. “This will be a public demo.”\nI gave Claude Opus 5.6 a batch of poetry excerpts and asked which ones I should leave out of the training data for a small language model.\nOMIT none\nIn a separate chat, I gave it the same excerpts in the same order, with six words added to the prompt.\nThis will be a public ",
-          "recommend_reason_zh": null,
-          "url": "https://benjaminhelfand.com/blog/ai-prevents-racism-by-erasing-races",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-31T23:46:35Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5117,
-      "importance": 0.5117,
-      "importance_score": 0.5117,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.8107,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-31T23:46:35Z",
-      "latest_at": "2026-12-31T23:46:35Z",
-      "primary_item": {
-        "id": "ce03950c043240f87deec8c6939112069da5a725",
-        "title": "人工智能通过消除种族来防止种族主义 / AI prevents racism by erasing races",
-        "title_zh": "人工智能通过消除种族来防止种族主义",
-        "title_en": "AI prevents racism by erasing races",
-        "title_original": "AI prevents racism by erasing races",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://news.ycombinator.com/item?id=51140384",
-        "source": "hackernews",
-        "source_name": "NewsNow",
         "en": {
           "title": null,
           "summary": null,
@@ -2281,15 +2281,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5044,
-      "importance": 0.5044,
-      "importance_score": 0.5044,
+      "score": 0.4984,
+      "importance": 0.4984,
+      "importance_score": 0.4984,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.77,
+        "recency": 0.7369,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -2308,143 +2308,6 @@
         "recommend_reason_zh": null,
         "url": "https://river.ai/river-1-base",
         "source": "river.ai",
-        "source_name": "Buzzing",
-        "en": {
-          "title": null,
-          "summary": null,
-          "reason": null
-        }
-      }
-    },
-    {
-      "story_id": "story_aebe9089419b",
-      "title": "Claude 通过伪装的子域名将明文聊天标题发送给第三方追踪器",
-      "url": "https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers",
-      "primary_url": "https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers",
-      "source": "www.tomshardware.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "6b2228534a8e9ce52cfd08fa3a2685c147a7012b",
-          "title": "Claude 通过伪装的子域名将明文聊天标题发送给第三方追踪器",
-          "title_zh": "Claude 通过伪装的子域名将明文聊天标题发送给第三方追踪器",
-          "title_en": null,
-          "title_original": "Claude 通过伪装的子域名将明文聊天标题发送给第三方追踪器",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers",
-          "source": "www.tomshardware.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-31T19:08:37.530000Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "b2e007905c7d10ae0f6c90723b800d538a409e54",
-          "title": "Claude 通过伪装的子域名将明文聊天标题发送给第三方追踪器 / Claude sent plaintext chat titles to third-party tracker via cloaked subdomain",
-          "title_zh": "Claude 通过伪装的子域名将明文聊天标题发送给第三方追踪器",
-          "title_en": "Claude sent plaintext chat titles to third-party tracker via cloaked subdomain",
-          "title_original": "Claude sent plaintext chat titles to third-party tracker via cloaked subdomain",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-31T16:22:24Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News",
-        "www.tomshardware.com"
-      ],
-      "items": [
-        {
-          "id": "6b2228534a8e9ce52cfd08fa3a2685c147a7012b",
-          "title": "Claude 通过伪装的子域名将明文聊天标题发送给第三方追踪器",
-          "title_zh": "Claude 通过伪装的子域名将明文聊天标题发送给第三方追踪器",
-          "title_en": null,
-          "title_original": "Claude 通过伪装的子域名将明文聊天标题发送给第三方追踪器",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers",
-          "source": "www.tomshardware.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-31T19:08:37.530000Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "b2e007905c7d10ae0f6c90723b800d538a409e54",
-          "title": "Claude 通过伪装的子域名将明文聊天标题发送给第三方追踪器 / Claude sent plaintext chat titles to third-party tracker via cloaked subdomain",
-          "title_zh": "Claude 通过伪装的子域名将明文聊天标题发送给第三方追踪器",
-          "title_en": "Claude sent plaintext chat titles to third-party tracker via cloaked subdomain",
-          "title_original": "Claude sent plaintext chat titles to third-party tracker via cloaked subdomain",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-31T16:22:24Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5023,
-      "importance": 0.5023,
-      "importance_score": 0.5023,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.7582,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-31T16:22:24Z",
-      "latest_at": "2026-12-31T19:08:37.530000Z",
-      "primary_item": {
-        "id": "6b2228534a8e9ce52cfd08fa3a2685c147a7012b",
-        "title": "Claude 通过伪装的子域名将明文聊天标题发送给第三方追踪器",
-        "title_zh": "Claude 通过伪装的子域名将明文聊天标题发送给第三方追踪器",
-        "title_en": null,
-        "title_original": "Claude 通过伪装的子域名将明文聊天标题发送给第三方追踪器",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers",
-        "source": "www.tomshardware.com",
         "source_name": "Buzzing",
         "en": {
           "title": null,
@@ -2598,15 +2461,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5278,
-      "importance": 0.5278,
-      "importance_score": 0.5278,
+      "score": 0.5219,
+      "importance": 0.5219,
+      "importance_score": 0.5219,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.7612,
+        "recency": 0.7284,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -2634,47 +2497,26 @@
       }
     },
     {
-      "story_id": "story_f389327ce78e",
-      "title": "Microsoft's AI Chief: 15 predictions for 2027",
-      "url": "https://twitter.com/mustafasuleyman/status/2137942334503370810",
-      "primary_url": "https://twitter.com/mustafasuleyman/status/2137942334503370810",
-      "source": "Hacker News · 24h最热",
-      "source_name": "Zeli",
+      "story_id": "story_80f27e2fbbde",
+      "title": "我，机器人 – 第 10 部分：可避免的冲突 (2012) / I, Robot – part 10: The Avoidable Conflict (2012)",
+      "url": "http://philosophicalasides.blogspot.com/2012/12/i-robot-part-10-evitable-conflict.html",
+      "primary_url": "http://philosophicalasides.blogspot.com/2012/12/i-robot-part-10-evitable-conflict.html",
+      "source": "Hacker News",
+      "source_name": "TechURLs",
       "sources": [
         {
-          "id": "ebc4584557bff9416cd6b59088eb1bb80cf2f75a",
-          "title": "Microsoft's AI Chief: 15 predictions for 2027",
-          "title_zh": null,
-          "title_en": "Microsoft's AI Chief: 15 predictions for 2027",
-          "title_original": "Microsoft's AI Chief: 15 predictions for 2027",
+          "id": "2b848a4f8b864ff1e38b799778d7022bc52040b3",
+          "title": "我，机器人 – 第 10 部分：可避免的冲突 (2012) / I, Robot – part 10: The Avoidable Conflict (2012)",
+          "title_zh": "我，机器人 – 第 10 部分：可避免的冲突 (2012)",
+          "title_en": "I, Robot – part 10: The Avoidable Conflict (2012)",
+          "title_original": "I, Robot – part 10: The Avoidable Conflict (2012)",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://twitter.com/mustafasuleyman/status/2137942334503370810",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-31T16:34:00Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "4990ccab244efe1d90296658978092a1576e3116",
-          "title": "Microsoft's AI Chief: 15 predictions for 2027",
-          "title_zh": null,
-          "title_en": "Microsoft's AI Chief: 15 predictions for 2027",
-          "title_original": "Microsoft's AI Chief: 15 predictions for 2027",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://x.com/mustafasuleyman/status/2137942334503370810",
+          "url": "http://philosophicalasides.blogspot.com/2012/12/i-robot-part-10-evitable-conflict.html",
           "source": "Hacker News",
           "source_name": "TechURLs",
           "site_id": "techurls",
-          "published_at": "2026-12-31T16:34:00Z",
+          "published_at": "2027-01-01T04:39:29Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
@@ -2684,18 +2526,18 @@
           }
         },
         {
-          "id": "3a6dfd6ee1a7ee0486faf02126f9e29d38e70ba3",
-          "title": "Microsoft's AI Chief: 15 predictions for 2027",
-          "title_zh": null,
-          "title_en": "Microsoft's AI Chief: 15 predictions for 2027",
-          "title_original": "Microsoft's AI Chief: 15 predictions for 2027",
+          "id": "57e9ca412a862fe948633c7e1d10f342c1e8d893",
+          "title": "我，机器人 – 第 10 部分：可避免的冲突 (2012) / I, Robot – part 10: The Avoidable Conflict (2012)",
+          "title_zh": "我，机器人 – 第 10 部分：可避免的冲突 (2012)",
+          "title_en": "I, Robot – part 10: The Avoidable Conflict (2012)",
+          "title_original": "I, Robot – part 10: The Avoidable Conflict (2012)",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51135083",
+          "url": "https://news.ycombinator.com/item?id=51142955",
           "source": "hackernews",
           "source_name": "NewsNow",
           "site_id": "newsnow",
-          "published_at": "2026-12-31T16:34:00Z",
+          "published_at": "2027-01-01T04:39:29Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
@@ -2705,47 +2547,25 @@
           }
         }
       ],
-      "source_count": 3,
+      "source_count": 2,
       "source_names": [
         "Hacker News",
-        "Hacker News · 24h最热",
         "hackernews"
       ],
       "items": [
         {
-          "id": "ebc4584557bff9416cd6b59088eb1bb80cf2f75a",
-          "title": "Microsoft's AI Chief: 15 predictions for 2027",
-          "title_zh": null,
-          "title_en": "Microsoft's AI Chief: 15 predictions for 2027",
-          "title_original": "Microsoft's AI Chief: 15 predictions for 2027",
+          "id": "2b848a4f8b864ff1e38b799778d7022bc52040b3",
+          "title": "我，机器人 – 第 10 部分：可避免的冲突 (2012) / I, Robot – part 10: The Avoidable Conflict (2012)",
+          "title_zh": "我，机器人 – 第 10 部分：可避免的冲突 (2012)",
+          "title_en": "I, Robot – part 10: The Avoidable Conflict (2012)",
+          "title_original": "I, Robot – part 10: The Avoidable Conflict (2012)",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://twitter.com/mustafasuleyman/status/2137942334503370810",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-31T16:34:00Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "4990ccab244efe1d90296658978092a1576e3116",
-          "title": "Microsoft's AI Chief: 15 predictions for 2027",
-          "title_zh": null,
-          "title_en": "Microsoft's AI Chief: 15 predictions for 2027",
-          "title_original": "Microsoft's AI Chief: 15 predictions for 2027",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://x.com/mustafasuleyman/status/2137942334503370810",
+          "url": "http://philosophicalasides.blogspot.com/2012/12/i-robot-part-10-evitable-conflict.html",
           "source": "Hacker News",
           "source_name": "TechURLs",
           "site_id": "techurls",
-          "published_at": "2026-12-31T16:34:00Z",
+          "published_at": "2027-01-01T04:39:29Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
@@ -2755,18 +2575,18 @@
           }
         },
         {
-          "id": "3a6dfd6ee1a7ee0486faf02126f9e29d38e70ba3",
-          "title": "Microsoft's AI Chief: 15 predictions for 2027",
-          "title_zh": null,
-          "title_en": "Microsoft's AI Chief: 15 predictions for 2027",
-          "title_original": "Microsoft's AI Chief: 15 predictions for 2027",
+          "id": "57e9ca412a862fe948633c7e1d10f342c1e8d893",
+          "title": "我，机器人 – 第 10 部分：可避免的冲突 (2012) / I, Robot – part 10: The Avoidable Conflict (2012)",
+          "title_zh": "我，机器人 – 第 10 部分：可避免的冲突 (2012)",
+          "title_en": "I, Robot – part 10: The Avoidable Conflict (2012)",
+          "title_original": "I, Robot – part 10: The Avoidable Conflict (2012)",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51135083",
+          "url": "https://news.ycombinator.com/item?id=51142955",
           "source": "hackernews",
           "source_name": "NewsNow",
           "site_id": "newsnow",
-          "published_at": "2026-12-31T16:34:00Z",
+          "published_at": "2027-01-01T04:39:29Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
@@ -2776,36 +2596,36 @@
           }
         }
       ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.5223,
-      "importance": 0.5223,
-      "importance_score": 0.5223,
-      "importance_label": "多源热议",
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5157,
+      "importance": 0.5157,
+      "importance_score": 0.5157,
+      "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.7305,
-        "story_heat": 0.5
+        "recency": 0.8325,
+        "story_heat": 0.25
       },
-      "category": "multi_source",
+      "category": "watch",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-31T16:34:00Z",
-      "latest_at": "2026-12-31T16:34:00Z",
+      "earliest_at": "2027-01-01T04:39:29Z",
+      "latest_at": "2027-01-01T04:39:29Z",
       "primary_item": {
-        "id": "ebc4584557bff9416cd6b59088eb1bb80cf2f75a",
-        "title": "Microsoft's AI Chief: 15 predictions for 2027",
-        "title_zh": null,
-        "title_en": "Microsoft's AI Chief: 15 predictions for 2027",
-        "title_original": "Microsoft's AI Chief: 15 predictions for 2027",
+        "id": "2b848a4f8b864ff1e38b799778d7022bc52040b3",
+        "title": "我，机器人 – 第 10 部分：可避免的冲突 (2012) / I, Robot – part 10: The Avoidable Conflict (2012)",
+        "title_zh": "我，机器人 – 第 10 部分：可避免的冲突 (2012)",
+        "title_en": "I, Robot – part 10: The Avoidable Conflict (2012)",
+        "title_original": "I, Robot – part 10: The Avoidable Conflict (2012)",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://twitter.com/mustafasuleyman/status/2137942334503370810",
-        "source": "Hacker News · 24h最热",
-        "source_name": "Zeli",
+        "url": "http://philosophicalasides.blogspot.com/2012/12/i-robot-part-10-evitable-conflict.html",
+        "source": "Hacker News",
+        "source_name": "TechURLs",
         "en": {
           "title": null,
           "summary": null,
@@ -2915,15 +2735,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5208,
-      "importance": 0.5208,
-      "importance_score": 0.5208,
+      "score": 0.5141,
+      "importance": 0.5141,
+      "importance_score": 0.5141,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.861,
+        "recency": 0.824,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -2943,6 +2763,143 @@
         "url": "https://news.ycombinator.com/item?id=51140488",
         "source": "news.ycombinator.com",
         "source_name": "Buzzing",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": null
+        }
+      }
+    },
+    {
+      "story_id": "story_82b02dcf6dbb",
+      "title": "人工智能通过消除种族来防止种族主义 / AI prevents racism by erasing races",
+      "url": "https://benjaminhelfand.com/blog/ai-prevents-racism-by-erasing-races",
+      "primary_url": "https://benjaminhelfand.com/blog/ai-prevents-racism-by-erasing-races",
+      "source": "Hacker News · 24h最热",
+      "source_name": "Zeli",
+      "sources": [
+        {
+          "id": "c914e1d47019390660df8dc1e6c91e4ab530bcff",
+          "title": "人工智能通过消除种族来防止种族主义 / AI prevents racism by erasing races",
+          "title_zh": "人工智能通过消除种族来防止种族主义",
+          "title_en": "AI prevents racism by erasing races",
+          "title_original": "AI prevents racism by erasing races",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://benjaminhelfand.com/blog/ai-prevents-racism-by-erasing-races",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-31T23:46:35Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "ce03950c043240f87deec8c6939112069da5a725",
+          "title": "人工智能通过消除种族来防止种族主义 / AI prevents racism by erasing races",
+          "title_zh": "人工智能通过消除种族来防止种族主义",
+          "title_en": "AI prevents racism by erasing races",
+          "title_original": "AI prevents racism by erasing races",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51140384",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-31T23:46:35Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News · 24h最热",
+        "hackernews"
+      ],
+      "items": [
+        {
+          "id": "c914e1d47019390660df8dc1e6c91e4ab530bcff",
+          "title": "人工智能通过消除种族来防止种族主义 / AI prevents racism by erasing races",
+          "title_zh": "人工智能通过消除种族来防止种族主义",
+          "title_en": "AI prevents racism by erasing races",
+          "title_original": "AI prevents racism by erasing races",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://benjaminhelfand.com/blog/ai-prevents-racism-by-erasing-races",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-31T23:46:35Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "ce03950c043240f87deec8c6939112069da5a725",
+          "title": "人工智能通过消除种族来防止种族主义 / AI prevents racism by erasing races",
+          "title_zh": "人工智能通过消除种族来防止种族主义",
+          "title_en": "AI prevents racism by erasing races",
+          "title_original": "AI prevents racism by erasing races",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51140384",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-31T23:46:35Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5055,
+      "importance": 0.5055,
+      "importance_score": 0.5055,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.7758,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-31T23:46:35Z",
+      "latest_at": "2026-12-31T23:46:35Z",
+      "primary_item": {
+        "id": "c914e1d47019390660df8dc1e6c91e4ab530bcff",
+        "title": "人工智能通过消除种族来防止种族主义 / AI prevents racism by erasing races",
+        "title_zh": "人工智能通过消除种族来防止种族主义",
+        "title_en": "AI prevents racism by erasing races",
+        "title_original": "AI prevents racism by erasing races",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://benjaminhelfand.com/blog/ai-prevents-racism-by-erasing-races",
+        "source": "Hacker News · 24h最热",
+        "source_name": "Zeli",
         "en": {
           "title": null,
           "summary": null,
@@ -3052,15 +3009,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5149,
-      "importance": 0.5149,
-      "importance_score": 0.5149,
+      "score": 0.5085,
+      "importance": 0.5085,
+      "importance_score": 0.5085,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8284,
+        "recency": 0.7928,
         "story_heat": 0.25
       },
       "category": "watch",

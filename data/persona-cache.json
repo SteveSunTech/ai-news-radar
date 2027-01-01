@@ -1,36 +1,6 @@
 {
   "version": 1,
   "entries": {
-    "story_eefa9f54821b|pragmatic|0a5c5b24": {
-      "score": 62,
-      "review": "补丁版本号更新，无功能说明；用 Codex CLI 的顺手升级，别指望新能力。",
-      "title_hash": "56950316",
-      "scored_at": "2026-12-11T16:42:03.502635Z"
-    },
-    "story_47abc8c770c9|pragmatic|0a5c5b24": {
-      "score": 40,
-      "review": "电网调度研究，没开源模型也没接口，看完只能知道 DeepMind 在忙啥。",
-      "title_hash": "df9d6f72",
-      "scored_at": "2026-12-11T16:42:05.805426Z"
-    },
-    "story_2c69dc151c79|pragmatic|0a5c5b24": {
-      "score": 50,
-      "review": "多智能体通信的架构思考文，不是能 clone 的工具，搭 swarm 前扫一眼就够。",
-      "title_hash": "a18be9b6",
-      "scored_at": "2026-12-11T16:42:07.553747Z"
-    },
-    "story_4db21c02bd18|pragmatic|0a5c5b24": {
-      "score": 32,
-      "review": "未发布模型的安全奇闻，没有接口也没代码，改不了你今天的活。",
-      "title_hash": "4161d220",
-      "scored_at": "2026-12-11T16:42:08.983099Z"
-    },
-    "story_09f41cce81af|pragmatic|0a5c5b24": {
-      "score": 68,
-      "review": "供应链安全有了自查入口，建议花两分钟查下谁还攥着你包的发布权。",
-      "title_hash": "526057b1",
-      "scored_at": "2026-12-11T16:42:09.703554Z"
-    },
     "story_12f3ef645335|pragmatic|0a5c5b24": {
       "score": 88,
       "review": "新模型已上线，先拿现有评测集跑一遍对比，再决定要不要切主力。",
