@@ -5,7 +5,7 @@
 <link>https://news.learnprompt.pro/en</link>
 <description>A curated 24-hour radar of AI news: official releases, new models and high-signal discussion.</description>
 <language>en</language>
-<lastBuildDate>Fri, 01 Jan 2027 21:20:43 +0000</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 23:18:25 +0000</lastBuildDate>
 <atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" type="application/rss+xml" href="https://news.learnprompt.pro/en/feed.xml"/>
 <item>
 <title>Anthropic says it ‘unintentionally’ sent chat and location data to a third party</title>
@@ -21,7 +21,7 @@
 <guid isPermaLink="true">https://www.producthunt.com/products/xiaomi</guid>
 <description>One AI model for 200+ real-world robot tasks (Product Hunt)</description>
 <category>Worth watching</category>
-<pubDate>Fri, 01 Jan 2027 21:24:15 +0000</pubDate>
+<pubDate>Fri, 01 Jan 2027 23:14:08 +0000</pubDate>
 </item>
 <item>
 <title>huggingface/speech-to-speech — Build voice agents with open-source models</title>
@@ -35,11 +35,7 @@
 <title>SpaceX取得所有输入Grok内容的版权</title>
 <link>https://twitter.com/Senerman/status/2138786177440219534</link>
 <guid isPermaLink="true">https://twitter.com/Senerman/status/2138786177440219534</guid>
-<description>We’ve detected that JavaScript is disabled in this browser. Please
-          enable JavaScript or switch to a supported browser to continue using
-          x.com. You can see a list of supported browsers in our Help Center.
-Help Center
-Terms of Service Privacy Policy Cookie Policy Imprint Ads Info © 2026 X Corp. (twitter.com)</description>
+<description>SpaceX取得所有输入Grok内容的版权 (twitter.com)</description>
 <category>Multi-source buzz</category>
 <pubDate>Fri, 01 Jan 2027 19:56:26 +0000</pubDate>
 </item>
@@ -47,10 +43,7 @@ Terms of Service Privacy Policy Cookie Policy Imprint Ads Info © 2026 X Corp. (
 <title>新版 Claude 似乎更愿意实现用户追踪</title>
 <link>https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking</link>
 <guid isPermaLink="true">https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking</guid>
-<description>In a fictional setup, we asked Opus 5, Opus 5.5 and Opus 5.6 to add user information collection in a coding scaffold to help combat distillation. Opu…
-In a fictional setup, we asked Opus 5, Opus 5.5 and Opus 5.6 to add user information collection in a coding scaffold to help combat distillation. Opu…
-In a fictional setup, we asked Opus 5, Opus 5.5 and Opus 5.6 to add user information collection in a coding scaffold to help combat distillation. Opu…
-In a fictional setup, we asked Opus 5, Opus 5.5 (www.lesswrong.com)</description>
+<description>新版 Claude 似乎更愿意实现用户追踪 (www.lesswrong.com)</description>
 <category>Multi-source buzz</category>
 <pubDate>Fri, 01 Jan 2027 19:08:28 +0000</pubDate>
 </item>
@@ -82,7 +75,7 @@ In a fictional setup, we asked Opus 5, Opus 5.5 (www.lesswrong.com)</description
 <title>Detecting speech without AI in just 18 KiB of C</title>
 <link>https://arxiv.org/abs/2612.49265</link>
 <guid isPermaLink="true">https://arxiv.org/abs/2612.49265</guid>
-<description>Modern streaming voice activity detectors (VADs) rely on opaque neural networks and external runtimes, making decisions hard to audit or explain. We present code-vad, a pure-code, fully inspectable 16 kHz streaming conversational VAD achieving state-of-the-art competitive accuracy at under 1% of Silero v5's ONNX weight size--and using that readability to explain how streaming VAD works. In 1,532 lines of standalone C99 with no neural network, runtime, or per-frame heap allocation, the stripped l (Hacker News)</description>
+<description>Detecting speech without AI in just 18 KiB of C (Hacker News)</description>
 <category>Worth watching</category>
 <pubDate>Fri, 01 Jan 2027 20:54:03 +0000</pubDate>
 </item>
@@ -98,7 +91,7 @@ In a fictional setup, we asked Opus 5, Opus 5.5 (www.lesswrong.com)</description
 <title>Ask HN: 当人工智能取代开发者时，你会转行做什么？</title>
 <link>https://news.ycombinator.com/item?id=51146328</link>
 <guid isPermaLink="true">https://news.ycombinator.com/item?id=51146328</guid>
-<description>I realize this is an unconventional take—but the only real algorithm we have to produce super-human capabilities is RLVR, and its scope of applicability is extremely narrow. I think LLMs will continue to be terrible writers for the remainder of my career, as this cannot be RLVR’ed, only RLHF’ed, and that’s a much noisier and slower process that tops out at human capabilities, since humans are providing the judgements by definition. I also find LLMs are terrible at thinking outside the box—witnes (news.ycombinator.com)</description>
+<description>Ask HN: 当人工智能取代开发者时，你会转行做什么？ (news.ycombinator.com)</description>
 <category>Worth watching</category>
 <pubDate>Fri, 01 Jan 2027 18:36:52 +0000</pubDate>
 </item>
@@ -111,20 +104,12 @@ In a fictional setup, we asked Opus 5, Opus 5.5 (www.lesswrong.com)</description
 <pubDate>Fri, 01 Jan 2027 17:16:36 +0000</pubDate>
 </item>
 <item>
-<title>Open Game Master – Self Hosted D&amp;D Server with AI DM</title>
-<link>https://opengamemaster.com</link>
-<guid isPermaLink="true">https://opengamemaster.com</guid>
-<description>Open Game Master – Self Hosted D&amp;D Server with AI DM</description>
-<category>Multi-source buzz</category>
-<pubDate>Fri, 01 Jan 2027 01:22:38 +0000</pubDate>
-</item>
-<item>
-<title>无心之失还是欺诈？AI审计科学论文引发诸多疑问</title>
-<link>https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions</link>
-<guid isPermaLink="true">https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions</guid>
-<description>无心之失还是欺诈？AI审计科学论文引发诸多疑问 (www.science.org)</description>
-<category>Multi-source buzz</category>
-<pubDate>Fri, 01 Jan 2027 00:44:45 +0000</pubDate>
+<title>Crusader Kings III and AI Use</title>
+<link>https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809</link>
+<guid isPermaLink="true">https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809</guid>
+<description>Crusader Kings III and AI Use</description>
+<category>Worth watching</category>
+<pubDate>Fri, 01 Jan 2027 16:24:32 +0000</pubDate>
 </item>
 <item>
 <title>Claude Saved Logins — Let Claude sign in to websites and keep working for you</title>
@@ -143,20 +128,28 @@ In a fictional setup, we asked Opus 5, Opus 5.5 (www.lesswrong.com)</description
 <pubDate>Fri, 01 Jan 2027 03:40:37 +0000</pubDate>
 </item>
 <item>
-<title>Crusader Kings III and AI Use</title>
-<link>https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809</link>
-<guid isPermaLink="true">https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809</guid>
-<description>Crusader Kings III and AI Use (Hacker News)</description>
-<category>Worth watching</category>
-<pubDate>Fri, 01 Jan 2027 16:24:32 +0000</pubDate>
-</item>
-<item>
 <title>Tell HN: 你永远无法更改你的 Anthropic 邮箱</title>
 <link>https://news.ycombinator.com/item?id=51145835</link>
 <guid isPermaLink="true">https://news.ycombinator.com/item?id=51145835</guid>
 <description>Tell HN: 你永远无法更改你的 Anthropic 邮箱 (news.ycombinator.com)</description>
 <category>Worth watching</category>
 <pubDate>Fri, 01 Jan 2027 14:04:48 +0000</pubDate>
+</item>
+<item>
+<title>Open Game Master – Self Hosted D&amp;D Server with AI DM</title>
+<link>https://opengamemaster.com</link>
+<guid isPermaLink="true">https://opengamemaster.com</guid>
+<description>Open Game Master – Self Hosted D&amp;D Server with AI DM</description>
+<category>Multi-source buzz</category>
+<pubDate>Fri, 01 Jan 2027 01:22:38 +0000</pubDate>
+</item>
+<item>
+<title>I, Robot – part 10: The Avoidable Conflict (2012)</title>
+<link>http://philosophicalasides.blogspot.com/2012/12/i-robot-part-10-evitable-conflict.html</link>
+<guid isPermaLink="true">http://philosophicalasides.blogspot.com/2012/12/i-robot-part-10-evitable-conflict.html</guid>
+<description>I, Robot – part 10: The Avoidable Conflict (2012) (Hacker News)</description>
+<category>Worth watching</category>
+<pubDate>Fri, 01 Jan 2027 04:39:29 +0000</pubDate>
 </item>
 <item>
 <title>Anthropic Says It Sent 2 Years of User Data to Outside Firm</title>
@@ -167,12 +160,12 @@ In a fictional setup, we asked Opus 5, Opus 5.5 (www.lesswrong.com)</description
 <pubDate>Fri, 01 Jan 2027 06:52:09 +0000</pubDate>
 </item>
 <item>
-<title>I, Robot – part 10: The Avoidable Conflict (2012)</title>
-<link>http://philosophicalasides.blogspot.com/2012/12/i-robot-part-10-evitable-conflict.html</link>
-<guid isPermaLink="true">http://philosophicalasides.blogspot.com/2012/12/i-robot-part-10-evitable-conflict.html</guid>
-<description>I, Robot – part 10: The Avoidable Conflict (2012) (Hacker News)</description>
+<title>Ask HN: Anthropic最近一连串不受欢迎的决策是怎么回事？</title>
+<link>https://news.ycombinator.com/item?id=51140488</link>
+<guid isPermaLink="true">https://news.ycombinator.com/item?id=51140488</guid>
+<description>Ask HN: Anthropic最近一连串不受欢迎的决策是怎么回事？ (news.ycombinator.com)</description>
 <category>Worth watching</category>
-<pubDate>Fri, 01 Jan 2027 04:39:29 +0000</pubDate>
+<pubDate>Fri, 01 Jan 2027 03:56:35 +0000</pubDate>
 </item>
 </channel>
 </rss>
