@@ -7,30 +7,6 @@
       "title_hash": "56950316",
       "scored_at": "2026-12-11T16:42:03.502635Z"
     },
-    "story_e17dc7edc6cd|pragmatic|0a5c5b24": {
-      "score": 66,
-      "review": "PB级数据搬迁的实操思路，做大规模数据集迁移的可抄作业；没有现成工具就别专门跑一趟。",
-      "title_hash": "864ca9ba",
-      "scored_at": "2026-12-11T12:17:53.407968Z"
-    },
-    "story_af4ab249baee|pragmatic|0a5c5b24": {
-      "score": 55,
-      "review": "租卡或加监控条款，做算力采购的盯紧合同；方案未落地，现有云服务暂不受影响。",
-      "title_hash": "bee414e9",
-      "scored_at": "2026-12-11T12:17:55.359380Z"
-    },
-    "story_dc4bd39fabb8|cynic|f4237a62": {
-      "score": 52,
-      "review": "图像生成进补全框，模型是谁、额度多少、要多少算力，公告一个字没提。",
-      "title_hash": "0b843285",
-      "scored_at": "2026-12-11T12:17:57.191659Z"
-    },
-    "story_dc4bd39fabb8|paper-police|966065bf": {
-      "score": 34,
-      "review": "官方 changelog 只说功能上线，没有能力边界、评测数据或第三方验证，无法核查实际效果。",
-      "title_hash": "0b843285",
-      "scored_at": "2026-12-11T12:17:58.656128Z"
-    },
     "story_47abc8c770c9|pragmatic|0a5c5b24": {
       "score": 40,
       "review": "电网调度研究，没开源模型也没接口，看完只能知道 DeepMind 在忙啥。",

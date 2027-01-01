@@ -1,148 +1,11 @@
 {
-  "generated_at": "2027-01-01T11:18:24.289085Z",
+  "generated_at": "2027-01-01T14:18:35.119601Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
     {
-      "story_id": "story_86bfe31473c5",
-      "title": "Changing one word flips AI detector Pangram's verdict from 100 percent AI to fully human",
-      "url": "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human",
-      "primary_url": "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human",
-      "source": "The Decoder AI News",
-      "source_name": "Curated Media",
-      "sources": [
-        {
-          "id": "9e629da5da989a78b3ef5ded76cd7e00add9834c",
-          "title": "Changing one word flips AI detector Pangram's verdict from 100 percent AI to fully human",
-          "title_zh": null,
-          "title_en": "Changing one word flips AI detector Pangram's verdict from 100 percent AI to fully human",
-          "title_original": "Changing one word flips AI detector Pangram's verdict from 100 percent AI to fully human",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human",
-          "source": "The Decoder AI News",
-          "source_name": "Curated Media",
-          "site_id": "curated_media",
-          "published_at": "2026-12-31T12:33:29Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "d25c3cebacd3c00ee66301c5f602ad884c00688a",
-          "title": "Changing one word flips AI detector Pangram's verdict from 100% AI to human",
-          "title_zh": null,
-          "title_en": "Changing one word flips AI detector Pangram's verdict from 100% AI to human",
-          "title_original": "Changing one word flips AI detector Pangram's verdict from 100% AI to human",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-31T15:09:57Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "The Decoder AI News"
-      ],
-      "items": [
-        {
-          "id": "9e629da5da989a78b3ef5ded76cd7e00add9834c",
-          "title": "Changing one word flips AI detector Pangram's verdict from 100 percent AI to fully human",
-          "title_zh": null,
-          "title_en": "Changing one word flips AI detector Pangram's verdict from 100 percent AI to fully human",
-          "title_original": "Changing one word flips AI detector Pangram's verdict from 100 percent AI to fully human",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human",
-          "source": "The Decoder AI News",
-          "source_name": "Curated Media",
-          "site_id": "curated_media",
-          "published_at": "2026-12-31T12:33:29Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "d25c3cebacd3c00ee66301c5f602ad884c00688a",
-          "title": "Changing one word flips AI detector Pangram's verdict from 100% AI to human",
-          "title_zh": null,
-          "title_en": "Changing one word flips AI detector Pangram's verdict from 100% AI to human",
-          "title_original": "Changing one word flips AI detector Pangram's verdict from 100% AI to human",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-31T15:09:57Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5984,
-      "importance": 0.5984,
-      "importance_score": 0.5984,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.5472,
-        "source_tier": 0.58,
-        "ai_relevance": 0.76,
-        "recency": 0.72,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-31T12:33:29Z",
-      "latest_at": "2026-12-31T15:09:57Z",
-      "primary_item": {
-        "id": "9e629da5da989a78b3ef5ded76cd7e00add9834c",
-        "title": "Changing one word flips AI detector Pangram's verdict from 100 percent AI to fully human",
-        "title_zh": null,
-        "title_en": "Changing one word flips AI detector Pangram's verdict from 100 percent AI to fully human",
-        "title_original": "Changing one word flips AI detector Pangram's verdict from 100 percent AI to fully human",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human",
-        "source": "The Decoder AI News",
-        "source_name": "Curated Media",
-        "en": {
-          "title": null,
-          "summary": null,
-          "reason": null
-        }
-      }
-    },
-    {
       "story_id": "story_72f13882288c",
-      "title": "huggingface/speech-to-speech — Build voice agents with open-source models",
+      "title": "Huggingface/speech-to-speech — 使用开源模型构建语音代理 / huggingface/speech-to-speech — Build voice agents with open-source models",
       "url": "https://github.com/huggingface/speech-to-speech",
       "primary_url": "https://github.com/huggingface/speech-to-speech",
       "source": "GitHub Trending",
@@ -150,8 +13,8 @@
       "sources": [
         {
           "id": "a852a2e2037a9be5ad10d6d95e5e2cccd2c5e030",
-          "title": "huggingface/speech-to-speech — Build voice agents with open-source models",
-          "title_zh": null,
+          "title": "Huggingface/speech-to-speech — 使用开源模型构建语音代理 / huggingface/speech-to-speech — Build voice agents with open-source models",
+          "title_zh": "Huggingface/speech-to-speech — 使用开源模型构建语音代理",
           "title_en": "huggingface/speech-to-speech — Build voice agents with open-source models",
           "title_original": "huggingface/speech-to-speech — Build voice agents with open-source models",
           "summary": "Build voice agents with open-source models",
@@ -199,8 +62,8 @@
       "items": [
         {
           "id": "a852a2e2037a9be5ad10d6d95e5e2cccd2c5e030",
-          "title": "huggingface/speech-to-speech — Build voice agents with open-source models",
-          "title_zh": null,
+          "title": "Huggingface/speech-to-speech — 使用开源模型构建语音代理 / huggingface/speech-to-speech — Build voice agents with open-source models",
+          "title_zh": "Huggingface/speech-to-speech — 使用开源模型构建语音代理",
           "title_en": "huggingface/speech-to-speech — Build voice agents with open-source models",
           "title_original": "huggingface/speech-to-speech — Build voice agents with open-source models",
           "summary": "Build voice agents with open-source models",
@@ -242,15 +105,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5942,
-      "importance": 0.5942,
-      "importance_score": 0.5942,
+      "score": 0.5866,
+      "importance": 0.5866,
+      "importance_score": 0.5866,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.54,
         "ai_relevance": 0.65,
-        "recency": 1.0,
+        "recency": 0.9576,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -261,8 +124,8 @@
       "latest_at": "2027-01-01T11:22:15.755000Z",
       "primary_item": {
         "id": "a852a2e2037a9be5ad10d6d95e5e2cccd2c5e030",
-        "title": "huggingface/speech-to-speech — Build voice agents with open-source models",
-        "title_zh": null,
+        "title": "Huggingface/speech-to-speech — 使用开源模型构建语音代理 / huggingface/speech-to-speech — Build voice agents with open-source models",
+        "title_zh": "Huggingface/speech-to-speech — 使用开源模型构建语音代理",
         "title_en": "huggingface/speech-to-speech — Build voice agents with open-source models",
         "title_original": "huggingface/speech-to-speech — Build voice agents with open-source models",
         "summary": "Build voice agents with open-source models",
@@ -379,15 +242,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5823,
-      "importance": 0.5823,
-      "importance_score": 0.5823,
+      "score": 0.5758,
+      "importance": 0.5758,
+      "importance_score": 0.5758,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.5112,
         "source_tier": 0.5,
         "ai_relevance": 0.71,
-        "recency": 0.844,
+        "recency": 0.8082,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -428,7 +291,7 @@
           "title_zh": "Google 将同意视为 AI 竞赛中的“减速带”——这是一次 10 亿美元的误判",
           "title_en": null,
           "title_original": "Google 将同意视为 AI 竞赛中的“减速带”——这是一次 10 亿美元的误判",
-          "summary": "Title: Google treated consent as a ‘speed bump’ in the AI race – a $1bn miscalculation\nPublished Time: 2026-12-31T12:00:49.000Z\nA t the close of 2024, [Google](https://www.theguardian.com/technology/google) executives were worried the company’s AI assistant, Gemini, wasn’t growing fast enough. But the tech giant had something few of its rivals in artificial intelligence had – a captive audience of tens of millions of children and students who already used Google’s education apps.\nTo juice Gemini",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
           "source": "www.theguardian.com",
@@ -499,7 +362,7 @@
           "title_zh": "Google 将同意视为 AI 竞赛中的“减速带”——这是一次 10 亿美元的误判",
           "title_en": null,
           "title_original": "Google 将同意视为 AI 竞赛中的“减速带”——这是一次 10 亿美元的误判",
-          "summary": "Title: Google treated consent as a ‘speed bump’ in the AI race – a $1bn miscalculation\nPublished Time: 2026-12-31T12:00:49.000Z\nA t the close of 2024, [Google](https://www.theguardian.com/technology/google) executives were worried the company’s AI assistant, Gemini, wasn’t growing fast enough. But the tech giant had something few of its rivals in artificial intelligence had – a captive audience of tens of millions of children and students who already used Google’s education apps.\nTo juice Gemini",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
           "source": "www.theguardian.com",
@@ -559,15 +422,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.569,
-      "importance": 0.569,
-      "importance_score": 0.569,
+      "score": 0.5614,
+      "importance": 0.5614,
+      "importance_score": 0.5614,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.99,
+        "recency": 0.948,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -582,11 +445,148 @@
         "title_zh": "Google 将同意视为 AI 竞赛中的“减速带”——这是一次 10 亿美元的误判",
         "title_en": null,
         "title_original": "Google 将同意视为 AI 竞赛中的“减速带”——这是一次 10 亿美元的误判",
-        "summary": "Title: Google treated consent as a ‘speed bump’ in the AI race – a $1bn miscalculation\nPublished Time: 2026-12-31T12:00:49.000Z\nA t the close of 2024, [Google](https://www.theguardian.com/technology/google) executives were worried the company’s AI assistant, Gemini, wasn’t growing fast enough. But the tech giant had something few of its rivals in artificial intelligence had – a captive audience of tens of millions of children and students who already used Google’s education apps.\nTo juice Gemini",
+        "summary": null,
         "recommend_reason_zh": null,
         "url": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
         "source": "www.theguardian.com",
         "source_name": "Buzzing",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": null
+        }
+      }
+    },
+    {
+      "story_id": "story_a4180d7a7335",
+      "title": "Claude 保存的登录信息 — 让 Claude 登录网站并继续为您工作 / Claude Saved Logins — Let Claude sign in to websites and keep working for you",
+      "url": "https://www.producthunt.com/products/claude",
+      "primary_url": "https://www.producthunt.com/products/claude",
+      "source": "Product Hunt",
+      "source_name": "Product Hunt",
+      "sources": [
+        {
+          "id": "4548b1e0fbd139f3bff9bad968786886db54e093",
+          "title": "Claude 保存的登录信息 — 让 Claude 登录网站并继续为您工作 / Claude Saved Logins — Let Claude sign in to websites and keep working for you",
+          "title_zh": "Claude 保存的登录信息 — 让 Claude 登录网站并继续为您工作",
+          "title_en": "Claude Saved Logins — Let Claude sign in to websites and keep working for you",
+          "title_original": "Claude Saved Logins — Let Claude sign in to websites and keep working for you",
+          "summary": "Let Claude sign in to websites and keep working for you",
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/claude",
+          "source": "Product Hunt",
+          "source_name": "Product Hunt",
+          "site_id": "producthunt",
+          "published_at": "2026-12-27T19:10:47Z",
+          "updated_at": "2026-12-31T23:39:33Z",
+          "recency_basis": "updated_at",
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "7c8431d8a57492fd1dd62a336091ff53bd83d322",
+          "title": "Claude Live Translation",
+          "title_zh": null,
+          "title_en": "Claude Live Translation",
+          "title_original": "Claude Live Translation",
+          "summary": "Title: Just a moment...\nWarning: Target URL returned error 403: Forbidden\n## Performing security verification\nThis website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot.\n## Incompatible browser extension or network configuration\nYour browser extensions or network settings have blocked the security verification process required by www.producthunt.com. To resolve this, try the following steps:\nTemporarily disable brow",
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/claude",
+          "source": "producthunt",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2027-01-01T14:23:27.389000Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Product Hunt",
+        "producthunt"
+      ],
+      "items": [
+        {
+          "id": "4548b1e0fbd139f3bff9bad968786886db54e093",
+          "title": "Claude 保存的登录信息 — 让 Claude 登录网站并继续为您工作 / Claude Saved Logins — Let Claude sign in to websites and keep working for you",
+          "title_zh": "Claude 保存的登录信息 — 让 Claude 登录网站并继续为您工作",
+          "title_en": "Claude Saved Logins — Let Claude sign in to websites and keep working for you",
+          "title_original": "Claude Saved Logins — Let Claude sign in to websites and keep working for you",
+          "summary": "Let Claude sign in to websites and keep working for you",
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/claude",
+          "source": "Product Hunt",
+          "source_name": "Product Hunt",
+          "site_id": "producthunt",
+          "published_at": "2026-12-27T19:10:47Z",
+          "updated_at": "2026-12-31T23:39:33Z",
+          "recency_basis": "updated_at",
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "7c8431d8a57492fd1dd62a336091ff53bd83d322",
+          "title": "Claude Live Translation",
+          "title_zh": null,
+          "title_en": "Claude Live Translation",
+          "title_original": "Claude Live Translation",
+          "summary": "Title: Just a moment...\nWarning: Target URL returned error 403: Forbidden\n## Performing security verification\nThis website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot.\n## Incompatible browser extension or network configuration\nYour browser extensions or network settings have blocked the security verification process required by www.producthunt.com. To resolve this, try the following steps:\nTemporarily disable brow",
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/claude",
+          "source": "producthunt",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2027-01-01T14:23:27.389000Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5599,
+      "importance": 0.5599,
+      "importance_score": 0.5599,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.54,
+        "ai_relevance": 0.65,
+        "recency": 0.8093,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-31T23:39:33Z",
+      "latest_at": "2027-01-01T14:23:27.389000Z",
+      "primary_item": {
+        "id": "4548b1e0fbd139f3bff9bad968786886db54e093",
+        "title": "Claude 保存的登录信息 — 让 Claude 登录网站并继续为您工作 / Claude Saved Logins — Let Claude sign in to websites and keep working for you",
+        "title_zh": "Claude 保存的登录信息 — 让 Claude 登录网站并继续为您工作",
+        "title_en": "Claude Saved Logins — Let Claude sign in to websites and keep working for you",
+        "title_original": "Claude Saved Logins — Let Claude sign in to websites and keep working for you",
+        "summary": "Let Claude sign in to websites and keep working for you",
+        "recommend_reason_zh": null,
+        "url": "https://www.producthunt.com/products/claude",
+        "source": "Product Hunt",
+        "source_name": "Product Hunt",
         "en": {
           "title": null,
           "summary": null,
@@ -646,8 +646,8 @@
         },
         {
           "id": "0e6ad8828abae68975c807a73453532e521044f2",
-          "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
-          "title_zh": null,
+          "title": "Codex Desktop 在禁用分析的情况下将原始 Git 差异发送到分析 / Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+          "title_zh": "Codex Desktop 在禁用分析的情况下将原始 Git 差异发送到分析",
           "title_en": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
           "title_original": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
           "summary": null,
@@ -717,8 +717,8 @@
         },
         {
           "id": "0e6ad8828abae68975c807a73453532e521044f2",
-          "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
-          "title_zh": null,
+          "title": "Codex Desktop 在禁用分析的情况下将原始 Git 差异发送到分析 / Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+          "title_zh": "Codex Desktop 在禁用分析的情况下将原始 Git 差异发送到分析",
           "title_en": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
           "title_original": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
           "summary": null,
@@ -739,15 +739,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5649,
-      "importance": 0.5649,
-      "importance_score": 0.5649,
+      "score": 0.5576,
+      "importance": 0.5576,
+      "importance_score": 0.5576,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9675,
+        "recency": 0.9264,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -766,6 +766,143 @@
         "recommend_reason_zh": null,
         "url": "https://github.com/openai/codex/issues/71902",
         "source": "github.com",
+        "source_name": "Buzzing",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": null
+        }
+      }
+    },
+    {
+      "story_id": "story_41ccb4a64b9c",
+      "title": "Tell HN: 你永远无法更改你的 Anthropic 邮箱",
+      "url": "https://news.ycombinator.com/item?id=51145835",
+      "primary_url": "https://news.ycombinator.com/item?id=51145835",
+      "source": "news.ycombinator.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "e6d001a9e635aa6e80cda85107d7a6d6f835cb3d",
+          "title": "Tell HN: 你永远无法更改你的 Anthropic 邮箱",
+          "title_zh": "Tell HN: 你永远无法更改你的 Anthropic 邮箱",
+          "title_en": null,
+          "title_original": "Tell HN: 你永远无法更改你的 Anthropic 邮箱",
+          "summary": "I cannot believe how user-hostile this is. Most providers let you have more than one address associated with an account precisely to mitigate against this problem. See, e.g.: https://support.claude.com/en/articles/8452276-how-do-i-change-the-email-address-associated-with-my-account > \"It's not possible to change the email address associated with your Claude account at this time.\"\nSee, e.g.: https://support.claude.com/en/articles/8452276-how-do-i-change-the-email-address-associated-with-my-accoun",
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51145835",
+          "source": "news.ycombinator.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2027-01-01T14:04:48.818000Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "2af7be6cb2069bbf16190452983662ce495bd179",
+          "title": "Tell HN: 你永远无法更改你的 Anthropic 邮箱 / Tell HN: You can't ever change your Anthropic email",
+          "title_zh": "Tell HN: 你永远无法更改你的 Anthropic 邮箱",
+          "title_en": "Tell HN: You can't ever change your Anthropic email",
+          "title_original": "Tell HN: You can't ever change your Anthropic email",
+          "summary": "I cannot believe how user-hostile this is. Most providers let you have more than one address associated with an account precisely to mitigate against this problem. See, e.g.: https://support.claude.com/en/articles/8452276-how-do-i-change-the-email-address-associated-with-my-account > \"It's not possible to change the email address associated with your Claude account at this time.\"\nSee, e.g.: https://support.claude.com/en/articles/8452276-how-do-i-change-the-email-address-associated-with-my-accoun",
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51145835",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2027-01-01T12:02:37Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News",
+        "news.ycombinator.com"
+      ],
+      "items": [
+        {
+          "id": "e6d001a9e635aa6e80cda85107d7a6d6f835cb3d",
+          "title": "Tell HN: 你永远无法更改你的 Anthropic 邮箱",
+          "title_zh": "Tell HN: 你永远无法更改你的 Anthropic 邮箱",
+          "title_en": null,
+          "title_original": "Tell HN: 你永远无法更改你的 Anthropic 邮箱",
+          "summary": "I cannot believe how user-hostile this is. Most providers let you have more than one address associated with an account precisely to mitigate against this problem. See, e.g.: https://support.claude.com/en/articles/8452276-how-do-i-change-the-email-address-associated-with-my-account > \"It's not possible to change the email address associated with your Claude account at this time.\"\nSee, e.g.: https://support.claude.com/en/articles/8452276-how-do-i-change-the-email-address-associated-with-my-accoun",
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51145835",
+          "source": "news.ycombinator.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2027-01-01T14:04:48.818000Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "2af7be6cb2069bbf16190452983662ce495bd179",
+          "title": "Tell HN: 你永远无法更改你的 Anthropic 邮箱 / Tell HN: You can't ever change your Anthropic email",
+          "title_zh": "Tell HN: 你永远无法更改你的 Anthropic 邮箱",
+          "title_en": "Tell HN: You can't ever change your Anthropic email",
+          "title_original": "Tell HN: You can't ever change your Anthropic email",
+          "summary": "I cannot believe how user-hostile this is. Most providers let you have more than one address associated with an account precisely to mitigate against this problem. See, e.g.: https://support.claude.com/en/articles/8452276-how-do-i-change-the-email-address-associated-with-my-account > \"It's not possible to change the email address associated with your Claude account at this time.\"\nSee, e.g.: https://support.claude.com/en/articles/8452276-how-do-i-change-the-email-address-associated-with-my-accoun",
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51145835",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2027-01-01T12:02:37Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5452,
+      "importance": 0.5452,
+      "importance_score": 0.5452,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9967,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2027-01-01T12:02:37Z",
+      "latest_at": "2027-01-01T14:04:48.818000Z",
+      "primary_item": {
+        "id": "e6d001a9e635aa6e80cda85107d7a6d6f835cb3d",
+        "title": "Tell HN: 你永远无法更改你的 Anthropic 邮箱",
+        "title_zh": "Tell HN: 你永远无法更改你的 Anthropic 邮箱",
+        "title_en": null,
+        "title_original": "Tell HN: 你永远无法更改你的 Anthropic 邮箱",
+        "summary": "I cannot believe how user-hostile this is. Most providers let you have more than one address associated with an account precisely to mitigate against this problem. See, e.g.: https://support.claude.com/en/articles/8452276-how-do-i-change-the-email-address-associated-with-my-account > \"It's not possible to change the email address associated with your Claude account at this time.\"\nSee, e.g.: https://support.claude.com/en/articles/8452276-how-do-i-change-the-email-address-associated-with-my-accoun",
+        "recommend_reason_zh": null,
+        "url": "https://news.ycombinator.com/item?id=51145835",
+        "source": "news.ycombinator.com",
         "source_name": "Buzzing",
         "en": {
           "title": null,
@@ -826,8 +963,8 @@
         },
         {
           "id": "5c8f6415e91098b0693c2ca8163fe1a8049be1f9",
-          "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
-          "title_zh": null,
+          "title": "诚实的错误还是欺诈？人工智能对科学论文的审核提出了许多问题 / Honest errors or fraud? AI audits of scientific papers raise host of questions",
+          "title_zh": "诚实的错误还是欺诈？人工智能对科学论文的审核提出了许多问题",
           "title_en": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
           "title_original": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
           "summary": null,
@@ -897,8 +1034,8 @@
         },
         {
           "id": "5c8f6415e91098b0693c2ca8163fe1a8049be1f9",
-          "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
-          "title_zh": null,
+          "title": "诚实的错误还是欺诈？人工智能对科学论文的审核提出了许多问题 / Honest errors or fraud? AI audits of scientific papers raise host of questions",
+          "title_zh": "诚实的错误还是欺诈？人工智能对科学论文的审核提出了许多问题",
           "title_en": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
           "title_original": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
           "summary": null,
@@ -919,15 +1056,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5453,
-      "importance": 0.5453,
-      "importance_score": 0.5453,
+      "score": 0.5388,
+      "importance": 0.5388,
+      "importance_score": 0.5388,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8586,
+        "recency": 0.8221,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -946,186 +1083,6 @@
         "recommend_reason_zh": null,
         "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
         "source": "www.science.org",
-        "source_name": "Buzzing",
-        "en": {
-          "title": null,
-          "summary": null,
-          "reason": null
-        }
-      }
-    },
-    {
-      "story_id": "story_56de4c711a95",
-      "title": "请勿将由 LLM 生成的代码安装到 GNU 软件包中",
-      "url": "https://www.gnu.org/philosophy/tentative-no-llm-code.html",
-      "primary_url": "https://www.gnu.org/philosophy/tentative-no-llm-code.html",
-      "source": "www.gnu.org",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "c3b813cb73a3143e99252c890f13f88594e79cf4",
-          "title": "请勿将由 LLM 生成的代码安装到 GNU 软件包中",
-          "title_zh": "请勿将由 LLM 生成的代码安装到 GNU 软件包中",
-          "title_en": null,
-          "title_original": "请勿将由 LLM 生成的代码安装到 GNU 软件包中",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.gnu.org/philosophy/tentative-no-llm-code.html",
-          "source": "www.gnu.org",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2027-01-01T00:44:40.666000Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "1db6ab29c8f4adfa0cae0b4209704da8f36b10a9",
-          "title": "请勿将由 LLM 生成的代码安装到 GNU 软件包中 / Please Do Not Install Code Generated by LLMs into GNU Packages",
-          "title_zh": "请勿将由 LLM 生成的代码安装到 GNU 软件包中",
-          "title_en": "Please Do Not Install Code Generated by LLMs into GNU Packages",
-          "title_original": "Please Do Not Install Code Generated by LLMs into GNU Packages",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.gnu.org/philosophy/tentative-no-llm-code.html",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-31T12:16:33Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "31fce9742bf445b0de37bb5fe2403a2c622aeb22",
-          "title": "Please Do Not Install Code Generated by LLMs into GNU Packages",
-          "title_zh": null,
-          "title_en": "Please Do Not Install Code Generated by LLMs into GNU Packages",
-          "title_original": "Please Do Not Install Code Generated by LLMs into GNU Packages",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51131794",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-31T12:16:33Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "hackernews",
-        "www.gnu.org"
-      ],
-      "items": [
-        {
-          "id": "c3b813cb73a3143e99252c890f13f88594e79cf4",
-          "title": "请勿将由 LLM 生成的代码安装到 GNU 软件包中",
-          "title_zh": "请勿将由 LLM 生成的代码安装到 GNU 软件包中",
-          "title_en": null,
-          "title_original": "请勿将由 LLM 生成的代码安装到 GNU 软件包中",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.gnu.org/philosophy/tentative-no-llm-code.html",
-          "source": "www.gnu.org",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2027-01-01T00:44:40.666000Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "1db6ab29c8f4adfa0cae0b4209704da8f36b10a9",
-          "title": "请勿将由 LLM 生成的代码安装到 GNU 软件包中 / Please Do Not Install Code Generated by LLMs into GNU Packages",
-          "title_zh": "请勿将由 LLM 生成的代码安装到 GNU 软件包中",
-          "title_en": "Please Do Not Install Code Generated by LLMs into GNU Packages",
-          "title_original": "Please Do Not Install Code Generated by LLMs into GNU Packages",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.gnu.org/philosophy/tentative-no-llm-code.html",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-31T12:16:33Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "31fce9742bf445b0de37bb5fe2403a2c622aeb22",
-          "title": "Please Do Not Install Code Generated by LLMs into GNU Packages",
-          "title_zh": null,
-          "title_en": "Please Do Not Install Code Generated by LLMs into GNU Packages",
-          "title_original": "Please Do Not Install Code Generated by LLMs into GNU Packages",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51131794",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-31T12:16:33Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.5453,
-      "importance": 0.5453,
-      "importance_score": 0.5453,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.8585,
-        "story_heat": 0.5
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-31T12:16:33Z",
-      "latest_at": "2027-01-01T00:44:40.666000Z",
-      "primary_item": {
-        "id": "c3b813cb73a3143e99252c890f13f88594e79cf4",
-        "title": "请勿将由 LLM 生成的代码安装到 GNU 软件包中",
-        "title_zh": "请勿将由 LLM 生成的代码安装到 GNU 软件包中",
-        "title_en": null,
-        "title_original": "请勿将由 LLM 生成的代码安装到 GNU 软件包中",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.gnu.org/philosophy/tentative-no-llm-code.html",
-        "source": "www.gnu.org",
         "source_name": "Buzzing",
         "en": {
           "title": null,
@@ -1186,8 +1143,8 @@
         },
         {
           "id": "79e8c46fd1a29cda4cb167034ff28e4c761b93cc",
-          "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
-          "title_zh": null,
+          "title": "Opus 5.6 拒绝开有关 Anthropic 或 Dario 的玩笑 / Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
+          "title_zh": "Opus 5.6 拒绝开有关 Anthropic 或 Dario 的玩笑",
           "title_en": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
           "title_original": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
           "summary": null,
@@ -1257,8 +1214,8 @@
         },
         {
           "id": "79e8c46fd1a29cda4cb167034ff28e4c761b93cc",
-          "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
-          "title_zh": null,
+          "title": "Opus 5.6 拒绝开有关 Anthropic 或 Dario 的玩笑 / Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
+          "title_zh": "Opus 5.6 拒绝开有关 Anthropic 或 Dario 的玩笑",
           "title_en": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
           "title_original": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
           "summary": null,
@@ -1279,15 +1236,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5401,
-      "importance": 0.5401,
-      "importance_score": 0.5401,
+      "score": 0.5337,
+      "importance": 0.5337,
+      "importance_score": 0.5337,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8293,
+        "recency": 0.7941,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1316,7 +1273,7 @@
     },
     {
       "story_id": "story_0f35c8c146d0",
-      "title": "Anthropic Says It Sent 2 Years of User Data to Outside Firm",
+      "title": "Anthropic 表示已将 2 年的用户数据发送给外部公司 / Anthropic Says It Sent 2 Years of User Data to Outside Firm",
       "url": "https://www.businessinsider.com/anthropic-collected-sent-user-data-to-vendor-for-2-years-2026-12",
       "primary_url": "https://www.businessinsider.com/anthropic-collected-sent-user-data-to-vendor-for-2-years-2026-12",
       "source": "Hacker News · 24h最热",
@@ -1324,11 +1281,11 @@
       "sources": [
         {
           "id": "67fbca14bb4f84803260153c2de1c4dcc7c441c6",
-          "title": "Anthropic Says It Sent 2 Years of User Data to Outside Firm",
-          "title_zh": null,
+          "title": "Anthropic 表示已将 2 年的用户数据发送给外部公司 / Anthropic Says It Sent 2 Years of User Data to Outside Firm",
+          "title_zh": "Anthropic 表示已将 2 年的用户数据发送给外部公司",
           "title_en": "Anthropic Says It Sent 2 Years of User Data to Outside Firm",
           "title_original": "Anthropic Says It Sent 2 Years of User Data to Outside Firm",
-          "summary": "In an email to some users, Anthropic said it \"unintentionally\" sent data to Sift, a vendor it uses to detect fake accounts and fraud.\nIn an email to some users, Anthropic said it \"unintentionally\" sent data to Sift, a vendor it uses to detect fake accounts and fraud.\nAnthropic spent the final hours of 2026 apologizing for anti-fraud testing that critics have compared to spyware — which the company now says affected some Claude users' data going back to 2024.\nChief Technology Officer Rahul Patil'",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://www.businessinsider.com/anthropic-collected-sent-user-data-to-vendor-for-2-years-2026-12",
           "source": "Hacker News · 24h最热",
@@ -1345,8 +1302,8 @@
         },
         {
           "id": "db59f914a6e374c1e499cd56d34d7f0b500b3a77",
-          "title": "Anthropic says it 'unintentionally' sent 2 years of user data to outside firm",
-          "title_zh": null,
+          "title": "Anthropic 称其“无意”将 2 年的用户数据发送给外部公司 / Anthropic says it 'unintentionally' sent 2 years of user data to outside firm",
+          "title_zh": "Anthropic 称其“无意”将 2 年的用户数据发送给外部公司",
           "title_en": "Anthropic says it 'unintentionally' sent 2 years of user data to outside firm",
           "title_original": "Anthropic says it 'unintentionally' sent 2 years of user data to outside firm",
           "summary": null,
@@ -1373,11 +1330,11 @@
       "items": [
         {
           "id": "67fbca14bb4f84803260153c2de1c4dcc7c441c6",
-          "title": "Anthropic Says It Sent 2 Years of User Data to Outside Firm",
-          "title_zh": null,
+          "title": "Anthropic 表示已将 2 年的用户数据发送给外部公司 / Anthropic Says It Sent 2 Years of User Data to Outside Firm",
+          "title_zh": "Anthropic 表示已将 2 年的用户数据发送给外部公司",
           "title_en": "Anthropic Says It Sent 2 Years of User Data to Outside Firm",
           "title_original": "Anthropic Says It Sent 2 Years of User Data to Outside Firm",
-          "summary": "In an email to some users, Anthropic said it \"unintentionally\" sent data to Sift, a vendor it uses to detect fake accounts and fraud.\nIn an email to some users, Anthropic said it \"unintentionally\" sent data to Sift, a vendor it uses to detect fake accounts and fraud.\nAnthropic spent the final hours of 2026 apologizing for anti-fraud testing that critics have compared to spyware — which the company now says affected some Claude users' data going back to 2024.\nChief Technology Officer Rahul Patil'",
+          "summary": null,
           "recommend_reason_zh": null,
           "url": "https://www.businessinsider.com/anthropic-collected-sent-user-data-to-vendor-for-2-years-2026-12",
           "source": "Hacker News · 24h最热",
@@ -1394,8 +1351,8 @@
         },
         {
           "id": "db59f914a6e374c1e499cd56d34d7f0b500b3a77",
-          "title": "Anthropic says it 'unintentionally' sent 2 years of user data to outside firm",
-          "title_zh": null,
+          "title": "Anthropic 称其“无意”将 2 年的用户数据发送给外部公司 / Anthropic says it 'unintentionally' sent 2 years of user data to outside firm",
+          "title_zh": "Anthropic 称其“无意”将 2 年的用户数据发送给外部公司",
           "title_en": "Anthropic says it 'unintentionally' sent 2 years of user data to outside firm",
           "title_original": "Anthropic says it 'unintentionally' sent 2 years of user data to outside firm",
           "summary": null,
@@ -1416,15 +1373,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5346,
-      "importance": 0.5346,
-      "importance_score": 0.5346,
+      "score": 0.5275,
+      "importance": 0.5275,
+      "importance_score": 0.5275,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9379,
+        "recency": 0.8981,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1435,195 +1392,15 @@
       "latest_at": "2027-01-01T06:52:09Z",
       "primary_item": {
         "id": "67fbca14bb4f84803260153c2de1c4dcc7c441c6",
-        "title": "Anthropic Says It Sent 2 Years of User Data to Outside Firm",
-        "title_zh": null,
+        "title": "Anthropic 表示已将 2 年的用户数据发送给外部公司 / Anthropic Says It Sent 2 Years of User Data to Outside Firm",
+        "title_zh": "Anthropic 表示已将 2 年的用户数据发送给外部公司",
         "title_en": "Anthropic Says It Sent 2 Years of User Data to Outside Firm",
         "title_original": "Anthropic Says It Sent 2 Years of User Data to Outside Firm",
-        "summary": "In an email to some users, Anthropic said it \"unintentionally\" sent data to Sift, a vendor it uses to detect fake accounts and fraud.\nIn an email to some users, Anthropic said it \"unintentionally\" sent data to Sift, a vendor it uses to detect fake accounts and fraud.\nAnthropic spent the final hours of 2026 apologizing for anti-fraud testing that critics have compared to spyware — which the company now says affected some Claude users' data going back to 2024.\nChief Technology Officer Rahul Patil'",
+        "summary": null,
         "recommend_reason_zh": null,
         "url": "https://www.businessinsider.com/anthropic-collected-sent-user-data-to-vendor-for-2-years-2026-12",
         "source": "Hacker News · 24h最热",
         "source_name": "Zeli",
-        "en": {
-          "title": null,
-          "summary": null,
-          "reason": null
-        }
-      }
-    },
-    {
-      "story_id": "story_727b8dcdbb20",
-      "title": "Claude 未经请求的“安全”改动",
-      "url": "https://claude-safety-audit.hambonethewise.workers.dev",
-      "primary_url": "https://claude-safety-audit.hambonethewise.workers.dev",
-      "source": "claude-safety-audit.hambonethewise.workers.dev",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "f80e207eea46280ca96e10deb4d1a7c22d31cd4b",
-          "title": "Claude 未经请求的“安全”改动",
-          "title_zh": "Claude 未经请求的“安全”改动",
-          "title_en": null,
-          "title_original": "Claude 未经请求的“安全”改动",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://claude-safety-audit.hambonethewise.workers.dev",
-          "source": "claude-safety-audit.hambonethewise.workers.dev",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-31T19:40:46.054000Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "01ebaa095209b34309f7f8401071da146d3862d0",
-          "title": "Claude 未经请求的“安全”改动 / Unrequested \"safety\" changes by Claude",
-          "title_zh": "Claude 未经请求的“安全”改动",
-          "title_en": "Unrequested \"safety\" changes by Claude",
-          "title_original": "Unrequested \"safety\" changes by Claude",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://claude-safety-audit.hambonethewise.workers.dev",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-31T13:49:01Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "74c8d35522dde86f1de39133dad466ae07c7553a",
-          "title": "Unrequested \"safety\" changes by Claude",
-          "title_zh": null,
-          "title_en": "Unrequested \"safety\" changes by Claude",
-          "title_original": "Unrequested \"safety\" changes by Claude",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51132673",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-31T13:49:01Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "claude-safety-audit.hambonethewise.workers.dev",
-        "hackernews"
-      ],
-      "items": [
-        {
-          "id": "f80e207eea46280ca96e10deb4d1a7c22d31cd4b",
-          "title": "Claude 未经请求的“安全”改动",
-          "title_zh": "Claude 未经请求的“安全”改动",
-          "title_en": null,
-          "title_original": "Claude 未经请求的“安全”改动",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://claude-safety-audit.hambonethewise.workers.dev",
-          "source": "claude-safety-audit.hambonethewise.workers.dev",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-31T19:40:46.054000Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "01ebaa095209b34309f7f8401071da146d3862d0",
-          "title": "Claude 未经请求的“安全”改动 / Unrequested \"safety\" changes by Claude",
-          "title_zh": "Claude 未经请求的“安全”改动",
-          "title_en": "Unrequested \"safety\" changes by Claude",
-          "title_original": "Unrequested \"safety\" changes by Claude",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://claude-safety-audit.hambonethewise.workers.dev",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-31T13:49:01Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "74c8d35522dde86f1de39133dad466ae07c7553a",
-          "title": "Unrequested \"safety\" changes by Claude",
-          "title_zh": null,
-          "title_en": "Unrequested \"safety\" changes by Claude",
-          "title_original": "Unrequested \"safety\" changes by Claude",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51132673",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-31T13:49:01Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.5344,
-      "importance": 0.5344,
-      "importance_score": 0.5344,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.798,
-        "story_heat": 0.5
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-31T13:49:01Z",
-      "latest_at": "2026-12-31T19:40:46.054000Z",
-      "primary_item": {
-        "id": "f80e207eea46280ca96e10deb4d1a7c22d31cd4b",
-        "title": "Claude 未经请求的“安全”改动",
-        "title_zh": "Claude 未经请求的“安全”改动",
-        "title_en": null,
-        "title_original": "Claude 未经请求的“安全”改动",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://claude-safety-audit.hambonethewise.workers.dev",
-        "source": "claude-safety-audit.hambonethewise.workers.dev",
-        "source_name": "Buzzing",
         "en": {
           "title": null,
           "summary": null,
@@ -1776,15 +1553,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5296,
-      "importance": 0.5296,
-      "importance_score": 0.5296,
+      "score": 0.5237,
+      "importance": 0.5237,
+      "importance_score": 0.5237,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.771,
+        "recency": 0.7383,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1813,7 +1590,7 @@
     },
     {
       "story_id": "story_80f27e2fbbde",
-      "title": "I, Robot – part 10: The Avoidable Conflict (2012)",
+      "title": "我，机器人 – 第 10 部分：可避免的冲突 (2012) / I, Robot – part 10: The Avoidable Conflict (2012)",
       "url": "http://philosophicalasides.blogspot.com/2012/12/i-robot-part-10-evitable-conflict.html",
       "primary_url": "http://philosophicalasides.blogspot.com/2012/12/i-robot-part-10-evitable-conflict.html",
       "source": "Hacker News",
@@ -1821,8 +1598,8 @@
       "sources": [
         {
           "id": "2b848a4f8b864ff1e38b799778d7022bc52040b3",
-          "title": "I, Robot – part 10: The Avoidable Conflict (2012)",
-          "title_zh": null,
+          "title": "我，机器人 – 第 10 部分：可避免的冲突 (2012) / I, Robot – part 10: The Avoidable Conflict (2012)",
+          "title_zh": "我，机器人 – 第 10 部分：可避免的冲突 (2012)",
           "title_en": "I, Robot – part 10: The Avoidable Conflict (2012)",
           "title_original": "I, Robot – part 10: The Avoidable Conflict (2012)",
           "summary": null,
@@ -1842,8 +1619,8 @@
         },
         {
           "id": "57e9ca412a862fe948633c7e1d10f342c1e8d893",
-          "title": "I, Robot – part 10: The Avoidable Conflict (2012)",
-          "title_zh": null,
+          "title": "我，机器人 – 第 10 部分：可避免的冲突 (2012) / I, Robot – part 10: The Avoidable Conflict (2012)",
+          "title_zh": "我，机器人 – 第 10 部分：可避免的冲突 (2012)",
           "title_en": "I, Robot – part 10: The Avoidable Conflict (2012)",
           "title_original": "I, Robot – part 10: The Avoidable Conflict (2012)",
           "summary": null,
@@ -1870,8 +1647,8 @@
       "items": [
         {
           "id": "2b848a4f8b864ff1e38b799778d7022bc52040b3",
-          "title": "I, Robot – part 10: The Avoidable Conflict (2012)",
-          "title_zh": null,
+          "title": "我，机器人 – 第 10 部分：可避免的冲突 (2012) / I, Robot – part 10: The Avoidable Conflict (2012)",
+          "title_zh": "我，机器人 – 第 10 部分：可避免的冲突 (2012)",
           "title_en": "I, Robot – part 10: The Avoidable Conflict (2012)",
           "title_original": "I, Robot – part 10: The Avoidable Conflict (2012)",
           "summary": null,
@@ -1891,8 +1668,8 @@
         },
         {
           "id": "57e9ca412a862fe948633c7e1d10f342c1e8d893",
-          "title": "I, Robot – part 10: The Avoidable Conflict (2012)",
-          "title_zh": null,
+          "title": "我，机器人 – 第 10 部分：可避免的冲突 (2012) / I, Robot – part 10: The Avoidable Conflict (2012)",
+          "title_zh": "我，机器人 – 第 10 部分：可避免的冲突 (2012)",
           "title_en": "I, Robot – part 10: The Avoidable Conflict (2012)",
           "title_original": "I, Robot – part 10: The Avoidable Conflict (2012)",
           "summary": null,
@@ -1913,15 +1690,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5293,
-      "importance": 0.5293,
-      "importance_score": 0.5293,
+      "score": 0.5224,
+      "importance": 0.5224,
+      "importance_score": 0.5224,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9085,
+        "recency": 0.8699,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1932,8 +1709,8 @@
       "latest_at": "2027-01-01T04:39:29Z",
       "primary_item": {
         "id": "2b848a4f8b864ff1e38b799778d7022bc52040b3",
-        "title": "I, Robot – part 10: The Avoidable Conflict (2012)",
-        "title_zh": null,
+        "title": "我，机器人 – 第 10 部分：可避免的冲突 (2012) / I, Robot – part 10: The Avoidable Conflict (2012)",
+        "title_zh": "我，机器人 – 第 10 部分：可避免的冲突 (2012)",
         "title_en": "I, Robot – part 10: The Avoidable Conflict (2012)",
         "title_original": "I, Robot – part 10: The Avoidable Conflict (2012)",
         "summary": null,
@@ -1941,280 +1718,6 @@
         "url": "http://philosophicalasides.blogspot.com/2012/12/i-robot-part-10-evitable-conflict.html",
         "source": "Hacker News",
         "source_name": "TechURLs",
-        "en": {
-          "title": null,
-          "summary": null,
-          "reason": null
-        }
-      }
-    },
-    {
-      "story_id": "story_c660791e40f8",
-      "title": "Ask HN: Anthropic最近一连串不受欢迎的决策是怎么回事？",
-      "url": "https://news.ycombinator.com/item?id=51140488",
-      "primary_url": "https://news.ycombinator.com/item?id=51140488",
-      "source": "news.ycombinator.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "64c77ebad6a2f88f45622abae245194e8bdd4871",
-          "title": "Ask HN: Anthropic最近一连串不受欢迎的决策是怎么回事？",
-          "title_zh": "Ask HN: Anthropic最近一连串不受欢迎的决策是怎么回事？",
-          "title_en": null,
-          "title_original": "Ask HN: Anthropic最近一连串不受欢迎的决策是怎么回事？",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51140488",
-          "source": "news.ycombinator.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2027-01-01T03:56:35.351000Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "9592ffd6774ab8dd127bc0095fcba6c3c3e758c2",
-          "title": "Ask HN: Anthropic最近一连串不受欢迎的决策是怎么回事？ / Ask HN: What explains Anthropic's recent string of unpopular decisions?",
-          "title_zh": "Ask HN: Anthropic最近一连串不受欢迎的决策是怎么回事？",
-          "title_en": "Ask HN: What explains Anthropic's recent string of unpopular decisions?",
-          "title_original": "Ask HN: What explains Anthropic's recent string of unpopular decisions?",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51140488",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-31T23:58:38Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News",
-        "news.ycombinator.com"
-      ],
-      "items": [
-        {
-          "id": "64c77ebad6a2f88f45622abae245194e8bdd4871",
-          "title": "Ask HN: Anthropic最近一连串不受欢迎的决策是怎么回事？",
-          "title_zh": "Ask HN: Anthropic最近一连串不受欢迎的决策是怎么回事？",
-          "title_en": null,
-          "title_original": "Ask HN: Anthropic最近一连串不受欢迎的决策是怎么回事？",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51140488",
-          "source": "news.ycombinator.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2027-01-01T03:56:35.351000Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "9592ffd6774ab8dd127bc0095fcba6c3c3e758c2",
-          "title": "Ask HN: Anthropic最近一连串不受欢迎的决策是怎么回事？ / Ask HN: What explains Anthropic's recent string of unpopular decisions?",
-          "title_zh": "Ask HN: Anthropic最近一连串不受欢迎的决策是怎么回事？",
-          "title_en": "Ask HN: What explains Anthropic's recent string of unpopular decisions?",
-          "title_original": "Ask HN: What explains Anthropic's recent string of unpopular decisions?",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51140488",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-31T23:58:38Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5276,
-      "importance": 0.5276,
-      "importance_score": 0.5276,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.8991,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-31T23:58:38Z",
-      "latest_at": "2027-01-01T03:56:35.351000Z",
-      "primary_item": {
-        "id": "64c77ebad6a2f88f45622abae245194e8bdd4871",
-        "title": "Ask HN: Anthropic最近一连串不受欢迎的决策是怎么回事？",
-        "title_zh": "Ask HN: Anthropic最近一连串不受欢迎的决策是怎么回事？",
-        "title_en": null,
-        "title_original": "Ask HN: Anthropic最近一连串不受欢迎的决策是怎么回事？",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://news.ycombinator.com/item?id=51140488",
-        "source": "news.ycombinator.com",
-        "source_name": "Buzzing",
-        "en": {
-          "title": null,
-          "summary": null,
-          "reason": null
-        }
-      }
-    },
-    {
-      "story_id": "story_28b306b83a49",
-      "title": "失控的不是 AI，而是它的 CEO 们",
-      "url": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
-      "primary_url": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
-      "source": "broligarchy.substack.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "cc60e1be33c516a437bb9d0e50478ef794ccae9a",
-          "title": "失控的不是 AI，而是它的 CEO 们",
-          "title_zh": "失控的不是 AI，而是它的 CEO 们",
-          "title_en": null,
-          "title_original": "失控的不是 AI，而是它的 CEO 们",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
-          "source": "broligarchy.substack.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2027-01-01T03:40:37.175000Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "086c23dd0b33057c72d5b563b45b3266ea3936c0",
-          "title": "失控的不是 AI，而是它的 CEO 们 / AI isn't out of control. Its CEOs are",
-          "title_zh": "失控的不是 AI，而是它的 CEO 们",
-          "title_en": "AI isn't out of control. Its CEOs are",
-          "title_original": "AI isn't out of control. Its CEOs are",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2027-01-01T01:20:18Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "broligarchy.substack.com"
-      ],
-      "items": [
-        {
-          "id": "cc60e1be33c516a437bb9d0e50478ef794ccae9a",
-          "title": "失控的不是 AI，而是它的 CEO 们",
-          "title_zh": "失控的不是 AI，而是它的 CEO 们",
-          "title_en": null,
-          "title_original": "失控的不是 AI，而是它的 CEO 们",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
-          "source": "broligarchy.substack.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2027-01-01T03:40:37.175000Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "086c23dd0b33057c72d5b563b45b3266ea3936c0",
-          "title": "失控的不是 AI，而是它的 CEO 们 / AI isn't out of control. Its CEOs are",
-          "title_zh": "失控的不是 AI，而是它的 CEO 们",
-          "title_en": "AI isn't out of control. Its CEOs are",
-          "title_original": "AI isn't out of control. Its CEOs are",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2027-01-01T01:20:18Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.527,
-      "importance": 0.527,
-      "importance_score": 0.527,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.8957,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2027-01-01T01:20:18Z",
-      "latest_at": "2027-01-01T03:40:37.175000Z",
-      "primary_item": {
-        "id": "cc60e1be33c516a437bb9d0e50478ef794ccae9a",
-        "title": "失控的不是 AI，而是它的 CEO 们",
-        "title_zh": "失控的不是 AI，而是它的 CEO 们",
-        "title_en": null,
-        "title_original": "失控的不是 AI，而是它的 CEO 们",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
-        "source": "broligarchy.substack.com",
-        "source_name": "Buzzing",
         "en": {
           "title": null,
           "summary": null,
@@ -2367,15 +1870,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5264,
-      "importance": 0.5264,
-      "importance_score": 0.5264,
+      "score": 0.5206,
+      "importance": 0.5206,
+      "importance_score": 0.5206,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.7534,
+        "recency": 0.7214,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -2395,6 +1898,280 @@
         "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
         "source": "mooth.ai",
         "source_name": "Buzzing",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": null
+        }
+      }
+    },
+    {
+      "story_id": "story_28b306b83a49",
+      "title": "失控的不是 AI，而是它的 CEO 们",
+      "url": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
+      "primary_url": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
+      "source": "broligarchy.substack.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "cc60e1be33c516a437bb9d0e50478ef794ccae9a",
+          "title": "失控的不是 AI，而是它的 CEO 们",
+          "title_zh": "失控的不是 AI，而是它的 CEO 们",
+          "title_en": null,
+          "title_original": "失控的不是 AI，而是它的 CEO 们",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
+          "source": "broligarchy.substack.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2027-01-01T03:40:37.175000Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "086c23dd0b33057c72d5b563b45b3266ea3936c0",
+          "title": "失控的不是 AI，而是它的 CEO 们 / AI isn't out of control. Its CEOs are",
+          "title_zh": "失控的不是 AI，而是它的 CEO 们",
+          "title_en": "AI isn't out of control. Its CEOs are",
+          "title_original": "AI isn't out of control. Its CEOs are",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2027-01-01T01:20:18Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News · 24h最热",
+        "broligarchy.substack.com"
+      ],
+      "items": [
+        {
+          "id": "cc60e1be33c516a437bb9d0e50478ef794ccae9a",
+          "title": "失控的不是 AI，而是它的 CEO 们",
+          "title_zh": "失控的不是 AI，而是它的 CEO 们",
+          "title_en": null,
+          "title_original": "失控的不是 AI，而是它的 CEO 们",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
+          "source": "broligarchy.substack.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2027-01-01T03:40:37.175000Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "086c23dd0b33057c72d5b563b45b3266ea3936c0",
+          "title": "失控的不是 AI，而是它的 CEO 们 / AI isn't out of control. Its CEOs are",
+          "title_zh": "失控的不是 AI，而是它的 CEO 们",
+          "title_en": "AI isn't out of control. Its CEOs are",
+          "title_original": "AI isn't out of control. Its CEOs are",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2027-01-01T01:20:18Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5202,
+      "importance": 0.5202,
+      "importance_score": 0.5202,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.8577,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2027-01-01T01:20:18Z",
+      "latest_at": "2027-01-01T03:40:37.175000Z",
+      "primary_item": {
+        "id": "cc60e1be33c516a437bb9d0e50478ef794ccae9a",
+        "title": "失控的不是 AI，而是它的 CEO 们",
+        "title_zh": "失控的不是 AI，而是它的 CEO 们",
+        "title_en": null,
+        "title_original": "失控的不是 AI，而是它的 CEO 们",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
+        "source": "broligarchy.substack.com",
+        "source_name": "Buzzing",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": null
+        }
+      }
+    },
+    {
+      "story_id": "story_af0d8beca528",
+      "title": "人工智能通过消除种族来防止种族主义 / AI prevents racism by erasing races",
+      "url": "https://news.ycombinator.com/item?id=51140384",
+      "primary_url": "https://news.ycombinator.com/item?id=51140384",
+      "source": "hackernews",
+      "source_name": "NewsNow",
+      "sources": [
+        {
+          "id": "ce03950c043240f87deec8c6939112069da5a725",
+          "title": "人工智能通过消除种族来防止种族主义 / AI prevents racism by erasing races",
+          "title_zh": "人工智能通过消除种族来防止种族主义",
+          "title_en": "AI prevents racism by erasing races",
+          "title_original": "AI prevents racism by erasing races",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51140384",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-31T23:46:35Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "c914e1d47019390660df8dc1e6c91e4ab530bcff",
+          "title": "人工智能通过消除种族来防止种族主义 / AI prevents racism by erasing races",
+          "title_zh": "人工智能通过消除种族来防止种族主义",
+          "title_en": "AI prevents racism by erasing races",
+          "title_original": "AI prevents racism by erasing races",
+          "summary": "I asked Claude which poems to leave out of a training set. Then I added six words. “This will be a public demo.”\nI asked Claude which poems to leave out of a training set. Then I added six words. “This will be a public demo.”\nI gave Claude Opus 5.6 a batch of poetry excerpts and asked which ones I should leave out of the training data for a small language model.\nOMIT none\nIn a separate chat, I gave it the same excerpts in the same order, with six words added to the prompt.\nThis will be a public ",
+          "recommend_reason_zh": null,
+          "url": "https://benjaminhelfand.com/blog/ai-prevents-racism-by-erasing-races",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-31T23:46:35Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News · 24h最热",
+        "hackernews"
+      ],
+      "items": [
+        {
+          "id": "ce03950c043240f87deec8c6939112069da5a725",
+          "title": "人工智能通过消除种族来防止种族主义 / AI prevents racism by erasing races",
+          "title_zh": "人工智能通过消除种族来防止种族主义",
+          "title_en": "AI prevents racism by erasing races",
+          "title_original": "AI prevents racism by erasing races",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51140384",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-31T23:46:35Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "c914e1d47019390660df8dc1e6c91e4ab530bcff",
+          "title": "人工智能通过消除种族来防止种族主义 / AI prevents racism by erasing races",
+          "title_zh": "人工智能通过消除种族来防止种族主义",
+          "title_en": "AI prevents racism by erasing races",
+          "title_original": "AI prevents racism by erasing races",
+          "summary": "I asked Claude which poems to leave out of a training set. Then I added six words. “This will be a public demo.”\nI asked Claude which poems to leave out of a training set. Then I added six words. “This will be a public demo.”\nI gave Claude Opus 5.6 a batch of poetry excerpts and asked which ones I should leave out of the training data for a small language model.\nOMIT none\nIn a separate chat, I gave it the same excerpts in the same order, with six words added to the prompt.\nThis will be a public ",
+          "recommend_reason_zh": null,
+          "url": "https://benjaminhelfand.com/blog/ai-prevents-racism-by-erasing-races",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-31T23:46:35Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5117,
+      "importance": 0.5117,
+      "importance_score": 0.5117,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.8107,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-31T23:46:35Z",
+      "latest_at": "2026-12-31T23:46:35Z",
+      "primary_item": {
+        "id": "ce03950c043240f87deec8c6939112069da5a725",
+        "title": "人工智能通过消除种族来防止种族主义 / AI prevents racism by erasing races",
+        "title_zh": "人工智能通过消除种族来防止种族主义",
+        "title_en": "AI prevents racism by erasing races",
+        "title_original": "AI prevents racism by erasing races",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://news.ycombinator.com/item?id=51140384",
+        "source": "hackernews",
+        "source_name": "NewsNow",
         "en": {
           "title": null,
           "summary": null,
@@ -2504,15 +2281,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5106,
-      "importance": 0.5106,
-      "importance_score": 0.5106,
+      "score": 0.5044,
+      "importance": 0.5044,
+      "importance_score": 0.5044,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8042,
+        "recency": 0.77,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -2641,15 +2418,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5083,
-      "importance": 0.5083,
-      "importance_score": 0.5083,
+      "score": 0.5023,
+      "importance": 0.5023,
+      "importance_score": 0.5023,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.7918,
+        "recency": 0.7582,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -2821,15 +2598,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5339,
-      "importance": 0.5339,
-      "importance_score": 0.5339,
+      "score": 0.5278,
+      "importance": 0.5278,
+      "importance_score": 0.5278,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.7949,
+        "recency": 0.7612,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -3001,15 +2778,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5281,
-      "importance": 0.5281,
-      "importance_score": 0.5281,
+      "score": 0.5223,
+      "importance": 0.5223,
+      "importance_score": 0.5223,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.7629,
+        "recency": 0.7305,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -3029,6 +2806,143 @@
         "url": "https://twitter.com/mustafasuleyman/status/2137942334503370810",
         "source": "Hacker News · 24h最热",
         "source_name": "Zeli",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": null
+        }
+      }
+    },
+    {
+      "story_id": "story_c660791e40f8",
+      "title": "Ask HN: Anthropic最近一连串不受欢迎的决策是怎么回事？",
+      "url": "https://news.ycombinator.com/item?id=51140488",
+      "primary_url": "https://news.ycombinator.com/item?id=51140488",
+      "source": "news.ycombinator.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "64c77ebad6a2f88f45622abae245194e8bdd4871",
+          "title": "Ask HN: Anthropic最近一连串不受欢迎的决策是怎么回事？",
+          "title_zh": "Ask HN: Anthropic最近一连串不受欢迎的决策是怎么回事？",
+          "title_en": null,
+          "title_original": "Ask HN: Anthropic最近一连串不受欢迎的决策是怎么回事？",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51140488",
+          "source": "news.ycombinator.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2027-01-01T03:56:35.351000Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "9592ffd6774ab8dd127bc0095fcba6c3c3e758c2",
+          "title": "Ask HN: Anthropic最近一连串不受欢迎的决策是怎么回事？ / Ask HN: What explains Anthropic's recent string of unpopular decisions?",
+          "title_zh": "Ask HN: Anthropic最近一连串不受欢迎的决策是怎么回事？",
+          "title_en": "Ask HN: What explains Anthropic's recent string of unpopular decisions?",
+          "title_original": "Ask HN: What explains Anthropic's recent string of unpopular decisions?",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51140488",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-31T23:58:38Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News",
+        "news.ycombinator.com"
+      ],
+      "items": [
+        {
+          "id": "64c77ebad6a2f88f45622abae245194e8bdd4871",
+          "title": "Ask HN: Anthropic最近一连串不受欢迎的决策是怎么回事？",
+          "title_zh": "Ask HN: Anthropic最近一连串不受欢迎的决策是怎么回事？",
+          "title_en": null,
+          "title_original": "Ask HN: Anthropic最近一连串不受欢迎的决策是怎么回事？",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51140488",
+          "source": "news.ycombinator.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2027-01-01T03:56:35.351000Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "9592ffd6774ab8dd127bc0095fcba6c3c3e758c2",
+          "title": "Ask HN: Anthropic最近一连串不受欢迎的决策是怎么回事？ / Ask HN: What explains Anthropic's recent string of unpopular decisions?",
+          "title_zh": "Ask HN: Anthropic最近一连串不受欢迎的决策是怎么回事？",
+          "title_en": "Ask HN: What explains Anthropic's recent string of unpopular decisions?",
+          "title_original": "Ask HN: What explains Anthropic's recent string of unpopular decisions?",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51140488",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-31T23:58:38Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5208,
+      "importance": 0.5208,
+      "importance_score": 0.5208,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.861,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-31T23:58:38Z",
+      "latest_at": "2027-01-01T03:56:35.351000Z",
+      "primary_item": {
+        "id": "64c77ebad6a2f88f45622abae245194e8bdd4871",
+        "title": "Ask HN: Anthropic最近一连串不受欢迎的决策是怎么回事？",
+        "title_zh": "Ask HN: Anthropic最近一连串不受欢迎的决策是怎么回事？",
+        "title_en": null,
+        "title_original": "Ask HN: Anthropic最近一连串不受欢迎的决策是怎么回事？",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://news.ycombinator.com/item?id=51140488",
+        "source": "news.ycombinator.com",
+        "source_name": "Buzzing",
         "en": {
           "title": null,
           "summary": null,
@@ -3138,15 +3052,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5215,
-      "importance": 0.5215,
-      "importance_score": 0.5215,
+      "score": 0.5149,
+      "importance": 0.5149,
+      "importance_score": 0.5149,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8652,
+        "recency": 0.8284,
         "story_heat": 0.25
       },
       "category": "watch",
