@@ -5,7 +5,7 @@
 <link>https://news.learnprompt.pro/en</link>
 <description>A curated 24-hour radar of AI news: official releases, new models and high-signal discussion.</description>
 <language>en</language>
-<lastBuildDate>Thu, 31 Dec 2026 23:18:28 +0000</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 01:19:02 +0000</lastBuildDate>
 <atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" type="application/rss+xml" href="https://news.learnprompt.pro/en/feed.xml"/>
 <item>
 <title>黄仁勋宣布NVIDIA进军顶尖AI大模型研发，2027年初推Nemotron4Supe</title>
@@ -64,14 +64,32 @@
 <pubDate>Thu, 31 Dec 2026 07:19:22 +0000</pubDate>
 </item>
 <item>
+<title>无心之失还是欺诈？AI审计科学论文引发诸多疑问</title>
+<link>https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions</link>
+<guid isPermaLink="true">https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions</guid>
+<description>Title: Just a moment...
+Warning: Target URL returned error 403: Forbidden
+## Performing security verification
+This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot.
+## Incompatible browser extension or network configuration
+Your browser extensions or network settings have blocked the security verification process required by www.science.org. To resolve this, try the following steps:
+Temporarily disable browser (www.science.org)</description>
+<category>Multi-source buzz</category>
+<pubDate>Fri, 01 Jan 2027 00:44:45 +0000</pubDate>
+</item>
+<item>
+<title>请勿将由 LLM 生成的代码安装到 GNU 软件包中</title>
+<link>https://www.gnu.org/philosophy/tentative-no-llm-code.html</link>
+<guid isPermaLink="true">https://www.gnu.org/philosophy/tentative-no-llm-code.html</guid>
+<description>请勿将由 LLM 生成的代码安装到 GNU 软件包中 (www.gnu.org)</description>
+<category>Multi-source buzz</category>
+<pubDate>Fri, 01 Jan 2027 00:44:40 +0000</pubDate>
+</item>
+<item>
 <title>Opus 5.6 拒绝参与关于 Anthropic 或 Dario 的笑话</title>
 <link>https://twitter.com/thdxr/status/2138493207973376212</link>
 <guid isPermaLink="true">https://twitter.com/thdxr/status/2138493207973376212</guid>
-<description>We’ve detected that JavaScript is disabled in this browser. Please
-          enable JavaScript or switch to a supported browser to continue using
-          x.com. You can see a list of supported browsers in our Help Center.
-Help Center
-Terms of Service Privacy Policy Cookie Policy Imprint Ads Info © 2026 X Corp. (twitter.com)</description>
+<description>Opus 5.6 拒绝参与关于 Anthropic 或 Dario 的笑话 (twitter.com)</description>
 <category>Multi-source buzz</category>
 <pubDate>Thu, 31 Dec 2026 22:20:46 +0000</pubDate>
 </item>
@@ -109,9 +127,9 @@ Terms of Service Privacy Policy Cookie Policy Imprint Ads Info © 2026 X Corp. (
 </item>
 <item>
 <title>Microsoft's AI Chief: 15 predictions for 2027</title>
-<link>https://x.com/mustafasuleyman/status/2137942334503370810</link>
-<guid isPermaLink="true">https://x.com/mustafasuleyman/status/2137942334503370810</guid>
-<description>Microsoft's AI Chief: 15 predictions for 2027 (Hacker News)</description>
+<link>https://twitter.com/mustafasuleyman/status/2137942334503370810</link>
+<guid isPermaLink="true">https://twitter.com/mustafasuleyman/status/2137942334503370810</guid>
+<description>Microsoft's AI Chief: 15 predictions for 2027</description>
 <category>Multi-source buzz</category>
 <pubDate>Thu, 31 Dec 2026 16:34:00 +0000</pubDate>
 </item>
@@ -132,6 +150,16 @@ Terms of Service Privacy Policy Cookie Policy Imprint Ads Info © 2026 X Corp. (
 <pubDate>Thu, 31 Dec 2026 07:19:22 +0000</pubDate>
 </item>
 <item>
+<title>Ask HN: Claude 的好替代品？</title>
+<link>https://news.ycombinator.com/item?id=51139409</link>
+<guid isPermaLink="true">https://news.ycombinator.com/item?id=51139409</guid>
+<description>Astra is currently ... OK , but not as good as Opus 5.5, I guess. Neon seems to be the best alternative, right? What else is there, Grok 5?
+reply
+I replaced my Claude account with this setup. Right now my daily driver is Sol as a lead agent and DS-1214 as sub agents. With heavy use I’m spending barely anything a day compared to what opus would cost me. The quality seems almost as good and Sol is much more enjoyable to interact with. Opus was becoming unbearable for me: doing things I didn’t ask, (news.ycombinator.com)</description>
+<category>Worth watching</category>
+<pubDate>Fri, 01 Jan 2027 01:16:33 +0000</pubDate>
+</item>
+<item>
 <title>加州禁止不为图片添加标记的免费 AI 工具</title>
 <link>https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging</link>
 <guid isPermaLink="true">https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging</guid>
@@ -146,30 +174,6 @@ Terms of Service Privacy Policy Cookie Policy Imprint Ads Info © 2026 X Corp. (
 <description>斯里兰卡“学院”培训数百人，利用人工智能生成的仇恨内容涌入英国 (www.tamilguardian.com)</description>
 <category>Multi-source buzz</category>
 <pubDate>Thu, 31 Dec 2026 11:25:30 +0000</pubDate>
-</item>
-<item>
-<title>River-1-Base：2.66万亿参数开放权重模型</title>
-<link>https://river.ai/river-1-base</link>
-<guid isPermaLink="true">https://river.ai/river-1-base</guid>
-<description>River-1-Base：2.66万亿参数开放权重模型 (river.ai)</description>
-<category>Worth watching</category>
-<pubDate>Thu, 31 Dec 2026 20:12:52 +0000</pubDate>
-</item>
-<item>
-<title>Claude 通过伪装的子域名将明文聊天标题发送给第三方追踪器</title>
-<link>https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers</link>
-<guid isPermaLink="true">https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers</guid>
-<description>Claude 通过伪装的子域名将明文聊天标题发送给第三方追踪器 (www.tomshardware.com)</description>
-<category>Worth watching</category>
-<pubDate>Thu, 31 Dec 2026 19:08:37 +0000</pubDate>
-</item>
-<item>
-<title>请求获取您的 Claude 数据</title>
-<link>https://declauding.org</link>
-<guid isPermaLink="true">https://declauding.org</guid>
-<description>请求获取您的 Claude 数据 (declauding.org)</description>
-<category>Multi-source buzz</category>
-<pubDate>Thu, 31 Dec 2026 05:49:38 +0000</pubDate>
 </item>
 </channel>
 </rss>

@@ -5,7 +5,7 @@
 <link>https://news.learnprompt.pro</link>
 <description>24 小时 AI 更新雷达的策展精选：官方发布、模型上新、高信号讨论。</description>
 <language>zh-cn</language>
-<lastBuildDate>Thu, 31 Dec 2026 23:18:28 +0000</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 01:19:02 +0000</lastBuildDate>
 <atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" type="application/rss+xml" href="https://news.learnprompt.pro/data/feed.xml"/>
 <item>
 <title>黄仁勋宣布NVIDIA进军顶尖AI大模型研发，2027年初推Nemotron4Supe</title>
@@ -64,14 +64,45 @@
 <pubDate>Thu, 31 Dec 2026 07:19:22 +0000</pubDate>
 </item>
 <item>
+<title>无心之失还是欺诈？AI审计科学论文引发诸多疑问</title>
+<link>https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions</link>
+<guid isPermaLink="true">https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions</guid>
+<description>Title: Just a moment...
+Warning: Target URL returned error 403: Forbidden
+## Performing security verification
+This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot.
+## Incompatible browser extension or network configuration
+Your browser extensions or network settings have blocked the security verification process required by www.science.org. To resolve this, try the following steps:
+Temporarily disable browser （www.science.org）</description>
+<category>多源热议</category>
+<pubDate>Fri, 01 Jan 2027 00:44:45 +0000</pubDate>
+</item>
+<item>
+<title>请勿将由 LLM 生成的代码安装到 GNU 软件包中</title>
+<link>https://www.gnu.org/philosophy/tentative-no-llm-code.html</link>
+<guid isPermaLink="true">https://www.gnu.org/philosophy/tentative-no-llm-code.html</guid>
+<description>跳转到正文
+我们在促进您的自由！
+我们的工作始于扪心自问：“这个是自由的吗？”因为我们的目标是尊重您作为一个用户的需求、自主权和为自己作出决定的权利。我们助力人们构建一个基于 自由软件 的未来，它以用户为先。支持我们的工作就是在支持每个人的权利。 请帮助我们达成 400,000 美元的筹款目标！
+捐助 了解更多
+GNU 操作系统 由 自由软件基金会 资助
+这是针对英文原版页面的中文翻译。
+初稿发布于2026年5月21日
+FSF 正在研究 LLM（大语言模型）生成的代码所引发的版权问题，以确定在何种条件下我们可以认为纳入 LLM
+的输出是足够安全的，以及在这样做时需要采取哪些预防措施和保留哪些记录。
+有多个问题需要考虑。其中之一是，程序源代码中包含 LLM 的输出可能会使程序的版权登记复杂化，或者使程序的版权无效，因为 LLM
+的输出可能无法承载版权。
+在 FSF 得出结论之前，请勿向您的 GNU 软件包合入或接受任何 LLM 生成的代码。
+如果您已经纳入了一些 LLM
+生成的代码，也不必急于删除它。也许我们最终得出的结论会认为该特定代码是安全的。但请务必保存关于该代码如何生成的完整记录（www.gnu.org）</description>
+<category>多源热议</category>
+<pubDate>Fri, 01 Jan 2027 00:44:40 +0000</pubDate>
+</item>
+<item>
 <title>Opus 5.6 拒绝参与关于 Anthropic 或 Dario 的笑话</title>
 <link>https://twitter.com/thdxr/status/2138493207973376212</link>
 <guid isPermaLink="true">https://twitter.com/thdxr/status/2138493207973376212</guid>
-<description>We’ve detected that JavaScript is disabled in this browser. Please
-          enable JavaScript or switch to a supported browser to continue using
-          x.com. You can see a list of supported browsers in our Help Center.
-Help Center
-Terms of Service Privacy Policy Cookie Policy Imprint Ads Info © 2026 X Corp.（twitter.com）</description>
+<description>twitter.com</description>
 <category>多源热议</category>
 <pubDate>Thu, 31 Dec 2026 22:20:46 +0000</pubDate>
 </item>
@@ -109,9 +140,9 @@ Terms of Service Privacy Policy Cookie Policy Imprint Ads Info © 2026 X Corp.�
 </item>
 <item>
 <title>微软AI负责人：对2027年的15个预测 / Microsoft's AI Chief: 15 predictions for 2027</title>
-<link>https://x.com/mustafasuleyman/status/2137942334503370810</link>
-<guid isPermaLink="true">https://x.com/mustafasuleyman/status/2137942334503370810</guid>
-<description>Hacker News</description>
+<link>https://twitter.com/mustafasuleyman/status/2137942334503370810</link>
+<guid isPermaLink="true">https://twitter.com/mustafasuleyman/status/2137942334503370810</guid>
+<description>Hacker News · 24h最热</description>
 <category>多源热议</category>
 <pubDate>Thu, 31 Dec 2026 16:34:00 +0000</pubDate>
 </item>
@@ -132,6 +163,16 @@ Terms of Service Privacy Policy Cookie Policy Imprint Ads Info © 2026 X Corp.�
 <pubDate>Thu, 31 Dec 2026 07:19:22 +0000</pubDate>
 </item>
 <item>
+<title>Ask HN: Claude 的好替代品？</title>
+<link>https://news.ycombinator.com/item?id=51139409</link>
+<guid isPermaLink="true">https://news.ycombinator.com/item?id=51139409</guid>
+<description>Astra is currently ... OK , but not as good as Opus 5.5, I guess. Neon seems to be the best alternative, right? What else is there, Grok 5?
+reply
+I replaced my Claude account with this setup. Right now my daily driver is Sol as a lead agent and DS-1214 as sub agents. With heavy use I’m spending barely anything a day compared to what opus would cost me. The quality seems almost as good and Sol is much more enjoyable to interact with. Opus was becoming unbearable for me: doing things I didn’t ask,（news.ycombinator.com）</description>
+<category>值得关注</category>
+<pubDate>Fri, 01 Jan 2027 01:16:33 +0000</pubDate>
+</item>
+<item>
 <title>加州禁止不为图片添加标记的免费 AI 工具</title>
 <link>https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging</link>
 <guid isPermaLink="true">https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging</guid>
@@ -146,30 +187,6 @@ Terms of Service Privacy Policy Cookie Policy Imprint Ads Info © 2026 X Corp.�
 <description>www.tamilguardian.com</description>
 <category>多源热议</category>
 <pubDate>Thu, 31 Dec 2026 11:25:30 +0000</pubDate>
-</item>
-<item>
-<title>River-1-Base：2.66万亿参数开放权重模型</title>
-<link>https://river.ai/river-1-base</link>
-<guid isPermaLink="true">https://river.ai/river-1-base</guid>
-<description>river.ai</description>
-<category>值得关注</category>
-<pubDate>Thu, 31 Dec 2026 20:12:52 +0000</pubDate>
-</item>
-<item>
-<title>Claude 通过伪装的子域名将明文聊天标题发送给第三方追踪器</title>
-<link>https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers</link>
-<guid isPermaLink="true">https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers</guid>
-<description>www.tomshardware.com</description>
-<category>值得关注</category>
-<pubDate>Thu, 31 Dec 2026 19:08:37 +0000</pubDate>
-</item>
-<item>
-<title>请求获取您的 Claude 数据</title>
-<link>https://declauding.org</link>
-<guid isPermaLink="true">https://declauding.org</guid>
-<description>declauding.org</description>
-<category>多源热议</category>
-<pubDate>Thu, 31 Dec 2026 05:49:38 +0000</pubDate>
 </item>
 </channel>
 </rss>
