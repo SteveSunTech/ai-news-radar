@@ -1,35 +1,11 @@
 {
   "version": 1,
   "entries": {
-    "story_626c961bc7d6|pragmatic|0a5c5b24": {
-      "score": 82,
-      "review": "在 Copilot 的模型选择器里切换即可使用，今天就能用它对比补全和重构效果，不必等待白皮书。",
-      "title_hash": "52dac3fc",
-      "scored_at": "2026-12-12T08:59:49.916383Z"
-    },
-    "story_626c961bc7d6|cynic|f4237a62": {
-      "score": 48,
-      "review": "6.3 还要配个代号 Astra，版本号通胀比功能更新勤快；跑分、上下文、限流一句没提。",
-      "title_hash": "52dac3fc",
-      "scored_at": "2026-12-12T08:59:56.600665Z"
-    },
-    "story_626c961bc7d6|paper-police|966065bf": {
-      "score": 38,
-      "review": "官方 changelog 仅说明上线，无论文无跑分，模型能力无法验证。",
-      "title_hash": "52dac3fc",
-      "scored_at": "2026-12-12T08:59:59.024206Z"
-    },
     "story_6ce235408308|pragmatic|0a5c5b24": {
       "score": 42,
       "review": "讲的是 AI 操纵检索结果这一现象，只提醒不要轻信，没有工具和补丁，看完提高警觉就行。",
       "title_hash": "9ee5f09b",
       "scored_at": "2026-12-12T17:03:07.292502Z"
-    },
-    "story_c44923154451|pragmatic|0a5c5b24": {
-      "score": 58,
-      "review": "打开浏览器就能玩的 WebGPU 计算着色器沙盒，学 shader 可以拿来改着玩；跟业务交付无关。",
-      "title_hash": "22a42ee6",
-      "scored_at": "2026-12-12T08:59:54.078838Z"
     },
     "story_a195aa0d2e2e|pragmatic|0a5c5b24": {
       "score": 74,

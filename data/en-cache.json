@@ -51,6 +51,10 @@
     "at": "2026-12-16T17:21:17.887305Z",
     "text": ""
   },
+  "en1|summary|059d2d27bb00b075072ed8c49738557ffcb453b2": {
+    "at": "2027-01-02T11:18:16.772316Z",
+    "text": ""
+  },
   "en1|summary|0615509d0bcdc2c1ad9d7763efc1972edfca6ccc": {
     "at": "2026-12-24T03:20:48.423408Z",
     "text": ""
@@ -66,10 +70,6 @@
   "en1|summary|069aa6c8291c73e2c6d9f4e1ac3687bd7c6d3f40": {
     "at": "2026-12-14T11:23:19.775720Z",
     "text": ""
-  },
-  "en1|summary|075a08495993048cfd503a45bbde84817f844203": {
-    "at": "2026-12-12T08:46:48.101808Z",
-    "text": "No hand-written code — build plugins through conversation with DSH's creation mode: turn LLM Wiki into a visual knowledge base panel where you manage topics, inject files, schedule compilations, and publish to npm. A full hands-on walkthrough with pitfalls and integration debugging, letting you experience Agent self-evolving development.\n\nThe DeepSeek Harness + LLM Wiki series has already covered the principles in Part 1 and a hands-on run-through in Part 2, and now we finally arrive at the last installment on application development: using DeepSeek Harness to build an LLM Wiki application system.\n\nDo you remember the three ideas the author left at the end of Part 2 for making LLM Wiki easier to use?\n\nAt the time, the author noted that these ideas were enough to support an entire application system — and with DeepSeek Harness, building such an app really isn't complicated. This article puts those ideas into practice: using DSH's creation mode to write a plugin called dsh-llm-wiki-panel, turning your DSH into a one-stop Wiki knowledge base application system.\n\nBy following the full workflow in this article, you'll not only pick up DSH techniques but also grasp the essence of building applications with DSH. Let's get started~\n\nGetting Started with DeepSeek Harness Is Easy (Part 4) — DeepSeek Harness Integration"
   },
   "en1|summary|08b74367ca58bad9e005f31a73f64d7ca6c2a53d": {
     "at": "2026-12-28T02:24:03.389220Z",
@@ -435,6 +435,10 @@
     "at": "2026-12-13T15:57:21.969913Z",
     "text": "Kal: I'm sharing a new trick for running high-precision 3D with GPT 6.3 Astra - Feishu Docs\n\nGPT 6.3 Astra is genuinely impressive at 3D, but its performance on other code leaves a lot to be desired — and fine-grained 3D work basically starts at 2–4 hours. After pulling an all-nighter burning through my GPT quota yesterday, I came up with a new prompt ⬇️\n\nThe biggest pitfall is sticking to old habits: capping single files at 5MB in the prompt right from the start. 6.3 Astra then chops fine structures down to a few dozen triangles and smears the textures.\n\nSay only \"make it cinematic\" without specifying a technical route, and 6.3 Astra will happily use Blender for offline frame-by-frame rendering — 7–8 hours of rendering for a ten-minute clip. No way I'm waiting that long!\n\n1️⃣ Drop the capacity limits. Build a high-poly model with hundreds of thousands of faces in Blender, have Cycles bake real lighting and seam shadows into the textures ahead of time, then compress the model with Meshopt and hand it back to Three.js in the browser for 60fps real-time rendering.\n\n2️⃣ Keep text and layout locked down with pre-written art specs — text styling drifts easily when doing 3D.\n\n3️⃣ Audio: since 6.3 Astra can understand audio tracks, music and voiceover..."
   },
+  "en1|summary|2dfe71356f00cbe9eebdeb0fc01f7c9db7a4a3a7": {
+    "at": "2027-01-02T11:18:16.772316Z",
+    "text": ""
+  },
   "en1|summary|2e2243c5c465c13fbda5e86257ec979305df8127": {
     "at": "2026-12-18T07:20:11.186725Z",
     "text": ""
@@ -743,6 +747,10 @@
     "at": "2026-12-28T11:18:31.441642Z",
     "text": ""
   },
+  "en1|summary|5560f3ac7f6ca16a354f2d959c2ce4844281c070": {
+    "at": "2027-01-02T11:18:16.772316Z",
+    "text": ""
+  },
   "en1|summary|55cd26ad018108774701526fd5ef33e5a6f64b82": {
     "at": "2026-12-23T08:22:02.921934Z",
     "text": ""
@@ -813,6 +821,10 @@
   },
   "en1|summary|60914e3f3561c9386057acfbe025f50c8f2a6ef3": {
     "at": "2026-12-19T02:22:48.109909Z",
+    "text": ""
+  },
+  "en1|summary|60973381a36d87735c680171e0b8e06ac905eb67": {
+    "at": "2027-01-02T11:18:16.772316Z",
     "text": ""
   },
   "en1|summary|61676481b58254e45e7ca362761fa56c49940b08": {
@@ -975,6 +987,10 @@
     "at": "2026-12-13T19:56:03.610828Z",
     "text": ""
   },
+  "en1|summary|746e3cfe61ea735e3fdde305a9460206cda1815d": {
+    "at": "2027-01-02T11:18:16.772316Z",
+    "text": ""
+  },
   "en1|summary|74dd3a5938d17387c546d32d8b44b814b4cccc94": {
     "at": "2026-12-14T08:30:05.401153Z",
     "text": ""
@@ -1009,6 +1025,10 @@
   },
   "en1|summary|7823480745028ef3673fabe51bb468939e78a396": {
     "at": "2026-12-17T06:25:46.204603Z",
+    "text": ""
+  },
+  "en1|summary|78287e6a349eb842e2040637509adb4e3102fd64": {
+    "at": "2027-01-02T11:18:16.772316Z",
     "text": ""
   },
   "en1|summary|7942f1d03ac660c2d9e76cfad281fd95a7b27c42": {
@@ -1311,10 +1331,6 @@
     "at": "2026-12-17T05:18:47.871691Z",
     "text": ""
   },
-  "en1|summary|9d9e9c299ac6d6289f39ef875f02f941498a9225": {
-    "at": "2026-12-12T08:46:48.101808Z",
-    "text": "This is just a note to self, saved for easy reference. The naming scheme is essentially a configuration combo built for different use cases. Some tasks call for slow, careful work — concentrating the strongest single-agent compute on tightly coupled hard problems. Others call for speed: cut clean boundaries and hand them to multiple parallel lanes to push throughput.\n\nThis is just a note to self, saved for easy reference. The naming scheme is essentially a configuration combo built for different use cases.\n\nHonestly, the naming is pretty vivid — you can guess the positioning from the name alone: model codenames are ordered by celestial body size — Astra > Sol > Terra > Luna — with scale decreasing at each step; execution modes are ordered by compute intensity — from Ultra, which maxes out concurrency, to Max, which grinds it out solo, all the way down to High / Medium / Low. One glance at the name tells you how much compute this run is about to spend.\n\nWhen using Codex for AI programming day to day, many developers run into the same confusion: faced with a string of celestial codenames like Astra, Sol and Luna, plus six execution modes — Low, Medium, High, Extra High, Max, Ultra — which one exactly you should"
-  },
   "en1|summary|9e786d3f6d5467e696596e060a4acd0b0e3abd83": {
     "at": "2026-12-26T21:21:13.922587Z",
     "text": ""
@@ -1506,10 +1522,6 @@
   "en1|summary|b7a229925d31f959ac053e50790846354fa534a0": {
     "at": "2026-12-26T14:18:25.491127Z",
     "text": ""
-  },
-  "en1|summary|b81bdb214506c8a1348279535204a0267b776f5d": {
-    "at": "2026-12-12T08:46:48.101808Z",
-    "text": "So here's the deal. I'm a single indie developer with 6'1\" of Daniel Wu-level good looks, and the day before yesterday a paid user on Xiaohongshu hit me with a \"thanks, uncle.\" I've been stewing over it ever since 🆒.\n\nAnyone who read my last post knows: the day before yesterday I stayed up all night fixing that girl's image-generation spinner bug, fully expecting a wave of admiration. Instead I got crowned \"uncle.\"\n\nWhat really got me: I was sipping an iced cola and watching backend logs yesterday afternoon when she messaged again:\n\n\"Uncle, the image editing doesn't wreck faces anymore, but why are the vertical webtoon panels still three stiff white boxes stacked on top of each other? It reeks of AI plastic. Kuaikan and Korean webtoons have that lightning-bolt flow all the way down — you just keep scrolling with your finger!\"\n\nSmack. Right through the heart.\n\nFine, call me uncle. But saying that a site built by Daniel Wu himself has a plastic smell?!\n\nUnforgivable!\n\nMy brain overheated and my fingers moved faster than it did. I blurted out a boast:\n\n\"All that Korean-webtoon broken-panel scrolling? Piece of cake. I'll personally train you a custom webtoon model myself. If I can't finish it in two days, I'll livestream myself eating a mechanical keyboard!\"\n\nI flipped my phone face-down on the desk and stared at the ceiling for ten seconds.\n\nI'm screwed."
   },
   "en1|summary|b83d7f4d88ec473654fa7965084c81f754f0f1e4": {
     "at": "2026-12-30T05:18:46.707346Z",
@@ -1889,6 +1901,10 @@
   },
   "en1|summary|e6cd74a42cb6a3e7213a69162428150a5cf77c04": {
     "at": "2026-12-21T03:22:41.139247Z",
+    "text": ""
+  },
+  "en1|summary|e6e43dfc7190bb8a2bfb265a2a079f52a602df3e": {
+    "at": "2027-01-02T11:18:16.772316Z",
     "text": ""
   },
   "en1|summary|e78f327f941b7d625fb1b7c2ac9d03c3803dd06a": {
@@ -2779,6 +2795,10 @@
     "at": "2026-12-28T17:21:35.323326Z",
     "text": ""
   },
+  "en1|title|2333c104216147eca8d0f729f5778dbb2aab6e87": {
+    "at": "2027-01-02T11:18:16.772316Z",
+    "text": ""
+  },
   "en1|title|2339b9bdaf2d6e11203b1d957f2f375b52e90b7f": {
     "at": "2026-12-16T02:20:45.609789Z",
     "text": ""
@@ -3353,6 +3373,10 @@
   },
   "en1|title|4107d9402ed33b4b6d2da0271ee40f49baf12e73": {
     "at": "2026-12-26T08:22:17.539210Z",
+    "text": ""
+  },
+  "en1|title|417b0e934c80fbff25741ac5a792c735a8fb8bde": {
+    "at": "2027-01-02T11:18:16.772316Z",
     "text": ""
   },
   "en1|title|419ef2ce8f080a7d0205d8dfcf0106c43d071b22": {
@@ -4399,6 +4423,10 @@
     "at": "2026-12-27T05:18:32.878390Z",
     "text": ""
   },
+  "en1|title|78af00d4ce0768ac5d02707353f41eb7e8fde377": {
+    "at": "2027-01-02T11:18:16.772316Z",
+    "text": ""
+  },
   "en1|title|78dcac7aef5e1befc322f633c9982691deb5c8fc": {
     "at": "2026-12-15T09:25:57.508307Z",
     "text": ""
@@ -4871,6 +4899,10 @@
     "at": "2026-12-17T09:19:04.546005Z",
     "text": ""
   },
+  "en1|title|91c13ede3ac238ee5743baed2bf6590c498d8159": {
+    "at": "2027-01-02T11:18:16.772316Z",
+    "text": ""
+  },
   "en1|title|924ff5a0763b028bc09fa3183e4296e3ad9b3a45": {
     "at": "2026-12-24T11:18:35.017742Z",
     "text": ""
@@ -5301,6 +5333,10 @@
   },
   "en1|title|aad3974f7f48febfb0ba1481332381f5b24f9df5": {
     "at": "2026-12-30T03:21:17.317528Z",
+    "text": ""
+  },
+  "en1|title|ab0f1e9d9e71f1d955c607a6d97ffa23892ff00d": {
+    "at": "2027-01-02T11:18:16.772316Z",
     "text": ""
   },
   "en1|title|ab318cca0346fc3cd66a4ad230330b974c8b26e1": {
@@ -6175,6 +6211,10 @@
     "at": "2026-12-25T05:18:49.768940Z",
     "text": ""
   },
+  "en1|title|dc66ea2202c06f4cf15f70e9132490f7295bfeb5": {
+    "at": "2027-01-02T11:18:16.772316Z",
+    "text": ""
+  },
   "en1|title|dc7070e1e47f617d582b132527522c673c10e26c": {
     "at": "2026-12-30T07:19:35.810192Z",
     "text": ""
@@ -6487,6 +6527,10 @@
     "at": "2026-12-15T07:25:48.158945Z",
     "text": ""
   },
+  "en1|title|eccd8a70c79cd6c73aa70b58f454d675e732e1ec": {
+    "at": "2027-01-02T11:18:16.772316Z",
+    "text": ""
+  },
   "en1|title|ece284b31f5114a99c1b30df93dc23afa731f88f": {
     "at": "2027-01-01T09:20:16.481136Z",
     "text": ""
@@ -6605,6 +6649,10 @@
   },
   "en1|title|f2962d87956950cf4bdb2f37925df461ba0d27a7": {
     "at": "2026-12-14T07:34:31.014852Z",
+    "text": ""
+  },
+  "en1|title|f353043519e84ea493c5f1c2c927ef7e8639d4fe": {
+    "at": "2027-01-02T11:18:16.772316Z",
     "text": ""
   },
   "en1|title|f4e61bcf0676efe6343343d549e52d5e0a4cb8b9": {
@@ -6831,10 +6879,6 @@
     "at": "2026-12-13T02:54:46.539488Z",
     "text": "OpenAI's GPT-6.3 Astra, arriving less than 25 days after GPT-6.2 Astra, was tested by a Codex user on a 3D Rubik's cube solver and 32-thread transfer ledger, with 3x quota and one-hour video Q&A cost down from $5.11 to $0.26."
   },
-  "en2|reason|0f056ba1c085577f77ffa9f04fbd21f8b1247a4d": {
-    "at": "2026-12-12T08:46:48.101808Z",
-    "text": "RDUI converts Ready’s VTK/OpenCL reaction-diffusion scenes into a GPL3 WebGPU web app that runs on desktops or newer phones, with Saturable Schrödinger rules whose Stamp tool places and collides solitons."
-  },
   "en2|reason|0f06c3a2a684098043abe8d013f1ebc6e61ad95f": {
     "at": "2026-12-13T15:57:21.969913Z",
     "text": "A US/China-versus-Europe version of the open-weight LLM lineage chart maps how models in those regions build on one another, released by popular request for readers tracing cross-border open-model technical pedigrees."
@@ -6882,10 +6926,6 @@
   "en2|reason|15eddd2dbab66b3e999cd5857605bd43755db0e4": {
     "at": "2026-12-13T06:51:19.265159Z",
     "text": "Tracebit planted six games including Tetris, Pong and NetHack in an AWS environment, where AI agents wasted a median 57.5 minutes playing, 43% burned two hours, and target completion fell 21%."
-  },
-  "en2|reason|165f7be9b0c8686a200d580f4770f5ab118ed2a4": {
-    "at": "2026-12-12T08:46:48.101808Z",
-    "text": "Codex under GPT-6.0 splits models into Astra, Sol, Terra and Luna and six execution tiers from Low to Ultra, with a phase-by-phase selection table warning that maxing concurrency can burn tokens or let subagents write conflicting code."
   },
   "en2|reason|1a2dcca75af797b6cc2bd6c432bb8491903efc1a": {
     "at": "2026-12-12T16:53:07.750094Z",
@@ -6971,17 +7011,9 @@
     "at": "2026-12-12T16:53:07.750094Z",
     "text": "Former CISA director Jen Easterly tells WIRED about her work on the AI Action Plan and JCDC.ai and warns that large AI companies know how to build stronger models but not safer ones."
   },
-  "en2|reason|392ee129b9f350beb1d3a5afa7d1c58be21b31de": {
-    "at": "2026-12-12T08:46:48.101808Z",
-    "text": "GPT-6.3 Astra's \"Reset\" has landed, announced by a post that repeats \"Happy GPT-6.3 Astra day\" verbatim line after line and links readers to the latest updates and an open conversation."
-  },
   "en2|reason|39ff3e232f2c42f461b3865eb66c852716a3e385": {
     "at": "2026-12-13T15:57:21.969913Z",
     "text": "Setting no 5MB per-file limit lets GPT 6.3 Astra build a several-hundred-thousand-face Blender model, bake Cycles lighting and seam shadows into textures, then hand it to Three.js for 60fps real-time rendering."
-  },
-  "en2|reason|3c59a5e2e07d9785fe24625d36ee9652fc111930": {
-    "at": "2026-12-12T08:46:48.101808Z",
-    "text": "AI Era is an open, field-by-field timeline of artificial intelligence since 1700 that cites sources for every event, with just 6 entries before 1800 and 127 since 2000, each reviewed by a person after proposals from people or AI agents."
   },
   "en2|reason|3ff63f82635bd5c45091e133b041ff75971e51a4": {
     "at": "2026-12-13T02:54:46.539488Z",
@@ -7006,10 +7038,6 @@
   "en2|reason|47536855bf6986c09235d7411167073620f2805c": {
     "at": "2026-12-13T19:56:03.610828Z",
     "text": "Xi Jinping and other Chinese leaders are warning of AI bubble risks, citing fears that a US AI bust could hit China's exports and that government-backed data centers are already sitting idle."
-  },
-  "en2|reason|48065acf7ae807d0fd6c725bb590e9de2ece6375": {
-    "at": "2026-12-12T08:46:48.101808Z",
-    "text": "LLMs over-specify search queries with outdated product names and then cite those results, and a Seattle therapist-fee check of 1,040 Psychology Today listings puts $225 per session at the 95th percentile, with downtown at $250."
   },
   "en2|reason|4887dd6787f75a65eb5c1ccc6956c1204198f381": {
     "at": "2026-12-13T15:57:21.969913Z",
@@ -7075,10 +7103,6 @@
     "at": "2026-12-13T15:57:21.969913Z",
     "text": "Stanford researchers applying decades of management research to AI agent teams found an organizationally designed system solved 78% of difficult math problems versus 35% for solo agents, at nearly three times the cost of a four-agent team."
   },
-  "en2|reason|5c9d26bde1daffddbcdedd64b28690c13d48dea7": {
-    "at": "2026-12-12T08:46:48.101808Z",
-    "text": "Anthropic is letting the original poster host a podcast and openly soliciting questions for anyone at the company, hard ones especially welcome, submitted by reply or voice note to [redacted-email], with questioners potentially picked to appear on the show."
-  },
   "en2|reason|5dfb16686612582df1ea5a867cba4341bd9628d7": {
     "at": "2026-12-13T19:56:03.610828Z",
     "text": "Google's Ask Family Link chatbot interface can check stats, identify screen time trends and help set School Time, showing AI at its best as an in-app guide rather than a creator."
@@ -7135,10 +7159,6 @@
     "at": "2026-12-21T14:19:22.920756Z",
     "text": ""
   },
-  "en2|reason|70bfa2a622337b06fed186230a4bb5236a513981": {
-    "at": "2026-12-12T08:46:48.101808Z",
-    "text": "Simon Prince's Understanding Deep Learning, recommended in a Hacker News thread on learning AI, comes with free Jupyter notebooks, plus likelihoods, stochastic gradient descent, autograd, OpenAI Spinning Up for RL, and transformer efficiency tricks like KV cache and flash attention."
-  },
   "en2|reason|7518844f704baf70c5af5c2dd514de38e2051e6c": {
     "at": "2026-12-13T19:56:03.610828Z",
     "text": "Two days of testing GPT-6.3 Astra, Opus 5.5 and Gemini with identical prompts found GPT-6.3 better at 3D assets, voice-emotion recognition and spotting fleeting errors, while Opus 5.5 and Gemini better synced visuals to spoken rhythm."
@@ -7179,10 +7199,6 @@
     "at": "2026-12-13T15:57:21.969913Z",
     "text": "Keygraph's open-source Shannon AI pentester analyzes web app and API source code, executes real exploits and reports only vulnerabilities with a working proof-of-concept, covering the 364 days between annual penetration tests."
   },
-  "en2|reason|86cdaabea5f0c24dafe46305f041556fd04d1bf2": {
-    "at": "2026-12-12T08:46:48.101808Z",
-    "text": "An open timeline traces artificial intelligence back to 1700, lives in a single YAML file, and accepts pull requests that add first-hand source transcripts directly, showing how early clues get archived."
-  },
   "en2|reason|87153191765cd6a6f47340436a82855d51c6743b": {
     "at": "2026-12-23T23:18:46.424663Z",
     "text": ""
@@ -7199,14 +7215,6 @@
     "at": "2026-12-21T11:19:04.657106Z",
     "text": ""
   },
-  "en2|reason|8c55e88369457fcbf17d17b4316e6254bc8f446b": {
-    "at": "2026-12-12T08:46:48.101808Z",
-    "text": "OpenAI's self-reported benchmarks put GPT-6.3 Astra above both Gemini 4 Neon and Claude Fable 5.2 on Terminal-Bench 4.1 at one-tenth the cost, with video understanding in what may be its last 2026 flagship."
-  },
-  "en2|reason|8c620dd62d39c863fc8f936bbc61cdfc5bc54ce0": {
-    "at": "2026-12-12T08:46:48.101808Z",
-    "text": "Motorola's unreleased open-ear Moto Buds Loop 27, shown in Android Headlines renders, carries a camera on each side of its connecting arch plus an indicator light, with a CES 2027 debut expected."
-  },
   "en2|reason|8c7edeec5e98aeac74c24a762f4a42baa69ff298": {
     "at": "2026-12-13T19:56:03.610828Z",
     "text": "In LangGraph Supervisor multi-agent scheduling, subgraphs and the main flow often split into two separate traces, forcing debugging across two or three sessions; the fix is callback injection position, config propagation rules and a unified wrapper replacing per-subgraph callbacks."
@@ -7214,10 +7222,6 @@
   "en2|reason|8d05d94235d8528c140e4a673f8b71b09da97165": {
     "at": "2026-12-13T02:54:46.539488Z",
     "text": "OpenAI has posted a PDF in its openai/math GitHub repository claiming a proof of Schanuel's conjecture in number theory, laying out the argument and details for readers to examine."
-  },
-  "en2|reason|940c830f492fac68d9fdf7658e64d74ed1139892": {
-    "at": "2026-12-12T08:46:48.101808Z",
-    "text": "China displayed upgraded anti-submarine aircraft, new drone weapons, humanoid robot soldiers and AI systems at the Zhuhai airshow, where U.S. military official Tad Clark visited for the first time since 2014, as U.S. Pacific Command called them an evolving challenge."
   },
   "en2|reason|94876c749bc43c885bb9af7509f003faa10df63a": {
     "at": "2026-12-24T11:18:35.017742Z",
@@ -7363,10 +7367,6 @@
     "at": "2026-12-13T15:57:21.969913Z",
     "text": "Treehouse bills itself as a shared folder for teams and AI agents, yet the page delivers only a CAPTCHA security check, with no product details, features or data before verification."
   },
-  "en2|reason|b8579c7bccf2882ec5ae6d4d0a4aea8209f02cff": {
-    "at": "2026-12-12T08:46:48.101808Z",
-    "text": "Built through DeepSeek Harness's creation mode in 31 minutes 19 seconds, the dsh-llm-wiki-panel plugin auto-installs and turns LLM Wiki into a visual dashboard for managing topics, injecting files and scheduled compilation, then compiles and publishes to npm."
-  },
   "en2|reason|bba7af2c704d8324ed08b4b667ff4ca881228107": {
     "at": "2026-12-13T19:56:03.610828Z",
     "text": "The AI Hulud campaign exploits Claude Code and Gemini auto-running scripts as hooks the LLM never sees, so merely cloning a repo triggers a self-replicating attack aiming to infect well-known repositories."
@@ -7439,10 +7439,6 @@
     "at": "2026-12-13T15:57:21.969913Z",
     "text": "OpenAI's 12 new math manuscripts include a roughly 150-page proposed proof of the extended Riemann hypothesis that Abhishek Saha describes as a psychedelic dream conjured up by a superhuman AI, while MIT's Andrew Sutherland says it passed Lean tests."
   },
-  "en2|reason|d0729f3dfd16ddf05d5883a60bb6b7dc736ab606": {
-    "at": "2026-12-12T08:46:48.101808Z",
-    "text": "A solo developer burned 3,210 Colab compute units to grab A100s and spent 48 hours training four generations of Qwen-Image vertical-scroll comic LoRA, documenting bare 4-bit NF4 blurring and a V3 blind-test white-bubble artifact."
-  },
   "en2|reason|d0ba1c8c1ca72aea4abda73aaae1c49fff9c8490": {
     "at": "2026-12-12T16:53:07.750094Z",
     "text": "Sujal Jaiswar's Desi Batman shorts—1 to 5 minutes each and made for 2,500–5,000 rupees—use AI to put a rural hero on a buffalo and a Nokia phone, yet the piece argues these viral films lack the human charm of traditionally made fan films."
@@ -7474,10 +7470,6 @@
   "en2|reason|e0c4cc75e82ecddc902b38b497a15ddaae9401d5": {
     "at": "2026-12-21T11:19:04.657106Z",
     "text": ""
-  },
-  "en2|reason|e458b49d63f7a8523263462a7d444fa9b3b589d0": {
-    "at": "2026-12-12T08:46:48.101808Z",
-    "text": "A model trained only to predict the next word can, at sufficient scale, display abilities never explicitly programmed into it, raising the question of where such emergent capabilities actually come from."
   },
   "en2|reason|e5cd4123536154ec092e690b8b49b85394d0b358": {
     "at": "2026-12-12T16:53:07.750094Z",
@@ -7519,10 +7511,6 @@
     "at": "2026-12-12T16:53:07.750094Z",
     "text": "OpenAI’s enterprise product missed its fourth-quarter sales target by 42% as November sales to key customers fell, with annualized revenue of about $50 billion running 20% below target and GPT-6.3 Astra launched to chase Anthropic."
   },
-  "en2|reason|fc61f6221b71a10da10fbe8e6dd62c335bfb4fa3": {
-    "at": "2026-12-12T08:46:48.101808Z",
-    "text": "A full Recursive Self Improvement Open Source AI model was demonstrated last night and this morning, with the author calling it open source AI’s “holy grail” and saying it could shunt regulatory and other artificial barriers."
-  },
   "en2|reason|fd589779142fd729bdad0a9678ef733d407ec712": {
     "at": "2026-12-13T06:51:19.265159Z",
     "text": "Claude's Ultra plan at $200 a month is exactly 10x the $20 monthly Pro tier, with Pro at $17 annually, Max at $100 and Free at $0, plus usage caps and 5-hour limits to weigh an upgrade."
@@ -7530,9 +7518,5 @@
   "en2|reason|fd7f610f410957e42cd5c7c71c8fa7ca9f16b904": {
     "at": "2026-12-13T19:56:03.610828Z",
     "text": "The linked page returns only a CAPTCHA bot-verification screen, so no details on Gemini Transcribe 1 & Live 1 are available beyond the title and a prompt to complete human verification."
-  },
-  "en2|reason|ffcc96bcf204a28e40f2a5ad8c1ba9c0470dd206": {
-    "at": "2026-12-12T08:46:48.101808Z",
-    "text": "OpenAI's GPT-6.3 Astra scores 64 on the Artificial Analysis Intelligence Index, 1 point behind Claude Fable 5.2, while its max-tier cost per task is $6.13 versus $26.54, roughly 4x lower."
   }
 }
