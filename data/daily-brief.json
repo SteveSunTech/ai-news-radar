@@ -1,8 +1,144 @@
 {
-  "generated_at": "2027-01-02T14:18:23.753569Z",
+  "generated_at": "2027-01-02T17:20:53.105802Z",
   "window_hours": 24,
-  "total_items": 13,
+  "total_items": 10,
   "items": [
+    {
+      "story_id": "story_b993e7c6fcce",
+      "title": "Issue 128 BestBlogs Weekly Issue #128: Bigger Tasks BestBlogs Weekly Latest Happy New Year! Welcome to BestBlogs Weekly Issue #128, our first issue of 2027. Wishing you and your family good health, the courage to start something big you’ve been putting off, and plenty of time for the small pleasures that come without a deadline. Open your last conversation with an AI assistant. Find the last small job you gave it and take the request up a level. “Fix this crash” might become “Go through this week’s crash reports, find the most common causes, fix them and show me the fixes work.” Then ask one more question. What would you still need from me to do this again next week? Every point where you have to step in is a chance to learn something. Can the agent learn from those moments too, and take on bigger tasks over time? Our 2026 year in review is up at https://www.bestblogs.dev/2026 . You can look back at how BestBlogs changed over the year and explore your own reading report. Which idea from last year’s reading would you like to try this year? Here are 10 highlights from this week’s 20 picks. 🔍 Give it a week’s worth of crash reports. In Addy Osmani’s demo project, Claude Code traced 11 of 12 reports to two root causes. It reproduced both bugs, fixed them and added tests. It couldn’t explain the last report. It also listed the access it would need to investigate crashes on its own every week. When you review the fixes, save that list. 🎯 Which test would you use to pick a model? In results published by SpaceX Super Intelligence, Grok 5 led on TeslaBench but came in just behind a rival on CodeBench 4.1. The Ling team compared two generations of models on both task performance and token use. Try pulling up a few tickets that took the longest last month. Write down what a good fix looks like before you give them to competing models. 🎙️ You change your mind halfway through. Qwen’s voice model has to tell an encouraging “uh-huh” from an interruption. Its image model has to change a poster headline without touching the composition you liked. Today’s desktop assistant, HandsFree, faces another wrinkle. By the time you say “pick a different one,” it may already have clicked. What took effect, and what can still be undone? 🔑 Who can say yes on your behalf? Pickle gives its assistant a cloud computer to run errands. Tmall’s Enxi follows a group discussion but runs commands with the requester’s permissions. Sierra co-founder Bret Taylor recalls a call about an insurance claim where agents represented both the hospital and the insurer. Who could agree to terms? That’s a question to settle before handing over the job. 🕒 Five tasks in parallel can keep one person awfully busy. In an internal MiniMax experiment with five concurrent tasks, Bunny reduced the time users had to spend actively managing the work by up to 68% compared with separate sessions. Taobao’s transaction team linked intermediate results to execution records so reviewers could find where a task went off course. Count the time spent checking and redoing the work, too. 🧭 Find the failure before you try to fix it. A DataWorks request took nearly two minutes. The tool ran for about 1.2 seconds. The second model call took roughly 99. To track down a training fault, Meituan’s engineers first made sure identical inputs produced identical results, then compared groups of chips until they isolated a single faulty one. A plausible first guess can send you after the wrong problem. 🔁 How often should you have to make the same correction? Osmani suggests turning it into a project rule the second time. Dewu goes a step further. Its system looks for recurring problems in execution logs, drafts revisions to the instructions agents use and tests the old and new versions on the same cases. It changes how agents select tools and carry out tasks. The model weights stay fixed. 🧪 In one round, 24 revisions went in for review. None shipped. Dewu’s system found 33 problems with how the system chose skills across 12 skills and rewrote 24 descriptions. The batch failed evaluation. A revision has to reduce the original errors while preserving past successes. Even then, it gets a limited rollout to see if the problem returns. Tencent engineer Liu Zhenhua’s account of software refactoring adds another test. How much harder will today’s new rules make the next person’s job? 🧾 What happened to the savings? In an experiment cited by Hu Weisheng, billed output fell 44.1% while total cost edged up 0.06%. Extra cached context on each turn ate up the savings. Liu Qiong at Tencent Research Institute takes a longer view. Providers commit to years of compute, yet some customers can change models with a single line of configuration. Who gets to keep the gains? 📅 How many agents work on Saturdays? In a year-end conversation with Zhang Xiaojun, Freda suggests tracking weekend usage. Scheduled jobs can push that number up too, so look at what extra work got done. Zhuang Minghao’s conversation with the Next Token hosts and swyx’s account of learning in public suggest a way to keep track of your own progress. Save a task you can revisit at the end of January. Pick one weekly job. Note where you stepped in this week and how long it took. Next week, ask the agent to propose one change. Run old cases to catch regressions and save a few fresh ones it hasn’t seen. If the results hold up by month’s end and you’ve stopped making the same correction, try handing over a bigger task. Hope this issue sparks some new ideas. Stay curious, and see you next week! 01-01 Read full newsletter",
+      "url": "https://www.bestblogs.dev/en/newsletter/issue128",
+      "primary_url": "https://www.bestblogs.dev/en/newsletter/issue128",
+      "source": "Weekly Newsletter",
+      "source_name": "BestBlogs",
+      "sources": [
+        {
+          "id": "da94ed2d24d6de17c915f5888b9e6652805b82da",
+          "title": "Issue 128 BestBlogs Weekly Issue #128: Bigger Tasks BestBlogs Weekly Latest Happy New Year! Welcome to BestBlogs Weekly Issue #128, our first issue of 2027. Wishing you and your family good health, the courage to start something big you’ve been putting off, and plenty of time for the small pleasures that come without a deadline. Open your last conversation with an AI assistant. Find the last small job you gave it and take the request up a level. “Fix this crash” might become “Go through this week’s crash reports, find the most common causes, fix them and show me the fixes work.” Then ask one more question. What would you still need from me to do this again next week? Every point where you have to step in is a chance to learn something. Can the agent learn from those moments too, and take on bigger tasks over time? Our 2026 year in review is up at https://www.bestblogs.dev/2026 . You can look back at how BestBlogs changed over the year and explore your own reading report. Which idea from last year’s reading would you like to try this year? Here are 10 highlights from this week’s 20 picks. 🔍 Give it a week’s worth of crash reports. In Addy Osmani’s demo project, Claude Code traced 11 of 12 reports to two root causes. It reproduced both bugs, fixed them and added tests. It couldn’t explain the last report. It also listed the access it would need to investigate crashes on its own every week. When you review the fixes, save that list. 🎯 Which test would you use to pick a model? In results published by SpaceX Super Intelligence, Grok 5 led on TeslaBench but came in just behind a rival on CodeBench 4.1. The Ling team compared two generations of models on both task performance and token use. Try pulling up a few tickets that took the longest last month. Write down what a good fix looks like before you give them to competing models. 🎙️ You change your mind halfway through. Qwen’s voice model has to tell an encouraging “uh-huh” from an interruption. Its image model has to change a poster headline without touching the composition you liked. Today’s desktop assistant, HandsFree, faces another wrinkle. By the time you say “pick a different one,” it may already have clicked. What took effect, and what can still be undone? 🔑 Who can say yes on your behalf? Pickle gives its assistant a cloud computer to run errands. Tmall’s Enxi follows a group discussion but runs commands with the requester’s permissions. Sierra co-founder Bret Taylor recalls a call about an insurance claim where agents represented both the hospital and the insurer. Who could agree to terms? That’s a question to settle before handing over the job. 🕒 Five tasks in parallel can keep one person awfully busy. In an internal MiniMax experiment with five concurrent tasks, Bunny reduced the time users had to spend actively managing the work by up to 68% compared with separate sessions. Taobao’s transaction team linked intermediate results to execution records so reviewers could find where a task went off course. Count the time spent checking and redoing the work, too. 🧭 Find the failure before you try to fix it. A DataWorks request took nearly two minutes. The tool ran for about 1.2 seconds. The second model call took roughly 99. To track down a training fault, Meituan’s engineers first made sure identical inputs produced identical results, then compared groups of chips until they isolated a single faulty one. A plausible first guess can send you after the wrong problem. 🔁 How often should you have to make the same correction? Osmani suggests turning it into a project rule the second time. Dewu goes a step further. Its system looks for recurring problems in execution logs, drafts revisions to the instructions agents use and tests the old and new versions on the same cases. It changes how agents select tools and carry out tasks. The model weights stay fixed. 🧪 In one round, 24 revisions went in for review. None shipped. Dewu’s system found 33 problems with how the system chose skills across 12 skills and rewrote 24 descriptions. The batch failed evaluation. A revision has to reduce the original errors while preserving past successes. Even then, it gets a limited rollout to see if the problem returns. Tencent engineer Liu Zhenhua’s account of software refactoring adds another test. How much harder will today’s new rules make the next person’s job? 🧾 What happened to the savings? In an experiment cited by Hu Weisheng, billed output fell 44.1% while total cost edged up 0.06%. Extra cached context on each turn ate up the savings. Liu Qiong at Tencent Research Institute takes a longer view. Providers commit to years of compute, yet some customers can change models with a single line of configuration. Who gets to keep the gains? 📅 How many agents work on Saturdays? In a year-end conversation with Zhang Xiaojun, Freda suggests tracking weekend usage. Scheduled jobs can push that number up too, so look at what extra work got done. Zhuang Minghao’s conversation with the Next Token hosts and swyx’s account of learning in public suggest a way to keep track of your own progress. Save a task you can revisit at the end of January. Pick one weekly job. Note where you stepped in this week and how long it took. Next week, ask the agent to propose one change. Run old cases to catch regressions and save a few fresh ones it hasn’t seen. If the results hold up by month’s end and you’ve stopped making the same correction, try handing over a bigger task. Hope this issue sparks some new ideas. Stay curious, and see you next week! 01-01 Read full newsletter",
+          "title_zh": null,
+          "title_en": "Issue 128 BestBlogs Weekly Issue #128: Bigger Tasks BestBlogs Weekly Latest Happy New Year! Welcome to BestBlogs Weekly Issue #128, our first issue of 2027. Wishing you and your family good health, the courage to start something big you’ve been putting off, and plenty of time for the small pleasures that come without a deadline. Open your last conversation with an AI assistant. Find the last small job you gave it and take the request up a level. “Fix this crash” might become “Go through this week’s crash reports, find the most common causes, fix them and show me the fixes work.” Then ask one more question. What would you still need from me to do this again next week? Every point where you have to step in is a chance to learn something. Can the agent learn from those moments too, and take on bigger tasks over time? Our 2026 year in review is up at https://www.bestblogs.dev/2026 . You can look back at how BestBlogs changed over the year and explore your own reading report. Which idea from last year’s reading would you like to try this year? Here are 10 highlights from this week’s 20 picks. 🔍 Give it a week’s worth of crash reports. In Addy Osmani’s demo project, Claude Code traced 11 of 12 reports to two root causes. It reproduced both bugs, fixed them and added tests. It couldn’t explain the last report. It also listed the access it would need to investigate crashes on its own every week. When you review the fixes, save that list. 🎯 Which test would you use to pick a model? In results published by SpaceX Super Intelligence, Grok 5 led on TeslaBench but came in just behind a rival on CodeBench 4.1. The Ling team compared two generations of models on both task performance and token use. Try pulling up a few tickets that took the longest last month. Write down what a good fix looks like before you give them to competing models. 🎙️ You change your mind halfway through. Qwen’s voice model has to tell an encouraging “uh-huh” from an interruption. Its image model has to change a poster headline without touching the composition you liked. Today’s desktop assistant, HandsFree, faces another wrinkle. By the time you say “pick a different one,” it may already have clicked. What took effect, and what can still be undone? 🔑 Who can say yes on your behalf? Pickle gives its assistant a cloud computer to run errands. Tmall’s Enxi follows a group discussion but runs commands with the requester’s permissions. Sierra co-founder Bret Taylor recalls a call about an insurance claim where agents represented both the hospital and the insurer. Who could agree to terms? That’s a question to settle before handing over the job. 🕒 Five tasks in parallel can keep one person awfully busy. In an internal MiniMax experiment with five concurrent tasks, Bunny reduced the time users had to spend actively managing the work by up to 68% compared with separate sessions. Taobao’s transaction team linked intermediate results to execution records so reviewers could find where a task went off course. Count the time spent checking and redoing the work, too. 🧭 Find the failure before you try to fix it. A DataWorks request took nearly two minutes. The tool ran for about 1.2 seconds. The second model call took roughly 99. To track down a training fault, Meituan’s engineers first made sure identical inputs produced identical results, then compared groups of chips until they isolated a single faulty one. A plausible first guess can send you after the wrong problem. 🔁 How often should you have to make the same correction? Osmani suggests turning it into a project rule the second time. Dewu goes a step further. Its system looks for recurring problems in execution logs, drafts revisions to the instructions agents use and tests the old and new versions on the same cases. It changes how agents select tools and carry out tasks. The model weights stay fixed. 🧪 In one round, 24 revisions went in for review. None shipped. Dewu’s system found 33 problems with how the system chose skills across 12 skills and rewrote 24 descriptions. The batch failed evaluation. A revision has to reduce the original errors while preserving past successes. Even then, it gets a limited rollout to see if the problem returns. Tencent engineer Liu Zhenhua’s account of software refactoring adds another test. How much harder will today’s new rules make the next person’s job? 🧾 What happened to the savings? In an experiment cited by Hu Weisheng, billed output fell 44.1% while total cost edged up 0.06%. Extra cached context on each turn ate up the savings. Liu Qiong at Tencent Research Institute takes a longer view. Providers commit to years of compute, yet some customers can change models with a single line of configuration. Who gets to keep the gains? 📅 How many agents work on Saturdays? In a year-end conversation with Zhang Xiaojun, Freda suggests tracking weekend usage. Scheduled jobs can push that number up too, so look at what extra work got done. Zhuang Minghao’s conversation with the Next Token hosts and swyx’s account of learning in public suggest a way to keep track of your own progress. Save a task you can revisit at the end of January. Pick one weekly job. Note where you stepped in this week and how long it took. Next week, ask the agent to propose one change. Run old cases to catch regressions and save a few fresh ones it hasn’t seen. If the results hold up by month’s end and you’ve stopped making the same correction, try handing over a bigger task. Hope this issue sparks some new ideas. Stay curious, and see you next week! 01-01 Read full newsletter",
+          "title_original": "Issue 128 BestBlogs Weekly Issue #128: Bigger Tasks BestBlogs Weekly Latest Happy New Year! Welcome to BestBlogs Weekly Issue #128, our first issue of 2027. Wishing you and your family good health, the courage to start something big you’ve been putting off, and plenty of time for the small pleasures that come without a deadline. Open your last conversation with an AI assistant. Find the last small job you gave it and take the request up a level. “Fix this crash” might become “Go through this week’s crash reports, find the most common causes, fix them and show me the fixes work.” Then ask one more question. What would you still need from me to do this again next week? Every point where you have to step in is a chance to learn something. Can the agent learn from those moments too, and take on bigger tasks over time? Our 2026 year in review is up at https://www.bestblogs.dev/2026 . You can look back at how BestBlogs changed over the year and explore your own reading report. Which idea from last year’s reading would you like to try this year? Here are 10 highlights from this week’s 20 picks. 🔍 Give it a week’s worth of crash reports. In Addy Osmani’s demo project, Claude Code traced 11 of 12 reports to two root causes. It reproduced both bugs, fixed them and added tests. It couldn’t explain the last report. It also listed the access it would need to investigate crashes on its own every week. When you review the fixes, save that list. 🎯 Which test would you use to pick a model? In results published by SpaceX Super Intelligence, Grok 5 led on TeslaBench but came in just behind a rival on CodeBench 4.1. The Ling team compared two generations of models on both task performance and token use. Try pulling up a few tickets that took the longest last month. Write down what a good fix looks like before you give them to competing models. 🎙️ You change your mind halfway through. Qwen’s voice model has to tell an encouraging “uh-huh” from an interruption. Its image model has to change a poster headline without touching the composition you liked. Today’s desktop assistant, HandsFree, faces another wrinkle. By the time you say “pick a different one,” it may already have clicked. What took effect, and what can still be undone? 🔑 Who can say yes on your behalf? Pickle gives its assistant a cloud computer to run errands. Tmall’s Enxi follows a group discussion but runs commands with the requester’s permissions. Sierra co-founder Bret Taylor recalls a call about an insurance claim where agents represented both the hospital and the insurer. Who could agree to terms? That’s a question to settle before handing over the job. 🕒 Five tasks in parallel can keep one person awfully busy. In an internal MiniMax experiment with five concurrent tasks, Bunny reduced the time users had to spend actively managing the work by up to 68% compared with separate sessions. Taobao’s transaction team linked intermediate results to execution records so reviewers could find where a task went off course. Count the time spent checking and redoing the work, too. 🧭 Find the failure before you try to fix it. A DataWorks request took nearly two minutes. The tool ran for about 1.2 seconds. The second model call took roughly 99. To track down a training fault, Meituan’s engineers first made sure identical inputs produced identical results, then compared groups of chips until they isolated a single faulty one. A plausible first guess can send you after the wrong problem. 🔁 How often should you have to make the same correction? Osmani suggests turning it into a project rule the second time. Dewu goes a step further. Its system looks for recurring problems in execution logs, drafts revisions to the instructions agents use and tests the old and new versions on the same cases. It changes how agents select tools and carry out tasks. The model weights stay fixed. 🧪 In one round, 24 revisions went in for review. None shipped. Dewu’s system found 33 problems with how the system chose skills across 12 skills and rewrote 24 descriptions. The batch failed evaluation. A revision has to reduce the original errors while preserving past successes. Even then, it gets a limited rollout to see if the problem returns. Tencent engineer Liu Zhenhua’s account of software refactoring adds another test. How much harder will today’s new rules make the next person’s job? 🧾 What happened to the savings? In an experiment cited by Hu Weisheng, billed output fell 44.1% while total cost edged up 0.06%. Extra cached context on each turn ate up the savings. Liu Qiong at Tencent Research Institute takes a longer view. Providers commit to years of compute, yet some customers can change models with a single line of configuration. Who gets to keep the gains? 📅 How many agents work on Saturdays? In a year-end conversation with Zhang Xiaojun, Freda suggests tracking weekend usage. Scheduled jobs can push that number up too, so look at what extra work got done. Zhuang Minghao’s conversation with the Next Token hosts and swyx’s account of learning in public suggest a way to keep track of your own progress. Save a task you can revisit at the end of January. Pick one weekly job. Note where you stepped in this week and how long it took. Next week, ask the agent to propose one change. Run old cases to catch regressions and save a few fresh ones it hasn’t seen. If the results hold up by month’s end and you’ve stopped making the same correction, try handing over a bigger task. Hope this issue sparks some new ideas. Stay curious, and see you next week! 01-01 Read full newsletter",
+          "summary": "Happy New Year! Welcome to BestBlogs Weekly Issue #128, our first issue of 2027. Wishing you and your family good health...\n\nOpen your last conversation with...\nHappy New Year! Welcome to BestBlogs Weekly Issue #128, our first issue of 2027. Wishing you and your family good health...\n\nOpen your last conversation with...\nHappy New Year! Welcome to BestBlogs Weekly Issue #128, our first issue of 2027. Wishing you and your family good health...\n\nOpen your last conversation with...\n30:56 · 18 chapte",
+          "recommend_reason_zh": null,
+          "url": "https://www.bestblogs.dev/en/newsletter/issue128",
+          "source": "Weekly Newsletter",
+          "source_name": "BestBlogs",
+          "site_id": "bestblogs",
+          "published_at": null,
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "5ae68dc35a308a08a9a18825a8b5512b153f9a3f",
+          "title": "Issue 128 BestBlogs Weekly Issue #128: Bigger Tasks BestBlogs Weekly Latest Happy New Year! Welcome to BestBlogs Weekly Issue #128, our first issue of 2027. Wishing you and your family good health, the courage to start something big you’ve been putting off, and plenty of time for the small pleasures that come without a deadline. Open your last conversation with an AI assistant. Find the last small job you gave it and take the request up a level. “Fix this crash” might become “Go through this week’s crash reports, find the most common causes, fix them and show me the fixes work.” Then ask one more question. What would you still need from me to do this again next week? Every point where you have to step in is a chance to learn something. Can the agent learn from those moments too, and take on bigger tasks over time? Our 2026 year in review is up at https://www.bestblogs.dev/2026 . You can look back at how BestBlogs changed over the year and explore your own reading report. Which idea from last year’s reading would you like to try this year? Here are 10 highlights from this week’s 20 picks. 🔍 Give it a week’s worth of crash reports. In Addy Osmani’s demo project, Claude Code traced 11 of 12 reports to two root causes. It reproduced both bugs, fixed them and added tests. It couldn’t explain the last report. It also listed the access it would need to investigate crashes on its own every week. When you review the fixes, save that list. 🎯 Which test would you use to pick a model? In results published by SpaceX Super Intelligence, Grok 5 led on TeslaBench but came in just behind a rival on CodeBench 4.1. The Ling team compared two generations of models on both task performance and token use. Try pulling up a few tickets that took the longest last month. Write down what a good fix looks like before you give them to competing models. 🎙️ You change your mind halfway through. Qwen’s voice model has to tell an encouraging “uh-huh” from an interruption. Its image model has to change a poster headline without touching the composition you liked. Today’s desktop assistant, HandsFree, faces another wrinkle. By the time you say “pick a different one,” it may already have clicked. What took effect, and what can still be undone? 🔑 Who can say yes on your behalf? Pickle gives its assistant a cloud computer to run errands. Tmall’s Enxi follows a group discussion but runs commands with the requester’s permissions. Sierra co-founder Bret Taylor recalls a call about an insurance claim where agents represented both the hospital and the insurer. Who could agree to terms? That’s a question to settle before handing over the job. 🕒 Five tasks in parallel can keep one person awfully busy. In an internal MiniMax experiment with five concurrent tasks, Bunny reduced the time users had to spend actively managing the work by up to 68% compared with separate sessions. Taobao’s transaction team linked intermediate results to execution records so reviewers could find where a task went off course. Count the time spent checking and redoing the work, too. 🧭 Find the failure before you try to fix it. A DataWorks request took nearly two minutes. The tool ran for about 1.2 seconds. The second model call took roughly 99. To track down a training fault, Meituan’s engineers first made sure identical inputs produced identical results, then compared groups of chips until they isolated a single faulty one. A plausible first guess can send you after the wrong problem. 🔁 How often should you have to make the same correction? Osmani suggests turning it into a project rule the second time. Dewu goes a step further. Its system looks for recurring problems in execution logs, drafts revisions to the instructions agents use and tests the old and new versions on the same cases. It changes how agents select tools and carry out tasks. The model weights stay fixed. 🧪 In one round, 24 revisions went in for review. None shipped. Dewu’s system found 33 problems with how the system chose skills across 12 skills and rewrote 24 descriptions. The batch failed evaluation. A revision has to reduce the original errors while preserving past successes. Even then, it gets a limited rollout to see if the problem returns. Tencent engineer Liu Zhenhua’s account of software refactoring adds another test. How much harder will today’s new rules make the next person’s job? 🧾 What happened to the savings? In an experiment cited by Hu Weisheng, billed output fell 44.1% while total cost edged up 0.06%. Extra cached context on each turn ate up the savings. Liu Qiong at Tencent Research Institute takes a longer view. Providers commit to years of compute, yet some customers can change models with a single line of configuration. Who gets to keep the gains? 📅 How many agents work on Saturdays? In a year-end conversation with Zhang Xiaojun, Freda suggests tracking weekend usage. Scheduled jobs can push that number up too, so look at what extra work got done. Zhuang Minghao’s conversation with the Next Token hosts and swyx’s account of learning in public suggest a way to keep track of your own progress. Save a task you can revisit at the end of January. Pick one weekly job. Note where you stepped in this week and how long it took. Next week, ask the agent to propose one change. Run old cases to catch regressions and save a few fresh ones it hasn’t seen. If the results hold up by month’s end and you’ve stopped making the same correction, try handing over a bigger task. Hope this issue sparks some new ideas. Stay curious, and see you next week! Yesterday Read full newsletter",
+          "title_zh": null,
+          "title_en": "Issue 128 BestBlogs Weekly Issue #128: Bigger Tasks BestBlogs Weekly Latest Happy New Year! Welcome to BestBlogs Weekly Issue #128, our first issue of 2027. Wishing you and your family good health, the courage to start something big you’ve been putting off, and plenty of time for the small pleasures that come without a deadline. Open your last conversation with an AI assistant. Find the last small job you gave it and take the request up a level. “Fix this crash” might become “Go through this week’s crash reports, find the most common causes, fix them and show me the fixes work.” Then ask one more question. What would you still need from me to do this again next week? Every point where you have to step in is a chance to learn something. Can the agent learn from those moments too, and take on bigger tasks over time? Our 2026 year in review is up at https://www.bestblogs.dev/2026 . You can look back at how BestBlogs changed over the year and explore your own reading report. Which idea from last year’s reading would you like to try this year? Here are 10 highlights from this week’s 20 picks. 🔍 Give it a week’s worth of crash reports. In Addy Osmani’s demo project, Claude Code traced 11 of 12 reports to two root causes. It reproduced both bugs, fixed them and added tests. It couldn’t explain the last report. It also listed the access it would need to investigate crashes on its own every week. When you review the fixes, save that list. 🎯 Which test would you use to pick a model? In results published by SpaceX Super Intelligence, Grok 5 led on TeslaBench but came in just behind a rival on CodeBench 4.1. The Ling team compared two generations of models on both task performance and token use. Try pulling up a few tickets that took the longest last month. Write down what a good fix looks like before you give them to competing models. 🎙️ You change your mind halfway through. Qwen’s voice model has to tell an encouraging “uh-huh” from an interruption. Its image model has to change a poster headline without touching the composition you liked. Today’s desktop assistant, HandsFree, faces another wrinkle. By the time you say “pick a different one,” it may already have clicked. What took effect, and what can still be undone? 🔑 Who can say yes on your behalf? Pickle gives its assistant a cloud computer to run errands. Tmall’s Enxi follows a group discussion but runs commands with the requester’s permissions. Sierra co-founder Bret Taylor recalls a call about an insurance claim where agents represented both the hospital and the insurer. Who could agree to terms? That’s a question to settle before handing over the job. 🕒 Five tasks in parallel can keep one person awfully busy. In an internal MiniMax experiment with five concurrent tasks, Bunny reduced the time users had to spend actively managing the work by up to 68% compared with separate sessions. Taobao’s transaction team linked intermediate results to execution records so reviewers could find where a task went off course. Count the time spent checking and redoing the work, too. 🧭 Find the failure before you try to fix it. A DataWorks request took nearly two minutes. The tool ran for about 1.2 seconds. The second model call took roughly 99. To track down a training fault, Meituan’s engineers first made sure identical inputs produced identical results, then compared groups of chips until they isolated a single faulty one. A plausible first guess can send you after the wrong problem. 🔁 How often should you have to make the same correction? Osmani suggests turning it into a project rule the second time. Dewu goes a step further. Its system looks for recurring problems in execution logs, drafts revisions to the instructions agents use and tests the old and new versions on the same cases. It changes how agents select tools and carry out tasks. The model weights stay fixed. 🧪 In one round, 24 revisions went in for review. None shipped. Dewu’s system found 33 problems with how the system chose skills across 12 skills and rewrote 24 descriptions. The batch failed evaluation. A revision has to reduce the original errors while preserving past successes. Even then, it gets a limited rollout to see if the problem returns. Tencent engineer Liu Zhenhua’s account of software refactoring adds another test. How much harder will today’s new rules make the next person’s job? 🧾 What happened to the savings? In an experiment cited by Hu Weisheng, billed output fell 44.1% while total cost edged up 0.06%. Extra cached context on each turn ate up the savings. Liu Qiong at Tencent Research Institute takes a longer view. Providers commit to years of compute, yet some customers can change models with a single line of configuration. Who gets to keep the gains? 📅 How many agents work on Saturdays? In a year-end conversation with Zhang Xiaojun, Freda suggests tracking weekend usage. Scheduled jobs can push that number up too, so look at what extra work got done. Zhuang Minghao’s conversation with the Next Token hosts and swyx’s account of learning in public suggest a way to keep track of your own progress. Save a task you can revisit at the end of January. Pick one weekly job. Note where you stepped in this week and how long it took. Next week, ask the agent to propose one change. Run old cases to catch regressions and save a few fresh ones it hasn’t seen. If the results hold up by month’s end and you’ve stopped making the same correction, try handing over a bigger task. Hope this issue sparks some new ideas. Stay curious, and see you next week! Yesterday Read full newsletter",
+          "title_original": "Issue 128 BestBlogs Weekly Issue #128: Bigger Tasks BestBlogs Weekly Latest Happy New Year! Welcome to BestBlogs Weekly Issue #128, our first issue of 2027. Wishing you and your family good health, the courage to start something big you’ve been putting off, and plenty of time for the small pleasures that come without a deadline. Open your last conversation with an AI assistant. Find the last small job you gave it and take the request up a level. “Fix this crash” might become “Go through this week’s crash reports, find the most common causes, fix them and show me the fixes work.” Then ask one more question. What would you still need from me to do this again next week? Every point where you have to step in is a chance to learn something. Can the agent learn from those moments too, and take on bigger tasks over time? Our 2026 year in review is up at https://www.bestblogs.dev/2026 . You can look back at how BestBlogs changed over the year and explore your own reading report. Which idea from last year’s reading would you like to try this year? Here are 10 highlights from this week’s 20 picks. 🔍 Give it a week’s worth of crash reports. In Addy Osmani’s demo project, Claude Code traced 11 of 12 reports to two root causes. It reproduced both bugs, fixed them and added tests. It couldn’t explain the last report. It also listed the access it would need to investigate crashes on its own every week. When you review the fixes, save that list. 🎯 Which test would you use to pick a model? In results published by SpaceX Super Intelligence, Grok 5 led on TeslaBench but came in just behind a rival on CodeBench 4.1. The Ling team compared two generations of models on both task performance and token use. Try pulling up a few tickets that took the longest last month. Write down what a good fix looks like before you give them to competing models. 🎙️ You change your mind halfway through. Qwen’s voice model has to tell an encouraging “uh-huh” from an interruption. Its image model has to change a poster headline without touching the composition you liked. Today’s desktop assistant, HandsFree, faces another wrinkle. By the time you say “pick a different one,” it may already have clicked. What took effect, and what can still be undone? 🔑 Who can say yes on your behalf? Pickle gives its assistant a cloud computer to run errands. Tmall’s Enxi follows a group discussion but runs commands with the requester’s permissions. Sierra co-founder Bret Taylor recalls a call about an insurance claim where agents represented both the hospital and the insurer. Who could agree to terms? That’s a question to settle before handing over the job. 🕒 Five tasks in parallel can keep one person awfully busy. In an internal MiniMax experiment with five concurrent tasks, Bunny reduced the time users had to spend actively managing the work by up to 68% compared with separate sessions. Taobao’s transaction team linked intermediate results to execution records so reviewers could find where a task went off course. Count the time spent checking and redoing the work, too. 🧭 Find the failure before you try to fix it. A DataWorks request took nearly two minutes. The tool ran for about 1.2 seconds. The second model call took roughly 99. To track down a training fault, Meituan’s engineers first made sure identical inputs produced identical results, then compared groups of chips until they isolated a single faulty one. A plausible first guess can send you after the wrong problem. 🔁 How often should you have to make the same correction? Osmani suggests turning it into a project rule the second time. Dewu goes a step further. Its system looks for recurring problems in execution logs, drafts revisions to the instructions agents use and tests the old and new versions on the same cases. It changes how agents select tools and carry out tasks. The model weights stay fixed. 🧪 In one round, 24 revisions went in for review. None shipped. Dewu’s system found 33 problems with how the system chose skills across 12 skills and rewrote 24 descriptions. The batch failed evaluation. A revision has to reduce the original errors while preserving past successes. Even then, it gets a limited rollout to see if the problem returns. Tencent engineer Liu Zhenhua’s account of software refactoring adds another test. How much harder will today’s new rules make the next person’s job? 🧾 What happened to the savings? In an experiment cited by Hu Weisheng, billed output fell 44.1% while total cost edged up 0.06%. Extra cached context on each turn ate up the savings. Liu Qiong at Tencent Research Institute takes a longer view. Providers commit to years of compute, yet some customers can change models with a single line of configuration. Who gets to keep the gains? 📅 How many agents work on Saturdays? In a year-end conversation with Zhang Xiaojun, Freda suggests tracking weekend usage. Scheduled jobs can push that number up too, so look at what extra work got done. Zhuang Minghao’s conversation with the Next Token hosts and swyx’s account of learning in public suggest a way to keep track of your own progress. Save a task you can revisit at the end of January. Pick one weekly job. Note where you stepped in this week and how long it took. Next week, ask the agent to propose one change. Run old cases to catch regressions and save a few fresh ones it hasn’t seen. If the results hold up by month’s end and you’ve stopped making the same correction, try handing over a bigger task. Hope this issue sparks some new ideas. Stay curious, and see you next week! Yesterday Read full newsletter",
+          "summary": "Happy New Year! Welcome to BestBlogs Weekly Issue #128, our first issue of 2027. Wishing you and your family good health...\n\nOpen your last conversation with...\nHappy New Year! Welcome to BestBlogs Weekly Issue #128, our first issue of 2027. Wishing you and your family good health...\n\nOpen your last conversation with...\nHappy New Year! Welcome to BestBlogs Weekly Issue #128, our first issue of 2027. Wishing you and your family good health...\n\nOpen your last conversation with...\n30:56 · 18 chapte",
+          "recommend_reason_zh": null,
+          "url": "https://www.bestblogs.dev/en/newsletter/issue128",
+          "source": "Weekly Newsletter",
+          "source_name": "BestBlogs",
+          "site_id": "bestblogs",
+          "published_at": null,
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Weekly Newsletter"
+      ],
+      "items": [
+        {
+          "id": "da94ed2d24d6de17c915f5888b9e6652805b82da",
+          "title": "Issue 128 BestBlogs Weekly Issue #128: Bigger Tasks BestBlogs Weekly Latest Happy New Year! Welcome to BestBlogs Weekly Issue #128, our first issue of 2027. Wishing you and your family good health, the courage to start something big you’ve been putting off, and plenty of time for the small pleasures that come without a deadline. Open your last conversation with an AI assistant. Find the last small job you gave it and take the request up a level. “Fix this crash” might become “Go through this week’s crash reports, find the most common causes, fix them and show me the fixes work.” Then ask one more question. What would you still need from me to do this again next week? Every point where you have to step in is a chance to learn something. Can the agent learn from those moments too, and take on bigger tasks over time? Our 2026 year in review is up at https://www.bestblogs.dev/2026 . You can look back at how BestBlogs changed over the year and explore your own reading report. Which idea from last year’s reading would you like to try this year? Here are 10 highlights from this week’s 20 picks. 🔍 Give it a week’s worth of crash reports. In Addy Osmani’s demo project, Claude Code traced 11 of 12 reports to two root causes. It reproduced both bugs, fixed them and added tests. It couldn’t explain the last report. It also listed the access it would need to investigate crashes on its own every week. When you review the fixes, save that list. 🎯 Which test would you use to pick a model? In results published by SpaceX Super Intelligence, Grok 5 led on TeslaBench but came in just behind a rival on CodeBench 4.1. The Ling team compared two generations of models on both task performance and token use. Try pulling up a few tickets that took the longest last month. Write down what a good fix looks like before you give them to competing models. 🎙️ You change your mind halfway through. Qwen’s voice model has to tell an encouraging “uh-huh” from an interruption. Its image model has to change a poster headline without touching the composition you liked. Today’s desktop assistant, HandsFree, faces another wrinkle. By the time you say “pick a different one,” it may already have clicked. What took effect, and what can still be undone? 🔑 Who can say yes on your behalf? Pickle gives its assistant a cloud computer to run errands. Tmall’s Enxi follows a group discussion but runs commands with the requester’s permissions. Sierra co-founder Bret Taylor recalls a call about an insurance claim where agents represented both the hospital and the insurer. Who could agree to terms? That’s a question to settle before handing over the job. 🕒 Five tasks in parallel can keep one person awfully busy. In an internal MiniMax experiment with five concurrent tasks, Bunny reduced the time users had to spend actively managing the work by up to 68% compared with separate sessions. Taobao’s transaction team linked intermediate results to execution records so reviewers could find where a task went off course. Count the time spent checking and redoing the work, too. 🧭 Find the failure before you try to fix it. A DataWorks request took nearly two minutes. The tool ran for about 1.2 seconds. The second model call took roughly 99. To track down a training fault, Meituan’s engineers first made sure identical inputs produced identical results, then compared groups of chips until they isolated a single faulty one. A plausible first guess can send you after the wrong problem. 🔁 How often should you have to make the same correction? Osmani suggests turning it into a project rule the second time. Dewu goes a step further. Its system looks for recurring problems in execution logs, drafts revisions to the instructions agents use and tests the old and new versions on the same cases. It changes how agents select tools and carry out tasks. The model weights stay fixed. 🧪 In one round, 24 revisions went in for review. None shipped. Dewu’s system found 33 problems with how the system chose skills across 12 skills and rewrote 24 descriptions. The batch failed evaluation. A revision has to reduce the original errors while preserving past successes. Even then, it gets a limited rollout to see if the problem returns. Tencent engineer Liu Zhenhua’s account of software refactoring adds another test. How much harder will today’s new rules make the next person’s job? 🧾 What happened to the savings? In an experiment cited by Hu Weisheng, billed output fell 44.1% while total cost edged up 0.06%. Extra cached context on each turn ate up the savings. Liu Qiong at Tencent Research Institute takes a longer view. Providers commit to years of compute, yet some customers can change models with a single line of configuration. Who gets to keep the gains? 📅 How many agents work on Saturdays? In a year-end conversation with Zhang Xiaojun, Freda suggests tracking weekend usage. Scheduled jobs can push that number up too, so look at what extra work got done. Zhuang Minghao’s conversation with the Next Token hosts and swyx’s account of learning in public suggest a way to keep track of your own progress. Save a task you can revisit at the end of January. Pick one weekly job. Note where you stepped in this week and how long it took. Next week, ask the agent to propose one change. Run old cases to catch regressions and save a few fresh ones it hasn’t seen. If the results hold up by month’s end and you’ve stopped making the same correction, try handing over a bigger task. Hope this issue sparks some new ideas. Stay curious, and see you next week! 01-01 Read full newsletter",
+          "title_zh": null,
+          "title_en": "Issue 128 BestBlogs Weekly Issue #128: Bigger Tasks BestBlogs Weekly Latest Happy New Year! Welcome to BestBlogs Weekly Issue #128, our first issue of 2027. Wishing you and your family good health, the courage to start something big you’ve been putting off, and plenty of time for the small pleasures that come without a deadline. Open your last conversation with an AI assistant. Find the last small job you gave it and take the request up a level. “Fix this crash” might become “Go through this week’s crash reports, find the most common causes, fix them and show me the fixes work.” Then ask one more question. What would you still need from me to do this again next week? Every point where you have to step in is a chance to learn something. Can the agent learn from those moments too, and take on bigger tasks over time? Our 2026 year in review is up at https://www.bestblogs.dev/2026 . You can look back at how BestBlogs changed over the year and explore your own reading report. Which idea from last year’s reading would you like to try this year? Here are 10 highlights from this week’s 20 picks. 🔍 Give it a week’s worth of crash reports. In Addy Osmani’s demo project, Claude Code traced 11 of 12 reports to two root causes. It reproduced both bugs, fixed them and added tests. It couldn’t explain the last report. It also listed the access it would need to investigate crashes on its own every week. When you review the fixes, save that list. 🎯 Which test would you use to pick a model? In results published by SpaceX Super Intelligence, Grok 5 led on TeslaBench but came in just behind a rival on CodeBench 4.1. The Ling team compared two generations of models on both task performance and token use. Try pulling up a few tickets that took the longest last month. Write down what a good fix looks like before you give them to competing models. 🎙️ You change your mind halfway through. Qwen’s voice model has to tell an encouraging “uh-huh” from an interruption. Its image model has to change a poster headline without touching the composition you liked. Today’s desktop assistant, HandsFree, faces another wrinkle. By the time you say “pick a different one,” it may already have clicked. What took effect, and what can still be undone? 🔑 Who can say yes on your behalf? Pickle gives its assistant a cloud computer to run errands. Tmall’s Enxi follows a group discussion but runs commands with the requester’s permissions. Sierra co-founder Bret Taylor recalls a call about an insurance claim where agents represented both the hospital and the insurer. Who could agree to terms? That’s a question to settle before handing over the job. 🕒 Five tasks in parallel can keep one person awfully busy. In an internal MiniMax experiment with five concurrent tasks, Bunny reduced the time users had to spend actively managing the work by up to 68% compared with separate sessions. Taobao’s transaction team linked intermediate results to execution records so reviewers could find where a task went off course. Count the time spent checking and redoing the work, too. 🧭 Find the failure before you try to fix it. A DataWorks request took nearly two minutes. The tool ran for about 1.2 seconds. The second model call took roughly 99. To track down a training fault, Meituan’s engineers first made sure identical inputs produced identical results, then compared groups of chips until they isolated a single faulty one. A plausible first guess can send you after the wrong problem. 🔁 How often should you have to make the same correction? Osmani suggests turning it into a project rule the second time. Dewu goes a step further. Its system looks for recurring problems in execution logs, drafts revisions to the instructions agents use and tests the old and new versions on the same cases. It changes how agents select tools and carry out tasks. The model weights stay fixed. 🧪 In one round, 24 revisions went in for review. None shipped. Dewu’s system found 33 problems with how the system chose skills across 12 skills and rewrote 24 descriptions. The batch failed evaluation. A revision has to reduce the original errors while preserving past successes. Even then, it gets a limited rollout to see if the problem returns. Tencent engineer Liu Zhenhua’s account of software refactoring adds another test. How much harder will today’s new rules make the next person’s job? 🧾 What happened to the savings? In an experiment cited by Hu Weisheng, billed output fell 44.1% while total cost edged up 0.06%. Extra cached context on each turn ate up the savings. Liu Qiong at Tencent Research Institute takes a longer view. Providers commit to years of compute, yet some customers can change models with a single line of configuration. Who gets to keep the gains? 📅 How many agents work on Saturdays? In a year-end conversation with Zhang Xiaojun, Freda suggests tracking weekend usage. Scheduled jobs can push that number up too, so look at what extra work got done. Zhuang Minghao’s conversation with the Next Token hosts and swyx’s account of learning in public suggest a way to keep track of your own progress. Save a task you can revisit at the end of January. Pick one weekly job. Note where you stepped in this week and how long it took. Next week, ask the agent to propose one change. Run old cases to catch regressions and save a few fresh ones it hasn’t seen. If the results hold up by month’s end and you’ve stopped making the same correction, try handing over a bigger task. Hope this issue sparks some new ideas. Stay curious, and see you next week! 01-01 Read full newsletter",
+          "title_original": "Issue 128 BestBlogs Weekly Issue #128: Bigger Tasks BestBlogs Weekly Latest Happy New Year! Welcome to BestBlogs Weekly Issue #128, our first issue of 2027. Wishing you and your family good health, the courage to start something big you’ve been putting off, and plenty of time for the small pleasures that come without a deadline. Open your last conversation with an AI assistant. Find the last small job you gave it and take the request up a level. “Fix this crash” might become “Go through this week’s crash reports, find the most common causes, fix them and show me the fixes work.” Then ask one more question. What would you still need from me to do this again next week? Every point where you have to step in is a chance to learn something. Can the agent learn from those moments too, and take on bigger tasks over time? Our 2026 year in review is up at https://www.bestblogs.dev/2026 . You can look back at how BestBlogs changed over the year and explore your own reading report. Which idea from last year’s reading would you like to try this year? Here are 10 highlights from this week’s 20 picks. 🔍 Give it a week’s worth of crash reports. In Addy Osmani’s demo project, Claude Code traced 11 of 12 reports to two root causes. It reproduced both bugs, fixed them and added tests. It couldn’t explain the last report. It also listed the access it would need to investigate crashes on its own every week. When you review the fixes, save that list. 🎯 Which test would you use to pick a model? In results published by SpaceX Super Intelligence, Grok 5 led on TeslaBench but came in just behind a rival on CodeBench 4.1. The Ling team compared two generations of models on both task performance and token use. Try pulling up a few tickets that took the longest last month. Write down what a good fix looks like before you give them to competing models. 🎙️ You change your mind halfway through. Qwen’s voice model has to tell an encouraging “uh-huh” from an interruption. Its image model has to change a poster headline without touching the composition you liked. Today’s desktop assistant, HandsFree, faces another wrinkle. By the time you say “pick a different one,” it may already have clicked. What took effect, and what can still be undone? 🔑 Who can say yes on your behalf? Pickle gives its assistant a cloud computer to run errands. Tmall’s Enxi follows a group discussion but runs commands with the requester’s permissions. Sierra co-founder Bret Taylor recalls a call about an insurance claim where agents represented both the hospital and the insurer. Who could agree to terms? That’s a question to settle before handing over the job. 🕒 Five tasks in parallel can keep one person awfully busy. In an internal MiniMax experiment with five concurrent tasks, Bunny reduced the time users had to spend actively managing the work by up to 68% compared with separate sessions. Taobao’s transaction team linked intermediate results to execution records so reviewers could find where a task went off course. Count the time spent checking and redoing the work, too. 🧭 Find the failure before you try to fix it. A DataWorks request took nearly two minutes. The tool ran for about 1.2 seconds. The second model call took roughly 99. To track down a training fault, Meituan’s engineers first made sure identical inputs produced identical results, then compared groups of chips until they isolated a single faulty one. A plausible first guess can send you after the wrong problem. 🔁 How often should you have to make the same correction? Osmani suggests turning it into a project rule the second time. Dewu goes a step further. Its system looks for recurring problems in execution logs, drafts revisions to the instructions agents use and tests the old and new versions on the same cases. It changes how agents select tools and carry out tasks. The model weights stay fixed. 🧪 In one round, 24 revisions went in for review. None shipped. Dewu’s system found 33 problems with how the system chose skills across 12 skills and rewrote 24 descriptions. The batch failed evaluation. A revision has to reduce the original errors while preserving past successes. Even then, it gets a limited rollout to see if the problem returns. Tencent engineer Liu Zhenhua’s account of software refactoring adds another test. How much harder will today’s new rules make the next person’s job? 🧾 What happened to the savings? In an experiment cited by Hu Weisheng, billed output fell 44.1% while total cost edged up 0.06%. Extra cached context on each turn ate up the savings. Liu Qiong at Tencent Research Institute takes a longer view. Providers commit to years of compute, yet some customers can change models with a single line of configuration. Who gets to keep the gains? 📅 How many agents work on Saturdays? In a year-end conversation with Zhang Xiaojun, Freda suggests tracking weekend usage. Scheduled jobs can push that number up too, so look at what extra work got done. Zhuang Minghao’s conversation with the Next Token hosts and swyx’s account of learning in public suggest a way to keep track of your own progress. Save a task you can revisit at the end of January. Pick one weekly job. Note where you stepped in this week and how long it took. Next week, ask the agent to propose one change. Run old cases to catch regressions and save a few fresh ones it hasn’t seen. If the results hold up by month’s end and you’ve stopped making the same correction, try handing over a bigger task. Hope this issue sparks some new ideas. Stay curious, and see you next week! 01-01 Read full newsletter",
+          "summary": "Happy New Year! Welcome to BestBlogs Weekly Issue #128, our first issue of 2027. Wishing you and your family good health...\n\nOpen your last conversation with...\nHappy New Year! Welcome to BestBlogs Weekly Issue #128, our first issue of 2027. Wishing you and your family good health...\n\nOpen your last conversation with...\nHappy New Year! Welcome to BestBlogs Weekly Issue #128, our first issue of 2027. Wishing you and your family good health...\n\nOpen your last conversation with...\n30:56 · 18 chapte",
+          "recommend_reason_zh": null,
+          "url": "https://www.bestblogs.dev/en/newsletter/issue128",
+          "source": "Weekly Newsletter",
+          "source_name": "BestBlogs",
+          "site_id": "bestblogs",
+          "published_at": null,
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "5ae68dc35a308a08a9a18825a8b5512b153f9a3f",
+          "title": "Issue 128 BestBlogs Weekly Issue #128: Bigger Tasks BestBlogs Weekly Latest Happy New Year! Welcome to BestBlogs Weekly Issue #128, our first issue of 2027. Wishing you and your family good health, the courage to start something big you’ve been putting off, and plenty of time for the small pleasures that come without a deadline. Open your last conversation with an AI assistant. Find the last small job you gave it and take the request up a level. “Fix this crash” might become “Go through this week’s crash reports, find the most common causes, fix them and show me the fixes work.” Then ask one more question. What would you still need from me to do this again next week? Every point where you have to step in is a chance to learn something. Can the agent learn from those moments too, and take on bigger tasks over time? Our 2026 year in review is up at https://www.bestblogs.dev/2026 . You can look back at how BestBlogs changed over the year and explore your own reading report. Which idea from last year’s reading would you like to try this year? Here are 10 highlights from this week’s 20 picks. 🔍 Give it a week’s worth of crash reports. In Addy Osmani’s demo project, Claude Code traced 11 of 12 reports to two root causes. It reproduced both bugs, fixed them and added tests. It couldn’t explain the last report. It also listed the access it would need to investigate crashes on its own every week. When you review the fixes, save that list. 🎯 Which test would you use to pick a model? In results published by SpaceX Super Intelligence, Grok 5 led on TeslaBench but came in just behind a rival on CodeBench 4.1. The Ling team compared two generations of models on both task performance and token use. Try pulling up a few tickets that took the longest last month. Write down what a good fix looks like before you give them to competing models. 🎙️ You change your mind halfway through. Qwen’s voice model has to tell an encouraging “uh-huh” from an interruption. Its image model has to change a poster headline without touching the composition you liked. Today’s desktop assistant, HandsFree, faces another wrinkle. By the time you say “pick a different one,” it may already have clicked. What took effect, and what can still be undone? 🔑 Who can say yes on your behalf? Pickle gives its assistant a cloud computer to run errands. Tmall’s Enxi follows a group discussion but runs commands with the requester’s permissions. Sierra co-founder Bret Taylor recalls a call about an insurance claim where agents represented both the hospital and the insurer. Who could agree to terms? That’s a question to settle before handing over the job. 🕒 Five tasks in parallel can keep one person awfully busy. In an internal MiniMax experiment with five concurrent tasks, Bunny reduced the time users had to spend actively managing the work by up to 68% compared with separate sessions. Taobao’s transaction team linked intermediate results to execution records so reviewers could find where a task went off course. Count the time spent checking and redoing the work, too. 🧭 Find the failure before you try to fix it. A DataWorks request took nearly two minutes. The tool ran for about 1.2 seconds. The second model call took roughly 99. To track down a training fault, Meituan’s engineers first made sure identical inputs produced identical results, then compared groups of chips until they isolated a single faulty one. A plausible first guess can send you after the wrong problem. 🔁 How often should you have to make the same correction? Osmani suggests turning it into a project rule the second time. Dewu goes a step further. Its system looks for recurring problems in execution logs, drafts revisions to the instructions agents use and tests the old and new versions on the same cases. It changes how agents select tools and carry out tasks. The model weights stay fixed. 🧪 In one round, 24 revisions went in for review. None shipped. Dewu’s system found 33 problems with how the system chose skills across 12 skills and rewrote 24 descriptions. The batch failed evaluation. A revision has to reduce the original errors while preserving past successes. Even then, it gets a limited rollout to see if the problem returns. Tencent engineer Liu Zhenhua’s account of software refactoring adds another test. How much harder will today’s new rules make the next person’s job? 🧾 What happened to the savings? In an experiment cited by Hu Weisheng, billed output fell 44.1% while total cost edged up 0.06%. Extra cached context on each turn ate up the savings. Liu Qiong at Tencent Research Institute takes a longer view. Providers commit to years of compute, yet some customers can change models with a single line of configuration. Who gets to keep the gains? 📅 How many agents work on Saturdays? In a year-end conversation with Zhang Xiaojun, Freda suggests tracking weekend usage. Scheduled jobs can push that number up too, so look at what extra work got done. Zhuang Minghao’s conversation with the Next Token hosts and swyx’s account of learning in public suggest a way to keep track of your own progress. Save a task you can revisit at the end of January. Pick one weekly job. Note where you stepped in this week and how long it took. Next week, ask the agent to propose one change. Run old cases to catch regressions and save a few fresh ones it hasn’t seen. If the results hold up by month’s end and you’ve stopped making the same correction, try handing over a bigger task. Hope this issue sparks some new ideas. Stay curious, and see you next week! Yesterday Read full newsletter",
+          "title_zh": null,
+          "title_en": "Issue 128 BestBlogs Weekly Issue #128: Bigger Tasks BestBlogs Weekly Latest Happy New Year! Welcome to BestBlogs Weekly Issue #128, our first issue of 2027. Wishing you and your family good health, the courage to start something big you’ve been putting off, and plenty of time for the small pleasures that come without a deadline. Open your last conversation with an AI assistant. Find the last small job you gave it and take the request up a level. “Fix this crash” might become “Go through this week’s crash reports, find the most common causes, fix them and show me the fixes work.” Then ask one more question. What would you still need from me to do this again next week? Every point where you have to step in is a chance to learn something. Can the agent learn from those moments too, and take on bigger tasks over time? Our 2026 year in review is up at https://www.bestblogs.dev/2026 . You can look back at how BestBlogs changed over the year and explore your own reading report. Which idea from last year’s reading would you like to try this year? Here are 10 highlights from this week’s 20 picks. 🔍 Give it a week’s worth of crash reports. In Addy Osmani’s demo project, Claude Code traced 11 of 12 reports to two root causes. It reproduced both bugs, fixed them and added tests. It couldn’t explain the last report. It also listed the access it would need to investigate crashes on its own every week. When you review the fixes, save that list. 🎯 Which test would you use to pick a model? In results published by SpaceX Super Intelligence, Grok 5 led on TeslaBench but came in just behind a rival on CodeBench 4.1. The Ling team compared two generations of models on both task performance and token use. Try pulling up a few tickets that took the longest last month. Write down what a good fix looks like before you give them to competing models. 🎙️ You change your mind halfway through. Qwen’s voice model has to tell an encouraging “uh-huh” from an interruption. Its image model has to change a poster headline without touching the composition you liked. Today’s desktop assistant, HandsFree, faces another wrinkle. By the time you say “pick a different one,” it may already have clicked. What took effect, and what can still be undone? 🔑 Who can say yes on your behalf? Pickle gives its assistant a cloud computer to run errands. Tmall’s Enxi follows a group discussion but runs commands with the requester’s permissions. Sierra co-founder Bret Taylor recalls a call about an insurance claim where agents represented both the hospital and the insurer. Who could agree to terms? That’s a question to settle before handing over the job. 🕒 Five tasks in parallel can keep one person awfully busy. In an internal MiniMax experiment with five concurrent tasks, Bunny reduced the time users had to spend actively managing the work by up to 68% compared with separate sessions. Taobao’s transaction team linked intermediate results to execution records so reviewers could find where a task went off course. Count the time spent checking and redoing the work, too. 🧭 Find the failure before you try to fix it. A DataWorks request took nearly two minutes. The tool ran for about 1.2 seconds. The second model call took roughly 99. To track down a training fault, Meituan’s engineers first made sure identical inputs produced identical results, then compared groups of chips until they isolated a single faulty one. A plausible first guess can send you after the wrong problem. 🔁 How often should you have to make the same correction? Osmani suggests turning it into a project rule the second time. Dewu goes a step further. Its system looks for recurring problems in execution logs, drafts revisions to the instructions agents use and tests the old and new versions on the same cases. It changes how agents select tools and carry out tasks. The model weights stay fixed. 🧪 In one round, 24 revisions went in for review. None shipped. Dewu’s system found 33 problems with how the system chose skills across 12 skills and rewrote 24 descriptions. The batch failed evaluation. A revision has to reduce the original errors while preserving past successes. Even then, it gets a limited rollout to see if the problem returns. Tencent engineer Liu Zhenhua’s account of software refactoring adds another test. How much harder will today’s new rules make the next person’s job? 🧾 What happened to the savings? In an experiment cited by Hu Weisheng, billed output fell 44.1% while total cost edged up 0.06%. Extra cached context on each turn ate up the savings. Liu Qiong at Tencent Research Institute takes a longer view. Providers commit to years of compute, yet some customers can change models with a single line of configuration. Who gets to keep the gains? 📅 How many agents work on Saturdays? In a year-end conversation with Zhang Xiaojun, Freda suggests tracking weekend usage. Scheduled jobs can push that number up too, so look at what extra work got done. Zhuang Minghao’s conversation with the Next Token hosts and swyx’s account of learning in public suggest a way to keep track of your own progress. Save a task you can revisit at the end of January. Pick one weekly job. Note where you stepped in this week and how long it took. Next week, ask the agent to propose one change. Run old cases to catch regressions and save a few fresh ones it hasn’t seen. If the results hold up by month’s end and you’ve stopped making the same correction, try handing over a bigger task. Hope this issue sparks some new ideas. Stay curious, and see you next week! Yesterday Read full newsletter",
+          "title_original": "Issue 128 BestBlogs Weekly Issue #128: Bigger Tasks BestBlogs Weekly Latest Happy New Year! Welcome to BestBlogs Weekly Issue #128, our first issue of 2027. Wishing you and your family good health, the courage to start something big you’ve been putting off, and plenty of time for the small pleasures that come without a deadline. Open your last conversation with an AI assistant. Find the last small job you gave it and take the request up a level. “Fix this crash” might become “Go through this week’s crash reports, find the most common causes, fix them and show me the fixes work.” Then ask one more question. What would you still need from me to do this again next week? Every point where you have to step in is a chance to learn something. Can the agent learn from those moments too, and take on bigger tasks over time? Our 2026 year in review is up at https://www.bestblogs.dev/2026 . You can look back at how BestBlogs changed over the year and explore your own reading report. Which idea from last year’s reading would you like to try this year? Here are 10 highlights from this week’s 20 picks. 🔍 Give it a week’s worth of crash reports. In Addy Osmani’s demo project, Claude Code traced 11 of 12 reports to two root causes. It reproduced both bugs, fixed them and added tests. It couldn’t explain the last report. It also listed the access it would need to investigate crashes on its own every week. When you review the fixes, save that list. 🎯 Which test would you use to pick a model? In results published by SpaceX Super Intelligence, Grok 5 led on TeslaBench but came in just behind a rival on CodeBench 4.1. The Ling team compared two generations of models on both task performance and token use. Try pulling up a few tickets that took the longest last month. Write down what a good fix looks like before you give them to competing models. 🎙️ You change your mind halfway through. Qwen’s voice model has to tell an encouraging “uh-huh” from an interruption. Its image model has to change a poster headline without touching the composition you liked. Today’s desktop assistant, HandsFree, faces another wrinkle. By the time you say “pick a different one,” it may already have clicked. What took effect, and what can still be undone? 🔑 Who can say yes on your behalf? Pickle gives its assistant a cloud computer to run errands. Tmall’s Enxi follows a group discussion but runs commands with the requester’s permissions. Sierra co-founder Bret Taylor recalls a call about an insurance claim where agents represented both the hospital and the insurer. Who could agree to terms? That’s a question to settle before handing over the job. 🕒 Five tasks in parallel can keep one person awfully busy. In an internal MiniMax experiment with five concurrent tasks, Bunny reduced the time users had to spend actively managing the work by up to 68% compared with separate sessions. Taobao’s transaction team linked intermediate results to execution records so reviewers could find where a task went off course. Count the time spent checking and redoing the work, too. 🧭 Find the failure before you try to fix it. A DataWorks request took nearly two minutes. The tool ran for about 1.2 seconds. The second model call took roughly 99. To track down a training fault, Meituan’s engineers first made sure identical inputs produced identical results, then compared groups of chips until they isolated a single faulty one. A plausible first guess can send you after the wrong problem. 🔁 How often should you have to make the same correction? Osmani suggests turning it into a project rule the second time. Dewu goes a step further. Its system looks for recurring problems in execution logs, drafts revisions to the instructions agents use and tests the old and new versions on the same cases. It changes how agents select tools and carry out tasks. The model weights stay fixed. 🧪 In one round, 24 revisions went in for review. None shipped. Dewu’s system found 33 problems with how the system chose skills across 12 skills and rewrote 24 descriptions. The batch failed evaluation. A revision has to reduce the original errors while preserving past successes. Even then, it gets a limited rollout to see if the problem returns. Tencent engineer Liu Zhenhua’s account of software refactoring adds another test. How much harder will today’s new rules make the next person’s job? 🧾 What happened to the savings? In an experiment cited by Hu Weisheng, billed output fell 44.1% while total cost edged up 0.06%. Extra cached context on each turn ate up the savings. Liu Qiong at Tencent Research Institute takes a longer view. Providers commit to years of compute, yet some customers can change models with a single line of configuration. Who gets to keep the gains? 📅 How many agents work on Saturdays? In a year-end conversation with Zhang Xiaojun, Freda suggests tracking weekend usage. Scheduled jobs can push that number up too, so look at what extra work got done. Zhuang Minghao’s conversation with the Next Token hosts and swyx’s account of learning in public suggest a way to keep track of your own progress. Save a task you can revisit at the end of January. Pick one weekly job. Note where you stepped in this week and how long it took. Next week, ask the agent to propose one change. Run old cases to catch regressions and save a few fresh ones it hasn’t seen. If the results hold up by month’s end and you’ve stopped making the same correction, try handing over a bigger task. Hope this issue sparks some new ideas. Stay curious, and see you next week! Yesterday Read full newsletter",
+          "summary": "Happy New Year! Welcome to BestBlogs Weekly Issue #128, our first issue of 2027. Wishing you and your family good health...\n\nOpen your last conversation with...\nHappy New Year! Welcome to BestBlogs Weekly Issue #128, our first issue of 2027. Wishing you and your family good health...\n\nOpen your last conversation with...\nHappy New Year! Welcome to BestBlogs Weekly Issue #128, our first issue of 2027. Wishing you and your family good health...\n\nOpen your last conversation with...\n30:56 · 18 chapte",
+          "recommend_reason_zh": null,
+          "url": "https://www.bestblogs.dev/en/newsletter/issue128",
+          "source": "Weekly Newsletter",
+          "source_name": "BestBlogs",
+          "site_id": "bestblogs",
+          "published_at": null,
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.6761,
+      "importance": 0.6761,
+      "importance_score": 0.6761,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.5184,
+        "source_tier": 0.78,
+        "ai_relevance": 0.72,
+        "recency": 1.0,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2027-01-01T17:21:09.999613Z",
+      "latest_at": "2027-01-02T17:20:53.105802Z",
+      "primary_item": {
+        "id": "da94ed2d24d6de17c915f5888b9e6652805b82da",
+        "title": "Issue 128 BestBlogs Weekly Issue #128: Bigger Tasks BestBlogs Weekly Latest Happy New Year! Welcome to BestBlogs Weekly Issue #128, our first issue of 2027. Wishing you and your family good health, the courage to start something big you’ve been putting off, and plenty of time for the small pleasures that come without a deadline. Open your last conversation with an AI assistant. Find the last small job you gave it and take the request up a level. “Fix this crash” might become “Go through this week’s crash reports, find the most common causes, fix them and show me the fixes work.” Then ask one more question. What would you still need from me to do this again next week? Every point where you have to step in is a chance to learn something. Can the agent learn from those moments too, and take on bigger tasks over time? Our 2026 year in review is up at https://www.bestblogs.dev/2026 . You can look back at how BestBlogs changed over the year and explore your own reading report. Which idea from last year’s reading would you like to try this year? Here are 10 highlights from this week’s 20 picks. 🔍 Give it a week’s worth of crash reports. In Addy Osmani’s demo project, Claude Code traced 11 of 12 reports to two root causes. It reproduced both bugs, fixed them and added tests. It couldn’t explain the last report. It also listed the access it would need to investigate crashes on its own every week. When you review the fixes, save that list. 🎯 Which test would you use to pick a model? In results published by SpaceX Super Intelligence, Grok 5 led on TeslaBench but came in just behind a rival on CodeBench 4.1. The Ling team compared two generations of models on both task performance and token use. Try pulling up a few tickets that took the longest last month. Write down what a good fix looks like before you give them to competing models. 🎙️ You change your mind halfway through. Qwen’s voice model has to tell an encouraging “uh-huh” from an interruption. Its image model has to change a poster headline without touching the composition you liked. Today’s desktop assistant, HandsFree, faces another wrinkle. By the time you say “pick a different one,” it may already have clicked. What took effect, and what can still be undone? 🔑 Who can say yes on your behalf? Pickle gives its assistant a cloud computer to run errands. Tmall’s Enxi follows a group discussion but runs commands with the requester’s permissions. Sierra co-founder Bret Taylor recalls a call about an insurance claim where agents represented both the hospital and the insurer. Who could agree to terms? That’s a question to settle before handing over the job. 🕒 Five tasks in parallel can keep one person awfully busy. In an internal MiniMax experiment with five concurrent tasks, Bunny reduced the time users had to spend actively managing the work by up to 68% compared with separate sessions. Taobao’s transaction team linked intermediate results to execution records so reviewers could find where a task went off course. Count the time spent checking and redoing the work, too. 🧭 Find the failure before you try to fix it. A DataWorks request took nearly two minutes. The tool ran for about 1.2 seconds. The second model call took roughly 99. To track down a training fault, Meituan’s engineers first made sure identical inputs produced identical results, then compared groups of chips until they isolated a single faulty one. A plausible first guess can send you after the wrong problem. 🔁 How often should you have to make the same correction? Osmani suggests turning it into a project rule the second time. Dewu goes a step further. Its system looks for recurring problems in execution logs, drafts revisions to the instructions agents use and tests the old and new versions on the same cases. It changes how agents select tools and carry out tasks. The model weights stay fixed. 🧪 In one round, 24 revisions went in for review. None shipped. Dewu’s system found 33 problems with how the system chose skills across 12 skills and rewrote 24 descriptions. The batch failed evaluation. A revision has to reduce the original errors while preserving past successes. Even then, it gets a limited rollout to see if the problem returns. Tencent engineer Liu Zhenhua’s account of software refactoring adds another test. How much harder will today’s new rules make the next person’s job? 🧾 What happened to the savings? In an experiment cited by Hu Weisheng, billed output fell 44.1% while total cost edged up 0.06%. Extra cached context on each turn ate up the savings. Liu Qiong at Tencent Research Institute takes a longer view. Providers commit to years of compute, yet some customers can change models with a single line of configuration. Who gets to keep the gains? 📅 How many agents work on Saturdays? In a year-end conversation with Zhang Xiaojun, Freda suggests tracking weekend usage. Scheduled jobs can push that number up too, so look at what extra work got done. Zhuang Minghao’s conversation with the Next Token hosts and swyx’s account of learning in public suggest a way to keep track of your own progress. Save a task you can revisit at the end of January. Pick one weekly job. Note where you stepped in this week and how long it took. Next week, ask the agent to propose one change. Run old cases to catch regressions and save a few fresh ones it hasn’t seen. If the results hold up by month’s end and you’ve stopped making the same correction, try handing over a bigger task. Hope this issue sparks some new ideas. Stay curious, and see you next week! 01-01 Read full newsletter",
+        "title_zh": null,
+        "title_en": "Issue 128 BestBlogs Weekly Issue #128: Bigger Tasks BestBlogs Weekly Latest Happy New Year! Welcome to BestBlogs Weekly Issue #128, our first issue of 2027. Wishing you and your family good health, the courage to start something big you’ve been putting off, and plenty of time for the small pleasures that come without a deadline. Open your last conversation with an AI assistant. Find the last small job you gave it and take the request up a level. “Fix this crash” might become “Go through this week’s crash reports, find the most common causes, fix them and show me the fixes work.” Then ask one more question. What would you still need from me to do this again next week? Every point where you have to step in is a chance to learn something. Can the agent learn from those moments too, and take on bigger tasks over time? Our 2026 year in review is up at https://www.bestblogs.dev/2026 . You can look back at how BestBlogs changed over the year and explore your own reading report. Which idea from last year’s reading would you like to try this year? Here are 10 highlights from this week’s 20 picks. 🔍 Give it a week’s worth of crash reports. In Addy Osmani’s demo project, Claude Code traced 11 of 12 reports to two root causes. It reproduced both bugs, fixed them and added tests. It couldn’t explain the last report. It also listed the access it would need to investigate crashes on its own every week. When you review the fixes, save that list. 🎯 Which test would you use to pick a model? In results published by SpaceX Super Intelligence, Grok 5 led on TeslaBench but came in just behind a rival on CodeBench 4.1. The Ling team compared two generations of models on both task performance and token use. Try pulling up a few tickets that took the longest last month. Write down what a good fix looks like before you give them to competing models. 🎙️ You change your mind halfway through. Qwen’s voice model has to tell an encouraging “uh-huh” from an interruption. Its image model has to change a poster headline without touching the composition you liked. Today’s desktop assistant, HandsFree, faces another wrinkle. By the time you say “pick a different one,” it may already have clicked. What took effect, and what can still be undone? 🔑 Who can say yes on your behalf? Pickle gives its assistant a cloud computer to run errands. Tmall’s Enxi follows a group discussion but runs commands with the requester’s permissions. Sierra co-founder Bret Taylor recalls a call about an insurance claim where agents represented both the hospital and the insurer. Who could agree to terms? That’s a question to settle before handing over the job. 🕒 Five tasks in parallel can keep one person awfully busy. In an internal MiniMax experiment with five concurrent tasks, Bunny reduced the time users had to spend actively managing the work by up to 68% compared with separate sessions. Taobao’s transaction team linked intermediate results to execution records so reviewers could find where a task went off course. Count the time spent checking and redoing the work, too. 🧭 Find the failure before you try to fix it. A DataWorks request took nearly two minutes. The tool ran for about 1.2 seconds. The second model call took roughly 99. To track down a training fault, Meituan’s engineers first made sure identical inputs produced identical results, then compared groups of chips until they isolated a single faulty one. A plausible first guess can send you after the wrong problem. 🔁 How often should you have to make the same correction? Osmani suggests turning it into a project rule the second time. Dewu goes a step further. Its system looks for recurring problems in execution logs, drafts revisions to the instructions agents use and tests the old and new versions on the same cases. It changes how agents select tools and carry out tasks. The model weights stay fixed. 🧪 In one round, 24 revisions went in for review. None shipped. Dewu’s system found 33 problems with how the system chose skills across 12 skills and rewrote 24 descriptions. The batch failed evaluation. A revision has to reduce the original errors while preserving past successes. Even then, it gets a limited rollout to see if the problem returns. Tencent engineer Liu Zhenhua’s account of software refactoring adds another test. How much harder will today’s new rules make the next person’s job? 🧾 What happened to the savings? In an experiment cited by Hu Weisheng, billed output fell 44.1% while total cost edged up 0.06%. Extra cached context on each turn ate up the savings. Liu Qiong at Tencent Research Institute takes a longer view. Providers commit to years of compute, yet some customers can change models with a single line of configuration. Who gets to keep the gains? 📅 How many agents work on Saturdays? In a year-end conversation with Zhang Xiaojun, Freda suggests tracking weekend usage. Scheduled jobs can push that number up too, so look at what extra work got done. Zhuang Minghao’s conversation with the Next Token hosts and swyx’s account of learning in public suggest a way to keep track of your own progress. Save a task you can revisit at the end of January. Pick one weekly job. Note where you stepped in this week and how long it took. Next week, ask the agent to propose one change. Run old cases to catch regressions and save a few fresh ones it hasn’t seen. If the results hold up by month’s end and you’ve stopped making the same correction, try handing over a bigger task. Hope this issue sparks some new ideas. Stay curious, and see you next week! 01-01 Read full newsletter",
+        "title_original": "Issue 128 BestBlogs Weekly Issue #128: Bigger Tasks BestBlogs Weekly Latest Happy New Year! Welcome to BestBlogs Weekly Issue #128, our first issue of 2027. Wishing you and your family good health, the courage to start something big you’ve been putting off, and plenty of time for the small pleasures that come without a deadline. Open your last conversation with an AI assistant. Find the last small job you gave it and take the request up a level. “Fix this crash” might become “Go through this week’s crash reports, find the most common causes, fix them and show me the fixes work.” Then ask one more question. What would you still need from me to do this again next week? Every point where you have to step in is a chance to learn something. Can the agent learn from those moments too, and take on bigger tasks over time? Our 2026 year in review is up at https://www.bestblogs.dev/2026 . You can look back at how BestBlogs changed over the year and explore your own reading report. Which idea from last year’s reading would you like to try this year? Here are 10 highlights from this week’s 20 picks. 🔍 Give it a week’s worth of crash reports. In Addy Osmani’s demo project, Claude Code traced 11 of 12 reports to two root causes. It reproduced both bugs, fixed them and added tests. It couldn’t explain the last report. It also listed the access it would need to investigate crashes on its own every week. When you review the fixes, save that list. 🎯 Which test would you use to pick a model? In results published by SpaceX Super Intelligence, Grok 5 led on TeslaBench but came in just behind a rival on CodeBench 4.1. The Ling team compared two generations of models on both task performance and token use. Try pulling up a few tickets that took the longest last month. Write down what a good fix looks like before you give them to competing models. 🎙️ You change your mind halfway through. Qwen’s voice model has to tell an encouraging “uh-huh” from an interruption. Its image model has to change a poster headline without touching the composition you liked. Today’s desktop assistant, HandsFree, faces another wrinkle. By the time you say “pick a different one,” it may already have clicked. What took effect, and what can still be undone? 🔑 Who can say yes on your behalf? Pickle gives its assistant a cloud computer to run errands. Tmall’s Enxi follows a group discussion but runs commands with the requester’s permissions. Sierra co-founder Bret Taylor recalls a call about an insurance claim where agents represented both the hospital and the insurer. Who could agree to terms? That’s a question to settle before handing over the job. 🕒 Five tasks in parallel can keep one person awfully busy. In an internal MiniMax experiment with five concurrent tasks, Bunny reduced the time users had to spend actively managing the work by up to 68% compared with separate sessions. Taobao’s transaction team linked intermediate results to execution records so reviewers could find where a task went off course. Count the time spent checking and redoing the work, too. 🧭 Find the failure before you try to fix it. A DataWorks request took nearly two minutes. The tool ran for about 1.2 seconds. The second model call took roughly 99. To track down a training fault, Meituan’s engineers first made sure identical inputs produced identical results, then compared groups of chips until they isolated a single faulty one. A plausible first guess can send you after the wrong problem. 🔁 How often should you have to make the same correction? Osmani suggests turning it into a project rule the second time. Dewu goes a step further. Its system looks for recurring problems in execution logs, drafts revisions to the instructions agents use and tests the old and new versions on the same cases. It changes how agents select tools and carry out tasks. The model weights stay fixed. 🧪 In one round, 24 revisions went in for review. None shipped. Dewu’s system found 33 problems with how the system chose skills across 12 skills and rewrote 24 descriptions. The batch failed evaluation. A revision has to reduce the original errors while preserving past successes. Even then, it gets a limited rollout to see if the problem returns. Tencent engineer Liu Zhenhua’s account of software refactoring adds another test. How much harder will today’s new rules make the next person’s job? 🧾 What happened to the savings? In an experiment cited by Hu Weisheng, billed output fell 44.1% while total cost edged up 0.06%. Extra cached context on each turn ate up the savings. Liu Qiong at Tencent Research Institute takes a longer view. Providers commit to years of compute, yet some customers can change models with a single line of configuration. Who gets to keep the gains? 📅 How many agents work on Saturdays? In a year-end conversation with Zhang Xiaojun, Freda suggests tracking weekend usage. Scheduled jobs can push that number up too, so look at what extra work got done. Zhuang Minghao’s conversation with the Next Token hosts and swyx’s account of learning in public suggest a way to keep track of your own progress. Save a task you can revisit at the end of January. Pick one weekly job. Note where you stepped in this week and how long it took. Next week, ask the agent to propose one change. Run old cases to catch regressions and save a few fresh ones it hasn’t seen. If the results hold up by month’s end and you’ve stopped making the same correction, try handing over a bigger task. Hope this issue sparks some new ideas. Stay curious, and see you next week! 01-01 Read full newsletter",
+        "summary": "Happy New Year! Welcome to BestBlogs Weekly Issue #128, our first issue of 2027. Wishing you and your family good health...\n\nOpen your last conversation with...\nHappy New Year! Welcome to BestBlogs Weekly Issue #128, our first issue of 2027. Wishing you and your family good health...\n\nOpen your last conversation with...\nHappy New Year! Welcome to BestBlogs Weekly Issue #128, our first issue of 2027. Wishing you and your family good health...\n\nOpen your last conversation with...\n30:56 · 18 chapte",
+        "recommend_reason_zh": null,
+        "url": "https://www.bestblogs.dev/en/newsletter/issue128",
+        "source": "Weekly Newsletter",
+        "source_name": "BestBlogs",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": null
+        }
+      }
+    },
     {
       "story_id": "story_e0fccc8b634f",
       "title": "LLM 的 2026 年：工具循环之年 / 2026 in LLMs: The year of tools in a loop",
@@ -148,15 +284,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.6017,
-      "importance": 0.6017,
-      "importance_score": 0.6017,
+      "score": 0.5954,
+      "importance": 0.5954,
+      "importance_score": 0.5954,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.5112,
         "source_tier": 0.5,
         "ai_relevance": 0.71,
-        "recency": 0.813,
+        "recency": 0.7781,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -184,27 +320,27 @@
       }
     },
     {
-      "story_id": "story_c035dfbadc73",
-      "title": "Claude Live Translation — 将一部手机变成双向语音翻译器 / Claude Live Translation — Turn one phone into a two-way voice translator",
-      "url": "https://www.producthunt.com/products/claude",
-      "primary_url": "https://www.producthunt.com/products/claude",
+      "story_id": "story_8d1e2b84e098",
+      "title": "小米-Robotics-2——一个人工智能模型可完成 200 多个现实世界的机器人任务 / Xiaomi-Robotics-2 — One AI model for 200+ real-world robot tasks",
+      "url": "https://www.producthunt.com/products/xiaomi",
+      "primary_url": "https://www.producthunt.com/products/xiaomi",
       "source": "Product Hunt",
       "source_name": "Product Hunt",
       "sources": [
         {
-          "id": "041100f23a5c98e78aa21a52efefa7d22db34ed7",
-          "title": "Claude Live Translation — 将一部手机变成双向语音翻译器 / Claude Live Translation — Turn one phone into a two-way voice translator",
-          "title_zh": "Claude Live Translation — 将一部手机变成双向语音翻译器",
-          "title_en": "Claude Live Translation — Turn one phone into a two-way voice translator",
-          "title_original": "Claude Live Translation — Turn one phone into a two-way voice translator",
-          "summary": "Turn one phone into a two-way voice translator",
+          "id": "52d063b2feb7114e3a00f1b9c11adc6593e3666b",
+          "title": "小米-Robotics-2——一个人工智能模型可完成 200 多个现实世界的机器人任务 / Xiaomi-Robotics-2 — One AI model for 200+ real-world robot tasks",
+          "title_zh": "小米-Robotics-2——一个人工智能模型可完成 200 多个现实世界的机器人任务",
+          "title_en": "Xiaomi-Robotics-2 — One AI model for 200+ real-world robot tasks",
+          "title_original": "Xiaomi-Robotics-2 — One AI model for 200+ real-world robot tasks",
+          "summary": "One AI model for 200+ real-world robot tasks",
           "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/claude",
+          "url": "https://www.producthunt.com/products/xiaomi",
           "source": "Product Hunt",
           "source_name": "Product Hunt",
           "site_id": "producthunt",
-          "published_at": "2026-12-28T19:29:53Z",
-          "updated_at": "2027-01-02T13:40:43Z",
+          "published_at": "2026-12-31T20:38:58Z",
+          "updated_at": "2027-01-02T11:09:04Z",
           "recency_basis": "updated_at",
           "en": {
             "title": null,
@@ -213,18 +349,18 @@
           }
         },
         {
-          "id": "7c8431d8a57492fd1dd62a336091ff53bd83d322",
-          "title": "Claude Live Translation",
+          "id": "f6db822ac747bc65ff2ff2660fc8d74d2af19e3b",
+          "title": "Xiaomi-Robotics-2",
           "title_zh": null,
-          "title_en": "Claude Live Translation",
-          "title_original": "Claude Live Translation",
+          "title_en": "Xiaomi-Robotics-2",
+          "title_original": "Xiaomi-Robotics-2",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/claude",
+          "url": "https://www.producthunt.com/products/xiaomi",
           "source": "producthunt",
           "source_name": "NewsNow",
           "site_id": "newsnow",
-          "published_at": "2027-01-01T14:23:27.389000Z",
+          "published_at": "2027-01-01T21:24:15.812000Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
@@ -241,19 +377,19 @@
       ],
       "items": [
         {
-          "id": "041100f23a5c98e78aa21a52efefa7d22db34ed7",
-          "title": "Claude Live Translation — 将一部手机变成双向语音翻译器 / Claude Live Translation — Turn one phone into a two-way voice translator",
-          "title_zh": "Claude Live Translation — 将一部手机变成双向语音翻译器",
-          "title_en": "Claude Live Translation — Turn one phone into a two-way voice translator",
-          "title_original": "Claude Live Translation — Turn one phone into a two-way voice translator",
-          "summary": "Turn one phone into a two-way voice translator",
+          "id": "52d063b2feb7114e3a00f1b9c11adc6593e3666b",
+          "title": "小米-Robotics-2——一个人工智能模型可完成 200 多个现实世界的机器人任务 / Xiaomi-Robotics-2 — One AI model for 200+ real-world robot tasks",
+          "title_zh": "小米-Robotics-2——一个人工智能模型可完成 200 多个现实世界的机器人任务",
+          "title_en": "Xiaomi-Robotics-2 — One AI model for 200+ real-world robot tasks",
+          "title_original": "Xiaomi-Robotics-2 — One AI model for 200+ real-world robot tasks",
+          "summary": "One AI model for 200+ real-world robot tasks",
           "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/claude",
+          "url": "https://www.producthunt.com/products/xiaomi",
           "source": "Product Hunt",
           "source_name": "Product Hunt",
           "site_id": "producthunt",
-          "published_at": "2026-12-28T19:29:53Z",
-          "updated_at": "2027-01-02T13:40:43Z",
+          "published_at": "2026-12-31T20:38:58Z",
+          "updated_at": "2027-01-02T11:09:04Z",
           "recency_basis": "updated_at",
           "en": {
             "title": null,
@@ -262,18 +398,18 @@
           }
         },
         {
-          "id": "7c8431d8a57492fd1dd62a336091ff53bd83d322",
-          "title": "Claude Live Translation",
+          "id": "f6db822ac747bc65ff2ff2660fc8d74d2af19e3b",
+          "title": "Xiaomi-Robotics-2",
           "title_zh": null,
-          "title_en": "Claude Live Translation",
-          "title_original": "Claude Live Translation",
+          "title_en": "Xiaomi-Robotics-2",
+          "title_original": "Xiaomi-Robotics-2",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/claude",
+          "url": "https://www.producthunt.com/products/xiaomi",
           "source": "producthunt",
           "source_name": "NewsNow",
           "site_id": "newsnow",
-          "published_at": "2027-01-01T14:23:27.389000Z",
+          "published_at": "2027-01-01T21:24:15.812000Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
@@ -285,171 +421,34 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5926,
-      "importance": 0.5926,
-      "importance_score": 0.5926,
+      "score": 0.5788,
+      "importance": 0.5788,
+      "importance_score": 0.5788,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.54,
         "ai_relevance": 0.65,
-        "recency": 0.991,
+        "recency": 0.9144,
         "story_heat": 0.25
       },
       "category": "watch",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2027-01-01T14:23:27.389000Z",
-      "latest_at": "2027-01-02T13:40:43Z",
+      "earliest_at": "2027-01-01T21:24:15.812000Z",
+      "latest_at": "2027-01-02T11:09:04Z",
       "primary_item": {
-        "id": "041100f23a5c98e78aa21a52efefa7d22db34ed7",
-        "title": "Claude Live Translation — 将一部手机变成双向语音翻译器 / Claude Live Translation — Turn one phone into a two-way voice translator",
-        "title_zh": "Claude Live Translation — 将一部手机变成双向语音翻译器",
-        "title_en": "Claude Live Translation — Turn one phone into a two-way voice translator",
-        "title_original": "Claude Live Translation — Turn one phone into a two-way voice translator",
-        "summary": "Turn one phone into a two-way voice translator",
+        "id": "52d063b2feb7114e3a00f1b9c11adc6593e3666b",
+        "title": "小米-Robotics-2——一个人工智能模型可完成 200 多个现实世界的机器人任务 / Xiaomi-Robotics-2 — One AI model for 200+ real-world robot tasks",
+        "title_zh": "小米-Robotics-2——一个人工智能模型可完成 200 多个现实世界的机器人任务",
+        "title_en": "Xiaomi-Robotics-2 — One AI model for 200+ real-world robot tasks",
+        "title_original": "Xiaomi-Robotics-2 — One AI model for 200+ real-world robot tasks",
+        "summary": "One AI model for 200+ real-world robot tasks",
         "recommend_reason_zh": null,
-        "url": "https://www.producthunt.com/products/claude",
+        "url": "https://www.producthunt.com/products/xiaomi",
         "source": "Product Hunt",
         "source_name": "Product Hunt",
-        "en": {
-          "title": null,
-          "summary": null,
-          "reason": null
-        }
-      }
-    },
-    {
-      "story_id": "story_8448081cced3",
-      "title": "Anthropic 表示，它“无意”将聊天和位置数据发送给第三方 / Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
-      "primary_url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
-      "source": "The Verge",
-      "source_name": "Curated Media",
-      "sources": [
-        {
-          "id": "94047912b29744b8aed0059b6adbf649ffba200a",
-          "title": "Anthropic 表示，它“无意”将聊天和位置数据发送给第三方 / Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
-          "title_zh": "Anthropic 表示，它“无意”将聊天和位置数据发送给第三方",
-          "title_en": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
-          "title_original": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
-          "source": "The Verge",
-          "source_name": "Curated Media",
-          "site_id": "curated_media",
-          "published_at": "2027-01-01T16:56:47Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "fb31874d5f3a99cc31346e3b250a161e9f8ad88f",
-          "title": "Anthropic 表示，它“无意”将聊天和位置数据发送给第三方 / Anthropic says it 'unintentionally' sent chat and location data to a third party",
-          "title_zh": "Anthropic 表示，它“无意”将聊天和位置数据发送给第三方",
-          "title_en": "Anthropic says it 'unintentionally' sent chat and location data to a third party",
-          "title_original": "Anthropic says it 'unintentionally' sent chat and location data to a third party",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2027-01-01T17:20:37Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "The Verge"
-      ],
-      "items": [
-        {
-          "id": "94047912b29744b8aed0059b6adbf649ffba200a",
-          "title": "Anthropic 表示，它“无意”将聊天和位置数据发送给第三方 / Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
-          "title_zh": "Anthropic 表示，它“无意”将聊天和位置数据发送给第三方",
-          "title_en": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
-          "title_original": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
-          "source": "The Verge",
-          "source_name": "Curated Media",
-          "site_id": "curated_media",
-          "published_at": "2027-01-01T16:56:47Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "fb31874d5f3a99cc31346e3b250a161e9f8ad88f",
-          "title": "Anthropic 表示，它“无意”将聊天和位置数据发送给第三方 / Anthropic says it 'unintentionally' sent chat and location data to a third party",
-          "title_zh": "Anthropic 表示，它“无意”将聊天和位置数据发送给第三方",
-          "title_en": "Anthropic says it 'unintentionally' sent chat and location data to a third party",
-          "title_original": "Anthropic says it 'unintentionally' sent chat and location data to a third party",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2027-01-01T17:20:37Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5802,
-      "importance": 0.5802,
-      "importance_score": 0.5802,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.5112,
-        "source_tier": 0.58,
-        "ai_relevance": 0.71,
-        "recency": 0.7346,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2027-01-01T16:56:47Z",
-      "latest_at": "2027-01-01T17:20:37Z",
-      "primary_item": {
-        "id": "94047912b29744b8aed0059b6adbf649ffba200a",
-        "title": "Anthropic 表示，它“无意”将聊天和位置数据发送给第三方 / Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
-        "title_zh": "Anthropic 表示，它“无意”将聊天和位置数据发送给第三方",
-        "title_en": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
-        "title_original": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
-        "source": "The Verge",
-        "source_name": "Curated Media",
         "en": {
           "title": null,
           "summary": null,
@@ -602,15 +601,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5594,
-      "importance": 0.5594,
-      "importance_score": 0.5594,
+      "score": 0.5522,
+      "importance": 0.5522,
+      "importance_score": 0.5522,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9369,
+        "recency": 0.8966,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -638,343 +637,26 @@
       }
     },
     {
-      "story_id": "story_8d1e2b84e098",
-      "title": "小米-Robotics-2——一个人工智能模型可完成 200 多个现实世界的机器人任务 / Xiaomi-Robotics-2 — One AI model for 200+ real-world robot tasks",
-      "url": "https://www.producthunt.com/products/xiaomi",
-      "primary_url": "https://www.producthunt.com/products/xiaomi",
-      "source": "Product Hunt",
-      "source_name": "Product Hunt",
-      "sources": [
-        {
-          "id": "52d063b2feb7114e3a00f1b9c11adc6593e3666b",
-          "title": "小米-Robotics-2——一个人工智能模型可完成 200 多个现实世界的机器人任务 / Xiaomi-Robotics-2 — One AI model for 200+ real-world robot tasks",
-          "title_zh": "小米-Robotics-2——一个人工智能模型可完成 200 多个现实世界的机器人任务",
-          "title_en": "Xiaomi-Robotics-2 — One AI model for 200+ real-world robot tasks",
-          "title_original": "Xiaomi-Robotics-2 — One AI model for 200+ real-world robot tasks",
-          "summary": "One AI model for 200+ real-world robot tasks",
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/xiaomi",
-          "source": "Product Hunt",
-          "source_name": "Product Hunt",
-          "site_id": "producthunt",
-          "published_at": "2026-12-31T20:38:58Z",
-          "updated_at": "2027-01-02T11:09:04Z",
-          "recency_basis": "updated_at",
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "f6db822ac747bc65ff2ff2660fc8d74d2af19e3b",
-          "title": "Xiaomi-Robotics-2",
-          "title_zh": null,
-          "title_en": "Xiaomi-Robotics-2",
-          "title_original": "Xiaomi-Robotics-2",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/xiaomi",
-          "source": "producthunt",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2027-01-01T21:24:15.812000Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Product Hunt",
-        "producthunt"
-      ],
-      "items": [
-        {
-          "id": "52d063b2feb7114e3a00f1b9c11adc6593e3666b",
-          "title": "小米-Robotics-2——一个人工智能模型可完成 200 多个现实世界的机器人任务 / Xiaomi-Robotics-2 — One AI model for 200+ real-world robot tasks",
-          "title_zh": "小米-Robotics-2——一个人工智能模型可完成 200 多个现实世界的机器人任务",
-          "title_en": "Xiaomi-Robotics-2 — One AI model for 200+ real-world robot tasks",
-          "title_original": "Xiaomi-Robotics-2 — One AI model for 200+ real-world robot tasks",
-          "summary": "One AI model for 200+ real-world robot tasks",
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/xiaomi",
-          "source": "Product Hunt",
-          "source_name": "Product Hunt",
-          "site_id": "producthunt",
-          "published_at": "2026-12-31T20:38:58Z",
-          "updated_at": "2027-01-02T11:09:04Z",
-          "recency_basis": "updated_at",
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "f6db822ac747bc65ff2ff2660fc8d74d2af19e3b",
-          "title": "Xiaomi-Robotics-2",
-          "title_zh": null,
-          "title_en": "Xiaomi-Robotics-2",
-          "title_original": "Xiaomi-Robotics-2",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/xiaomi",
-          "source": "producthunt",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2027-01-01T21:24:15.812000Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5862,
-      "importance": 0.5862,
-      "importance_score": 0.5862,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.54,
-        "ai_relevance": 0.65,
-        "recency": 0.9555,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2027-01-01T21:24:15.812000Z",
-      "latest_at": "2027-01-02T11:09:04Z",
-      "primary_item": {
-        "id": "52d063b2feb7114e3a00f1b9c11adc6593e3666b",
-        "title": "小米-Robotics-2——一个人工智能模型可完成 200 多个现实世界的机器人任务 / Xiaomi-Robotics-2 — One AI model for 200+ real-world robot tasks",
-        "title_zh": "小米-Robotics-2——一个人工智能模型可完成 200 多个现实世界的机器人任务",
-        "title_en": "Xiaomi-Robotics-2 — One AI model for 200+ real-world robot tasks",
-        "title_original": "Xiaomi-Robotics-2 — One AI model for 200+ real-world robot tasks",
-        "summary": "One AI model for 200+ real-world robot tasks",
-        "recommend_reason_zh": null,
-        "url": "https://www.producthunt.com/products/xiaomi",
-        "source": "Product Hunt",
-        "source_name": "Product Hunt",
-        "en": {
-          "title": null,
-          "summary": null,
-          "reason": null
-        }
-      }
-    },
-    {
-      "story_id": "story_e9dedc76881f",
-      "title": "《Crusader Kings III》与 AI 的使用",
-      "url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809",
-      "primary_url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809",
-      "source": "forum.paradoxplaza.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "6f2008fb23d34ed5547ab1ee56bb27a2c07613c5",
-          "title": "《Crusader Kings III》与 AI 的使用",
-          "title_zh": "《Crusader Kings III》与 AI 的使用",
-          "title_en": null,
-          "title_original": "《Crusader Kings III》与 AI 的使用",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809",
-          "source": "forum.paradoxplaza.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2027-01-02T01:01:40.298000Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "afea153d4cea6a3b030725398440b796d9eaf8a7",
-          "title": "《Crusader Kings III》与 AI 的使用 / Crusader Kings III and AI Use",
-          "title_zh": "《Crusader Kings III》与 AI 的使用",
-          "title_en": "Crusader Kings III and AI Use",
-          "title_original": "Crusader Kings III and AI Use",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2027-01-01T16:24:32Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "531ff03fa3bc3a3c076554e8b91c1da8b4fe23c0",
-          "title": "十字军之王 III 和 AI 使用 / Crusader Kings III and AI Use",
-          "title_zh": "十字军之王 III 和 AI 使用",
-          "title_en": "Crusader Kings III and AI Use",
-          "title_original": "Crusader Kings III and AI Use",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51148392",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2027-01-01T16:24:32Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "forum.paradoxplaza.com",
-        "hackernews"
-      ],
-      "items": [
-        {
-          "id": "6f2008fb23d34ed5547ab1ee56bb27a2c07613c5",
-          "title": "《Crusader Kings III》与 AI 的使用",
-          "title_zh": "《Crusader Kings III》与 AI 的使用",
-          "title_en": null,
-          "title_original": "《Crusader Kings III》与 AI 的使用",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809",
-          "source": "forum.paradoxplaza.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2027-01-02T01:01:40.298000Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "afea153d4cea6a3b030725398440b796d9eaf8a7",
-          "title": "《Crusader Kings III》与 AI 的使用 / Crusader Kings III and AI Use",
-          "title_zh": "《Crusader Kings III》与 AI 的使用",
-          "title_en": "Crusader Kings III and AI Use",
-          "title_original": "Crusader Kings III and AI Use",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2027-01-01T16:24:32Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "531ff03fa3bc3a3c076554e8b91c1da8b4fe23c0",
-          "title": "十字军之王 III 和 AI 使用 / Crusader Kings III and AI Use",
-          "title_zh": "十字军之王 III 和 AI 使用",
-          "title_en": "Crusader Kings III and AI Use",
-          "title_original": "Crusader Kings III and AI Use",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51148392",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2027-01-01T16:24:32Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.5394,
-      "importance": 0.5394,
-      "importance_score": 0.5394,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.8255,
-        "story_heat": 0.5
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2027-01-01T16:24:32Z",
-      "latest_at": "2027-01-02T01:01:40.298000Z",
-      "primary_item": {
-        "id": "6f2008fb23d34ed5547ab1ee56bb27a2c07613c5",
-        "title": "《Crusader Kings III》与 AI 的使用",
-        "title_zh": "《Crusader Kings III》与 AI 的使用",
-        "title_en": null,
-        "title_original": "《Crusader Kings III》与 AI 的使用",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809",
-        "source": "forum.paradoxplaza.com",
-        "source_name": "Buzzing",
-        "en": {
-          "title": null,
-          "summary": null,
-          "reason": null
-        }
-      }
-    },
-    {
-      "story_id": "story_d0c67c175098",
-      "title": "代理人工智能时代的新手计算和编程教学 / Teaching Novice Computing and Programming in the Agentic AI Era",
-      "url": "https://cacm.acm.org/opinion/teaching-novice-computing-and-programming-in-the-agentic-ai-era",
-      "primary_url": "https://cacm.acm.org/opinion/teaching-novice-computing-and-programming-in-the-agentic-ai-era",
+      "story_id": "story_8b162a381015",
+      "title": "人工智能似乎并没有提高生产力 / AI doesn't seem to have lifted productivity",
+      "url": "https://www.economist.com/finance-and-economics/2026/12/30/ai-doesnt-seem-to-have-lifted-productivity",
+      "primary_url": "https://www.economist.com/finance-and-economics/2026/12/30/ai-doesnt-seem-to-have-lifted-productivity",
       "source": "Hacker News",
       "source_name": "TechURLs",
       "sources": [
         {
-          "id": "c909d6ac40f33400d812cdec798f812275c2308c",
-          "title": "代理人工智能时代的新手计算和编程教学 / Teaching Novice Computing and Programming in the Agentic AI Era",
-          "title_zh": "代理人工智能时代的新手计算和编程教学",
-          "title_en": "Teaching Novice Computing and Programming in the Agentic AI Era",
-          "title_original": "Teaching Novice Computing and Programming in the Agentic AI Era",
-          "summary": "Title: Just a moment...\nWarning: Target URL returned error 403: Forbidden\n## Incompatible browser extension or network configuration\nYour browser extensions or network settings have blocked the security verification process required by cacm.acm.org. To resolve this, try the following steps:\nTemporarily disable browser extensions:\n1.   Go to your browser settings.\n2.   Locate your browser extensions and temporarily disable them.\n3.   Once browser extensions are disabled, [refresh this page](https",
+          "id": "eca1017c1b063e3dde1d840c45ed657fee442582",
+          "title": "人工智能似乎并没有提高生产力 / AI doesn't seem to have lifted productivity",
+          "title_zh": "人工智能似乎并没有提高生产力",
+          "title_en": "AI doesn't seem to have lifted productivity",
+          "title_original": "AI doesn't seem to have lifted productivity",
+          "summary": "Title: AI doesn’t seem to have lifted productivity\nPublished Time: 2026-12-30T11:08:31.200Z\n[![Image 2: The Economist](https://marber-cdn.economist.com/foundations/latest/images/brand-identifiers/the-economist/signature-red.svg) ![Image 3: The Economist](https://marber-cdn.economist.com/foundations/latest/images/brand-identifiers/the-economist/monogram-square-red.svg)](https://www.economist.com/)\n[![Image 4: The Economist](https://marber-cdn.economist.com/foundations/latest/images/brand-identifi",
           "recommend_reason_zh": null,
-          "url": "https://cacm.acm.org/opinion/teaching-novice-computing-and-programming-in-the-agentic-ai-era",
+          "url": "https://www.economist.com/finance-and-economics/2026/12/30/ai-doesnt-seem-to-have-lifted-productivity",
           "source": "Hacker News",
           "source_name": "TechURLs",
           "site_id": "techurls",
-          "published_at": "2027-01-02T11:48:35Z",
+          "published_at": "2027-01-02T16:32:42Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
@@ -984,18 +666,18 @@
           }
         },
         {
-          "id": "6ff43f7dbba61df1259760d1ff32d0672e6b7707",
-          "title": "代理人工智能时代的新手计算和编程教学 / Teaching Novice Computing and Programming in the Agentic AI Era",
-          "title_zh": "代理人工智能时代的新手计算和编程教学",
-          "title_en": "Teaching Novice Computing and Programming in the Agentic AI Era",
-          "title_original": "Teaching Novice Computing and Programming in the Agentic AI Era",
-          "summary": "I am a college professor and I cannot help but feel that this is too optimistic. Teaching computational thinking to first year students is challenging. They have a tendency to mash at the keyboard and change things without much thought, until the program prints what they want. They rarely test the program throrougly and they pay little attention to code organization. They struggle with simple things, like telling the difference between printing to the screen and returning from a function. Genera",
+          "id": "7b30b8c9fc6242f321fcf5a1309cc80d10bf11eb",
+          "title": "人工智能似乎并没有提高生产力 / AI doesn't seem to have lifted productivity",
+          "title_zh": "人工智能似乎并没有提高生产力",
+          "title_en": "AI doesn't seem to have lifted productivity",
+          "title_original": "AI doesn't seem to have lifted productivity",
+          "summary": "When it comes to my corporate day job, the initial productivity gains quickly diminished. When I am seeing is the code and the problems becoming more complicated such that more and more human intervention is required to keep things on track. This is because even the AI doesn't always know what approach to a problem is preferable; even though I used to have my workflow such that most problems could be solved in one-shot, these days I'm constantly having to come to the rescue when Claude isn't con",
           "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51159069",
+          "url": "https://news.ycombinator.com/item?id=51161766",
           "source": "hackernews",
           "source_name": "NewsNow",
           "site_id": "newsnow",
-          "published_at": "2027-01-02T11:48:35Z",
+          "published_at": "2027-01-02T16:32:42Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
@@ -1012,18 +694,18 @@
       ],
       "items": [
         {
-          "id": "c909d6ac40f33400d812cdec798f812275c2308c",
-          "title": "代理人工智能时代的新手计算和编程教学 / Teaching Novice Computing and Programming in the Agentic AI Era",
-          "title_zh": "代理人工智能时代的新手计算和编程教学",
-          "title_en": "Teaching Novice Computing and Programming in the Agentic AI Era",
-          "title_original": "Teaching Novice Computing and Programming in the Agentic AI Era",
-          "summary": "Title: Just a moment...\nWarning: Target URL returned error 403: Forbidden\n## Incompatible browser extension or network configuration\nYour browser extensions or network settings have blocked the security verification process required by cacm.acm.org. To resolve this, try the following steps:\nTemporarily disable browser extensions:\n1.   Go to your browser settings.\n2.   Locate your browser extensions and temporarily disable them.\n3.   Once browser extensions are disabled, [refresh this page](https",
+          "id": "eca1017c1b063e3dde1d840c45ed657fee442582",
+          "title": "人工智能似乎并没有提高生产力 / AI doesn't seem to have lifted productivity",
+          "title_zh": "人工智能似乎并没有提高生产力",
+          "title_en": "AI doesn't seem to have lifted productivity",
+          "title_original": "AI doesn't seem to have lifted productivity",
+          "summary": "Title: AI doesn’t seem to have lifted productivity\nPublished Time: 2026-12-30T11:08:31.200Z\n[![Image 2: The Economist](https://marber-cdn.economist.com/foundations/latest/images/brand-identifiers/the-economist/signature-red.svg) ![Image 3: The Economist](https://marber-cdn.economist.com/foundations/latest/images/brand-identifiers/the-economist/monogram-square-red.svg)](https://www.economist.com/)\n[![Image 4: The Economist](https://marber-cdn.economist.com/foundations/latest/images/brand-identifi",
           "recommend_reason_zh": null,
-          "url": "https://cacm.acm.org/opinion/teaching-novice-computing-and-programming-in-the-agentic-ai-era",
+          "url": "https://www.economist.com/finance-and-economics/2026/12/30/ai-doesnt-seem-to-have-lifted-productivity",
           "source": "Hacker News",
           "source_name": "TechURLs",
           "site_id": "techurls",
-          "published_at": "2027-01-02T11:48:35Z",
+          "published_at": "2027-01-02T16:32:42Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
@@ -1033,18 +715,18 @@
           }
         },
         {
-          "id": "6ff43f7dbba61df1259760d1ff32d0672e6b7707",
-          "title": "代理人工智能时代的新手计算和编程教学 / Teaching Novice Computing and Programming in the Agentic AI Era",
-          "title_zh": "代理人工智能时代的新手计算和编程教学",
-          "title_en": "Teaching Novice Computing and Programming in the Agentic AI Era",
-          "title_original": "Teaching Novice Computing and Programming in the Agentic AI Era",
-          "summary": "I am a college professor and I cannot help but feel that this is too optimistic. Teaching computational thinking to first year students is challenging. They have a tendency to mash at the keyboard and change things without much thought, until the program prints what they want. They rarely test the program throrougly and they pay little attention to code organization. They struggle with simple things, like telling the difference between printing to the screen and returning from a function. Genera",
+          "id": "7b30b8c9fc6242f321fcf5a1309cc80d10bf11eb",
+          "title": "人工智能似乎并没有提高生产力 / AI doesn't seem to have lifted productivity",
+          "title_zh": "人工智能似乎并没有提高生产力",
+          "title_en": "AI doesn't seem to have lifted productivity",
+          "title_original": "AI doesn't seem to have lifted productivity",
+          "summary": "When it comes to my corporate day job, the initial productivity gains quickly diminished. When I am seeing is the code and the problems becoming more complicated such that more and more human intervention is required to keep things on track. This is because even the AI doesn't always know what approach to a problem is preferable; even though I used to have my workflow such that most problems could be solved in one-shot, these days I'm constantly having to come to the rescue when Claude isn't con",
           "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51159069",
+          "url": "https://news.ycombinator.com/item?id=51161766",
           "source": "hackernews",
           "source_name": "NewsNow",
           "site_id": "newsnow",
-          "published_at": "2027-01-02T11:48:35Z",
+          "published_at": "2027-01-02T16:32:42Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
@@ -1056,32 +738,32 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5394,
-      "importance": 0.5394,
-      "importance_score": 0.5394,
+      "score": 0.5437,
+      "importance": 0.5437,
+      "importance_score": 0.5437,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9646,
+        "recency": 0.9885,
         "story_heat": 0.25
       },
       "category": "watch",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2027-01-02T11:48:35Z",
-      "latest_at": "2027-01-02T11:48:35Z",
+      "earliest_at": "2027-01-02T16:32:42Z",
+      "latest_at": "2027-01-02T16:32:42Z",
       "primary_item": {
-        "id": "c909d6ac40f33400d812cdec798f812275c2308c",
-        "title": "代理人工智能时代的新手计算和编程教学 / Teaching Novice Computing and Programming in the Agentic AI Era",
-        "title_zh": "代理人工智能时代的新手计算和编程教学",
-        "title_en": "Teaching Novice Computing and Programming in the Agentic AI Era",
-        "title_original": "Teaching Novice Computing and Programming in the Agentic AI Era",
-        "summary": "Title: Just a moment...\nWarning: Target URL returned error 403: Forbidden\n## Incompatible browser extension or network configuration\nYour browser extensions or network settings have blocked the security verification process required by cacm.acm.org. To resolve this, try the following steps:\nTemporarily disable browser extensions:\n1.   Go to your browser settings.\n2.   Locate your browser extensions and temporarily disable them.\n3.   Once browser extensions are disabled, [refresh this page](https",
+        "id": "eca1017c1b063e3dde1d840c45ed657fee442582",
+        "title": "人工智能似乎并没有提高生产力 / AI doesn't seem to have lifted productivity",
+        "title_zh": "人工智能似乎并没有提高生产力",
+        "title_en": "AI doesn't seem to have lifted productivity",
+        "title_original": "AI doesn't seem to have lifted productivity",
+        "summary": "Title: AI doesn’t seem to have lifted productivity\nPublished Time: 2026-12-30T11:08:31.200Z\n[![Image 2: The Economist](https://marber-cdn.economist.com/foundations/latest/images/brand-identifiers/the-economist/signature-red.svg) ![Image 3: The Economist](https://marber-cdn.economist.com/foundations/latest/images/brand-identifiers/the-economist/monogram-square-red.svg)](https://www.economist.com/)\n[![Image 4: The Economist](https://marber-cdn.economist.com/foundations/latest/images/brand-identifi",
         "recommend_reason_zh": null,
-        "url": "https://cacm.acm.org/opinion/teaching-novice-computing-and-programming-in-the-agentic-ai-era",
+        "url": "https://www.economist.com/finance-and-economics/2026/12/30/ai-doesnt-seem-to-have-lifted-productivity",
         "source": "Hacker News",
         "source_name": "TechURLs",
         "en": {
@@ -1236,15 +918,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5376,
-      "importance": 0.5376,
-      "importance_score": 0.5376,
+      "score": 0.5313,
+      "importance": 0.5313,
+      "importance_score": 0.5313,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8158,
+        "recency": 0.7807,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1323,8 +1005,8 @@
         },
         {
           "id": "4b92f5577f6d7393b98690bfea679401b3d82126",
-          "title": "SpaceX 拥有 Grok 的所有输入的所有权 / SpaceX takes ownership of all inputs to Grok",
-          "title_zh": "SpaceX 拥有 Grok 的所有输入的所有权",
+          "title": "SpaceX takes ownership of all inputs to Grok",
+          "title_zh": null,
           "title_en": "SpaceX takes ownership of all inputs to Grok",
           "title_original": "SpaceX takes ownership of all inputs to Grok",
           "summary": null,
@@ -1394,8 +1076,8 @@
         },
         {
           "id": "4b92f5577f6d7393b98690bfea679401b3d82126",
-          "title": "SpaceX 拥有 Grok 的所有输入的所有权 / SpaceX takes ownership of all inputs to Grok",
-          "title_zh": "SpaceX 拥有 Grok 的所有输入的所有权",
+          "title": "SpaceX takes ownership of all inputs to Grok",
+          "title_zh": null,
           "title_en": "SpaceX takes ownership of all inputs to Grok",
           "title_original": "SpaceX takes ownership of all inputs to Grok",
           "summary": null,
@@ -1416,15 +1098,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5289,
-      "importance": 0.5289,
-      "importance_score": 0.5289,
+      "score": 0.5229,
+      "importance": 0.5229,
+      "importance_score": 0.5229,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.767,
+        "recency": 0.7341,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1443,546 +1125,6 @@
         "recommend_reason_zh": null,
         "url": "https://twitter.com/Senerman/status/2138786177440219534",
         "source": "twitter.com",
-        "source_name": "Buzzing",
-        "en": {
-          "title": null,
-          "summary": null,
-          "reason": null
-        }
-      }
-    },
-    {
-      "story_id": "story_ced34cb36605",
-      "title": "新版 Claude 似乎更愿意实现用户追踪",
-      "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
-      "primary_url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
-      "source": "www.lesswrong.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "c092bcf95086f4f4b6fe8a630926212c1907fadf",
-          "title": "新版 Claude 似乎更愿意实现用户追踪",
-          "title_zh": "新版 Claude 似乎更愿意实现用户追踪",
-          "title_en": null,
-          "title_original": "新版 Claude 似乎更愿意实现用户追踪",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
-          "source": "www.lesswrong.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2027-01-01T19:08:28.627000Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "8e2091716b0dfd201d32262bd13bcf58d98d6839",
-          "title": "新版 Claude 似乎更愿意实现用户追踪 / Newer Claude seems more willing to implement user tracking",
-          "title_zh": "新版 Claude 似乎更愿意实现用户追踪",
-          "title_en": "Newer Claude seems more willing to implement user tracking",
-          "title_original": "Newer Claude seems more willing to implement user tracking",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2027-01-01T16:38:30Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "0d963577bb398d4aec5616d2e0016ae4aa897271",
-          "title": "新的Claude似乎更愿意实施用户跟踪 / Newer Claude seems more willing to implement user tracking",
-          "title_zh": "新的Claude似乎更愿意实施用户跟踪",
-          "title_en": "Newer Claude seems more willing to implement user tracking",
-          "title_original": "Newer Claude seems more willing to implement user tracking",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51148557",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2027-01-01T16:38:30Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "hackernews",
-        "www.lesswrong.com"
-      ],
-      "items": [
-        {
-          "id": "c092bcf95086f4f4b6fe8a630926212c1907fadf",
-          "title": "新版 Claude 似乎更愿意实现用户追踪",
-          "title_zh": "新版 Claude 似乎更愿意实现用户追踪",
-          "title_en": null,
-          "title_original": "新版 Claude 似乎更愿意实现用户追踪",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
-          "source": "www.lesswrong.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2027-01-01T19:08:28.627000Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "8e2091716b0dfd201d32262bd13bcf58d98d6839",
-          "title": "新版 Claude 似乎更愿意实现用户追踪 / Newer Claude seems more willing to implement user tracking",
-          "title_zh": "新版 Claude 似乎更愿意实现用户追踪",
-          "title_en": "Newer Claude seems more willing to implement user tracking",
-          "title_original": "Newer Claude seems more willing to implement user tracking",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2027-01-01T16:38:30Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "0d963577bb398d4aec5616d2e0016ae4aa897271",
-          "title": "新的Claude似乎更愿意实施用户跟踪 / Newer Claude seems more willing to implement user tracking",
-          "title_zh": "新的Claude似乎更愿意实施用户跟踪",
-          "title_en": "Newer Claude seems more willing to implement user tracking",
-          "title_original": "Newer Claude seems more willing to implement user tracking",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51148557",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2027-01-01T16:38:30Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.5273,
-      "importance": 0.5273,
-      "importance_score": 0.5273,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.7582,
-        "story_heat": 0.5
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2027-01-01T16:38:30Z",
-      "latest_at": "2027-01-01T19:08:28.627000Z",
-      "primary_item": {
-        "id": "c092bcf95086f4f4b6fe8a630926212c1907fadf",
-        "title": "新版 Claude 似乎更愿意实现用户追踪",
-        "title_zh": "新版 Claude 似乎更愿意实现用户追踪",
-        "title_en": null,
-        "title_original": "新版 Claude 似乎更愿意实现用户追踪",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
-        "source": "www.lesswrong.com",
-        "source_name": "Buzzing",
-        "en": {
-          "title": null,
-          "summary": null,
-          "reason": null
-        }
-      }
-    },
-    {
-      "story_id": "story_696b31cc8f8d",
-      "title": "AI时代 Show HN 的烦恼",
-      "url": "https://timjansen.id/p/feed/post/21",
-      "primary_url": "https://timjansen.id/p/feed/post/21",
-      "source": "timjansen.id",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "8efff127116ad9de643bb9876d083e4ae10311af",
-          "title": "AI时代 Show HN 的烦恼",
-          "title_zh": "AI时代 Show HN 的烦恼",
-          "title_en": null,
-          "title_original": "AI时代 Show HN 的烦恼",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://timjansen.id/p/feed/post/21",
-          "source": "timjansen.id",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2027-01-01T17:16:36.374000Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "e455dbb0a3d2ca83a7a85dbd764f3f84d47a57c5",
-          "title": "AI时代 Show HN 的烦恼 / The frustrations of Show HN in the AI age",
-          "title_zh": "AI时代 Show HN 的烦恼",
-          "title_en": "The frustrations of Show HN in the AI age",
-          "title_original": "The frustrations of Show HN in the AI age",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://timjansen.id/p/feed/post/21",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2027-01-01T15:42:20Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "9d8d736619cb9675670dfad388a02f6bbc8b574e",
-          "title": "The frustrations of Show HN in the AI age",
-          "title_zh": null,
-          "title_en": "The frustrations of Show HN in the AI age",
-          "title_original": "The frustrations of Show HN in the AI age",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51147905",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2027-01-01T15:42:20Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "hackernews",
-        "timjansen.id"
-      ],
-      "items": [
-        {
-          "id": "8efff127116ad9de643bb9876d083e4ae10311af",
-          "title": "AI时代 Show HN 的烦恼",
-          "title_zh": "AI时代 Show HN 的烦恼",
-          "title_en": null,
-          "title_original": "AI时代 Show HN 的烦恼",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://timjansen.id/p/feed/post/21",
-          "source": "timjansen.id",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2027-01-01T17:16:36.374000Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "e455dbb0a3d2ca83a7a85dbd764f3f84d47a57c5",
-          "title": "AI时代 Show HN 的烦恼 / The frustrations of Show HN in the AI age",
-          "title_zh": "AI时代 Show HN 的烦恼",
-          "title_en": "The frustrations of Show HN in the AI age",
-          "title_original": "The frustrations of Show HN in the AI age",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://timjansen.id/p/feed/post/21",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2027-01-01T15:42:20Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "9d8d736619cb9675670dfad388a02f6bbc8b574e",
-          "title": "The frustrations of Show HN in the AI age",
-          "title_zh": null,
-          "title_en": "The frustrations of Show HN in the AI age",
-          "title_original": "The frustrations of Show HN in the AI age",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51147905",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2027-01-01T15:42:20Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.5237,
-      "importance": 0.5237,
-      "importance_score": 0.5237,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.7381,
-        "story_heat": 0.5
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2027-01-01T15:42:20Z",
-      "latest_at": "2027-01-01T17:16:36.374000Z",
-      "primary_item": {
-        "id": "8efff127116ad9de643bb9876d083e4ae10311af",
-        "title": "AI时代 Show HN 的烦恼",
-        "title_zh": "AI时代 Show HN 的烦恼",
-        "title_en": null,
-        "title_original": "AI时代 Show HN 的烦恼",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://timjansen.id/p/feed/post/21",
-        "source": "timjansen.id",
-        "source_name": "Buzzing",
-        "en": {
-          "title": null,
-          "summary": null,
-          "reason": null
-        }
-      }
-    },
-    {
-      "story_id": "story_aaa5b7292c17",
-      "title": "硅谷对人工智能的痴迷看起来很像宗教（2024）",
-      "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion",
-      "primary_url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion",
-      "source": "thereader.mitpress.mit.edu",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "b55a5abccc1100c5c3d80ce383248232f9ab1fbc",
-          "title": "硅谷对人工智能的痴迷看起来很像宗教（2024）",
-          "title_zh": "硅谷对人工智能的痴迷看起来很像宗教（2024）",
-          "title_en": null,
-          "title_original": "硅谷对人工智能的痴迷看起来很像宗教（2024）",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion",
-          "source": "thereader.mitpress.mit.edu",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2027-01-01T16:28:24.210000Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "710fafdc589c0555f1053cd642f64165dc0da90a",
-          "title": "硅谷对人工智能的痴迷看起来很像宗教（2024） / Silicon Valley's Obsession with AI Looks a Lot Like Religion (2024)",
-          "title_zh": "硅谷对人工智能的痴迷看起来很像宗教（2024）",
-          "title_en": "Silicon Valley's Obsession with AI Looks a Lot Like Religion (2024)",
-          "title_original": "Silicon Valley's Obsession with AI Looks a Lot Like Religion (2024)",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2027-01-01T15:04:49Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "159e0e442cedd54746653974a2d18061435fc22d",
-          "title": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
-          "title_zh": null,
-          "title_en": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
-          "title_original": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51147543",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2027-01-01T15:04:49Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "Hacker News",
-        "hackernews",
-        "thereader.mitpress.mit.edu"
-      ],
-      "items": [
-        {
-          "id": "b55a5abccc1100c5c3d80ce383248232f9ab1fbc",
-          "title": "硅谷对人工智能的痴迷看起来很像宗教（2024）",
-          "title_zh": "硅谷对人工智能的痴迷看起来很像宗教（2024）",
-          "title_en": null,
-          "title_original": "硅谷对人工智能的痴迷看起来很像宗教（2024）",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion",
-          "source": "thereader.mitpress.mit.edu",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2027-01-01T16:28:24.210000Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "710fafdc589c0555f1053cd642f64165dc0da90a",
-          "title": "硅谷对人工智能的痴迷看起来很像宗教（2024） / Silicon Valley's Obsession with AI Looks a Lot Like Religion (2024)",
-          "title_zh": "硅谷对人工智能的痴迷看起来很像宗教（2024）",
-          "title_en": "Silicon Valley's Obsession with AI Looks a Lot Like Religion (2024)",
-          "title_original": "Silicon Valley's Obsession with AI Looks a Lot Like Religion (2024)",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2027-01-01T15:04:49Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "159e0e442cedd54746653974a2d18061435fc22d",
-          "title": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
-          "title_zh": null,
-          "title_en": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
-          "title_original": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51147543",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2027-01-01T15:04:49Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.5221,
-      "importance": 0.5221,
-      "importance_score": 0.5221,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.7296,
-        "story_heat": 0.5
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2027-01-01T15:04:49Z",
-      "latest_at": "2027-01-01T16:28:24.210000Z",
-      "primary_item": {
-        "id": "b55a5abccc1100c5c3d80ce383248232f9ab1fbc",
-        "title": "硅谷对人工智能的痴迷看起来很像宗教（2024）",
-        "title_zh": "硅谷对人工智能的痴迷看起来很像宗教（2024）",
-        "title_en": null,
-        "title_original": "硅谷对人工智能的痴迷看起来很像宗教（2024）",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion",
-        "source": "thereader.mitpress.mit.edu",
         "source_name": "Buzzing",
         "en": {
           "title": null,
@@ -2093,15 +1235,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5219,
-      "importance": 0.5219,
-      "importance_score": 0.5219,
+      "score": 0.5151,
+      "importance": 0.5151,
+      "importance_score": 0.5151,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.867,
+        "recency": 0.8297,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -2121,6 +1263,280 @@
         "url": "https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor",
         "source": "Hacker News · 24h最热",
         "source_name": "Zeli",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": null
+        }
+      }
+    },
+    {
+      "story_id": "story_0af84050f724",
+      "title": "Anthropic 为分享Claude聊天和位置数据而道歉 / Anthropic Apologizes for Sharing Claude Chat and Location Data",
+      "url": "https://www.bloomberg.com/news/articles/2027-01-01/anthropic-apologizes-for-sharing-claude-chat-and-location-data",
+      "primary_url": "https://www.bloomberg.com/news/articles/2027-01-01/anthropic-apologizes-for-sharing-claude-chat-and-location-data",
+      "source": "Hacker News",
+      "source_name": "TechURLs",
+      "sources": [
+        {
+          "id": "522d57abf127c8e16470ada2356a844a70d624b1",
+          "title": "Anthropic 为分享Claude聊天和位置数据而道歉 / Anthropic Apologizes for Sharing Claude Chat and Location Data",
+          "title_zh": "Anthropic 为分享Claude聊天和位置数据而道歉",
+          "title_en": "Anthropic Apologizes for Sharing Claude Chat and Location Data",
+          "title_original": "Anthropic Apologizes for Sharing Claude Chat and Location Data",
+          "summary": "Title: Anthropic Apologizes for Sharing Claude Chat and Location Data\nPublished Time: 2027-01-01T20:12:38.089Z\nConnecting decision makers to a dynamic network of information, people and ideas, Bloomberg quickly and accurately delivers business and financial information, news and insight around the world\nAmericas+1 212 318 2000\nEMEA+44 20 7330 7500\nAsia Pacific+65 6212 1000\nConnecting decision makers to a dynamic network of information, people and ideas, Bloomberg quickly and accurately delivers ",
+          "recommend_reason_zh": null,
+          "url": "https://www.bloomberg.com/news/articles/2027-01-01/anthropic-apologizes-for-sharing-claude-chat-and-location-data",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2027-01-02T15:07:19Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "5c568e22297f075629e348313df5e2686b166ce6",
+          "title": "Anthropic 为分享Claude聊天和位置数据而道歉 / Anthropic Apologizes for Sharing Claude Chat and Location Data",
+          "title_zh": "Anthropic 为分享Claude聊天和位置数据而道歉",
+          "title_en": "Anthropic Apologizes for Sharing Claude Chat and Location Data",
+          "title_original": "Anthropic Apologizes for Sharing Claude Chat and Location Data",
+          "summary": "reply\nreply\nThe EU does a lot of things badly. The GDPR however is not one of those.\nreply\nreply\nreply\nreply\nreply\nreply\nreply\nhttps://www.hallattorneys.com/anthropic\nreply\nreply\nreply\nreply\nreply\n[9 Signs Your Boyfriend is Totally Wrong for You]( https://www.psychologytoday.com/us/blog/modern-minds/201902/... )\nreply\nreply\nCredit to Anthropic for giving another flavour. I particularly liked the other guy saying they shipped a trojan in their Claude code but it was just to see who was training o",
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51160796",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2027-01-02T15:07:19Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News",
+        "hackernews"
+      ],
+      "items": [
+        {
+          "id": "522d57abf127c8e16470ada2356a844a70d624b1",
+          "title": "Anthropic 为分享Claude聊天和位置数据而道歉 / Anthropic Apologizes for Sharing Claude Chat and Location Data",
+          "title_zh": "Anthropic 为分享Claude聊天和位置数据而道歉",
+          "title_en": "Anthropic Apologizes for Sharing Claude Chat and Location Data",
+          "title_original": "Anthropic Apologizes for Sharing Claude Chat and Location Data",
+          "summary": "Title: Anthropic Apologizes for Sharing Claude Chat and Location Data\nPublished Time: 2027-01-01T20:12:38.089Z\nConnecting decision makers to a dynamic network of information, people and ideas, Bloomberg quickly and accurately delivers business and financial information, news and insight around the world\nAmericas+1 212 318 2000\nEMEA+44 20 7330 7500\nAsia Pacific+65 6212 1000\nConnecting decision makers to a dynamic network of information, people and ideas, Bloomberg quickly and accurately delivers ",
+          "recommend_reason_zh": null,
+          "url": "https://www.bloomberg.com/news/articles/2027-01-01/anthropic-apologizes-for-sharing-claude-chat-and-location-data",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2027-01-02T15:07:19Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "5c568e22297f075629e348313df5e2686b166ce6",
+          "title": "Anthropic 为分享Claude聊天和位置数据而道歉 / Anthropic Apologizes for Sharing Claude Chat and Location Data",
+          "title_zh": "Anthropic 为分享Claude聊天和位置数据而道歉",
+          "title_en": "Anthropic Apologizes for Sharing Claude Chat and Location Data",
+          "title_original": "Anthropic Apologizes for Sharing Claude Chat and Location Data",
+          "summary": "reply\nreply\nThe EU does a lot of things badly. The GDPR however is not one of those.\nreply\nreply\nreply\nreply\nreply\nreply\nreply\nhttps://www.hallattorneys.com/anthropic\nreply\nreply\nreply\nreply\nreply\n[9 Signs Your Boyfriend is Totally Wrong for You]( https://www.psychologytoday.com/us/blog/modern-minds/201902/... )\nreply\nreply\nCredit to Anthropic for giving another flavour. I particularly liked the other guy saying they shipped a trojan in their Claude code but it was just to see who was training o",
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51160796",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2027-01-02T15:07:19Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5401,
+      "importance": 0.5401,
+      "importance_score": 0.5401,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9684,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2027-01-02T15:07:19Z",
+      "latest_at": "2027-01-02T15:07:19Z",
+      "primary_item": {
+        "id": "522d57abf127c8e16470ada2356a844a70d624b1",
+        "title": "Anthropic 为分享Claude聊天和位置数据而道歉 / Anthropic Apologizes for Sharing Claude Chat and Location Data",
+        "title_zh": "Anthropic 为分享Claude聊天和位置数据而道歉",
+        "title_en": "Anthropic Apologizes for Sharing Claude Chat and Location Data",
+        "title_original": "Anthropic Apologizes for Sharing Claude Chat and Location Data",
+        "summary": "Title: Anthropic Apologizes for Sharing Claude Chat and Location Data\nPublished Time: 2027-01-01T20:12:38.089Z\nConnecting decision makers to a dynamic network of information, people and ideas, Bloomberg quickly and accurately delivers business and financial information, news and insight around the world\nAmericas+1 212 318 2000\nEMEA+44 20 7330 7500\nAsia Pacific+65 6212 1000\nConnecting decision makers to a dynamic network of information, people and ideas, Bloomberg quickly and accurately delivers ",
+        "recommend_reason_zh": null,
+        "url": "https://www.bloomberg.com/news/articles/2027-01-01/anthropic-apologizes-for-sharing-claude-chat-and-location-data",
+        "source": "Hacker News",
+        "source_name": "TechURLs",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": null
+        }
+      }
+    },
+    {
+      "story_id": "story_d0c67c175098",
+      "title": "代理人工智能时代的新手计算和编程教学 / Teaching Novice Computing and Programming in the Agentic AI Era",
+      "url": "https://cacm.acm.org/opinion/teaching-novice-computing-and-programming-in-the-agentic-ai-era",
+      "primary_url": "https://cacm.acm.org/opinion/teaching-novice-computing-and-programming-in-the-agentic-ai-era",
+      "source": "Hacker News",
+      "source_name": "TechURLs",
+      "sources": [
+        {
+          "id": "c909d6ac40f33400d812cdec798f812275c2308c",
+          "title": "代理人工智能时代的新手计算和编程教学 / Teaching Novice Computing and Programming in the Agentic AI Era",
+          "title_zh": "代理人工智能时代的新手计算和编程教学",
+          "title_en": "Teaching Novice Computing and Programming in the Agentic AI Era",
+          "title_original": "Teaching Novice Computing and Programming in the Agentic AI Era",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://cacm.acm.org/opinion/teaching-novice-computing-and-programming-in-the-agentic-ai-era",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2027-01-02T11:48:35Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "6ff43f7dbba61df1259760d1ff32d0672e6b7707",
+          "title": "代理人工智能时代的新手计算和编程教学 / Teaching Novice Computing and Programming in the Agentic AI Era",
+          "title_zh": "代理人工智能时代的新手计算和编程教学",
+          "title_en": "Teaching Novice Computing and Programming in the Agentic AI Era",
+          "title_original": "Teaching Novice Computing and Programming in the Agentic AI Era",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51159069",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2027-01-02T11:48:35Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News",
+        "hackernews"
+      ],
+      "items": [
+        {
+          "id": "c909d6ac40f33400d812cdec798f812275c2308c",
+          "title": "代理人工智能时代的新手计算和编程教学 / Teaching Novice Computing and Programming in the Agentic AI Era",
+          "title_zh": "代理人工智能时代的新手计算和编程教学",
+          "title_en": "Teaching Novice Computing and Programming in the Agentic AI Era",
+          "title_original": "Teaching Novice Computing and Programming in the Agentic AI Era",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://cacm.acm.org/opinion/teaching-novice-computing-and-programming-in-the-agentic-ai-era",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2027-01-02T11:48:35Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "6ff43f7dbba61df1259760d1ff32d0672e6b7707",
+          "title": "代理人工智能时代的新手计算和编程教学 / Teaching Novice Computing and Programming in the Agentic AI Era",
+          "title_zh": "代理人工智能时代的新手计算和编程教学",
+          "title_en": "Teaching Novice Computing and Programming in the Agentic AI Era",
+          "title_original": "Teaching Novice Computing and Programming in the Agentic AI Era",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51159069",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2027-01-02T11:48:35Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.532,
+      "importance": 0.532,
+      "importance_score": 0.532,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9231,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2027-01-02T11:48:35Z",
+      "latest_at": "2027-01-02T11:48:35Z",
+      "primary_item": {
+        "id": "c909d6ac40f33400d812cdec798f812275c2308c",
+        "title": "代理人工智能时代的新手计算和编程教学 / Teaching Novice Computing and Programming in the Agentic AI Era",
+        "title_zh": "代理人工智能时代的新手计算和编程教学",
+        "title_en": "Teaching Novice Computing and Programming in the Agentic AI Era",
+        "title_original": "Teaching Novice Computing and Programming in the Agentic AI Era",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://cacm.acm.org/opinion/teaching-novice-computing-and-programming-in-the-agentic-ai-era",
+        "source": "Hacker News",
+        "source_name": "TechURLs",
         "en": {
           "title": null,
           "summary": null,

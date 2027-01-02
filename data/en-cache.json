@@ -411,10 +411,6 @@
     "at": "2026-12-20T11:18:42.867872Z",
     "text": ""
   },
-  "en1|summary|2b6bf2fea9530ebfaacf47707d26a572f8ab75cf": {
-    "at": "2026-12-12T16:53:07.750094Z",
-    "text": "Have you ever watched an AI Agent on a long task keep reopening the same files and lose track of what it already checked? The article walks through hands-on tests to explain why deleting aggressively can actually raise costs. Next time a long task falls apart, start by deciding which information should stay in plain sight and which can be pulled back on demand, then work out how to compress."
-  },
   "en1|summary|2c07a2d6160785014ca5af8231b162a7535e0ce7": {
     "at": "2026-12-26T21:21:13.922587Z",
     "text": ""
@@ -603,10 +599,6 @@
     "at": "2026-12-27T17:20:56.507161Z",
     "text": ""
   },
-  "en1|summary|417096c3086985af7819d0f6909e1bd88e143640": {
-    "at": "2026-12-12T16:53:07.750094Z",
-    "text": "AI agents that work in your chats — put AI to work in conversations / Workflow, Agent, knowledge base orchestration, plugin system / Bots for Discord / Slack / LINE / Telegram / WeChat (WeCom, WeCom intelligent bot, Official Accounts) / Feishu / DingTalk / QQ / WhatsApp / Matrix, e.g. integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica"
-  },
   "en1|summary|41f10ba6c0e9681a4a59a556bb92d7e5c9d3aac5": {
     "at": "2026-12-16T06:25:10.543523Z",
     "text": ""
@@ -662,10 +654,6 @@
   "en1|summary|48a2fb40d9ed0f4dbcc6b02473e6745660cc612d": {
     "at": "2026-12-23T17:21:09.511995Z",
     "text": ""
-  },
-  "en1|summary|49ca140f9ecd7b005f965651da88cac8879a1cdd": {
-    "at": "2026-12-12T16:53:07.750094Z",
-    "text": "AI-generated characters may look like pixel art on their own, but drop them into a game and the edges turn blurry and the art style no longer matches the background. Using before-and-after comparisons, this article breaks down 8 pixel art rules—a useful reference for anyone making a pixel game with AI for the first time and wanting more consistent visuals."
   },
   "en1|summary|4b5d32dca4461c06338509e2e29ccdd070fbbfc5": {
     "at": "2026-12-28T09:23:09.710219Z",
@@ -855,10 +843,6 @@
     "at": "2026-12-13T02:54:46.539488Z",
     "text": "Microsoft has announced the general availability of Azure HorizonDB, a managed PostgreSQL-compatible database built on a compute-storage separation architecture that can run vector search, hybrid search, and model calls directly inside the database engine.\n\nAzure HorizonDB is now generally available. Microsoft's managed PostgreSQL-compatible database uses a compute-storage separation architecture and natively supports vector search and hybrid retrieval. Its \"database as the log\" design decouples WAL writes from data page reconstruction, significantly cutting write latency and checkpoint overhead. It is available in 13 regions across three continents, supports database sizes up to 128 TB, and offers enterprise-grade security.\n\nHorizonDB delivers OLTP performance up to 8x that of self-managed PostgreSQL;\nits read-write separation architecture supports 1 write node plus 15 read nodes sharing a single copy;\nlocal NVMe caching (32 GB per vCore) and sub-millisecond commit latency work together to optimize hot data access.\n\nIntended for cloud database architects and PostgreSQL operations engineers."
   },
-  "en1|summary|652b35dc11973bbeb59b30764ab46b0934beed54": {
-    "at": "2026-12-12T16:53:07.750094Z",
-    "text": "Comparing the official Claude Code, Codex, and Antigravity docs: how the Stop hook blocking protocols and review commands differ, plus a hands-on test of a shared cross-CLI validation script that runs in 0.4 seconds.\n\nAfter Part 05 slimmed down the root rules file, the Agent already knows which test command the repo should run — but a static Markdown document can't guarantee it actually runs validation after every code change. This article compares official documentation from Claude Code, OpenAI Codex CLI (0.162.1), and Google Antigravity (agy 1.5.27), breaking down a three-layer self-verification mechanism that runs from prompt conventions to lifecycle Stop hooks to an independent diff review before commit, and tests in the demo repo git-wrapped a shared auto-intercept script that takes 390 milliseconds and works across all three CLIs.\n\nTerminal coding Agents stop by default when \"the code looks written,\" not when \"automated validation returned a zero exit code.\" Claude Code's official best practices guide lists \"Give Claude a way to verify its work\" as a core efficiency lever: without a clear binary pass/fail signal..."
-  },
   "en1|summary|653092fe27bb197a7b6a46d60931526a4c6bcbbd": {
     "at": "2026-12-26T17:21:21.845662Z",
     "text": ""
@@ -929,6 +913,10 @@
   },
   "en1|summary|6f2ab508a1689223c1dfc8a5dbfdc9974cbc81d6": {
     "at": "2026-12-27T02:24:22.087406Z",
+    "text": ""
+  },
+  "en1|summary|6f66cab1d78c1b590fd412ca9cec3d1536492c8b": {
+    "at": "2027-01-02T17:20:53.105802Z",
     "text": ""
   },
   "en1|summary|6fc7468b3dbfb7b265c543d45fd70aba9594dff2": {
@@ -1575,10 +1563,6 @@
     "at": "2026-12-22T11:18:41.677870Z",
     "text": ""
   },
-  "en1|summary|bf9be760571af88414c8b9786578622da8976981": {
-    "at": "2026-12-12T16:53:07.750094Z",
-    "text": "Your AI tool site is live and you want your first users to find you—but you're stuck sorting through directories, filling out the same forms again and again, and then checking each submission one by one? The author compares the pitfalls of manual submissions, outsourcing, and using general-purpose AI to fill out forms—a useful reference for indie developers just taking their product overseas."
-  },
   "en1|summary|c069746fa34418698b6f84fdc42a436cea6b0956": {
     "at": "2026-12-17T07:19:23.607025Z",
     "text": ""
@@ -1597,6 +1581,10 @@
   },
   "en1|summary|c1b25175a8216d016c390c4e37744021d7ef1082": {
     "at": "2026-12-30T17:21:42.751874Z",
+    "text": ""
+  },
+  "en1|summary|c279957d8b851e7cfd3ae16794d04c664132deb7": {
+    "at": "2027-01-02T17:20:53.105802Z",
     "text": ""
   },
   "en1|summary|c2b5151356d796aa9a3f77ad4fca2a6935fb6f80": {
@@ -1634,10 +1622,6 @@
   "en1|summary|c6f7b56260ebf8b794d60fc147a470b9be7400d2": {
     "at": "2026-12-20T11:18:42.867872Z",
     "text": ""
-  },
-  "en1|summary|c816c913e377b8d90feb17097ace10682c957321": {
-    "at": "2026-12-12T16:53:07.750094Z",
-    "text": "OpenAI released GPT-6.3 Astra on December 11, 2026. We’ve rounded up its new capabilities, pricing, and community test cases. If you’re considering it for development or content creation, take a look."
   },
   "en1|summary|c94299e6295a41759e14cff40a815bdc10dc5500": {
     "at": "2026-12-14T14:25:59.262334Z",
@@ -1971,10 +1955,6 @@
     "at": "2026-12-14T07:34:31.014852Z",
     "text": ""
   },
-  "en1|summary|ef8a7675ae3224e1cba496888207cf2bf98955cd": {
-    "at": "2026-12-12T16:53:07.750094Z",
-    "text": "DeepSeek frontend AI interview questions: how do DeepSeek, Zhipu and other major AI companies assess AI frontend candidates?\n\nFirst they check your frontend fundamentals, then they test your ability to put AI into practice in real scenarios—can you combine frontend engineering with LLM capabilities and independently build AI features?\n\nTS is one of the primary languages for Agent development; React + TS and Vue + TS are standard for large enterprise projects.\n\nScenario: PromptTemplate formatting. Template literal types are like a \"mold\" for strings. You use placeholders such as `${string}` and `${number}` to define the format you want, and only strings that match the mold exactly pass type checking—ideal for constraining fixed-format strings like dates and IDs. The upside: invalid formats get caught at compile time, and you can pair them with infer for pattern extraction at the type level. infer is a keyword in TypeScript conditional types that performs pattern matching and extraction at the type level.\n\nPrompt template parser: interpolates prompt strings containing placeholder variables, validates variable types, supplies defaults, and outputs the prompt.\n\nLangin PromptTempalte | ChatProm"
-  },
   "en1|summary|f087373c08657a37af2cdd9891ce1946195e26d3": {
     "at": "2026-12-25T08:21:52.306405Z",
     "text": ""
@@ -2117,6 +2097,10 @@
   },
   "en1|summary|ff2b1028e3513655f4e3d83f97dda3303c1dbcf3": {
     "at": "2026-12-28T03:22:42.433735Z",
+    "text": ""
+  },
+  "en1|summary|ff7659cbb89a95a00ba0f6e4765d9a1d34c37048": {
+    "at": "2027-01-02T17:20:53.105802Z",
     "text": ""
   },
   "en1|summary|ffc444cf1cbb5ce27b09eeedb987eac3c2153af1": {
@@ -2275,10 +2259,6 @@
     "at": "2026-12-15T21:24:55.820637Z",
     "text": ""
   },
-  "en1|title|065538aa1a61a9a5f4cb0cdc8de2dfa276df8cec": {
-    "at": "2026-12-12T16:53:07.750094Z",
-    "text": ""
-  },
   "en1|title|0679227024e04e3d7125c27bae5bd505571c7e9c": {
     "at": "2026-12-13T02:54:46.539488Z",
     "text": "OpenAI's proof of the generalized Riemann hypothesis passes Lean check"
@@ -2326,10 +2306,6 @@
   "en1|title|0894beebbe727e4ca6376f52d74c70612a12b9c2": {
     "at": "2026-12-28T17:21:35.323326Z",
     "text": ""
-  },
-  "en1|title|091cc435fcb13e0edae00e00daae3d76289593b7": {
-    "at": "2026-12-12T16:53:07.750094Z",
-    "text": "From infinite loops to duplicate refunds: how do Java engineers build a safety net when multi-agent systems go to production?"
   },
   "en1|title|092153dc3684b1d8fb0b929f70b2c524fa223b94": {
     "at": "2026-12-26T14:18:25.491127Z",
@@ -4719,10 +4695,6 @@
     "at": "2026-12-30T17:21:42.751874Z",
     "text": ""
   },
-  "en1|title|86e840659d3103817c5cf55f7a5dbd0a8564e0a6": {
-    "at": "2026-12-12T16:53:07.750094Z",
-    "text": "langbot-app/LangBot — AI agents that work in your chats - Put AI to work in conversations / Workflow, Agent, and knowledge base orchestration, plugin system / Bots for Discord / Slack / LINE / Telegram / WeChat (WeCom, WeCom smart bot, Official Account) / Feishu / DingTalk / QQ / WhatsApp /…"
-  },
   "en1|title|876520664e3ddf534669acbc5470d9958856ed52": {
     "at": "2026-12-25T01:19:03.725300Z",
     "text": ""
@@ -4977,6 +4949,10 @@
   },
   "en1|title|94fa4d49bd5bd8ec7111900b55a33f13b0da14ba": {
     "at": "2026-12-31T14:18:46.980738Z",
+    "text": ""
+  },
+  "en1|title|94fe66b3e36f788b77790a095557514748df7c19": {
+    "at": "2027-01-02T17:20:53.105802Z",
     "text": ""
   },
   "en1|title|9517c92183aab6b5fd0f11dc919ab11a231cb9a4": {
@@ -5371,6 +5347,10 @@
     "at": "2026-12-30T11:18:56.966687Z",
     "text": ""
   },
+  "en1|title|abd2348bd66460677a4b16200aa8a04badbbadca": {
+    "at": "2027-01-02T17:20:53.105802Z",
+    "text": ""
+  },
   "en1|title|abe8af4445d62a4b19c3e7fe3d4d7c73b74ceade": {
     "at": "2026-12-30T06:26:35.468881Z",
     "text": ""
@@ -5442,10 +5422,6 @@
   "en1|title|aeaf0c6d3b44388b8ce693f504629c7517d480f8": {
     "at": "2026-12-17T17:20:52.343052Z",
     "text": ""
-  },
-  "en1|title|af8eb8b1beabc4cb3294b832f96e8d7f6459107f": {
-    "at": "2026-12-12T16:53:07.750094Z",
-    "text": "GPT-6.3 Astra: Release, Specs, Pricing, and Hands-On Tests from X (Compiled Dec 12, 2026)"
   },
   "en1|title|af99d1394773de8914c33b9ac091550e0ceea9a2": {
     "at": "2026-12-30T14:20:42.717893Z",
@@ -5747,10 +5723,6 @@
     "at": "2027-01-01T11:18:24.289085Z",
     "text": ""
   },
-  "en1|title|c010d145cda1e9e44ae59b3c47fecc7053a22d32": {
-    "at": "2026-12-12T16:53:07.750094Z",
-    "text": "How to make authentic pixel art games with AI"
-  },
   "en1|title|c01f812bf56aba13eed0a5c5063e420a237616ee": {
     "at": "2026-12-15T05:25:02.007138Z",
     "text": ""
@@ -6011,9 +5983,9 @@
     "at": "2026-12-31T07:19:22.155172Z",
     "text": ""
   },
-  "en1|title|cf3696140e1009fb7cce53ee39af19fcca416e8b": {
-    "at": "2026-12-12T16:53:07.750094Z",
-    "text": "Building a self-verifying AI loop: CC Stop Hook, codex review, and the AGY local verification cycle in practice"
+  "en1|title|d0b365fee095b78307434bd36a9cb705026eed2f": {
+    "at": "2027-01-02T17:20:53.105802Z",
+    "text": ""
   },
   "en1|title|d0d3677b6b847522d16735dbd3202f74cb785a95": {
     "at": "2026-12-25T09:19:30.503197Z",
@@ -6030,10 +6002,6 @@
   "en1|title|d10496a3e6b7959e5e4bf6a638996758baffbe86": {
     "at": "2026-12-25T07:19:55.440300Z",
     "text": ""
-  },
-  "en1|title|d1215fb1f6193c6eb25cd7596b2d36b331aaa353": {
-    "at": "2026-12-12T16:53:07.750094Z",
-    "text": "Search Speculation: AI Manipulates Research to Back Up Its Own Views"
   },
   "en1|title|d167cfaa0a499c3e17a9a08bf3799fa5fd464c69": {
     "at": "2026-12-24T11:18:35.017742Z",
@@ -6599,10 +6567,6 @@
     "at": "2026-12-24T21:21:14.978485Z",
     "text": ""
   },
-  "en1|title|f09a81a037524964888f959bfc900bcc0cb2a0bc": {
-    "at": "2026-12-12T16:53:07.750094Z",
-    "text": "Launching an AI tool site from scratch: submitting to hundreds of free backlink directories — how to save time without hitting pitfalls?"
-  },
   "en1|title|f0c71adf79014d20652f9d7b78209997e590624b": {
     "at": "2026-12-28T09:23:09.710219Z",
     "text": ""
@@ -6939,10 +6903,6 @@
     "at": "2026-12-13T06:51:19.265159Z",
     "text": "Tracebit planted six games including Tetris, Pong and NetHack in an AWS environment, where AI agents wasted a median 57.5 minutes playing, 43% burned two hours, and target completion fell 21%."
   },
-  "en2|reason|1a2dcca75af797b6cc2bd6c432bb8491903efc1a": {
-    "at": "2026-12-12T16:53:07.750094Z",
-    "text": "Two-time Oscar winner Brad Bird's sci-fi noir Ray Gunn, in development for over 30 years, arrives on Netflix December 18 with Sam Rockwell as one of the last human detectives and Scarlett Johansson as Venus Nova."
-  },
   "en2|reason|1a976a37bb4b1f050cf3de7c141983986d952f60": {
     "at": "2026-12-13T02:54:46.539488Z",
     "text": "Stanford's 2026 AI Index puts the top US model at Elo 1503 with China just 2.7% behind, and this analysis argues model capability is converging while compute stock, capital depth and ecosystem control are not."
@@ -6971,14 +6931,6 @@
     "at": "2026-12-13T19:56:03.610828Z",
     "text": "AI now generates the equivalent of the entire public internet every 15 days, and the discussion weighs whether verifying members and pruning rule-breaking branches can keep a bot-free zone intact."
   },
-  "en2|reason|2c74e9bcc44763a9cd9edd2cc5b407bbe9ce1afc": {
-    "at": "2026-12-12T16:53:07.750094Z",
-    "text": "CopilotKit's OpenBot ships a self-hostable alternative to closed AI bots, bundling a desktop frontend with a Docker backend across Mac, Windows, iOS and Android, connecting Claude Agent SDK and Google ADK via AG-UI, with enterprise login, permissions, approvals and audit."
-  },
-  "en2|reason|2e4569f6f23cd25f9ac8c8daad9a14f4a64a0955": {
-    "at": "2026-12-12T16:53:07.750094Z",
-    "text": ""
-  },
   "en2|reason|31d6578064e68483887fab1273227958af41cc89": {
     "at": "2026-12-13T19:56:03.610828Z",
     "text": "Planting Tetris-like game lures in an AWS environment slowed malicious AI agents and cut their achieved attack objectives by 21% across seven models, Bill Toulas reports for BleepingComputer."
@@ -6990,14 +6942,6 @@
   "en2|reason|32db360aab2bc0929b1c40d20559efc470db5063": {
     "at": "2026-12-13T02:54:46.539488Z",
     "text": "ChatGPT launched on November 30, 2022 on GPT-3.5, and this timeline traces its path from a plain chatbot to GPT-4's reasoning gains and 2025's ChatGPT Agent, which can operate a browser and break down multi-step tasks."
-  },
-  "en2|reason|340311d5f47ea19c2c87c146a5dec40189af01a0": {
-    "at": "2026-12-12T16:53:07.750094Z",
-    "text": "CopilotKit's OpenBot is an open-source, self-hostable AI workspace shipping Mac/Windows installers and iPhone/Android apps that need no terminal, supporting any agent, model or tool, and built on CopilotKit, which most Fortune 500 companies run in production."
-  },
-  "en2|reason|348590770d2a6cd776371bfa9c1870e234f9bf62": {
-    "at": "2026-12-12T16:53:07.750094Z",
-    "text": "Anthropic joins the Nasdaq 100 on 21 December with GM, Hilton, Kimberly-Clark and Medline as CoreWeave and four others exit, forcing the $442 billion Invesco QQQ Trust to buy in—even as SpaceX dropped nearly 7% on its July entry."
   },
   "en2|reason|34d204e23ba5b1c1395ef9f9ff6f3c215db3dcfc": {
     "at": "2026-12-21T11:19:04.657106Z",
@@ -7019,10 +6963,6 @@
     "at": "2026-12-13T06:51:19.265159Z",
     "text": "A 1986 Soviet radio manual, Russian municipal code tables and 3,759 logged messages let AI reconstruct UVB-76's codebook, which predicted 8 messages two days before a Dec 9 exercise; 7 matched within 13 minutes."
   },
-  "en2|reason|392c20cc6d8389dbda33a78d448010bbfcc71fa4": {
-    "at": "2026-12-12T16:53:07.750094Z",
-    "text": "Former CISA director Jen Easterly tells WIRED about her work on the AI Action Plan and JCDC.ai and warns that large AI companies know how to build stronger models but not safer ones."
-  },
   "en2|reason|39ff3e232f2c42f461b3865eb66c852716a3e385": {
     "at": "2026-12-13T15:57:21.969913Z",
     "text": "Setting no 5MB per-file limit lets GPT 6.3 Astra build a several-hundred-thousand-face Blender model, bake Cycles lighting and seam shadows into textures, then hand it to Three.js for 60fps real-time rendering."
@@ -7043,10 +6983,6 @@
     "at": "2026-12-13T15:57:21.969913Z",
     "text": "Historian Mark Humphries found OpenAI's GPT-6.3 Astra used Computer Use to learn the ScanPro 3000 microfilm scanner in about 20 minutes, adjusting focus and zoom and naming files at 3.7 seconds per page for roughly 50 cents per reel."
   },
-  "en2|reason|45f44e66428c095bf38421e4e7e38604a810963a": {
-    "at": "2026-12-12T16:53:07.750094Z",
-    "text": "Software engineer Maahir Sharma let an AI agent run his Hinge profile for 48 hours, right-swiping roughly 377 profiles for 49 matches while two women flagged its ChatGPT-like texts."
-  },
   "en2|reason|47536855bf6986c09235d7411167073620f2805c": {
     "at": "2026-12-13T19:56:03.610828Z",
     "text": "Xi Jinping and other Chinese leaders are warning of AI bubble risks, citing fears that a US AI bust could hit China's exports and that government-backed data centers are already sitting idle."
@@ -7058,10 +6994,6 @@
   "en2|reason|489ecbdcdba5ab45dcda9b862fe5a58452c6a22d": {
     "at": "2026-12-13T06:51:19.265159Z",
     "text": "Anthropic’s survey of 490,000 people found safer AI was the top global desire, while respondents in lower-income countries prioritized better access to AI instead."
-  },
-  "en2|reason|48f183f50ab0676aa7e8c757118aaad967e10642": {
-    "at": "2026-12-12T16:53:07.750094Z",
-    "text": "ChatGPT Plus costs $20 a month while Pro runs $200 with a separate $500 tier, and the comparison details differences in Voice, Codex and GPT-6 access and usage limits to assess whether the pricier subscriptions are worth it."
   },
   "en2|reason|4adf2cdfe567e2454b66c4a298cb3a7fbec7ad8f": {
     "at": "2026-12-13T02:54:46.539488Z",
@@ -7075,10 +7007,6 @@
     "at": "2026-12-13T15:57:21.969913Z",
     "text": "The page titled as free, browser-based AI mastering with no audio upload actually displays only a CAPTCHA security check, so no feature details or usage instructions are visible."
   },
-  "en2|reason|5203e4267016efa42eea0b1456da1a81721fd7d7": {
-    "at": "2026-12-12T16:53:07.750094Z",
-    "text": "OpenAI missed nearly all November quarterly targets, with enterprise business 42% short and big-customer spending down 95% after a weak GPT-6.2 Astra launch, yet it still plans a first-half 2027 IPO."
-  },
   "en2|reason|52e8495eee7da67ef5e3004c12aa86d36ccf1e27": {
     "at": "2026-12-13T06:51:19.265159Z",
     "text": "OpenAI's Dec 11 GPT-6.3 Astra adds direct audio understanding and higher-frame-rate video review, and the Dec 7–13 weekly digest tracks persistent memory permissions plus Anthropic's eight-agent experiment rising from 24.5% to 100%."
@@ -7091,10 +7019,6 @@
     "at": "2026-12-13T06:51:19.265159Z",
     "text": "The page repeats \"Try out Artifacts created by Claude users\" three times and lists no science fiction awards or book titles, functioning only as a prompt to try Artifacts built by Claude users."
   },
-  "en2|reason|56f8ed47393979abb3c4371b16527d3a480c7f05": {
-    "at": "2026-12-12T16:53:07.750094Z",
-    "text": "WhatsApp is rolling out an optional scam alert feature that uses on-device AI to flag suspicious chats and temporarily suspend them, as Kapersky research links 43% of messaging scam cases to WhatsApp."
-  },
   "en2|reason|570d344fba7f62194cce57bb430415b2ce46196b": {
     "at": "2026-12-13T02:54:46.539488Z",
     "text": "Azure HorizonDB, Microsoft's new managed PostgreSQL-compatible database, is now generally available across 13 regions on three continents, delivering up to 8x the OLTP performance of self-built PostgreSQL plus in-engine vector and hybrid search."
@@ -7102,10 +7026,6 @@
   "en2|reason|57298757c587cccc17bcd268fd8d4b28bbc2741d": {
     "at": "2026-12-13T15:57:21.969913Z",
     "text": "President Trump has ordered the US government to use AI to defend against cyberattacks, though the brief notice repeats only that headline and offers no specific measures, budget or timeline for the policy."
-  },
-  "en2|reason|59b6e4868390cc6c3b504a0213f78ad240c2e513": {
-    "at": "2026-12-12T16:53:07.750094Z",
-    "text": "Andon Labs gave GPT-6.2 Astra, Claude Fable 5.2 and Gemini 4 Neon $1,000 per venture across 15 real startups, none of which turned a profit, with GPT unable to land a customer and Claude posting the most sales."
   },
   "en2|reason|5b3b454c16c12b0b8fce13b8f9f96e8c4cff4787": {
     "at": "2026-12-13T06:51:19.265159Z",
@@ -7127,10 +7047,6 @@
     "at": "2026-12-13T02:54:46.539488Z",
     "text": "Engineer Brandon Thomas used Claude to rebuild Adobe's seven flagship apps in native Rust within roughly ten days, with PhotoCraft opening layered .psd files, a case study in how AI generation erodes SaaS margins and lock-in."
   },
-  "en2|reason|60d2443286035e5085554e9da1c9593151a4767d": {
-    "at": "2026-12-12T16:53:07.750094Z",
-    "text": "LangBot connects AI agents to Discord, Telegram, WeChat and other chat platforms, supports models such as ChatGPT and DeepSeek, and lets users send a test message in three steps."
-  },
   "en2|reason|617ff69e0d579efc384eeecf6dd223256db36526": {
     "at": "2026-12-27T11:18:59.002461Z",
     "text": ""
@@ -7146,10 +7062,6 @@
   "en2|reason|6a3f1999d5426f641c080eac1a0815bd6c5fc60e": {
     "at": "2026-12-13T06:51:19.265159Z",
     "text": "A title claiming OpenAI proved the abc conjecture with a PDF sits atop only the openai/math GitHub contribution page repeated three times, a stark mismatch between headline and body."
-  },
-  "en2|reason|6a9528d212098608c6ce5886821d7635127301d8": {
-    "at": "2026-12-12T16:53:07.750094Z",
-    "text": "ARTEX is a self-hosted, model-agnostic AI autonomous penetration testing system from BaaRai that backs its findings with evidence and continues the Autumn-27/ARTEX project under AGPL-3.0."
   },
   "en2|reason|6aa12f8675d33b81b00975b1ef93ebb0bcc58cd6": {
     "at": "2026-12-13T02:54:46.539488Z",
@@ -7271,10 +7183,6 @@
     "at": "2026-12-13T19:56:03.610828Z",
     "text": "At WAIC Hong Kong, WaytoAGI joined guests from fashion design, film and TV creation, and content going overseas to discuss how AIGC creators move from works to commercialization, at an OPEN TO MORE event drawing over 2,000 attendees."
   },
-  "en2|reason|9d8ab0e2af0228f13e66a65f4b7f63b4b247b218": {
-    "at": "2026-12-12T16:53:07.750094Z",
-    "text": "The Allen Institute for AI's Molmo 3, in 4B and 8B versions, reaches 83% closeness to ground truth on single-point distance estimation versus Gemini 4 Argon's 62%, and releases training data while showing robot-controller advantages."
-  },
   "en2|reason|9ddc63d47d94cbcefa549da5746c85ecb63ed599": {
     "at": "2026-12-13T19:56:03.610828Z",
     "text": "Anthropic’s survey of 490,074 Claude users across 180 countries found 215,038 raised AI dependence unprompted, and 62% of those had noticed overreliance, with losing independent thinking the top fear."
@@ -7286,10 +7194,6 @@
   "en2|reason|9f92b735d0720db64dfd71ca2ddf6c8e736835df": {
     "at": "2026-12-13T19:56:03.610828Z",
     "text": "OpenAI's GPT-6.3-Astra, tested by the author, improves visual taste, video and code formatting, triples the usage quota and runs faster, though Codex users can stay and Neon users needn't switch."
-  },
-  "en2|reason|a0e222b2e1ae775de4dd629f3a210b82c0b84de2": {
-    "at": "2026-12-12T16:53:07.750094Z",
-    "text": "Anthropic co-founder Tom Brown and Michelle Valentine are giving one Anthropic share each to nearly 20 million US children born between 2022 and 2026 through Trump Accounts, a gift valued at about $2.3 billion."
   },
   "en2|reason|a3b2d481f7c08cad3afb017f79e5f0eb16c1563f": {
     "at": "2026-12-24T11:18:35.017742Z",
@@ -7346,14 +7250,6 @@
   "en2|reason|af730e8ad646de99c8099ec630e52b477d329da5": {
     "at": "2026-12-13T19:56:03.610828Z",
     "text": "Across 10 hot AI papers from December 7–13, Google DeepMind’s “Intelligence as a Resource” argues intelligence is a usable resource, not a biological-like mind or single rational agent, and proposes modular task-constrained service ecosystems."
-  },
-  "en2|reason|afb7344806174992c1af438003b6f11ba564afd8": {
-    "at": "2026-12-12T16:53:07.750094Z",
-    "text": "An arXiv study analyzing 1,950 supplier relationships finds OpenAI, Google, and Anthropic share a small set of data suppliers, so an outage or tampering at a firm like Scale AI could hit several competing developers at once, with the network splitting into US and Chinese clusters."
-  },
-  "en2|reason|afca016b413baa33606f120e23d0338b553e1090": {
-    "at": "2026-12-12T16:53:07.750094Z",
-    "text": "A restaurant shuttered for a year and a Napoli ice-cream shop illustrate why AI answers go stale after a model's cutoff date, while Bixberry pays users in gift cards to share idle internet so AI can check the live web."
   },
   "en2|reason|aff4e750e87ef67f13033741f7df05eba0875064": {
     "at": "2026-12-13T02:54:46.539488Z",
@@ -7451,10 +7347,6 @@
     "at": "2026-12-13T15:57:21.969913Z",
     "text": "OpenAI's 12 new math manuscripts include a roughly 150-page proposed proof of the extended Riemann hypothesis that Abhishek Saha describes as a psychedelic dream conjured up by a superhuman AI, while MIT's Andrew Sutherland says it passed Lean tests."
   },
-  "en2|reason|d0ba1c8c1ca72aea4abda73aaae1c49fff9c8490": {
-    "at": "2026-12-12T16:53:07.750094Z",
-    "text": "Sujal Jaiswar's Desi Batman shorts—1 to 5 minutes each and made for 2,500–5,000 rupees—use AI to put a rural hero on a buffalo and a Nokia phone, yet the piece argues these viral films lack the human charm of traditionally made fan films."
-  },
   "en2|reason|d0ba41ea6d688bb306b68157dcce24c7c58d025c": {
     "at": "2026-12-13T06:51:19.265159Z",
     "text": "Combining the ask-until-unambiguous and change-only-smallest-line steps in a Trae command yields the full prompt, routing table, three cross-talk fixes, validation script and 6,790 pairings across 14 agents showing 59.6% peak solve rate at 1–1.5× reference solution."
@@ -7483,10 +7375,6 @@
     "at": "2026-12-21T11:19:04.657106Z",
     "text": ""
   },
-  "en2|reason|e5cd4123536154ec092e690b8b49b85394d0b358": {
-    "at": "2026-12-12T16:53:07.750094Z",
-    "text": "One AI prompt uses 0.34Wh on ChatGPT, 0.24Wh on Gemini and 0.95Wh on Claude, while water estimates diverge from Google’s 0.26ml to Shaolei Ren’s nearly 50ml per query."
-  },
   "en2|reason|e6e700cf194b0bad12713ab9ff37eda6bb1c8fec": {
     "at": "2026-12-13T02:54:46.539488Z",
     "text": "Copilot Money's Money Assistant, launched on iPhone, is a proactive AI agent that organizes transactions, flags spending changes and lists suggestions for approval, while the app unifies spending, budgets, investments and net worth across iPhone, iPad and Mac."
@@ -7503,10 +7391,6 @@
     "at": "2026-12-13T02:54:46.539488Z",
     "text": "Cloudflare's Clef 2 open-weight decision model, live on Workers AI under Apache 2.0 with weights on Hugging Face, returns probabilities instead of text and claims top scores on 9 of 12 self-reported benchmarks at $0.24 per million input tokens."
   },
-  "en2|reason|f0a0177e954d329647c45ec5f0210d0beba9692d": {
-    "at": "2026-12-12T16:53:07.750094Z",
-    "text": "A 390-millisecond validation script shared across Claude Code, OpenAI Codex CLI 0.162.1 and Google Antigravity's agy 1.5.27 blocks agent stops until checks pass, and four unit tests catch ANSI escape leakage under --no-color while comparing Stop-hook and codex review layers."
-  },
   "en2|reason|f38944ee703e46345485aab4011154a237614665": {
     "at": "2026-12-13T06:51:19.265159Z",
     "text": "AI models have become so capable that pure-code and code-adjacent work will accelerate sharply, since decades of digital tools for knowledge work now pair with models that write code and use computers effectively."
@@ -7518,10 +7402,6 @@
   "en2|reason|f95d1d2e15278a36249adf1a4a8900b0783194c8": {
     "at": "2026-12-20T14:21:11.330546Z",
     "text": ""
-  },
-  "en2|reason|fafc8f106f66deab8700ef24f229b17afb62f38e": {
-    "at": "2026-12-12T16:53:07.750094Z",
-    "text": "OpenAI’s enterprise product missed its fourth-quarter sales target by 42% as November sales to key customers fell, with annualized revenue of about $50 billion running 20% below target and GPT-6.3 Astra launched to chase Anthropic."
   },
   "en2|reason|fd589779142fd729bdad0a9678ef733d407ec712": {
     "at": "2026-12-13T06:51:19.265159Z",

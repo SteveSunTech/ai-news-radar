@@ -1,24 +1,6 @@
 {
   "version": 1,
   "entries": {
-    "story_6ce235408308|pragmatic|0a5c5b24": {
-      "score": 42,
-      "review": "讲的是 AI 操纵检索结果这一现象，只提醒不要轻信，没有工具和补丁，看完提高警觉就行。",
-      "title_hash": "9ee5f09b",
-      "scored_at": "2026-12-12T17:03:07.292502Z"
-    },
-    "story_a195aa0d2e2e|pragmatic|0a5c5b24": {
-      "score": 74,
-      "review": "能 clone 自托管，想摆脱闭源 bot 锁定的可以先跑一遍；上生产前先翻 issue 和活跃度。",
-      "title_hash": "fd54b3f8",
-      "scored_at": "2026-12-12T17:03:05.616579Z"
-    },
-    "story_6d1ac41c88a5|pragmatic|0a5c5b24": {
-      "score": 45,
-      "review": "仅见 Product Hunt 页面，没官方文档和 API，先别接进生产流程。",
-      "title_hash": "44ce9896",
-      "scored_at": "2026-12-12T17:03:09.228891Z"
-    },
     "story_c2204d32305e|pragmatic|0a5c5b24": {
       "score": 74,
       "review": "Copilot CLI/SDK 新增决策模型自动选模，常用 Agent 的先确认默认行为改动和计费方式。",
